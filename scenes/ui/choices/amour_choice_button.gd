@@ -12,6 +12,8 @@ const RED := Color(0.78, 0.12, 0.2)
 
 var suit: int = Suit.HEART
 var base_position := Vector2.ZERO
+## Layout scale set by the choice layer (smaller cards when four are shown).
+var base_scale := 1.0
 var base_rotation := 0.0
 var hover := 0.0:
 	set(v):
@@ -82,7 +84,7 @@ var intro_lock := false
 
 
 func _apply_hover() -> void:
-	scale = Vector2.ONE * (1.0 + 0.05 * hover)
+	scale = Vector2.ONE * base_scale * (1.0 + 0.05 * hover)
 	z_index = 10 if hover > 0.5 else 0
 	if intro_lock:
 		return

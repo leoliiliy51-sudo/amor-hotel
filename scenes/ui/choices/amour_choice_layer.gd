@@ -13,6 +13,8 @@ const MAX_CHOICES := 4
 const ROW_Y := 300.0
 const ZOOM := 1.07
 const ZOOM_PIVOT := Vector2(960, 430)
+## Space kept between the outer cards and the screen edges.
+const SIDE_MARGIN := 90.0
 
 var _root: Control
 var _dim: ColorRect
@@ -70,11 +72,21 @@ func _on_question_shown(_info: Dictionary) -> void:
 	var n := shown.size()
 	if n == 0:
 		return
+	# Lay the fan out around the real screen centre (the stage widens on wide
+	# monitors: stretch aspect "expand"), and keep every card on screen.
+	var view_w := _root.size.x if _root.size.x > 0.0 else 1920.0
+	var center_x := view_w / 2.0
+	var card_scale := 1.0 if n <= 3 else 0.9
+	var card_w: float = shown[0].size.x * card_scale
 	var spacing := 580.0 if n <= 3 else 470.0
+	if n > 1:
+		spacing = minf(spacing, (minf(view_w, 2200.0) - 2.0 * SIDE_MARGIN - card_w) / float(n - 1))
 	for i in n:
 		var card: Button = shown[i]
 		var k := i - (n - 1) / 2.0
-		card.base_position = Vector2(960 + k * spacing, ROW_Y + abs(k) * 16.0) - card.size / 2.0
+		card.base_scale = card_scale
+		card.scale = Vector2.ONE * card_scale
+		card.base_position = Vector2(center_x + k * spacing, ROW_Y + abs(k) * 16.0) - card.size / 2.0
 		card.base_rotation = deg_to_rad(k * 3.2)
 		card.intro_lock = true
 		card.hover = 0.0
@@ -148,7 +160,8 @@ func _zoom_scene(zoom_in: bool) -> void:
 		_zoom_tween.kill()
 	_zoom_tween = create_tween().set_parallel(true)
 	for c in targets:
-		c.pivot_offset = ZOOM_PIVOT
+		# zoom toward the middle of the (possibly widened) stage
+		c.pivot_offset = Vector2(c.size.x / 2.0 if c.size.x > 0.0 else ZOOM_PIVOT.x, ZOOM_PIVOT.y)
 		var to := Vector2.ONE * (ZOOM if zoom_in else 1.0)
 		_zoom_tween.tween_property(c, "scale", to, 0.9 if zoom_in else 0.6).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 
