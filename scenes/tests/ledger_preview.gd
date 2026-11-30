@@ -1,7 +1,7 @@
 extends Node
 ## Preview driver for the 숙박부 / 청소 일지 menus (renders PNG stills).
 ##   xvfb-run -a godot --path . res://scenes/tests/ledger_preview.tscn -- --locale=ko --out=/tmp/b-ledger/ko --shots=save,load,backlog
-## Plays the prologue quickly, makes a few real saves (with thumbnails) along
+## Plays the first night quickly, makes a few real saves (with thumbnails) along
 ## the way, then opens each menu and screenshots the interesting moments.
 
 var _out := "/tmp/b-ledger"
@@ -31,7 +31,7 @@ func _ready() -> void:
 	Dialogic.Choices.question_shown.connect(_on_question)
 	Dialogic.Text.text_started.connect(_on_text_finished)
 	Engine.time_scale = 3.0
-	Dialogic.start("prologue")
+	Dialogic.start("day1")
 
 
 func _on_question(info: Dictionary) -> void:

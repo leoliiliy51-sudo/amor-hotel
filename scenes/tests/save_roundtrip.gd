@@ -1,7 +1,7 @@
 extends Node
 ## Headless self-test for SaveService:
 ##   godot --headless --path . res://scenes/tests/save_roundtrip.tscn
-## Plays the prologue fast, saves once the White Rabbit speaks, scrambles the
+## Plays the first night fast, saves once the White Rabbit speaks, scrambles the
 ## state, loads, and checks that GameState, the timeline position and the
 ## backlog all came back. Prints "[test] save_roundtrip OK" or the failure.
 
@@ -28,7 +28,7 @@ func _ready() -> void:
 			_fail("timeline ended before the rabbit spoke"))
 	get_tree().create_timer(TIMEOUT).timeout.connect(func() -> void: _fail("timed out"))
 	SaveService.delete_slot(SLOT)
-	Dialogic.start("prologue")
+	Dialogic.start("day1")
 
 
 func _on_question_shown(info: Dictionary) -> void:
@@ -63,7 +63,7 @@ func _on_text_started(info: Dictionary) -> void:
 	_check(slot_info.get("speaker_id") == "char_rabbit", "info.speaker_id = %s" % slot_info.get("speaker_id"))
 	_check(str(slot_info.get("tr_key", "")).begins_with("Text/"), "info.tr_key = %s" % slot_info.get("tr_key"))
 	_check(slot_info.get("clock") == GameState.clock_text(), "info.clock mismatch")
-	_check(slot_info.get("timeline") == "prologue", "info.timeline = %s" % slot_info.get("timeline"))
+	_check(slot_info.get("timeline") == "day1", "info.timeline = %s" % slot_info.get("timeline"))
 	if _done:
 		return
 

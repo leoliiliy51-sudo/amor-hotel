@@ -1,226 +1,423 @@
 keys,ko,en,ja
 Character/rabbit/name,시계토끼,White Rabbit,時計ウサギ
-Character/jester/name,광대,Jester,道化師
+Character/jester/name,제스터,Jester,ジェスター
 Character/knight/name,이름 없는 기사,Nameless Knight,名もなき騎士
-Character/arthur/name,아서,Arthur,アーサー
-Character/manager/name,사장님,Boss,オーナー
-Text/pro001/text,"어이쿠, 오늘도 시간 약속 하나는 칼같네, 우리 성실한 알바생.","Well now, punctual to the minute again, my diligent little part-timer.",おっと、今日も時間ぴったりだねえ。うちの真面目なバイトちゃん。
-Text/pro002/text,"첫 출근 축하해. 규칙은 딱 하나야. 잘 들어, 꼬맹이.","Congrats on your first shift. There's only one rule, so listen up, kiddo.",初出勤おめでとう。ルールはたったひとつ。よく聞きな、チビ。
-Text/pro003/text,"새벽 6시 종이 울리기 전에, 무슨 일이 있어도 이 로비로 돌아와.","Before the six o'clock bell rings, you come back to this lobby. No matter what.",朝六時の鐘が鳴る前に、何があってもこのロビーに戻ってくること。
-Choice/pro004/text,사장님도 안 주무시고 기다리셨어요?,"You stayed up waiting for me, Boss?",オーナーも寝ないで待っててくれたんですか？
-Text/pro005/text,"내 둥지에 새로 들어온 식구가 첫 출근인데, 당연히 지켜봐야지.","The newest member of my nest is starting tonight. Of course I'm keeping watch.",うちの巣に来た新しい家族の初出勤だ。見守るのは当然だろ。
-Choice/pro006/text,시급만 제때 주시면 됩니다.,Just pay my wages on time.,時給さえ期日通りにいただければ結構です。
-Text/pro007/text,"하하, 야무진 건 마음에 드네.","Ha! I like a kid with her head screwed on straight.",はは、しっかりしてるとこ、気に入ったよ。
-Text/pro008/text,"자, 마스터키랑 카트 챙겨. 곧 12시 종이 울릴 거야.","Now grab the master key and your cart. The midnight bell's about to ring.",さ、マスターキーとカートを持ってきな。もうすぐ十二時の鐘が鳴る。
-Text/pro009/text,"댕——. 낡은 괘종시계가 자정을 알리자, 로비의 공기가 뒤집히듯 일렁였다.","Dong—. As the old grandfather clock tolled midnight, the air in the lobby rippled as if turned inside out.",ゴーン——。古い柱時計が真夜中を告げると、ロビーの空気が裏返るように揺らいだ。
-Text/pro010/text,"어머, 새로 오신 청소부님이시군요. 반가워요, 스위티.","Oh my, you must be our new night cleaner. A pleasure to meet you, sweetie.",おや、新しい清掃員さんですね。お会いできて嬉しいですよ、スウィーティ。
-Text/pro011/text,"이 호텔의 밤은 아주 길답니다. 길을 잃지 않게… 제가 꼭 붙어 있을게요.","Nights in this hotel are very long, you know. So you won't get lost… I'll stay right by your side.",このホテルの夜はとても長いんです。迷子にならないように……僕がずっとそばにいてあげますね。
-Choice/pro012/text,"괜찮아요, 혼자서도 할 수 있어요.","I'm fine. I can manage on my own.",大丈夫です、一人でもできますから。
-Text/pro013/text,"그렇게 차갑게 말하면 서운한데요, 허니.","Saying it so coldly hurts my feelings, honey.",そんなに冷たく言われると寂しいですよ、ハニー。
-Choice/pro014/text,"…그럼, 길 안내 부탁드려요.","…Then, would you show me the way?",……じゃあ、案内をお願いします。
-Text/pro015/text,"기꺼이요, 마이 스윗 컵케이크. 시간은… 넉넉하니까요.","Gladly, my sweet cupcake. After all, we have… plenty of time.",喜んで、マイ・スウィート・カップケーキ。時間なら……たっぷりありますから。
-Text/pro016/text,"…6시 같은 건, 오지 않을지도 모르지만요.","…Though six o'clock may never come at all.",……六時なんて、来ないかもしれませんけどね。
-Text/c1h001/text,"농담이에요, 스위티. 그렇게 얼어붙은 얼굴은 반칙이라고요.","Only teasing, sweetie. A face frozen stiff like that is simply unfair, you know.",冗談ですよ、スウィーティ。そんなに固まった顔をするのは反則ですってば。
-Text/c1h002/text,"자, 오늘 밤의 작업 지시서예요. 사장님 글씨가 영 엉망이라, 제가 다시 써 뒀답니다.","Here—tonight's work order. The Boss's handwriting is an absolute disaster, so I took the liberty of rewriting it.",はい、今夜の作業指示書です。オーナーの字があまりにひどいので、僕が書き直しておきました。
-Text/c1h003/text,"그가 내민 카드에는 금박 잉크로 네 곳의 이름이 적혀 있었다. 로열 스위트, 카니발 홀, 숨겨진 복도, 0번 연회장.",Four names were written on the card in gilt ink. The Royal Suite. The Carnival Hall. The Hidden Corridor. Banquet Hall Zero.,差し出されたカードには、金箔のインクで四つの名前が記されていた。ロイヤルスイート、カーニバルホール、隠し回廊、第零宴会場。
-Text/c1h004/text,"그리고 맨 아래, 누군가 손톱으로 긁어 놓은 듯한 글씨 한 줄. ‘시계탑에는 올라가지 말 것.’","And at the very bottom, a single line that looked scratched in with a fingernail. 'Do not climb the clocktower.'",そして一番下に、爪で引っかいたような字が一行。『時計塔には登らないこと』
-Text/c1h005/text,"제 방은 맨 꼭대기예요. 언제든 들러 주세요, 허니. 홍차는 늘 따뜻하게 데워 둘게요.","My room is at the very top. Drop by whenever you like, honey. I'll always keep the tea warm for you.",僕の部屋は最上階です。いつでも寄ってくださいね、ハニー。紅茶はいつも温めておきますから。
-Text/c1h006/text,"아, 시계탑은… 신경 쓰지 마세요. 거긴 제 일터니까요.","Oh, and the clocktower… pay it no mind. That's where I work, after all.",ああ、時計塔のことは……気にしないでください。あそこは僕の仕事場ですから。
-Text/c1h007/text,"저를 제일 먼저 찾아와 주면, 아주 특별한 걸 드릴게요. 마이 스윗 컵케이크.","Come to me first, and I'll give you something very special. My sweet cupcake.",一番に僕のところへ来てくれたら、とびきり特別なものをあげますね。マイ・スウィート・カップケーキ。
-Text/c1h008/text,"딸깍, 회중시계 뚜껑이 닫히는 소리와 함께 그는 사라졌다. 초침 소리만 공기 중에 한참 남았다.","Click. With the snap of a pocket-watch lid, he was gone. Only the ticking lingered in the air, long after.",カチリ、と懐中時計の蓋が閉じる音とともに、彼は消えた。秒針の音だけが、しばらく宙に残っていた。
-Text/c1h009/text,허리춤의 마스터키가 미지근하게 데워져 있었다. 어느 문이든 열어 주겠다는 듯이.,The master key at my hip had grown faintly warm—as if promising to open any door I asked.,腰のマスターキーが、ほんのりと温もりを帯びていた。どんな扉でも開けてやる、とでも言うように。
-Text/c1h010/text,카트 손잡이에 꽂힌 작업 지시서가 바람도 없이 팔랑였다.,"The work order tucked into the cart's handle fluttered, though there was no wind.",カートの取っ手に挟んだ作業指示書が、風もないのにひらひらと揺れた。
-Text/c1h011/text,괘종시계의 초침 소리가 복도 끝까지 따라붙는다. 새벽이 멀지 않았다.,The grandfather clock's ticking follows me all the way down the corridor. Dawn isn't far off.,柱時計の秒針の音が、廊下の果てまで追いかけてくる。夜明けは遠くない。
-Text/c1h012/text,카트 바구니가 수상한 기념품들로 묵직해졌다. 이 호텔에서 멀쩡한 건 아무것도 없다.,The cart's basket has grown heavy with suspicious souvenirs. Nothing in this hotel is quite right.,カートのかごが、怪しげな記念品でずしりと重くなった。このホテルに、まともなものなど何ひとつない。
-Text/c1h013/text,복도로 나와 카트 손잡이를 다시 잡았다. 벽지의 덩굴무늬가 아까와는 다른 방향으로 기어가고 있었다.,"Back in the corridor, I took hold of the cart again. The vines on the wallpaper were crawling in a different direction than before.",廊下に出て、もう一度カートの取っ手を握った。壁紙の蔦模様が、さっきとは違う方向へ這っていた。
-Text/c1h014/text,다음은 어디로 카트를 밀까.,Where should I push the cart next?,次は、どこへカートを押していこう。
-Text/c1h015/text,어디부터 시작할까.,Where should I start?,どこから始めよう。
-Choice/c1h016/text,최상층 · 로열 스위트룸,Top Floor · The Royal Suite,最上階・ロイヤルスイート
-Choice/c1h017/text,1층 · 카니발 홀,Ground Floor · The Carnival Hall,一階・カーニバルホール
-Choice/c1h018/text,비상계단 · 숨겨진 복도,Fire Stairs · The Hidden Corridor,非常階段・隠し回廊
-Choice/c1h019/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
-Choice/c1h020/text,최상층 · 로열 스위트룸,Top Floor · The Royal Suite,最上階・ロイヤルスイート
-Choice/c1h021/text,1층 · 카니발 홀,Ground Floor · The Carnival Hall,一階・カーニバルホール
-Choice/c1h022/text,비상계단 · 숨겨진 복도,Fire Stairs · The Hidden Corridor,非常階段・隠し回廊
-Choice/c1h023/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
-Choice/c1h024/text,중앙 시계탑으로 올라간다,Climb the central clocktower,中央の時計塔へ登る
-Choice/c1h025/text,로비로 돌아간다,Head back to the lobby,ロビーへ戻る
-Text/c1h040/text,"째깍, 째깍. 손목시계의 초침이 심장 박동을 앞질러 달렸다. 새벽 다섯 시 반이 넘었다.","Tick, tick. The second hand on my wristwatch was outrunning my heartbeat. It was past half past five.",チク、タク。腕時計の秒針が、心臓の鼓動を追い越して走っていた。午前五時半を回っている。
-Text/c1h041/text,"어디선가 사장님의 목소리가 들리는 것 같았다. 6시 종이 울리기 전에, 무슨 일이 있어도.",I thought I heard the Boss's voice from somewhere. Before the six o'clock bell. No matter what.,どこからか、オーナーの声が聞こえた気がした。六時の鐘が鳴る前に、何があっても。
-Choice/c1h042/text,카트를 버려두고 로비로 달린다.,Leave the cart and run for the lobby.,カートを置いて、ロビーへ走る。
-Choice/c1h043/text,…조금만 더. 저 초침 소리를 따라가 본다.,…Just a little longer. Follow the sound of the ticking.,……もう少しだけ。あの秒針の音を追ってみる。
-Text/c1r001/text,엘리베이터는 버튼을 누르기도 전에 최상층에서 열렸다. 문 너머로 홍차 향과 수백 개의 초침 소리가 밀려 나왔다.,The elevator opened on the top floor before I had even pressed the button. The scent of black tea and the ticking of hundreds of clocks spilled out to meet me.,ボタンを押すより先に、エレベーターは最上階で開いた。扉の向こうから、紅茶の香りと何百もの秒針の音が溢れ出してくる。
-Text/c1r002/text,"어머, 정말 저부터 와 주셨네요?",Oh my—you really came to me first?,おや、本当に僕のところへ一番に来てくれたんですか？
-Text/c1r003/text,"…곤란하네요, 스위티. 이렇게 기쁘면 표정 관리가 안 되잖아요.","…This is troublesome, sweetie. When I'm this happy, I can't keep a straight face.",……困りましたね、スウィーティ。こんなに嬉しいと、顔が緩んでしまうじゃないですか。
-Text/c1r004/text,"스위트룸은 엉망이었다. 찻잔 위에 회중시계가, 회중시계 위에 케이크가, 케이크 위에 또 시계가 쌓여 있었다.","The suite was a wreck. Pocket watches on teacups, cake on the pocket watches, and on the cake, yet more clocks.",スイートルームはひどい有様だった。ティーカップの上に懐中時計、懐中時計の上にケーキ、ケーキの上にまた時計が積まれている。
-Text/c1r005/text,"청소는 나중에 해도 돼요. 일단 앉으세요. 딱 한 잔만, 네? 허니.",The cleaning can wait. Sit down first. Just one cup—yes? Honey.,掃除なんて後でいいんですよ。まずは座って。一杯だけ、ね？ハニー。
-Choice/c1r006/text,그럼… 딱 한 잔만이에요.,"Well… just one cup, then.",じゃあ……一杯だけですよ。
-Text/c1r007/text,"착하기도 하지. 각설탕은 세 개, 맞죠? 묻지 않아도 알아요.","Aren't you a darling. Three sugar cubes, isn't it? I don't even need to ask.",いい子ですね。角砂糖は三つ、でしょう？聞かなくても分かりますよ。
-Text/c1r008/text,찻잔을 비우자 혀끝의 단맛이 이상하게 오래 남았다. 그사이 벽시계 하나가 슬그머니 거꾸로 돌기 시작했다.,"When I drained the cup, the sweetness lingered on my tongue for strangely long. Meanwhile, one of the wall clocks had quietly begun to run backward.",カップを空けると、舌先の甘さが妙に長く残った。その間に、壁の時計のひとつがこっそりと逆回りを始めていた。
-Text/c1r009/text,"누가 저랑 차를 마셔 준 건 정말 오랜만이에요, 마이 스윗 컵케이크.","It's been so very long since anyone shared tea with me, my sweet cupcake.",誰かが一緒にお茶を飲んでくれたのは、本当に久しぶりなんです。マイ・スウィート・カップケーキ。
-Choice/c1r010/text,일하러 왔어요. 청소부터 할게요.,I'm here to work. Cleaning comes first.,仕事で来たんです。掃除が先です。
-Text/c1r011/text,…너무해요. 제 홍차가 먼지만도 못하다는 거예요?,…How cruel. You're saying my tea is worth less than dust?,……ひどいです。僕の紅茶は埃以下だって言うんですか？
-Text/c1r012/text,"좋아요, 그럼 저는 감독관을 할게요. 스위티가 허리를 숙일 때마다 박수 쳐 드릴게요.","Very well, then I'll be your supervisor. I'll applaud every single time you bend to your work, sweetie.",いいでしょう、じゃあ僕は監督係をします。スウィーティが腰をかがめるたびに拍手してあげますね。
-Text/c1r013/text,"그는 정말로 박수를 쳤다. 걸레질 한 번에 한 번씩, 지치지도 않고.","And he really did applaud. Once for every swipe of the cloth, tirelessly.",彼は本当に拍手した。雑巾をひと拭きするたびに一回ずつ、飽きもせずに。
-Choice/c1r014/text,방에 시계가 왜 이렇게 많아요?,Why are there so many clocks in here?,どうしてこの部屋、こんなに時計が多いんですか？
-Text/c1r015/text,"전부 멈춘 시간들이에요. 자정에 이 호텔에 들어와서, 6시에 나가지 못한 사람들의.",They're all stopped hours. Belonging to people who came into this hotel at midnight… and never left at six.,全部、止まった時間ですよ。真夜中にこのホテルへ入って、六時に出られなかった人たちの。
-Text/c1r016/text,"…어머, 무서웠어요? 농담이에요, 허니. 반쯤은요.","…Oh my, did I frighten you? I'm only joking, honey. Half joking.",……おや、怖かったですか？冗談ですよ、ハニー。半分くらいは。
-Text/c1r017/text,"걸레를 쥔 손목에서 째깍, 하고 손목시계가 울었다. 벼룩시장에서 산 싸구려 시계였다.","On the wrist holding the rag, my watch went tick. A cheap thing I'd picked up at a flea market.",雑巾を握る手首で、チク、と腕時計が鳴った。蚤の市で買った安物の時計だ。
-Text/c1r018/text,…그 시계. 시끄럽네요.,…That watch. It's noisy.,……その時計。うるさいですね。
-Text/c1r019/text,"6시를 향해 가는 소리잖아요. 스위티가 저를 두고 떠나는 소리. 저, 그 소리가 정말 싫어요.","It's the sound of six o'clock coming. The sound of you leaving me behind, sweetie. I truly hate that sound.",六時へ向かっていく音じゃないですか。スウィーティが僕を置いていく音。僕、その音が本当に嫌いなんです。
-Text/c1r020/text,그러니까… 저한테 주세요. 네?,So… give it to me. Won't you?,だから……僕にください。ね？
-Choice/c1r021/text,…잠깐만이라면요.,…Only for a moment.,……少しの間だけなら。
-Text/c1r022/text,"그가 시계 유리에 입술을 대자, 초침이 숨을 멈췄다. 방 안의 모든 시계가 함께 멈췄다.","He touched his lips to the watch glass, and the second hand held its breath. Every clock in the room stopped with it.",彼が時計のガラスに唇を寄せると、秒針が息を止めた。部屋じゅうの時計が、一斉に止まった。
-Text/c1r023/text,들려요? 아무 소리도 안 나요. 세상에서 제일 다정한 소리죠.,Do you hear it? Not a sound. The tenderest sound in all the world.,聞こえますか？何の音もしない。世界でいちばん優しい音でしょう。
-Text/c1r024/text,"돌려받은 시계는 한 박자 늦게, 마지못해 다시 째깍이기 시작했다.","When he gave it back, the watch started ticking again a beat late, as if reluctantly.",返された時計は一拍遅れて、渋々といった様子でまた時を刻み始めた。
-Choice/c1r025/text,이건 제 거예요. 못 드려요.,This is mine. I can't give it to you.,これは私のものです。あげられません。
-Text/c1r026/text,…그래요?,…Is that so?,……そうですか？
-Text/c1r027/text,"후후, 놀랐죠? 농담이라니까요, 허니. 스위티 물건을 뺏을 리가 없잖아요. 아직은요.","Hehe, did I startle you? I told you, I'm joking, honey. As if I'd ever take what's yours, sweetie. Not yet, anyway.",ふふ、驚きました？冗談ですってば、ハニー。スウィーティのものを取り上げるわけないじゃないですか。まだ、ね。
-Text/c1r028/text,"또 와 주세요, 마이 스윗 컵케이크. 6시가 오기 전에… 꼭요.","Come again, my sweet cupcake. Before six o'clock comes… promise me.",また来てくださいね、マイ・スウィート・カップケーキ。六時が来る前に……必ず。
-Text/c1j001/text,연회장 문을 밀자 색종이가 눈보라처럼 쏟아졌다. 텅 빈 무대 위에서 손풍금이 저 혼자 왈츠를 켜고 있었다.,"I pushed open the banquet hall doors, and confetti came down like a blizzard. On the empty stage, a barrel organ was cranking out a waltz all by itself.",宴会場の扉を押すと、紙吹雪が吹雪のように降り注いだ。誰もいない舞台の上で、手回しオルガンがひとりでにワルツを奏でている。
-Text/c1j002/text,"짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨.","Ta-da! Tonight's very first audience member, now entering~! Welcome, Miss Cleaner.",じゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、清掃員のお嬢ちゃん。
-Text/c1j003/text,표정 좋다. 겁먹었는데 안 먹은 척하는 얼굴. 내가 제일 좋아하는 거야.,"Ooh, nice face. Scared stiff but pretending you're not. That's my absolute favorite.",いい顔。怖いくせに平気なふりしてる顔。オレの一番の好物なんだよね。
-Text/c1j004/text,"바닥에는 깨진 가면 수십 개가 굴러다녔다. 웃는 얼굴, 우는 얼굴, 그리고 입이 꿰매진 얼굴.","Dozens of broken masks littered the floor. Laughing faces, weeping faces—and faces with their mouths sewn shut.",床には割れた仮面が何十も転がっていた。笑う顔、泣く顔、そして口を縫い閉じられた顔。
-Text/c1j005/text,여길 다 치우려면 밤새도 모자랄걸? 그러니까 거래하자. 게임에서 이기면 내가 반을 치워 줄게.,"Cleaning all this'll take you more than one night, y'know? So let's make a deal. Win my game, and I'll clean half of it for you.",ここ全部片付けるなんて、一晩じゃ足りないんじゃない？だから取引しよ。ゲームに勝ったら、半分オレが片付けてあげる。
-Text/c1j006/text,"카드 한 장 뽑았어. 무늬를 맞혀 봐. 하트일까, 스페이드일까?",I've drawn a card. Guess the suit. Hearts? Or spades?,カードを一枚引いたよ。マークを当ててみて。ハートかな、スペードかな？
-Choice/c1j007/text,하트.,Hearts.,ハート。
-Text/c1j008/text,…어? 진짜 맞혔어?,…Huh? You actually got it?,……え？ほんとに当てちゃった？
-Text/c1j009/text,"아하하! 대박! 아가씨, 혹시 내 마음 읽는 거야? 좋아, 약속은 약속이지!","Ahaha! Incredible! Miss, can you read my heart or something? Fine, fine—a deal's a deal!",あはは！すっご！お嬢ちゃん、もしかしてオレの心読めちゃう？いいよ、約束は約束だ！
-Text/c1j010/text,광대는 휘파람을 불며 빗자루 두 자루로 저글링을 시작했다. 놀랍게도 바닥은 정말로 깨끗해지고 있었다.,"Whistling, the jester began juggling two brooms. Astonishingly, the floor really was getting cleaner.",道化師は口笛を吹きながら、二本の箒でジャグリングを始めた。驚いたことに、床は本当にきれいになっていく。
-Choice/c1j011/text,게임은 안 해요. 청소할 거예요.,No games. I'm here to clean.,ゲームはしません。掃除します。
-Text/c1j012/text,…….,……,……。
-Text/c1j013/text,"재미없어~. 아가씨, 인생 그렇게 살면 미간에 주름 생긴다?","Bo-ring~. Miss, live like that and you'll get wrinkles between your brows, y'know?",つまんなーい。お嬢ちゃん、そんな生き方してたら眉間にシワができちゃうよ？
-Text/c1j014/text,"뭐, 좋아. 그럼 난 구경할래. 남 일하는 거 구경이 세상에서 제일 재밌거든.","Eh, fine. Then I'll just watch. Watching other people work is the most fun thing in the world.",ま、いいや。じゃあオレは見物してよっと。人が働いてるのを眺めるのって、世界で一番楽しいんだよね。
-Choice/c1j015/text,스페이드.,Spades.,スペード。
-Text/c1j016/text,땡. 정답은… 조커.,Wrong. The answer is… the Joker.,ブッブー。正解は……ジョーカー。
-Text/c1j017/text,처음부터 조커밖에 없었어! 이 카니발에서 이기는 사람은 아무도 없거든. 아하하!,There was nothing but jokers from the start! Nobody ever wins at this carnival. Ahaha!,最初からジョーカーしかなかったんだよ！このカーニバルで勝てる奴なんて、誰もいないんだから。あはは！
-Text/c1j018/text,"청소하는 동안, 벽에 걸린 가면들의 시선이 자꾸만 등에 박혔다. 그중 하나는 낯익은 청소부 모자를 쓰고 있었다.","As I cleaned, I kept feeling the stares of the masks on the wall needling my back. One of them wore a familiar cleaner's cap.",掃除をしている間、壁に掛かった仮面たちの視線が、何度も背中に刺さった。そのうちのひとつは、見覚えのある清掃員の帽子をかぶっていた。
-Text/c1j019/text,"아, 그거? 전에 일하던 청소부 언니.","Oh, that one? The cleaner who worked here before you.",ああ、それ？前に働いてた清掃員のお姉さん。
-Text/c1j020/text,6시 종이 울렸는데도 춤을 멈추지 않았거든. 그래서 지금은… 저기서 영원히 웃고 있어.,"She didn't stop dancing, even when the six o'clock bell rang. So now… she gets to laugh up there forever.",六時の鐘が鳴っても、踊るのをやめなかったんだ。だから今は……あそこで永遠に笑ってる。
-Text/c1j021/text,아가씨는 어때? 우리랑 같이 웃을래?,"What about you, Miss? Want to laugh with us?",お嬢ちゃんはどう？オレたちと一緒に笑う？
-Choice/c1j022/text,가면 하나만 빌려줘요.,Lend me one of the masks.,仮面をひとつ貸してください。
-Text/c1j023/text,"가면을 얼굴에 대는 순간, 머릿속 안쪽에서 웃음소리가 터져 나왔다. 내 웃음인지 남의 웃음인지 알 수 없었다.","The moment the mask touched my face, laughter burst out from somewhere deep inside my skull. I couldn't tell if it was mine or someone else's.",仮面を顔に当てた瞬間、頭の内側から笑い声が弾けた。自分の笑い声なのか、他人のものなのか分からなかった。
-Text/c1j024/text,잠깐— 진짜 쓰면 어떡해!,Wait— you weren't supposed to actually put it on!,ちょっ——ほんとにかぶってどうすんの！
-Text/c1j025/text,광대가 가면을 낚아채 바닥에 내던졌다. 웃음소리가 뚝 그쳤다.,The jester snatched the mask away and flung it to the floor. The laughter cut off at once.,道化師が仮面をひったくり、床に叩きつけた。笑い声がぴたりと止んだ。
-Text/c1j026/text,"…아가씨, 그런 건 장난으로라도 받으면 안 돼. 알았어?","…Miss, you don't take things like that. Not even as a joke. Got it?",……お嬢ちゃん。そういうのは、冗談でも受け取っちゃダメ。分かった？
-Choice/c1j027/text,당신도 여기 갇혀 있는 거죠?,"You're trapped here too, aren't you?",あなたも、ここに閉じ込められてるんですよね？
-Text/c1j028/text,…….,……,……。
-Text/c1j029/text,"그런 걸 물어본 사람, 아가씨가 처음이야.","You're the first person who's ever asked me that, Miss.",そんなこと聞いてきたの、お嬢ちゃんが初めてだよ。
-Text/c1j030/text,"비밀~. 대신 다음에 오면, 조금만 더 말해 줄지도.","It's a se-cret~. But if you come back, maybe I'll tell you a little more.",ひ・み・つ〜。でも次に来てくれたら、もうちょっとだけ話してあげるかもね。
-Text/c1j031/text,"자, 선물. 행운의 카드야. 6시 전에 길을 잃으면 이걸 던져. 내가 데리러 갈게.","Here, a present. A lucky card. If you get lost before six, throw it. I'll come and get you.",はい、プレゼント。幸運のカードだよ。六時前に迷子になったら、これを投げて。迎えに行ってあげる。
-Text/c1j032/text,그가 내민 건 피처럼 붉은 다이아몬드가 그려진 조커 카드였다.,"What he held out was a Joker card, painted with a diamond as red as blood.",彼が差し出したのは、血のように赤いダイヤが描かれたジョーカーのカードだった。
-Text/c1j033/text,"또 놀러 와, 청소부 아가씨~!","Come play again, Miss Cleaner~!",また遊びに来てね、清掃員のお嬢ちゃん〜！
-Text/c1k001/text,비상계단 세 번째 층계참. 도면에 없는 문이 열려 있었다. 그 너머로 촛불이 끝없이 늘어선 복도가 뻗어 있었다.,"The third landing of the fire stairs. A door that appeared on no floor plan stood open. Beyond it stretched a corridor lined with candles, on and on without end.",非常階段、三つ目の踊り場。図面にない扉が開いていた。その向こうに、蝋燭が果てしなく並ぶ廊下が伸びている。
-Text/c1k002/text,철컥. 어둠 속에서 쇳덩이가 움직였다. 검은 갑옷의 기사가 길을 막고 서 있었다.,Clank. Something made of iron moved in the dark. A knight in black armor stood barring the way.,ガシャン。闇の中で鉄の塊が動いた。黒い鎧の騎士が、行く手を塞いで立っていた。
-Text/c1k003/text,돌아가.,Turn back.,……戻れ。
-Text/c1k004/text,여긴 청소할 곳이 아니다.,There's nothing here for you to clean.,ここは掃除する場所ではない。
-Choice/c1k005/text,그럼 같이 가 줄래요? 혼자는 무서워서요.,Then will you come with me? I'm scared on my own.,じゃあ、一緒に来てくれますか？一人だと怖くて。
-Text/c1k006/text,…….,……,……。
-Text/c1k007/text,…마음대로 해. 내 뒤에서 떨어지지 마.,…Do as you like. Stay behind me.,……好きにしろ。俺の後ろから離れるな。
-Text/c1k008/text,"기사는 한 번도 뒤돌아보지 않았지만, 내 걸음이 느려질 때마다 정확히 그만큼 느려졌다.","The knight never once looked back. But whenever my steps slowed, his slowed by exactly as much.",騎士は一度も振り返らなかった。けれど私の足が遅くなるたび、ちょうどその分だけ歩みを緩めた。
-Choice/c1k009/text,지시서에 적혀 있어요. 비켜 주세요.,It's on my work order. Please let me through.,指示書に書いてあるんです。通してください。
-Text/c1k010/text,…규칙인가.,"…Orders, then.",……規則か。
-Text/c1k011/text,규칙은 지켜야지. 지나가. 대신 촛불 밖으로는 나가지 마.,Orders must be kept. Pass. But don't step outside the candlelight.,規則は守らねばな。通れ。ただし、蝋燭の灯りの外には出るな。
-Choice/c1k012/text,이 복도 끝에 뭐가 있는데요?,What's at the end of this corridor?,この廊下の先に、何があるんですか？
-Text/c1k013/text,묻지 마.,Don't ask.,聞くな。
-Text/c1k014/text,"…잃어버린 시간들이 고이는 곳이다. 들여다보면, 너도 고인다.","…It's where lost hours pool. Look too long, and you'll pool there too.",……失われた時間が溜まる場所だ。覗き込めば、お前も溜まる。
-Text/c1k015/text,먼지 쌓인 촛대를 닦고 있을 때였다. 복도 끝의 어둠이 숨을 들이켜듯 부풀어 올랐다.,"I was wiping down a dusty candelabrum when it happened. The darkness at the end of the corridor swelled, like something drawing breath.",埃をかぶった燭台を拭いていた時だった。廊下の奥の闇が、息を吸い込むように膨れ上がった。
-Text/c1k016/text,엎드려!,Get down!,伏せろ！
-Text/c1k017/text,"쾅. 검은 그림자가 덮쳐 오는 순간, 망토 자락이 시야를 가렸다. 기사가 몸으로 그것을 받아 냈다.","Boom. As the black shadow lunged, the hem of a cloak swept across my vision. The knight took the blow with his own body.",ドン。黒い影が襲いかかる瞬間、マントの裾が視界を覆った。騎士がその身で受け止めたのだ。
-Text/c1k018/text,…괜찮아. 길 잃은 한 시간짜리 그림자다. 별것 아니다.,"…It's fine. Just a stray shadow, an hour's worth. Nothing to fear.",……大丈夫だ。迷い込んだ一時間分の影だ。大したことはない。
-Text/c1k019/text,"갑옷 어깨에 금이 가 있었다. 그 틈새로, 쇠붙이가 아닌 무언가가 희미하게 빛났다.","His pauldron was cracked. Through the gap, something that was not metal glowed faintly.",鎧の肩にひびが入っていた。その隙間から、鉄ではない何かが微かに光っていた。
-Choice/c1k020/text,다쳤잖아요. 투구 벗어 봐요.,You're hurt. Take off your helmet.,怪我してるじゃないですか。兜を脱いでください。
-Text/c1k021/text,"손을 뻗자 차가운 건틀릿이 손목을 붙잡았다. 아프지 않을 만큼만, 그러나 단단하게.","When I reached out, a cold gauntlet caught my wrist. Not hard enough to hurt—but firmly.",手を伸ばすと、冷たい籠手が私の手首を掴んだ。痛くない程度に、けれどしっかりと。
-Text/c1k022/text,"…안 돼. 이건, 아직.",…No. Not this. Not yet.,……駄目だ。これは、まだ。
-Text/c1k023/text,"바이저 틈새로 잿빛 눈동자가 스쳤다가, 황급히 비켜 갔다.","Through the slit of his visor, ash-gray eyes met mine—then hastily slid away.",バイザーの隙間で灰色の瞳がこちらをかすめ、慌てたように逸れていった。
-Choice/c1k024/text,지켜 줘서 고마워요. 이름이 뭐예요?,Thank you for protecting me. What's your name?,守ってくれてありがとう。お名前は？
-Text/c1k025/text,이름은… 없다. 오래전에 어딘가 두고 왔다.,"I have… no name. I left it somewhere, long ago.",名は……ない。ずっと昔、どこかに置いてきた。
-Text/c1k026/text,대신 맹세는 남았다. 그거면 충분해.,But my oath remains. That's enough.,だが、誓いは残った。それで十分だ。
-Text/c1k027/text,다음에도 이 길로 와. 내가 있을 테니까.,Come this way again. I'll be here.,次もこの道を通れ。俺がいる。
-Text/c1k028/text,"…조심히 가라, 주군.","…Go safely, my liege.",……気をつけて行け、主君。
-Text/c1k029/text,"주군? 되묻기도 전에, 기사는 촛불 너머 어둠 속으로 물러났다.","My liege? Before I could ask, the knight had withdrawn into the darkness beyond the candles.",主君？　聞き返すより先に、騎士は蝋燭の向こうの闇へと退いていった。
-Text/c1a001/text,"지하 1층, 0번 연회장. 존재하지 않는다고 배운 층의, 존재하지 않는 방.","Basement level one, Banquet Hall Zero. A room that doesn't exist, on a floor I was told doesn't exist.",地下一階、第零宴会場。存在しないと教えられた階の、存在しない部屋。
-Text/c1a002/text,문 너머에서 오르간 소리가 흘러나왔다. 같은 소절이 마지막 한 음 직전에서 몇 번이고 되감기고 있었다.,"Organ music seeped from behind the doors. The same phrase, rewinding again and again just before its final note.",扉の向こうから、オルガンの音が流れてきた。同じ小節が、最後の一音の手前で何度も巻き戻されている。
-Text/c1a003/text,"…또 틀렸군요. 마지막 한 음이, 오늘 밤도 오지 않습니다.","…Wrong again. The final note refuses to come, tonight as every night.",……また違いましたか。最後の一音が、今宵も訪れない。
-Text/c1a004/text,"아— 손님이 계신 줄 몰랐습니다. 무례를 용서하시길, 아가씨.","Ah— I did not realize I had a guest. Do forgive my rudeness, my lady.",ああ——お客様がいらしたとは。無礼をお許しください、お嬢さん。
-Text/c1a005/text,"저는 이 폐허의 지휘자, 아서라고 합니다. 청소라면 부디 천천히 하십시오. 이곳에선 먼지조차 관객이니까요.","I am Arthur, conductor of these ruins. If you've come to clean, I beg you, take your time. Here, even the dust is an audience.",私はこの廃墟の指揮者、アーサーと申します。お掃除でしたら、どうかごゆっくり。ここでは埃さえも観客なのですから。
-Choice/c1a006/text,"방금 그 곡, 계속 들려주세요.","Please, keep playing that piece.",今の曲、続けて聴かせてください。
-Text/c1a007/text,…청해 주시다니. 이 무대에 청중의 목소리가 닿은 것이 몇십 년 만인지요.,…You ask for more? How many decades has it been since an audience's voice reached this stage?,……所望してくださるとは。この舞台に聴衆の声が届いたのは、何十年ぶりでしょう。
-Text/c1a008/text,"선율이 홀을 채우자 무너진 객석 위로 희미한 사람들이 하나둘 앉았다. 모두 숨을 죽인 채, 아무도 박수 치지 않았다.","As the melody filled the hall, faint figures took their seats in the ruined stalls, one by one. All of them held their breath. None of them applauded.",旋律がホールを満たすと、崩れた客席にぼんやりとした人影がひとり、またひとりと腰を下ろした。皆息を潜めたまま、誰も拍手はしなかった。
-Text/c1a009/text,당신이 계시니 곡이 조금 다르게 들립니다. 이상한 일이군요.,"With you here, the piece sounds a little different. How very strange.",あなたがいらっしゃると、曲が少し違って聴こえる。不思議なことです。
-Choice/c1a010/text,금방 끝내고 나갈게요. 방해하지 않을게요.,I'll be done and gone soon. I won't disturb you.,すぐ終わらせて出ます。お邪魔はしません。
-Text/c1a011/text,방해라니요. 이 방에서 가장 시끄러운 것은 제 미련입니다.,Disturb me? The loudest thing in this room is my own regret.,お邪魔などと。この部屋で一番騒がしいのは、私の未練ですよ。
-Text/c1a012/text,하지만 그 신중함은 아름답습니다. 6시의 종을 기억하는 분이로군요.,But such prudence is beautiful. You are one who remembers the six o'clock bell.,ですが、その慎み深さは美しい。六時の鐘を覚えておいでの方なのですね。
-Choice/c1a013/text,"그 곡, 끝이 어떻게 되는데요?",How does that piece end?,その曲、最後はどうなるんですか？
-Text/c1a014/text,"끝이라… 그걸, 당신이 정해 주시겠습니까?",Its end… Would you decide that for me?,最後、ですか……それを、あなたが決めてくださると？
-Text/c1a015/text,오르간 건반이 저 혼자 눌렸다. 천장의 샹들리에가 일제히 이쪽으로 기울었다.,The organ keys pressed themselves down. Every chandelier on the ceiling tilted toward me at once.,オルガンの鍵盤がひとりでに沈んだ。天井のシャンデリアが一斉にこちらへ傾いた。
-Text/c1a016/text,"…실례. 영감이 너무 반가우면, 이 홀은 조금 흥분하는 버릇이 있어서요.","…Pardon me. When inspiration is too welcome, this hall has a habit of getting a little excited.",……失礼。霊感があまりに嬉しいと、このホールは少々はしゃぐ癖がありまして。
-Text/c1a017/text,"객석의 먼지를 털고, 찢어진 막을 걷고, 흩어진 악보를 주워 모았다. 마지막 장은 비어 있었다.","I dusted the seats, drew back the torn curtain, and gathered up the scattered sheet music. The last page was blank.",客席の埃を払い、破れた幕を上げ、散らばった楽譜を拾い集めた。最後の一枚は白紙だった。
-Text/c1a018/text,그 악보의 마지막 마디는 사람의 목소리로만 채울 수 있습니다.,The final measure of that score can only be filled by a human voice.,その楽譜の最後の小節は、人の声でしか満たせないのです。
-Text/c1a019/text,아가씨. 단 한 음이라도 좋습니다. 저를 위해 불러 주시겠습니까?,My lady. Even a single note would do. Would you sing for me?,お嬢さん。たった一音で構いません。私のために、歌っていただけませんか？
-Choice/c1a020/text,아는 노래가 없는데… 자장가라도 괜찮다면.,I don't really know any songs… but if a lullaby will do.,歌は知らないけど……子守唄でよければ。
-Text/c1a021/text,"서툰 허밍이 텅 빈 홀에 번졌다. 오르간이 숨을 죽이고, 그 음을 조심스럽게 따라왔다.","My clumsy humming spread through the empty hall. The organ held its breath, then carefully followed the tune.",たどたどしいハミングが、がらんとしたホールに広がった。オルガンが息を潜め、その音を恐る恐るなぞってくる。
-Text/c1a022/text,이것이었습니다. 이 한 음을 오십 년 동안… 나의 뮤즈.,This was it. Fifty years I have waited for this one note… my muse.,これだったのです。この一音を、五十年もの間……我がミューズ。
-Text/c1a023/text,부디 다음 밤에도 이 홀을 잊지 마십시오. 다음 소절이 당신을 기다릴 테니.,I pray you will not forget this hall tomorrow night. The next measure will be waiting for you.,どうか次の夜も、このホールをお忘れなきよう。次の小節が、あなたを待っておりますから。
-Choice/c1a024/text,오늘은 안 될 것 같아요.,"I don't think I can, tonight.",今日は、ちょっと無理そうです。
-Text/c1a025/text,"…그렇군요. 기다림에는 익숙합니다. 오십 년쯤은, 더.",…I see. I am well used to waiting. Another fifty years or so.,……そうですか。待つことには慣れております。五十年ほどなら、まだ。
-Text/c1a026/text,"그래도 거절하는 목소리마저 이토록 고우니, 오늘 밤은 수확이 있었습니다.","Still, when even your refusal sounds this lovely, tonight was not without its reward.",それでも、断るお声さえこれほど麗しいのなら、今宵は収穫がありました。
-Text/c1a027/text,"안녕히, 아가씨. 계단을 오를 때는 뒤를 돌아보지 마십시오. 이 홀은 미련이 많거든요.","Farewell, my lady. Do not look back as you climb the stairs. This hall is full of lingering attachments.",ごきげんよう、お嬢さん。階段を上る時は、振り返りませんよう。このホールは未練深いものですから。
-Text/c1t001/text,"‘시계탑에는 올라가지 말 것.’ 그 경고가 떠오른 건, 이미 마지막 계단을 밟은 뒤였다.",'Do not climb the clocktower.' The warning only came back to me after I had already set foot on the final step.,『時計塔には登らないこと』。その警告を思い出したのは、もう最後の段を踏んだ後だった。
-Text/c1t002/text,거대한 톱니바퀴들이 머리 위에서 맞물려 돌았다. 안쪽에서 올려다본 시곗바늘은 칼날처럼 컸다. 그리고 문자판의 숫자는 열셋이었다.,"Enormous gears meshed and turned overhead. Seen from inside, the clock hands were as huge as blades. And the dial had thirteen numerals.",巨大な歯車が頭上で噛み合い、回っていた。内側から見上げる時計の針は、刃のように大きい。そして文字盤の数字は、十三あった。
-Text/c1t003/text,"…여긴 오지 말라고 적어 뒀을 텐데요, 스위티.","…I believe I wrote that you weren't to come here, sweetie.",……ここには来ないでと書いておいたはずですよ、スウィーティ。
-Text/c1t004/text,다치면 어쩌려고요. 이 톱니 하나가 한 시간을 통째로 씹어 먹는다고요.,What if you got hurt? A single one of these gears can chew up a whole hour.,怪我をしたらどうするんですか。この歯車ひとつで、一時間がまるごと噛み砕かれるんですよ。
-Text/c1t005/text,그래도… 찾아와 줬네요. 제 일터까지.,Still… you came looking for me. All the way to where I work.,それでも……来てくれたんですね。僕の仕事場まで。
-Text/c1t006/text,"비밀 하나 알려 드릴까요, 허니? 이 큰 바늘을 거꾸로 밀면, 밤이 조금 길어져요.","Shall I tell you a secret, honey? Push this big hand backward, and the night grows a little longer.",秘密をひとつ教えてあげましょうか、ハニー。この長針を逆に押すと、夜が少し長くなるんです。
-Text/c1t007/text,반대로 태엽을 감아 주면… 6시 종이 제때 울리겠죠. 늘 그래 왔듯이.,And if you wind the spring instead… the six o'clock bell will ring right on time. As it always has.,逆にゼンマイを巻いてくれたら……六時の鐘はきちんと鳴るでしょうね。いつもそうしてきたように。
-Choice/c1t008/text,큰 바늘을 거꾸로 민다.,Push the big hand backward.,長針を逆に押す。
-Text/c1t009/text,끼이이익—. 바늘이 거꾸로 밀려나는 소리가 뼛속까지 울렸다. 손목시계의 초침이 비명을 지르며 뒤로 달렸다.,Screeeech—. The sound of the hand forced backward rang through my bones. The second hand on my wristwatch shrieked and ran in reverse.,ギギギギ——。針が逆に押し戻される音が、骨の髄まで響いた。腕時計の秒針が悲鳴を上げて、後ろへと走る。
-Text/c1t010/text,"아아… 착해라. 이제 밤이 조금 길어졌어요. 우리 둘만의 오십 분이에요, 마이 스윗 컵케이크.","Ahh… there's my good girl. Now the night is a little longer. Fifty minutes just for the two of us, my sweet cupcake.",ああ……いい子。これで夜が少し長くなりました。僕たち二人だけの五十分ですよ、マイ・スウィート・カップケーキ。
-Text/c1t011/text,"내 그림자가 바닥에서 반 박자 늦게 따라 움직였다. 아니, 저게 정말 내 그림자였던가.",My shadow followed me across the floor half a beat late. No—was that really my shadow?,私の影が、床の上で半拍遅れてついてきた。いや、あれは本当に私の影だっただろうか。
-Choice/c1t012/text,태엽을 감아 준다.,Wind the spring for him.,ゼンマイを巻いてあげる。
-Text/c1t013/text,"무거운 태엽 손잡이를 끝까지 돌렸다. 철컥, 철컥. 탑 전체가 안도하듯 깊은 숨을 내쉬었다.","I turned the heavy winding crank all the way. Clack, clack. The whole tower let out a deep breath, as if in relief.",重いゼンマイのハンドルを最後まで回した。ガチャン、ガチャン。塔全体が、安堵したように深く息をついた。
-Text/c1t014/text,…스위티는 정말 못됐어요. 저를 두고 갈 준비를 이렇게 성실하게 하다니.,"…You're truly wicked, sweetie. Preparing so diligently to leave me behind.",……スウィーティは本当に意地悪です。僕を置いていく準備を、こんなに真面目にするなんて。
-Text/c1t015/text,"그래도 고마워요. 이 태엽, 혼자 감기엔 너무 무겁거든요.",But thank you. This spring is far too heavy to wind alone.,でも、ありがとうございます。このゼンマイ、一人で巻くには重すぎるんです。
-Choice/c1t016/text,아무것도 만지지 않고 내려간다.,Touch nothing and head back down.,何にも触れずに降りる。
-Text/c1t017/text,"어머, 벌써 가요?","Oh my, leaving already?",おや、もう行っちゃうんですか？
-Text/c1t018/text,"…현명하네요. 여기 오래 있으면, 스위티도 톱니가 되거든요.","…How wise. Stay here too long, sweetie, and you become a gear yourself.",……賢明ですね。ここに長くいると、スウィーティも歯車になってしまいますから。
-Text/c1e001/text,"숨이 턱까지 차올랐다. 로비 바닥에 손을 짚는 순간, 괘종시계의 큰 바늘이 마지막 칸을 향해 기울었다.","I was gasping for breath. The moment my hands hit the lobby floor, the grandfather clock's minute hand tipped toward its final mark.",息が喉元までせり上がる。ロビーの床に手をついた瞬間、柱時計の長針が最後の目盛りへと傾いた。
-Text/c1e002/text,로비의 괘종시계는 아직 한참 남은 시간을 가리키고 있었다. 너무 일찍 돌아온 걸까.,The lobby's grandfather clock still showed plenty of time left. Had I come back too early?,ロビーの柱時計は、まだたっぷりと時間が残っていることを示していた。早く戻りすぎただろうか。
-Text/c1e003/text,"카트 바퀴 소리가 로비에 길게 울렸다. 괘종시계 아래 소파에, 누군가 다리를 꼬고 앉아 있었다.","The rattle of the cart's wheels echoed long through the lobby. On the sofa beneath the grandfather clock, someone sat with his legs crossed.",カートの車輪の音が、ロビーに長く響いた。柱時計の下のソファに、誰かが脚を組んで座っている。
-Text/c1e004/text,"어이구, 우리 알바생. 무사히 돌아왔네.","Well, well, my little part-timer. Made it back in one piece.",おーおー、うちのバイトちゃん。無事に戻ってきたね。
-Text/c1e005/text,등 뒤로 펼쳐진 거대한 검은 날개가 로비의 샹들리에 빛을 통째로 가리고 있었다.,"Enormous black wings spread from his back, blotting out the light of the lobby chandelier entirely.",背中に広がる巨大な黒い翼が、ロビーのシャンデリアの光をすっかり遮っていた。
-Text/c1e006/text,놀랐어? 밤에는 좀 이래. 둥지 지키는 새는 원래 덩치가 커야 하거든.,"Surprised? I get like this at night. A bird guarding its nest has to be on the big side, you know.",驚いた？夜はちょっとこうなるんだ。巣を守る鳥ってのは、図体がでかくなきゃいけないもんでね。
-Text/c1e007/text,"…아슬아슬했다, 꼬맹이. 다음엔 내 심장 좀 떨어지게 하지 마.","…That was cutting it close, kiddo. Next time, try not to give me a heart attack.",……ギリギリだったぞ、チビ。次は俺の心臓を止めかけないでくれ。
-Text/c1e008/text,일찍 왔으면 커피나 한잔하자. 6시까지는 내가 이 로비를 지킬 테니까.,"Since you're early, let's grab a coffee. I'll keep watch over this lobby till six.",早く戻ったんなら、コーヒーでも飲もう。六時までは俺がこのロビーを守ってるから。
-Text/c1e009/text,"여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다.","As the sixth bell rang, Wonderland drained away like an ebbing tide.",六つ目の鐘が鳴ると、ワンダーランドは引き潮のように去っていった。
-Text/c1e010/text,수고했어. 첫 출근치고는 아주 훌륭해. 시급은 약속대로 줄게.,"Good work. Not bad at all for a first shift. You'll get your wages, as promised.",お疲れさん。初出勤にしちゃ上出来だ。時給は約束どおり払うよ。
-Text/c1e011/text,"그리고… 위층 녀석들 말은 반만 믿어. 아니, 반의반만.",And… only believe half of what that lot upstairs tells you. No—a quarter.,それと……上の階の連中の言うことは、半分だけ信じな。いや、四分の一だ。
-Text/c1e012/text,"첫 번째 종이 울렸을 때, 로비는 아직 세 층이나 아래에 있었다.","When the first bell rang, the lobby was still three whole floors below me.",一つ目の鐘が鳴った時、ロビーはまだ三階も下にあった。
-Text/c1e013/text,"복도가 엿가락처럼 늘어났다. 달려도, 달려도 출구가 멀어졌다.","The corridor stretched like pulled taffy. No matter how I ran, the exit only drew farther away.",廊下が飴細工のように引き伸ばされていく。走っても走っても、出口が遠ざかる。
-Text/c1e014/text,"그때, 검은 깃털이 폭풍처럼 쏟아져 내렸다.",Then black feathers came pouring down like a storm.,その時、黒い羽根が嵐のように降り注いだ。
-Text/c1e015/text,꼬맹이! 규칙 하나를 못 지키냐!,Kiddo! You can't keep one single rule?!,チビ！たった一つのルールも守れないのか！
-Text/c1e016/text,"거대한 날개가 몸을 통째로 감쌌다. 바람 소리, 깃털 냄새, 그리고 아주 따뜻한 무언가.","Vast wings wrapped around me completely. The roar of wind, the smell of feathers, and something very, very warm.",巨大な翼が私の体をすっぽりと包み込んだ。風の音、羽根の匂い、そして、とても温かい何か。
-Text/c1e017/text,…다친 데는. 없지? 됐어. 그럼 됐다.,…Are you hurt? No? Good. Then that's all that matters.,……怪我は。ないな？よし。ならいい。
-Text/c1e018/text,"첫날부터 이러면 내 깃털이 남아나질 않겠어, 우리 알바생.","If you start like this on day one, I won't have a feather left, my little part-timer.",初日からこれじゃ、俺の羽根がいくらあっても足りないよ、うちのバイトちゃん。
-Text/c1e019/text,"여섯 번째 종소리를, 로비가 아닌 곳에서 들었다.",I heard the sixth toll of the bell somewhere that was not the lobby.,六つ目の鐘の音を、私はロビーではない場所で聞いた。
-Text/c1e020/text,"원더랜드는 물러가지 않았다. 창밖은 여전히 자정의 색이었고, 모든 시계가 6시 1분에서 멈춰 있었다.","Wonderland did not withdraw. Beyond the windows the sky was still the color of midnight, and every clock had stopped at one minute past six.",ワンダーランドは退かなかった。窓の外はまだ真夜中の色で、すべての時計が六時一分で止まっていた。
-Text/c1e023/text,"쉿. 종 울린 거, 못 들은 척하자. 청소부 아가씨.",Shh. Let's pretend we didn't hear that bell. Miss Cleaner.,しーっ。鐘が鳴ったのは、聞かなかったことにしよ。清掃員のお嬢ちゃん。
-Text/c1e024/text,이제 아가씨도 우리 카니발 단원이야! 아하하하!,Now you're part of our carnival troupe too! Ahahaha!,これでお嬢ちゃんも、オレたちカーニバル一座の仲間入りだ！あはははは！
-Text/c1e025/text,…늦었다. 하지만 걱정 마.,…We're too late. But don't be afraid.,……遅かった。だが、案ずるな。
-Text/c1e026/text,"이 밤이 끝나지 않는다면, 나도 끝까지 네 곁에 있겠다.","If this night will never end, then I will stay at your side until the end of it.",この夜が終わらぬのなら、俺も最後までお前のそばにいよう。
-Text/c1e027/text,"종이 울렸군요. 하지만 막은 내리지 않았습니다, 나의 뮤즈.","The bell has tolled. But the curtain has not fallen, my muse.",鐘が鳴りましたね。ですが、幕は下りておりません、我がミューズ。
-Text/c1e028/text,앙코르입니다. 영원히.,This is the encore. Forever.,アンコールです。永遠に。
-Text/c1e021/text,"어머, 종이 울렸네요. 그런데도 스위티는 여기 있어요.","Oh my, the bell has rung. And yet here you still are, sweetie.",おや、鐘が鳴りましたね。それなのに、スウィーティはここにいる。
-Text/c1e022/text,"괜찮아요, 허니. 이제 6시는 오지 않아요. 제가 그렇게 정했거든요.","It's all right, honey. Six o'clock won't come anymore. I've decided so.",大丈夫ですよ、ハニー。もう六時は来ません。僕がそう決めましたから。
-Text/c1e029/text,"정신을 차렸을 때, 나는 현실의 로비 바닥에 쓰러져 있었다. 괘종시계는 6시 40분을 가리키고 있었다.","When I came to, I was lying on the floor of the real lobby. The grandfather clock read twenty to seven.",気がつくと、私は現実のロビーの床に倒れていた。柱時計は六時四十分を指していた。
-Text/c1e030/text,"…6시 종을, 저쪽에서 들었구나.",…So you heard the six o'clock bell from the other side.,……六時の鐘を、向こう側で聞いちまったんだな。
-Text/c1e031/text,"이번엔 내가 겨우 끌고 나왔다만, 다음은 장담 못 해. 꼬맹이, 무언가가 너를 기억해 버렸어.","I barely dragged you out this time, but I can't promise next time. Kiddo… something over there has remembered you.",今回はどうにか引っ張り出せたが、次は保証できない。チビ、何かがお前のことを覚えちまった。
-Text/c1e034/text,앞치마 주머니에서 붉은 다이아몬드가 그려진 조커 카드가 나왔다. 넣은 기억은 없었다.,A Joker card painted with a red diamond turned up in my apron pocket. I had no memory of putting it there.,エプロンのポケットから、赤いダイヤの描かれたジョーカーのカードが出てきた。入れた覚えはない。
-Text/c1e035/text,"카드 뒷면에는 립스틱으로 이렇게 적혀 있었다. ‘또 놀자, 청소부 아가씨.’","On the back, written in lipstick, were the words 'Let's play again, Miss Cleaner.'",カードの裏には、口紅でこう書かれていた。『また遊ぼうね、清掃員のお嬢ちゃん』
-Text/c1e036/text,손목에는 건틀릿의 차가운 감촉이 아직 남아 있었다. 소매 끝에 짙은 감색 실 한 올이 걸려 있었다.,The cold touch of a gauntlet still lingered on my wrist. A single thread of deep navy had caught on the end of my sleeve.,手首には、籠手の冷たい感触がまだ残っていた。袖口に、濃紺の糸が一本引っかかっている。
-Text/c1e037/text,"망토의 실이었다. 버리지 못하고, 수첩 사이에 조심스럽게 끼워 두었다.","A thread from his cloak. I couldn't bring myself to throw it away, and pressed it carefully between the pages of my notebook.",マントの糸だった。捨てられずに、手帳の間にそっと挟んでおいた。
-Text/c1e038/text,"퇴근 버스 안에서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지.","On the bus home, I caught myself humming that melody. Right up to just before the final note.",帰りのバスの中で、私は知らず知らずあの旋律を口ずさんでいた。最後の一音の手前まで。
-Text/c1e039/text,"창문에 비친 내 얼굴 너머로, 하얀 반가면이 언뜻 스친 것만 같았다.","Beyond my reflection in the window, I thought I glimpsed a white half-mask drift past.",窓に映る自分の顔の向こうを、白い半仮面がふっとかすめた気がした。
-Text/c1e032/text,"주머니 속에서 무언가가 째깍였다. 꺼내 보니, 처음 보는 금빛 회중시계였다.","Something was ticking in my pocket. When I took it out, it was a golden pocket watch I had never seen before.",ポケットの中で、何かがチクタクと鳴っていた。取り出してみると、見覚えのない金色の懐中時計だった。
-Text/c1e033/text,"뚜껑 안쪽에 작은 하트와 함께 이렇게 새겨져 있었다. ‘다음 밤에도, 스위티.’","Engraved inside the lid, beside a tiny heart, were the words 'Again tomorrow night, sweetie.'",蓋の内側には、小さなハートと一緒にこう刻まれていた。『次の夜も、スウィーティ』
-Text/c1e040/text,"— 첫 번째 밤, 끝.",— End of the First Night.,——第一夜、終わり。
+Character/arthur/name,팬텀,Phantom,ファントム
+Character/manager/name,사장님,Boss,支配人
+Character/owner/name,오너,The Owner,オーナー
+Text/d1o001/text,막차 버스 창에 비친 얼굴은 오늘도 별 표정이 없었다.,"The face reflected in the last bus window had no particular expression tonight, either.",終バスの窓に映った顔は、今日も大した表情をしていなかった。
+Text/d1o002/text,"휴대폰이 두 번 울렸다. 은행, 그리고 집주인.","My phone buzzed twice. The bank, then the landlord.",スマホが二回震えた。銀行、それから大家。
+Text/d1o003/text,"〈은행〉 이번 달 상환 예정 금액은 412,000원입니다.","〈Bank〉 Your repayment due this month is ₩412,000.","〈銀行〉 今月のご返済予定額は412,000ウォンです。"
+Text/d1o004/text,대출 명의자는 나. 돈을 빌린 사람은 아버지. 아버지가 지금 어디 있는지는 은행도 나도 모른다.,"The loan is in my name. The one who borrowed was my father. Where he is now, neither the bank nor I know.",名義人は私。借りたのは父。父が今どこにいるのかは、銀行も私も知らない。
+Text/d1o005/text,〈집주인〉 월세 이번 주까지예요~,〈Landlord〉 Rent's due by the end of the week~,〈大家〉 家賃、今週中にお願いしますね〜
+Text/d1o006/text,세 번째 진동. 앨리였다. 편의점 야간 알바 동기.,A third buzz. Ally. We met working night shifts at the convenience store.,三回目の振動。アリーだった。コンビニの夜勤で知り合った同期。
+Text/d1o007/text,〈앨리〉 야 진짜 호텔 야간 붙었냐? 시급 두 배면 사기 아님? 무슨 일 있으면 바로 전화해. 나 6시까지 편의점임.,〈Ally〉 wait you actually got the hotel night job?? double pay sounds like a scam. call me if anything happens. I'm at the store till 6.,〈アリー〉 え、ホテルの夜勤マジで受かったの？時給二倍って詐欺じゃない？何かあったらすぐ電話して。私6時までコンビニだから。
+Choice/d1o008/text,〈나〉 고마워. 끝나면 첫차 타고 들를게.,〈Me〉 thanks. I'll stop by on the first train after.,〈私〉 ありがと。終わったら始発で寄る。
+Text/d1o009/text,〈앨리〉 오 웬일? 삼각김밥 폐기 챙겨 둔다.,〈Ally〉 whoa who are you. I'll save you an expired rice ball.,〈アリー〉 え、珍しい。廃棄のおにぎり取っとくわ。
+Choice/d1o010/text,〈나〉 사기면 그만두면 돼. 시급이 두 배야.,〈Me〉 if it's a scam I'll quit. it's double pay.,〈私〉 詐欺なら辞めればいい。時給二倍だし。
+Text/d1o011/text,"〈앨리〉 너 진짜 돈 앞에서 겁이 없다. 아니, 그냥 겁이 없다.","〈Ally〉 you're fearless when money's involved. no, you're just fearless.",〈アリー〉 あんた金が絡むと怖いもの知らずだよね。いや、普通に怖いもの知らずか。
+Choice/d1o012/text,〈나〉 사기면 너네 편의점으로 복귀할게. 유통기한 관리는 자신 있음.,〈Me〉 if it's a scam I'll come back to your store. I'm great at checking expiry dates.,〈私〉 詐欺だったらそっちのコンビニに復帰する。賞味期限チェックなら自信ある。
+Text/d1o013/text,〈앨리〉 ㅋㅋㅋ 점장님한테 말해 둠. 꼭 살아서 와라.,〈Ally〉 lmao I'll tell the manager. come back alive.,〈アリー〉 www 店長に言っとく。生きて帰ってきなよ。
+Text/d1o014/text,호텔 아무르. 간판의 R 자 하나에만 불이 들어오지 않았다. 로비는 바깥보다 반 박자 느리게 조용했다.,Hotel Amour. Only the R on the sign was dark. The lobby was quiet half a beat slower than the street outside.,ホテル・アムール。看板のRの字だけ灯りが消えていた。ロビーは外より半拍遅れて静かだった。
+Text/d1o015/text,"어이쿠, 시간 칼같네. 네가 새 알바생이구나.","Well now, right on the minute. So you're the new part-timer.",おっと、時間ぴったりだねえ。あんたが新しいバイトちゃんか。
+Text/d1o016/text,"계약서. 이름 적고, 여기 사인.","Contract. Name here, sign there.",契約書。名前書いて、ここにサイン。
+Text/d1o017/text,펜을 내려놓자 사장님은 계약서를 읽지도 않고 반으로 접었다.,"When I put the pen down, the boss folded the contract in half without reading it.",ペンを置くと、社長は契約書を読みもせずに二つ折りにした。
+Text/d1o018/text,이름은 안 봤다. 이 호텔에선 이름을 아무한테나 보여 주는 거 아니야. 나한테도.,I didn't look at your name. In this hotel you don't show your name to just anyone. Not even me.,名前は見てない。このホテルじゃ、名前を誰にでも見せるもんじゃないんだ。俺にもな。
+Text/d1o019/text,대신 그는 내 가슴께에 명찰을 달아 주었다. 금빛 글씨 다섯 자. ALICE.,Instead he pinned a nametag on my chest. Five gold letters. ALICE.,代わりに彼は私の胸元に名札を付けた。金色の五文字。ALICE。
+Text/d1o020/text,앨리스. 계약서에 적은 내 이름과는 한 글자도 겹치지 않는다. {mc_name}.,"Alice. Not a single letter in common with my name, {mc_name}.",アリス。{mc_name}という私の名前とは、一文字も重ならない。
+Text/d1o021/text,여기 직원은 다 앨리스야. 손님들이 이름 외우는 걸 귀찮아하거든.,Every employee here is Alice. The guests can't be bothered to learn names.,ここの従業員はみんなアリスだ。客が名前を覚えるのを面倒がるもんでね。
+Text/d1o022/text,"규칙은 하나만 기억해. 새벽 6시 종이 울리기 전에, 무슨 일이 있어도 이 로비로 돌아와.","Remember just one rule. Before the six o'clock bell rings, you come back to this lobby. No matter what.",ルールはひとつだけ覚えときな。朝六時の鐘が鳴る前に、何があってもこのロビーに戻ってくること。
+Choice/d1o023/text,…혹시 못 돌아온 사람이 있었어요?,…Has anyone ever not made it back?,……戻れなかった人が、いたんですか？
+Text/d1o024/text,"…첫 출근부터 그런 거 묻는 거 아니야, 꼬맹이.","…You don't ask that on your first day, kiddo.",……初出勤でそういうことを聞くもんじゃないよ、チビ。
+Text/d1o025/text,"그는 웃었지만, 대답은 하지 않았다.","He smiled, but he didn't answer.",彼は笑ったが、答えはしなかった。
+Choice/d1o026/text,6시. 로비. 알겠습니다.,Six o'clock. The lobby. Understood.,六時。ロビー。了解しました。
+Text/d1o027/text,"좋아, 대답 시원하네. 그 대답 끝까지 지켜.","Good, I like a straight answer. Keep to it till the end.",いいね、返事が気持ちいい。その返事、最後まで守りな。
+Choice/d1o028/text,6시 1분에 오면요? 시급 깎여요?,And if I'm back at 6:01? Do I get docked?,六時一分だったら？時給引かれます？
+Text/d1o029/text,깎이는 게 시급이면 다행이게.,You'd be lucky if it were only your wages.,引かれるのが時給で済めば、ありがたい話だね。
+Text/d1o030/text,"마스터키, 카트. 그리고 이거. 오너님 수칙서다. 꼭 읽어.","Master key, cart. And this. The owner's rulebook. Read it.",マスターキー、カート。それとこれ。オーナーの規則書だ。必ず読みな。
+Text/d1o031/text,"아, 그리고. 위층 녀석들 말은 반만 믿어. 아니, 반의반만.","Oh, and. Only believe half of what the folks upstairs tell you. No, a quarter.",ああ、それと。上の連中の言うことは半分だけ信じな。いや、四分の一だ。
+Text/d1o032/text,"댕——. 로비의 괘종시계가 자정을 치자, 공기가 뒤집히듯 일렁였다.","Dong——. As the lobby's grandfather clock struck midnight, the air rippled as if turned inside out.",ゴーン——。ロビーの柱時計が零時を打つと、空気が裏返るように揺らいだ。
+Text/d1o033/text,"어머, 늦었다— 1분이나.","Oh dear, I'm late— a whole minute.",あら、遅刻です——一分も。
+Text/d1o034/text,"실례했어요. 저는 늘 이래요. 반가워요, 새 청소부님. 스위티라고 불러도 될까요?","Do forgive me. I'm always like this. Welcome, new cleaner. May I call you Sweetie?",失礼しました。いつもこうなんです。ようこそ、新しいお掃除係さん。スウィーティと呼んでも？
+Text/d1o035/text,여기 오는 분들은 다 스위티예요. 기억하기 쉽거든요.,Everyone who comes here is Sweetie. It's easy to remember.,ここに来る方は、みんなスウィーティなんです。覚えやすいでしょう？
+Text/d1o036/text,다들 스위티. 명찰도 다 앨리스. 이 호텔은 사람을 구별하는 데 관심이 없는 모양이다.,Everyone's Sweetie. Every nametag says Alice. This hotel doesn't seem interested in telling people apart.,みんなスウィーティ。名札もみんなアリス。このホテルは人を見分けることに興味がないらしい。
+Text/d1o037/text,수칙서 받으셨죠? 꼭 읽어 보세요. 제일 재미있는 건 여백이지만요.,You got the rulebook? Do read it. Though the margins are the best part.,規則書、受け取りました？ぜひ読んでくださいね。一番面白いのは余白ですけど。
+Text/d1o038/text,"딸깍. 회중시계 뚜껑이 닫히는 소리와 함께, 그는 1분 늦게 사라졌다.","Click. With the snap of a pocket-watch lid, he vanished—one minute late.",カチリ。懐中時計の蓋が閉まる音とともに、彼は一分遅れて消えた。
+Text/d1o039/text,수칙서를 펼쳤다. 첫 장은 손글씨 편지였다.,I opened the rulebook. The first page was a handwritten letter.,規則書を開いた。一枚目は手書きの手紙だった。
+Text/d1o040/text,"[i]앨리스 님, 호텔 아무르에 오신 것을 환영합니다. 아래의 수칙은 모두 앨리스 님을 지키기 위한 것입니다.[/i]","[i]Miss Alice, welcome to Hotel Amour. Every rule below exists to protect you.[/i]",[i]アリス様、ホテル・アムールへようこそ。以下の規則はすべて、アリス様をお守りするためのものです。[/i]
+Text/d1o041/text,수칙 1. 근무는 자정부터 새벽 6시까지. 6시 종이 울리기 전에 반드시 로비로 돌아올 것.,"Rule 1. Your shift runs from midnight to six. Return to the lobby before the six o'clock bell, without fail.",規則一。勤務は零時から朝六時まで。六時の鐘が鳴る前に、必ずロビーへ戻ること。
+Text/d1o042/text,"수칙 2. 손님이 이름을 물으면, 명찰의 이름으로 대답할 것.","Rule 2. If a guest asks your name, answer with the name on your nametag.",規則二。客に名前を聞かれたら、名札の名前で答えること。
+Text/d1o043/text,수칙 3. 손님이 권하는 음식은 한 입까지만 먹을 것.,Rule 3. Eat no more than one bite of anything a guest offers you.,規則三。客に勧められた食べ物は、ひと口までにすること。
+Text/d1o044/text,수칙 4. 복도의 초상화와 눈을 맞추지 말 것.,Rule 4. Do not meet the eyes of the portraits in the corridors.,規則四。廊下の肖像画と目を合わせないこと。
+Text/d1o045/text,수칙 5. 시계탑에는 올라가지 말 것.,Rule 5. Do not go up the clock tower.,規則五。時計塔には上らないこと。
+Text/d1o046/text,[i]즐거운 밤 되십시오. — 오너[/i],[i]Have a pleasant night. — The Owner[/i],[i]良い夜をお過ごしください。——オーナー[/i]
+Text/d1o047/text,"여백에는 빨간 크레용 낙서가 잔뜩 있었다. 수칙 2 옆에는 ‘근데 진짜 이름 뭐야~?’, 수칙 3 옆에는 ‘토끼네 홍차는 두 입부터가 진짜임 ㅋ’.","The margins were full of red crayon scribbles. Next to Rule 2: ""so what's your REAL name~?"" Next to Rule 3: ""the rabbit's tea only gets good on the second sip lol.""",余白には赤いクレヨンの落書きがびっしりあった。規則二の横に「で、ほんとの名前は〜？」、規則三の横に「ウサギの紅茶は二口目からが本番w」。
+Text/d1o048/text,수칙 4 옆에는 웃는 얼굴 하나와 ‘걔네도 원래 앨리스였대! 농담~’.,"Next to Rule 4, a smiley face and: ""they were all Alices too, y'know! jk~""",規則四の横には笑顔の落書きと「あいつらも元はアリスだったんだって！冗談〜」。
+Text/d1o049/text,쓰레기통 비우는 일에 수칙이 다섯 개. 시급이 두 배인 이유를 알 것 같았다.,Five rules for a job emptying trash cans. I was starting to see why the pay was doubled.,ゴミ箱を空ける仕事に規則が五つ。時給が二倍な理由がわかる気がした。
+Text/d1h011/text,손목시계 초침 소리가 복도 끝까지 따라붙는다. 새벽이 멀지 않았다.,The tick of my wristwatch followed me down the corridor. Dawn wasn't far.,腕時計の秒針の音が、廊下の端までついてくる。夜明けは遠くない。
+Text/d1h012/text,카트 바구니에 수상한 기념품이 늘었다. 이 호텔에서 멀쩡한 건 아무것도 없다.,The cart basket was filling with suspicious souvenirs. Nothing in this hotel was normal.,カートのカゴに怪しい記念品が増えていく。このホテルにまともなものは何ひとつない。
+Text/d1h013/text,액자 속 앞치마들 앞을 다시 지나쳤다. 눈은 바닥에 둔 채로.,"I passed the aproned figures in their frames again, eyes on the floor.",額縁の中のエプロン姿の前を、また通り過ぎた。目は床に落としたまま。
+Text/d1h014/text,다음은 어디로 카트를 밀까.,Where to push the cart next?,次はどこへカートを押そうか。
+Choice/d1h015/text,로비로 돌아간다,Head back to the lobby,ロビーへ戻る
+Choice/d1h016/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
+Choice/d1h017/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
+Choice/d1h018/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
+Choice/d1h019/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
+Choice/d1h020/text,중앙 시계탑으로 올라간다,Climb the central clock tower,中央の時計塔へ上る
+Choice/d1h021/text,로비로 돌아간다,Head back to the lobby,ロビーへ戻る
+Text/d1h001/text,직원용 복도 양쪽 벽에 초상화가 줄지어 걸려 있었다. 모두 같은 앞치마를 둘렀다.,Portraits lined both walls of the staff corridor. Every one of them wore the same apron.,従業員用の廊下の両側に、肖像画がずらりと掛かっていた。みな同じエプロンを着けている。
+Text/d1h002/text,액자 아래 명패는 하나같이 같은 이름이었다. Alice. Alice. Alice.,The plates beneath the frames all bore the same name. Alice. Alice. Alice.,額縁の下の名札は、どれも同じ名前だった。Alice。Alice。Alice。
+Text/d1h003/text,수칙 4. 눈을 맞추지 말 것. 나는 시선을 카트 손잡이에 고정했다.,Rule 4. Don't meet their eyes. I fixed my gaze on the cart handle.,規則四。目を合わせないこと。私は視線をカートの取っ手に固定した。
+Text/d1h004/text,작업 지시서에는 네 곳이 적혀 있었다. 어디부터 시작할까.,The work order listed four places. Where to start?,作業指示書には四か所が書かれていた。どこから始めようか。
+Choice/d1h005/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
+Choice/d1h006/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
+Choice/d1h007/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
+Choice/d1h008/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
+Text/d1h030/text,"째깍, 째깍. 손목시계 초침이 심장보다 빨리 달렸다. 새벽 다섯 시 반이 넘었다.","Tick, tick. The second hand ran faster than my heart. It was past five-thirty.",チク、タク。秒針が心臓より速く走る。朝の五時半を過ぎていた。
+Text/d1h031/text,"무슨 일이 있어도, 6시 전에 로비로.","No matter what—the lobby, before six.",何があっても、六時までにロビーへ。
+Choice/d1h032/text,카트를 두고 로비로 달린다.,Leave the cart and run for the lobby.,カートを置いてロビーへ走る。
+Choice/d1h033/text,…조금만 더. 하던 일은 끝내고 간다.,…Just a little longer. Finish the job first.,……もう少しだけ。やりかけの仕事を終えてから。
+Text/d1r001/text,엘리베이터는 버튼을 누르기도 전에 최상층에서 열렸다. 홍차 향과 수백 개의 초침 소리가 밀려 나왔다.,The elevator opened on the top floor before I'd even pressed the button. The scent of tea and the ticking of hundreds of second hands poured out.,エレベーターはボタンを押す前に最上階で開いた。紅茶の香りと、何百もの秒針の音があふれ出してくる。
+Text/d1r002/text,"어머, 와 주셨네요. 저보다 1분이나 일찍.","Oh, you came. A whole minute earlier than me.",あら、来てくださったんですね。私より一分も早く。
+Text/d1r003/text,"앉으세요, 스위티. 홍차가 딱 좋을 때예요. 청소는 그다음에 해도 늦지 않아요.","Have a seat, Sweetie. The tea is just right. The cleaning can wait.",お座りください、スウィーティ。紅茶がちょうど飲み頃です。お掃除はそのあとでも遅くありませんよ。
+Text/d1r004/text,수칙 3. 손님이 권하는 음식은 한 입까지만.,Rule 3. No more than one bite of anything a guest offers.,規則三。客に勧められた食べ物は、ひと口まで。
+Choice/d1r005/text,한 잔만 받을게요.,I'll take just one cup.,一杯だけいただきます。
+Text/d1r006/text,각설탕은 세 개. 맞죠? 묻지 않아도 알아요.,Three sugar cubes. Right? I didn't need to ask.,角砂糖は三つ。でしょう？聞かなくてもわかります。
+Text/d1r007/text,"맞았다. 한 모금. 혀끝의 단맛이 이상하게 오래 남았다. 두 번째 모금 직전에, 수칙 3이 떠올라 잔을 내려놓았다.","He was right. One sip. The sweetness lingered strangely long. Just before a second sip, I remembered Rule 3 and set the cup down.",当たっていた。ひと口。舌先の甘さが妙に長く残った。二口目の直前、規則三を思い出してカップを置いた。
+Text/d1r008/text,"…아쉬워라. 그래도 한 모금이면, 오늘은 충분해요.","…What a pity. Still, one sip is enough for tonight.",……残念。でも、ひと口なら今夜は十分です。
+Choice/d1r009/text,근무 중이에요. 청소부터 할게요.,I'm on the clock. I'll clean first.,勤務中です。掃除からします。
+Text/d1r010/text,…너무해요. 제 홍차가 먼지만도 못하다는 거예요?,…How cruel. My tea is worth less than dust?,……ひどい。私の紅茶は埃以下だって言うんですか？
+Text/d1r011/text,좋아요. 그럼 저는 감독관을 할게요. 걸레질 한 번에 박수 한 번.,Fine. Then I'll be your supervisor. One round of applause per wipe.,いいでしょう。なら私は監督官をします。雑巾がけ一回につき拍手一回。
+Text/d1r012/text,그는 정말로 박수를 쳤다. 지치지도 않고.,And he really did clap. Tirelessly.,彼は本当に拍手した。飽きもせずに。
+Choice/d1r013/text,홍차는 퇴근하고 마실게요. 그것도 근무 수당에 들어가나요?,I'll have the tea after my shift. Does that count as paid time?,紅茶は退勤後にいただきます。それも勤務手当に入りますか？
+Text/d1r014/text,퇴근 후에요?,After your shift?,退勤後に？
+Text/d1r015/text,후후. 그럼 6시 전에 꼭 들러야겠네요. 수당은 제가 각설탕으로 드릴게요.,Hehe. Then you'll have to drop by before six. I'll pay you in sugar cubes.,ふふ。では六時前に必ず寄っていただかないと。手当は角砂糖でお支払いしますね。
+Text/d1r016/text,"벽난로 위에 엽서가 수십 장 꽂혀 있었다. 필체는 제각각인데, 끝 문장은 전부 같았다. 또 올게요.","Dozens of postcards were tucked above the fireplace. Different handwriting, but every one ended the same way. I'll come again.",暖炉の上に何十枚もの絵葉書が挿してあった。筆跡はばらばらなのに、結びの一文はどれも同じだった。また来ますね。
+Text/d1r017/text,그건 치우지 마세요.,Don't clear those away.,それは片付けないでください。
+Text/d1r018/text,손님들이 두고 간 약속이에요. 다들 또 온다고 했거든요. 오시면 보여 드려야죠.,They're promises the guests left behind. They all said they'd come again. I have to show them when they do.,お客様が置いていった約束なんです。みなさん、また来るとおっしゃったので。いらしたらお見せしないと。
+Text/d1r019/text,"엽서는 누렇게 바래 있었다. 아주 오래, 아무도 오지 않은 약속들이었다.",The postcards had yellowed. Promises no one had kept for a very long time.,葉書は黄ばんでいた。とても長いあいだ、誰も果たしに来なかった約束たち。
+Text/d1r020/text,"그런데 스위티. 그 손목시계, 1분 빠르네요. 제 거랑 맞춰 드릴까요?","By the way, Sweetie. Your wristwatch is a minute fast. Shall I set it to mine?",ところでスウィーティ。その腕時計、一分進んでいますね。私のに合わせてさしあげましょうか？
+Choice/d1r021/text,맞춰 주세요.,Please do.,お願いします。
+Text/d1r022/text,"그가 용두를 돌렸다. 내 시계는 이제 그의 시계와 같이, 세상보다 1분 늦게 걸었다.",He turned the crown. Now my watch kept time with his—one minute behind the world.,彼が竜頭を回した。私の時計は今、彼の時計と同じく、世界より一分遅れて進んでいる。
+Text/d1r023/text,"이제 우리, 같은 시간에 살아요.",Now we live in the same time.,これで私たち、同じ時間を生きていますね。
+Choice/d1r024/text,빠른 게 좋아요. 지각하면 안 되거든요.,I like it fast. I can't afford to be late.,進んでるほうがいいんです。遅刻できないので。
+Text/d1r025/text,…그렇죠. 6시에 늦으면 안 되죠.,…Of course. You mustn't be late at six.,……そうですね。六時に遅れてはいけませんものね。
+Text/d1r026/text,착하기도 해라. 그런 분들이 제일 빨리 가요.,How good of you. People like that always leave the soonest.,お利口さん。そういう方ほど、一番早く帰ってしまうんです。
+Choice/d1r027/text,1분 늦는 건 토끼 씨 특권으로 남겨 둘게요.,"I'll leave being a minute late as your privilege, Mr. Rabbit.",一分遅れるのは、ウサギさんの特権に取っておきます。
+Text/d1r028/text,"…특권이라니. 그런 말, 처음 들어요.",…A privilege. No one's ever called it that.,……特権だなんて。そんなこと、初めて言われました。
+Text/d1r029/text,그럼 다음에 또—,"Well then, until next ti—",では、また次も——
+Text/d1r030/text,"…아뇨. 그 말은 하지 말아 주세요. 그냥, 내일 봐요. 스위티.","…No. Please don't say that one. Just—see you tomorrow, Sweetie.",……いいえ。その言葉は言わないでください。ただ、明日会いましょう。スウィーティ。
+Text/d1j001/text,연회장 문을 밀자 색종이가 눈보라처럼 쏟아졌다. 텅 빈 무대에서 손풍금이 혼자 왈츠를 켜고 있었다.,"When I pushed the hall doors, confetti poured down like a blizzard. On the empty stage, a barrel organ played a waltz by itself.",宴会場の扉を押すと、紙吹雪が吹雪のように降ってきた。空っぽの舞台で、手回しオルガンがひとりでワルツを奏でている。
+Text/d1j002/text,"짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨.","Ta-da! Tonight's first audience member has arrived~! Welcome, Miss Cleaner.",じゃじゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、お掃除のお嬢さん。
+Text/d1j003/text,수칙서 봤지? 여백에 낙서. 그거 내 작품이야. 웃겼지?,"You saw the rulebook, right? The doodles in the margins. My handiwork. Funny, huh?",規則書、見た？余白の落書き。あれ、ボクの作品。笑えたでしょ？
+Text/d1j004/text,웃기진 않았다. 내 얼굴을 확인한 그가 고개를 갸웃했다.,It wasn't funny. He checked my face and tilted his head.,笑えはしなかった。私の顔を確かめた彼が、首をかしげた。
+Text/d1j005/text,…어라? 하나도 안 웃네?,…Huh? Not even a little smile?,……あれ？ ぜんぜん笑ってない？
+Text/d1j006/text,"좋아, 오늘 목표 생겼다. 아가씨 웃기기. 성공하면 여기 청소 반은 내가 해 줄게.","Great, now I've got a goal tonight. Make you laugh. Pull it off, and I'll clean half this place for you.",よし、今夜の目標ができた。お嬢さんを笑わせること。成功したら、ここの掃除を半分やってあげる。
+Choice/d1j007/text,"웃는 건 자신 없지만, 끝까지 봐 줄게요.",I can't promise to laugh. But I'll watch till the end.,笑うのは自信ないけど、最後まで見ます。
+Text/d1j008/text,…끝까지?,…Till the end?,……最後まで？
+Text/d1j009/text,"그거, 웃는 것보다 어려운 건데.","That's harder than laughing, you know.",それ、笑うより難しいんだけど。
+Choice/d1j010/text,공연은 근무 시간 외에 해 주세요.,Please keep the show outside working hours.,公演は勤務時間外にお願いします。
+Text/d1j011/text,"재미없어~. 아가씨, 인생 그렇게 성실하게 살면 미간에 주름 생긴다?","Boooring~. Live that seriously and you'll get a crease between your brows, you know?",つまんな〜い。お嬢さん、そんなに真面目に生きてたら眉間にしわができるよ？
+Choice/d1j012/text,웃기면 팁 드릴게요. 동전 두 개.,Make me laugh and I'll tip you. Two coins.,笑わせてくれたらチップをあげます。小銭ふたつ。
+Text/d1j013/text,동전 두 개! 그거면 나 밤새도 해! 아하하!,Two coins! For that I'll go all night! Ahaha!,小銭ふたつ！それなら一晩中やっちゃう！あはは！
+Text/d1j014/text,"걸레질하는 동안 그는 저글링을 하고, 외발자전거를 타고, 칼 삼키는 흉내까지 냈다. 나는 걸레질을 했다.","While I mopped, he juggled, rode a unicycle, even pretended to swallow a sword. I kept mopping.",私が雑巾がけをする間、彼はジャグリングをし、一輪車に乗り、剣を呑む真似までした。私は雑巾がけをした。
+Text/d1j015/text,진짜 너무한다. 이 정도면 한 번은 웃어 줘야 하는 거 아냐?,You're really something. Don't I at least deserve one laugh for all that?,ほんとひどいなあ。ここまでやったら一回くらい笑うもんじゃない？
+Text/d1j016/text,"…옛날엔 다들 웃었는데. 웃고, 박수 치고, 집에 갔지. 끝까지 남은 사람은 없었어.","…Everyone used to laugh. They'd laugh, clap, and go home. Nobody ever stayed till the end.",……昔はみんな笑ったのに。笑って、拍手して、家に帰った。最後まで残った人はいなかった。
+Text/d1j017/text,그러니까 아가씨는 집에 가지 마. …농담! 아하하.,"So don't you go home, miss. …Kidding! Ahaha.",だからお嬢さんは家に帰らないで。……冗談！あはは。
+Text/d1j018/text,"농담치고는, 그 순간 그의 눈은 웃고 있지 않았다.","For a joke, his eyes weren't smiling in that moment.",冗談にしては、その瞬間、彼の目は笑っていなかった。
+Choice/d1j019/text,내일도 올게요. 박수는 못 쳐도.,I'll come tomorrow too. Even if I can't clap.,明日も来ます。拍手はできなくても。
+Text/d1j020/text,…내일도?,…Tomorrow too?,……明日も？
+Text/d1j021/text,"그 말, 수첩에 적어 둔다. 아가씨 글씨로.",I'm writing that down in my notebook. In your handwriting.,その言葉、手帳に書いとく。お嬢さんの字で。
+Choice/d1j022/text,6시엔 집에 가요. 그게 제 규칙이에요.,I go home at six. That's my rule.,六時には帰ります。それが私のルールです。
+Text/d1j023/text,"알아, 알아. 다들 그 규칙 좋아하더라.","I know, I know. Everyone loves that rule.",知ってる知ってる。みんなそのルール大好きだもんね。
+Choice/d1j024/text,집에 가야 월세를 내죠. 광대 씨가 내 줄 거예요?,I have to go home to pay rent. Are you going to pay it for me?,帰らないと家賃が払えないんで。道化さんが払ってくれます？
+Text/d1j025/text,월세! 아가씨 진짜 웃기다. 본인은 하나도 안 웃으면서!,"Rent! You're hilarious, miss. And you don't even crack a smile!",家賃！お嬢さんほんと面白い。本人はちっとも笑わないくせに！
+Text/d1j026/text,"자, 선물. 행운의 카드야. 길을 잃으면 던져. 내가 데리러 갈게.","Here, a present. A lucky card. If you get lost, throw it. I'll come get you.",はい、プレゼント。幸運のカード。迷ったら投げて。迎えに行くから。
+Text/d1j027/text,그가 내민 건 붉은 다이아몬드가 그려진 조커 카드였다.,What he held out was a joker card painted with a red diamond.,彼が差し出したのは、赤いダイヤが描かれたジョーカーのカードだった。
+Text/d1j028/text,"또 와, 청소부 아가씨. 다음엔 꼭 웃게 해 줄게!","Come again, Miss Cleaner. Next time I'll make you laugh for sure!",また来てね、お掃除のお嬢さん。次は絶対笑わせるから！
+Text/d1k001/text,"비상계단 세 번째 층계참. 도면에 없는 문 너머로, 촛불이 끝없이 늘어선 복도가 뻗어 있었다.","The third landing of the emergency stairs. Beyond a door not on any floor plan, a corridor of endless candles stretched away.",非常階段の三つ目の踊り場。図面にない扉の向こうに、蝋燭がどこまでも並ぶ廊下が伸びていた。
+Text/d1k002/text,철컥. 어둠 속에서 검은 갑옷의 기사가 길을 막아섰다.,"Clank. In the dark, a knight in black armor stepped into my path.",ガシャン。闇の中で、黒い甲冑の騎士が道をふさいだ。
+Text/d1k003/text,돌아가. 여긴 청소할 곳이 아니다.,Turn back. This isn't a place to clean.,戻れ。ここは掃除する場所じゃない。
+Text/d1k004/text,"작업 지시서에는 분명히 적혀 있었다. 비상계단, 숨겨진 복도.","The work order clearly said: emergency stairs, hidden corridor.",作業指示書にははっきり書いてあった。非常階段、隠し回廊。
+Choice/d1k005/text,그럼 같이 가 줄래요? 길을 몰라서요.,Then will you come with me? I don't know the way.,じゃあ一緒に来てくれますか？道がわからないので。
+Text/d1k006/text,…….,……,……
+Text/d1k007/text,…마음대로 해. 내 뒤에서 떨어지지 마.,…Suit yourself. Stay behind me.,……好きにしろ。俺の後ろから離れるな。
+Text/d1k008/text,"그는 한 번도 돌아보지 않았지만, 내 걸음이 느려질 때마다 정확히 그만큼 느려졌다.","He never once looked back, but every time I slowed, he slowed by exactly as much.",彼は一度も振り返らなかったが、私の足が遅くなるたび、ちょうど同じだけ歩みを緩めた。
+Choice/d1k009/text,지시서에 있어요. 비켜 주세요.,It's on my work order. Please step aside.,指示書にあるんです。どいてください。
+Text/d1k010/text,…규칙인가. 지나가. 촛불 밖으로는 나가지 마.,"…Rules, is it. Go on. Don't step outside the candlelight.",……規則か。通れ。蝋燭の外には出るな。
+Choice/d1k011/text,투구 안에서 표정 관리하느라 힘드시겠어요.,Must be hard keeping a straight face in that helmet.,兜の中で表情を作るの、大変そうですね。
+Text/d1k012/text,…표정 같은 건 없다.,…I don't have a face to keep straight.,……表情なんてものはない。
+Text/d1k013/text,따라와.,Follow me.,ついて来い。
+Text/d1k014/text,촛대의 먼지를 닦고 있을 때였다. 복도 끝의 어둠이 숨을 들이켜듯 부풀었다.,"I was wiping dust off a candlestick when the darkness at the end of the corridor swelled, as if drawing breath.",燭台の埃を拭いていたときだった。廊下の奥の闇が、息を吸い込むように膨らんだ。
+Text/d1k015/text,엎드려!,Get down!,伏せろ！
+Text/d1k016/text,"그림자가 덮쳐 오는 순간, 망토 자락이 시야를 가렸다. 기사가 몸으로 그것을 받아 냈다.","As the shadow lunged, the hem of a cloak blotted out my view. The knight took the blow with his own body.",影が襲いかかった瞬間、マントの裾が視界を覆った。騎士が身体でそれを受け止めた。
+Text/d1k017/text,…괜찮아. 길 잃은 한 시간짜리 그림자다.,…It's fine. Just a stray hour's shadow.,……大丈夫だ。迷子の一時間ぶんの影だ。
+Text/d1k018/text,지금 몇 시지.,What time is it?,今、何時だ。
+Text/d1k019/text,"손목시계를 보여 주자, 그는 바늘을 오래 들여다보았다.","When I showed him my watch, he stared at the hands for a long time.",腕時計を見せると、彼は針を長いこと見つめていた。
+Text/d1k020/text,여기서 로비까지 비상계단으로 4분. 뛰면 3분.,From here to the lobby by the emergency stairs is four minutes. Three if you run.,ここからロビーまで、非常階段で四分。走れば三分。
+Text/d1k021/text,…늦으면 안 된다. 한 번이면 충분해.,…You can't be late. Once was enough.,……遅れちゃいけない。一度で十分だ。
+Choice/d1k022/text,"한 번이라니, 무슨…?",Once? What do you mean…?,一度って、何が……？
+Text/d1k023/text,…묻지 마.,…Don't ask.,……聞くな。
+Text/d1k024/text,"투구 틈 너머의 어둠이, 대답 대신 조금 흔들렸다.","The dark beyond the gap in his helmet wavered a little, in place of an answer.",兜の隙間の向こうの闇が、答えの代わりに少し揺れた。
+Choice/d1k025/text,4분. 기억할게요.,Four minutes. I'll remember.,四分。覚えておきます。
+Text/d1k026/text,그래. 그거면 됐다.,Good. That's all I need.,ああ。それでいい。
+Choice/d1k027/text,뛰면 3분이요? 저 체력장 5등급이었는데요.,Three minutes running? I failed every fitness test I ever took.,走って三分？私、体力測定いつも最低ランクでしたけど。
+Text/d1k028/text,…업으면 2분이다.,"…Two, if I carry you.",……背負えば二分だ。
+Text/d1k029/text,"진담인지 농담인지, 투구 때문에 알 수가 없었다.","Joke or not, the helmet made it impossible to tell.",本気か冗談か、兜のせいでわからなかった。
+Text/d1k030/text,다음에도 이 길로 와. 내가 있을 테니까.,Come this way next time too. I'll be here.,次もこの道を通れ。俺がいるから。
+Text/d1a001/text,"지하 1층, 0번 연회장. 존재하지 않는다고 배운 층의, 존재하지 않는 방.","Basement level one, Banquet Hall Zero. A room that doesn't exist, on a floor I was told doesn't exist.",地下一階、第零宴会場。存在しないと教わった階の、存在しない部屋。
+Text/d1a002/text,오르간이 같은 소절을 되풀이하고 있었다. 마지막 한 음 직전에서 매번 처음으로 돌아갔다.,"An organ repeated the same phrase over and over, returning to the start every time just before the final note.",オルガンが同じ小節を繰り返していた。最後の一音の直前で、毎回はじめに戻ってしまう。
+Text/d1a003/text,"…또, 마지막 음 앞에서 멈추는군요.",…Again it stops before the final note.,……また、最後の音の手前で止まってしまう。
+Text/d1a004/text,"아— 손님이 계신 줄 몰랐습니다. 무례를 용서하시길, 아가씨.","Ah— I didn't realize I had a guest. Forgive my rudeness, my lady.",ああ——お客様がいらしたとは。ご無礼をお許しください、お嬢さん。
+Text/d1a005/text,이곳의 작곡가입니다. 다들 팬텀이라 부르더군요. 가면 탓이겠지요.,"I am the composer here. Everyone calls me the Phantom. The mask, I imagine.",ここの作曲家です。皆はファントムと呼びますね。仮面のせいでしょう。
+Choice/d1a006/text,"그 곡, 끝까지 듣고 싶어요.",I'd like to hear that piece to the end.,その曲、最後まで聴きたいです。
+Text/d1a007/text,…청해 주시다니. 이 무대에 청중의 목소리가 닿은 게 몇십 년 만인지요.,…You ask for it? It's been decades since an audience's voice reached this stage.,……所望してくださるとは。この舞台に聴衆の声が届くのは何十年ぶりでしょう。
+Text/d1a008/text,선율이 홀을 채우자 무너진 객석에 희미한 사람들이 하나둘 앉았다. 아무도 박수 치지 않았다.,"As the melody filled the hall, faint figures took their seats among the ruined rows, one by one. No one applauded.",旋律がホールを満たすと、崩れた客席にかすかな人影がひとり、またひとりと座った。誰も拍手しなかった。
+Choice/d1a009/text,청소만 하고 조용히 나갈게요.,I'll just clean and slip out quietly.,掃除だけして、静かに出ていきます。
+Text/d1a010/text,그 신중함은 아름답습니다. 6시의 종을 기억하는 분이로군요.,Such prudence is beautiful. You're one who remembers the six o'clock bell.,その慎重さは美しい。六時の鐘を覚えている方なのですね。
+Choice/d1a011/text,"마지막 음이 안 오면, 그냥 박수로 끝내면 안 돼요?","If the last note won't come, can't you just end it with applause?",最後の音が来ないなら、拍手で終わらせたらだめなんですか？
+Text/d1a012/text,박수로…?,With applause…?,拍手で……？
+Text/d1a013/text,과연. 그건 생각해 본 적이 없습니다. 박수를 쳐 줄 사람이 없었으니까요.,I see. I'd never considered it. There was never anyone to applaud.,なるほど。考えたこともありませんでした。拍手をしてくれる人がいなかったもので。
+Text/d1a014/text,객석의 먼지를 털고 흩어진 악보를 주워 모았다. 마지막 장은 비어 있었다.,I dusted the seats and gathered the scattered sheet music. The last page was blank.,客席の埃を払い、散らばった楽譜を拾い集めた。最後のページは白紙だった。
+Text/d1a015/text,끝내지 않는 겁니다. 곡은 끝나는 순간 끝나니까요.,I don't finish it on purpose. A piece ends the moment it's finished.,終わらせないのです。曲は、終わった瞬間に終わってしまうので。
+Text/d1a016/text,"다만, 마지막 마디만은 사람의 목소리로 채우고 싶었습니다. 단 한 음이라도.","Still, I wanted the final bar filled by a human voice. Even a single note.",ただ、最後の小節だけは人の声で満たしたかった。たった一音でも。
+Choice/d1a017/text,자장가 정도라면요.,If a lullaby will do.,子守唄くらいなら。
+Text/d1a018/text,서툰 허밍이 홀에 번졌다. 오르간이 숨을 죽이고 그 음을 조심스럽게 따라왔다.,An awkward hum spread through the hall. The organ held its breath and followed the note carefully.,ぎこちないハミングがホールに広がった。オルガンが息をひそめ、その音を慎重に追ってきた。
+Text/d1a019/text,"…움직이지 마십시오. 그 각도, 그 숨. 그대로 두고 싶군요.","…Don't move. That angle, that breath. I'd like to keep them just as they are.",……動かないで。その角度、その息遣い。そのまま留めておきたい。
+Text/d1a020/text,"아, 실례. 작곡가의 버릇입니다.","Ah, forgive me. A composer's habit.",ああ、失礼。作曲家の癖でして。
+Choice/d1a021/text,노래는 시급에 포함이 안 돼서요.,Singing isn't included in my hourly wage.,歌は時給に含まれていないので。
+Text/d1a022/text,…그렇군요. 기다림에는 익숙합니다.,…I see. I'm used to waiting.,……そうですか。待つことには慣れています。
+Choice/d1a023/text,음치라도 괜찮다면요.,If you don't mind tone-deaf.,音痴でもよければ。
+Text/d1a024/text,음정이 어긋난 곳에서 곡이 시작되기도 합니다. 다음 밤에 들려주시지요.,Sometimes a piece begins where the pitch goes astray. Let me hear it another night.,音程が外れたところから曲が始まることもあります。次の夜に聴かせてください。
+Text/d1a025/text,"안녕히, 아가씨. 계단을 오를 때는 뒤를 돌아보지 마십시오. 이 홀은 미련이 많거든요.","Farewell, my lady. Don't look back as you climb the stairs. This hall has many regrets.",ごきげんよう、お嬢さん。階段を上るときは振り返らないでください。このホールは未練が多いので。
+Text/d1t001/text,수칙 5. 시계탑에는 올라가지 말 것. 그 문장이 떠오른 건 마지막 계단을 밟은 뒤였다.,Rule 5. Do not go up the clock tower. The line came back to me only after I'd stepped on the last stair.,規則五。時計塔には上らないこと。その一文を思い出したのは、最後の段を踏んだあとだった。
+Text/d1t002/text,거대한 톱니바퀴가 머리 위에서 맞물려 돌았다. 문자판의 숫자는 열셋이었다.,Huge gears meshed and turned overhead. The clock face had thirteen numerals.,巨大な歯車が頭上で噛み合って回っていた。文字盤の数字は十三あった。
+Text/d1t003/text,"…여긴 오면 안 된다고 적혀 있었을 텐데요, 스위티.","…I believe the rulebook says you shouldn't come here, Sweetie.",……ここには来てはいけないと、書いてあったはずですよ、スウィーティ。
+Text/d1t004/text,다치면 어쩌려고요. 이 톱니 하나가 한 시간을 통째로 씹어 먹는다고요.,What if you got hurt? A single one of these gears can chew up a whole hour.,怪我をしたらどうするんです。この歯車ひとつで、一時間まるごと噛み砕かれるんですよ。
+Text/d1t005/text,6시 종은 제가 쳐요. 백 년 동안 하루도 빼먹지 않았어요.,I'm the one who rings the six o'clock bell. I haven't missed a single day in a hundred years.,六時の鐘は私が鳴らすんです。百年間、一日も欠かしたことがありません。
+Text/d1t006/text,"비밀 하나 알려 드릴까요? 이 큰 바늘을 거꾸로 밀면, 밤이 조금 길어져요.","Shall I tell you a secret? If you push this big hand backwards, the night gets a little longer.",秘密をひとつ教えましょうか？この大きな針を逆に押すと、夜が少し長くなるんです。
+Choice/d1t007/text,큰 바늘을 거꾸로 민다.,Push the big hand backwards.,大きな針を逆に押す。
+Text/d1t008/text,끼이익. 손목시계 초침이 비명을 지르며 뒤로 달렸다.,Creeak. My watch's second hand screamed and ran backwards.,ギギィ。腕時計の秒針が悲鳴を上げて逆に走った。
+Text/d1t009/text,착해라. 이제 밤이 삼십 분 길어졌어요.,Good girl. Now the night is thirty minutes longer.,いい子ですね。これで夜が三十分長くなりました。
+Text/d1t010/text,내 그림자가 바닥에서 반 박자 늦게 따라 움직였다.,My shadow followed half a beat behind me across the floor.,私の影が、床の上で半拍遅れてついてきた。
+Choice/d1t011/text,태엽을 감는 걸 돕는다.,Help him wind the spring.,ぜんまいを巻くのを手伝う。
+Text/d1t012/text,무거운 태엽 손잡이를 끝까지 돌렸다. 탑 전체가 안도하듯 깊은 숨을 내쉬었다.,"I turned the heavy winding handle all the way. The whole tower let out a deep breath, as if relieved.",重いぜんまいのハンドルを最後まで回した。塔全体が安堵したように深く息を吐いた。
+Text/d1t013/text,…스위티는 정말 성실해요. 저를 두고 갈 준비를 이렇게 열심히 하다니.,"…You're so diligent, Sweetie. Working this hard to get ready to leave me.",……スウィーティは本当に真面目ですね。私を置いていく準備をこんなに一生懸命するなんて。
+Choice/d1t014/text,아무것도 만지지 않고 내려간다.,Go back down without touching anything.,何も触らずに下りる。
+Text/d1t015/text,"어머, 벌써요?","Oh, already?",あら、もうですか？
+Text/d1t016/text,"…현명하네요. 여기 오래 있으면, 스위티도 톱니가 되거든요.","…How wise. Stay here too long and you'd become a gear too, Sweetie.",……賢明ですね。ここに長くいると、スウィーティも歯車になってしまいますから。
+Text/d1e001/text,"숨이 턱까지 찼다. 로비 바닥을 짚는 순간, 괘종시계의 큰 바늘이 마지막 칸으로 기울었다.","I was out of breath. The moment my hand hit the lobby floor, the big hand of the grandfather clock tipped toward the final mark.",息が上がっていた。ロビーの床に手をついた瞬間、柱時計の長針が最後の目盛りへ傾いた。
+Text/d1e002/text,로비의 괘종시계는 아직 한참 남은 시간을 가리키고 있었다.,The lobby's grandfather clock showed plenty of time to spare.,ロビーの柱時計は、まだずいぶん余裕のある時刻を指していた。
+Text/d1e003/text,카트 바퀴 소리가 로비에 길게 울렸다. 괘종시계 아래 소파에 누군가 다리를 꼬고 앉아 있었다.,"The cart's wheels rattled through the lobby. Someone sat on the sofa beneath the grandfather clock, legs crossed.",カートの車輪の音がロビーに長く響いた。柱時計の下のソファに、誰かが脚を組んで座っていた。
+Text/d1e004/text,"어이구, 우리 알바생. 무사히 돌아왔네.","Well, look at that. My part-timer made it back in one piece.",おやおや、うちのバイトちゃん。無事に戻ってきたね。
+Text/d1e005/text,등 뒤로 펼쳐진 거대한 검은 날개가 샹들리에 빛을 통째로 가리고 있었다.,"Vast black wings spread behind him, blotting out the chandelier's light entirely.",背後に広げられた巨大な黒い翼が、シャンデリアの光をまるごと遮っていた。
+Text/d1e006/text,놀랐어? 밤에는 좀 이래. 둥지 지키는 새는 덩치가 커야 하거든.,Surprised? I get like this at night. A bird guarding its nest has to be big.,驚いた？夜はちょっとこうなるんだ。巣を守る鳥は図体がでかくないとね。
+Text/d1e007/text,"…아슬아슬했다, 꼬맹이. 다음엔 내 심장 좀 떨어지게 하지 마.","…That was close, kiddo. Next time, don't give me a heart attack.",……ぎりぎりだったぞ、チビ。次は肝を冷やさせないでくれ。
+Text/d1e008/text,"여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다.","As the sixth bell rang, Wonderland drained away like an ebbing tide.",六つ目の鐘が鳴ると、ワンダーランドが引き潮のように去っていった。
+Text/d1e009/text,수고했어. 첫날치고 훌륭해. 시급은 약속대로 준다.,Good work. Excellent for a first day. You'll get paid as promised.,お疲れさん。初日にしちゃ上出来だ。時給は約束通り払うよ。
+Text/d1e010/text,"첫 번째 종이 울렸을 때, 로비는 아직 세 층 아래에 있었다.","When the first bell rang, the lobby was still three floors below.",一つ目の鐘が鳴ったとき、ロビーはまだ三階も下にあった。
+Text/d1e011/text,복도가 엿가락처럼 늘어났다. 달려도 달려도 출구가 멀어졌다.,"The corridor stretched like taffy. The more I ran, the farther the exit got.",廊下が飴のように伸びていく。走っても走っても、出口が遠ざかった。
+Text/d1e012/text,"그때, 검은 깃털이 폭풍처럼 쏟아졌다.",Then black feathers came down like a storm.,そのとき、黒い羽根が嵐のように降り注いだ。
+Text/d1e013/text,꼬맹이! 규칙 하나를 못 지키냐!,Kiddo! You can't keep one single rule?!,チビ！ルールひとつ守れないのか！
+Text/d1e014/text,"거대한 날개가 몸을 통째로 감쌌다. 바람 소리, 깃털 냄새, 그리고 아주 따뜻한 무언가.","Enormous wings wrapped around me completely. The sound of wind, the smell of feathers, and something very warm.",巨大な翼が身体をまるごと包んだ。風の音、羽根の匂い、そしてとても温かい何か。
+Text/d1e015/text,…다친 데는 없지? 됐어. 그럼 됐다.,…You're not hurt? Good. Then that's all that matters.,……怪我はないな？よし。ならいい。
+Text/d1e016/text,문턱까지 와 준 덕에 낚아챈 거야. 한 발짝만 모자랐어도 못 꺼냈다.,"I could only snatch you because you made it to the threshold. One step short, and I couldn't have pulled you out.",敷居まで来てくれたから掴めたんだ。あと一歩足りなかったら、引っ張り出せなかった。
+Text/d1e020/text,"여섯 번째 종소리를, 로비가 아닌 곳에서 들었다.",I heard the sixth bell somewhere other than the lobby.,六つ目の鐘の音を、ロビーではない場所で聞いた。
+Text/d1e021/text,"발끝부터 감각이 사라졌다. 물감 냄새가 났다. 숨을 쉬려는데, 숨 쉬는 법이 생각나지 않았다.","Feeling drained away from my toes up. It smelled of paint. I tried to breathe, but couldn't remember how.",つま先から感覚が消えていった。絵の具の匂いがした。息をしようとしたのに、息の仕方が思い出せなかった。
+Text/d1e022/text,"아침. 직원용 복도 끝에, 어제는 없던 액자가 하나 늘어 있었다. 앞치마, 무표정. 명패에는 Alice.",Morning. At the end of the staff corridor hung a frame that hadn't been there yesterday. An apron. A blank expression. The plate read Alice.,朝。従業員用の廊下の奥に、昨日はなかった額縁がひとつ増えていた。エプロン、無表情。名札にはAlice。
+Text/d1e023/text,〈앨리〉 야 왜 연락이 안 돼? 첫차 끊겼냐? 〈앨리〉 …야.,〈Ally〉 hey why aren't you answering? miss the first train? 〈Ally〉 …hey.,〈アリー〉 ねえ、なんで連絡つかないの？始発逃した？ 〈アリー〉 ……ねえ。
+Text/d1e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
+Text/d1m001/text,첫차는 텅 비어 있었다. 손잡이를 잡은 손에서 아직 걸레 냄새가 났다.,The first train was empty. The hand gripping the strap still smelled of the mop.,始発はがらがらだった。吊り革を握る手から、まだ雑巾の匂いがした。
+Text/d1m002/text,편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다.,"When I opened the store door, Ally waved from where she was slumped over the counter.",コンビニのドアを開けると、アリーがレジに突っ伏したまま手だけ振った。
+Text/d1m003/text,〈앨리〉 살아 왔네. 어땠어?,〈Ally〉 you're alive. how was it?,〈アリー〉 生きて帰ってきた。どうだった？
+Text/d1m004/text,"뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 투구 속이 빈 기사가 나를 지켰다고?","What could I say? That a rabbit offered me tea, a clown juggled, and a knight with an empty helmet protected me?",なんて言えばいいだろう。ウサギが紅茶を勧めて、道化がジャグリングをして、兜の中が空っぽの騎士が私を守ったって？
+Text/d1m005/text,〈나〉 …손님들이 좀 특이해. 시급은 진짜 두 배고.,〈Me〉 …the guests are a bit unusual. the pay really is double.,〈私〉 ……お客さんがちょっと変わってる。時給は本当に二倍。
+Text/d1m006/text,"앨리는 폐기 삼각김밥 두 개를 내밀었다. 하나는 참치마요, 하나는 내가 싫어하는 명란. 나는 둘 다 받았다.","Ally held out two expired rice balls. One tuna mayo, one the cod roe I hate. I took both.",アリーは廃棄のおにぎりをふたつ差し出した。ツナマヨと、私の嫌いな明太子。私はふたつとも受け取った。
+Text/d1m010/text,앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’,"The red-diamond joker card turned up in my apron pocket. On the back, in crayon: ""come tomorrow for sure~""",エプロンのポケットから赤いダイヤのジョーカーが出てきた。裏にクレヨンで書いてあった。「明日ぜったい来てね〜」
+Text/d1m011/text,소매 끝에 짙은 감색 실 한 올이 걸려 있었다. 망토의 실이었다. 버리지 못하고 수첩 사이에 끼워 두었다.,"A single thread of deep navy was caught on my cuff. From the cloak. I couldn't throw it away, and tucked it into my notebook.",袖口に濃紺の糸が一本引っかかっていた。マントの糸だった。捨てられずに、手帳に挟んでおいた。
+Text/d1m012/text,"편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지.","Under the store's fluorescent lights, I caught myself humming that melody. Right up to just before the final note.",コンビニの蛍光灯の下で、私は知らず知らずあの旋律を口ずさんでいた。最後の一音の直前まで。
+Text/d1m013/text,휴대폰 시계와 손목시계가 1분 어긋나 있었다. 손목시계 쪽이 늦었다. 고치지 않기로 했다.,My phone and my wristwatch were a minute apart. The watch was behind. I decided not to fix it.,スマホの時計と腕時計が一分ずれていた。腕時計のほうが遅れている。直さないことにした。
+Text/d1m014/text,"— 첫째 밤, 끝.","— The first night, end.",——一日目の夜、了。
+Text/d2o001/text,오후 두 시. 반지하 원룸의 창으로 남의 발목들이 지나갔다.,Two in the afternoon. Strangers' ankles passed by the window of my semi-basement studio.,午後二時。半地下のワンルームの窓を、他人の足首が通り過ぎていく。
+Text/d2o002/text,어제 받은 시급으로 월세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다.,"I sent half the rent with last night's wages. The number left in my account was still small. Bigger than yesterday, though.",昨日もらった時給で家賃の半分を送った。口座に残った数字は相変わらず小さい。それでも昨日よりは大きかった。
+Text/d2o003/text,〈앨리〉 오늘도 출근? 너 어제 편의점에서 명란 먹을 때 표정 처음 봄 ㅋㅋ,"〈Ally〉 working again tonight? first time I've seen you make a face, when you ate the cod roe yesterday lol",〈アリー〉 今日も出勤？昨日明太子食べてたときの顔、初めて見たわw
+Text/d2o004/text,〈앨리〉 근데 진짜 괜찮은 데 맞지? 이상하면 그만둬. 돈은 또 벌면 되잖아.,〈Ally〉 but it's really an ok place right? if it's weird just quit. you can always make money again.,〈アリー〉 でもほんとに大丈夫なとこなんだよね？変だったら辞めなよ。お金はまた稼げばいいじゃん。
+Text/d2o005/text,또 벌면 된다. 앨리는 그런 말을 쉽게 한다. 나는 그런 말을 할 자격이 없다고 생각해 왔다.,You can always make it again. Ally says things like that easily. I've always thought I wasn't entitled to say them.,また稼げばいい。アリーはそういうことを簡単に言う。私はそんなことを言う資格がないと思ってきた。
+Choice/d2o006/text,〈나〉 걱정해 줘서 고마워. 이상하면 진짜 말할게.,〈Me〉 thanks for worrying. if it gets weird I'll actually tell you.,〈私〉 心配してくれてありがと。変だったらちゃんと言う。
+Text/d2o007/text,〈앨리〉 오 약속했다? 캡처함.,〈Ally〉 ooh that's a promise? screenshotted.,〈アリー〉 お、約束したね？スクショした。
+Choice/d2o008/text,〈나〉 괜찮아. 일주일만 버티면 돼.,〈Me〉 it's fine. I just have to hold out for a week.,〈私〉 大丈夫。一週間耐えればいいだけ。
+Text/d2o009/text,〈앨리〉 너는 맨날 버틴대. 버티는 거 말고 하고 싶은 건 없냐.,〈Ally〉 you always say hold out. isn't there anything you WANT to do instead?,〈アリー〉 あんたいつも耐えるって言う。耐える以外にしたいことないの？
+Choice/d2o010/text,〈나〉 이상한 건 손님들이지 나는 아니야.,〈Me〉 the guests are weird. not me.,〈私〉 変なのはお客さんで、私じゃない。
+Text/d2o011/text,〈앨리〉 ㅋㅋ 그 말이 제일 수상함.,〈Ally〉 lol that's the most suspicious thing you could say.,〈アリー〉 wwそれが一番怪しい。
+Text/d2o012/text,"밤 11시 40분. 프런트 맞은편 벽에, 어제는 미처 못 본 초상화가 걸려 있었다.",11:40 p.m. On the wall across from the front desk hung a portrait I hadn't noticed yesterday.,夜十一時四十分。フロントの向かいの壁に、昨日は気づかなかった肖像画が掛かっていた。
+Text/d2o013/text,청소부 앞치마를 두른 여자가 정문 쪽을 보고 있었다. 액자 아래 작은 명패. 문을 보는 여인.,"A woman in a cleaner's apron, looking toward the front doors. A small plate beneath the frame. The Woman Who Watches the Door.",清掃係のエプロンを着けた女が、正面玄関のほうを見ていた。額縁の下の小さな名札。扉を見る女。
+Text/d2o014/text,수칙 4는 복도의 초상화 이야기였다. 로비는 괜찮겠지. 이상하게 발이 떨어지지 않았다.,"Rule 4 was about portraits in the corridors. The lobby should be fine. Strangely, my feet wouldn't move.",規則四は廊下の肖像画の話だった。ロビーなら大丈夫だろう。なぜか足が動かなかった。
+Text/d2o015/text,그 그림 앞에 오래 서 있지 마.,Don't stand in front of that painting too long.,その絵の前に長く立ってるんじゃない。
+Text/d2o016/text,…오래된 그림이야. 이 호텔에선 오래된 건 다 예민하거든.,"…It's an old painting. In this hotel, everything old is touchy.",……古い絵だ。このホテルじゃ、古いもんはみんな神経質でね。
+Choice/d2o017/text,"저분, 누군지 아세요?",Do you know who she is?,あの人、誰だか知ってますか？
+Text/d2o018/text,…제목 그대로야. 문을 보는 여인.,…Just what the title says. The Woman Who Watches the Door.,……題名の通りさ。扉を見る女。
+Text/d2o019/text,그는 대답하는 동안 그림이 아니라 자기 손바닥을 내려다보고 있었다.,"While he answered, he wasn't looking at the painting. He was looking down at his own palm.",答えるあいだ、彼は絵ではなく自分の手のひらを見下ろしていた。
+Choice/d2o020/text,네. 근무 준비하겠습니다.,"Yes, sir. I'll get ready for my shift.",はい。勤務の準備をします。
+Text/d2o021/text,"그래, 그거야. 너는 그렇게 앞만 보고 다녀.","Yeah, that's it. You keep your eyes straight ahead like that.",そう、それでいい。あんたはそうやって前だけ見てな。
+Choice/d2o022/text,그림한테도 지켜야 할 수칙이 있나 보네요.,Seems even paintings have rules to keep.,絵にも守るべき規則があるみたいですね。
+Text/d2o023/text,있지. 그림들은 수칙을 아주 잘 지켜. 움직이질 않으니까.,Sure do. Paintings keep their rules very well. They never move.,あるさ。絵は規則をよーく守る。動かないからな。
+Text/d2o024/text,"자, 어제 시급. 현금이다. 그리고 수칙서에 한 장 붙었더라. 오너님이 부지런하셔.","Here, last night's wages. Cash. And a page got added to the rulebook. The owner's been busy.",ほら、昨日の時給。現金だ。それと規則書に一枚増えてたぞ。オーナーはまめでね。
+Text/d2o025/text,새 장에는 어제와 같은 필체로 한 줄이 적혀 있었다.,The new page held a single line in yesterday's handwriting.,新しいページには、昨日と同じ筆跡で一行だけ書かれていた。
+Text/d2o026/text,수칙 6 신설. 로비의 초상화 앞에서 걸음을 멈추지 말 것.,"Rule 6, added. Do not stop walking in front of the portrait in the lobby.",規則六、新設。ロビーの肖像画の前で足を止めないこと。
+Text/d2o027/text,[i]앨리스 님의 안전을 위해 추가하였습니다. — 오너[/i],"[i]Added for your safety, Miss Alice. — The Owner[/i]",[i]アリス様の安全のため、追加いたしました。——オーナー[/i]
+Text/d2o028/text,방금 멈췄었다. 수칙은 내가 어긴 다음에 생겼다.,I had just stopped. The rule appeared after I'd broken it.,ついさっき、止まっていた。規則は、私が破ったあとにできた。
+Text/d2o029/text,여백에는 역시 빨간 크레용. ‘이거 오늘 새로 생김! 오너 아저씨 부지런~ 근데 왜 하필 오늘일까? 히히’,"In the margin, red crayon again: ""this one's new today! mr. owner's so busy~ but why TODAY, i wonder? hehe""",余白にはやはり赤いクレヨン。「これ今日できたやつ！オーナーのおじさんまめ〜 でもなんで今日なんだろね？ひひ」
+Text/d2o030/text,댕——. 자정. 공기가 다시 뒤집혔다.,Dong——. Midnight. The air turned inside out again.,ゴーン——。零時。空気がまた裏返った。
+Text/d2o031/text,"원더랜드의 로비에서, 그 초상화는 보이지 않았다. 액자가 걸려 있던 자리엔 벽지의 덩굴무늬만 있었다.","In the Wonderland lobby, the portrait was nowhere to be seen. Where the frame had hung, there was only the vine-patterned wallpaper.",ワンダーランドのロビーには、あの肖像画が見当たらなかった。額縁が掛かっていた場所には、壁紙の蔦模様があるだけだった。
+Text/d2o032/text,"1분 늦었죠? 오늘도요. 다시 와 주셨네요, 스위티.","A minute late, wasn't I? Again today. You came back, Sweetie.",一分遅れましたよね？今日も。また来てくださったんですね、スウィーティ。
+Text/d2o033/text,다시 온 사람은 오랜만이에요. 정말로요.,It's been a long time since anyone came back. Truly.,また来てくれた人は久しぶりです。本当に。
+Text/d2h011/text,손목시계는 세상보다 늦게 가는 것 같았다. 서둘러야 한다.,My wristwatch seemed to run behind the world. I had to hurry.,腕時計は世界より遅れて進んでいる気がした。急がないと。
+Text/d2h012/text,"빈 액자 앞을 지나쳤다. 명패의 Alice가, 어쩐지 아까보다 반짝였다.",I passed the empty frame. The Alice on its plate seemed to gleam more than before.,空の額縁の前を通り過ぎた。名札のAliceが、さっきより光って見えた。
+Text/d2h013/text,다음은 어디로 갈까.,Where to next?,次はどこへ行こう。
+Choice/d2h014/text,로비로 돌아간다,Head back to the lobby,ロビーへ戻る
+Choice/d2h015/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
+Choice/d2h016/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
+Choice/d2h017/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
+Choice/d2h018/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
+Choice/d2h019/text,로비로 돌아간다,Head back to the lobby,ロビーへ戻る
+Text/d2h001/text,직원용 복도의 초상화들은 어제와 같았다. 하나만 빼고.,The portraits in the staff corridor were the same as yesterday. All but one.,従業員用の廊下の肖像画は昨日と同じだった。ひとつを除いて。
+Text/d2h002/text,줄 맨 끝에 금박 액자가 하나 늘어 있었다. 안은 비어 있었다. 명패에는 Alice.,At the very end of the row hung one more gilt frame. It was empty. The plate read Alice.,列のいちばん端に、金箔の額縁がひとつ増えていた。中は空っぽだった。名札にはAlice。
+Text/d2h003/text,빈 액자와는 눈을 맞출 수 없다. 그런데도 시선을 피하게 되었다.,"You can't meet the eyes of an empty frame. Even so, I found myself looking away.",空の額縁と目を合わせることはできない。それでも、視線をそらしてしまった。
+Choice/d2h004/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
+Choice/d2h005/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
+Choice/d2h006/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
+Choice/d2h007/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
+Text/d2c001/text,복도 끝 벽걸이 전화가 울렸다. 이 호텔에 전화선이 남아 있을 리 없는데.,The wall phone at the end of the corridor rang. There was no way this hotel still had a working line.,廊下の奥の壁掛け電話が鳴った。このホテルに電話線が残っているはずがないのに。
+Text/d2c002/text,"수화기 너머는 아주 조용했다. 숨소리도, 잡음도 없이.","It was very quiet on the other end. No breathing, no static.",受話器の向こうはとても静かだった。息づかいも、雑音もなく。
+Text/d2c003/text,[i]앨리스 님. 둘째 밤을 축하드립니다.[/i],[i]Miss Alice. Congratulations on your second night.[/i],[i]アリス様。二日目の夜、おめでとうございます。[/i]
+Text/d2c004/text,[i]손님들께서 앨리스 님을 몹시 마음에 들어 하십니다. 부디 그분들의 청을 매정하게 거절하지는 마시길.[/i],[i]The guests are terribly fond of you. Please don't refuse their requests too coldly.[/i],[i]お客様方はアリス様をたいそうお気に召しております。どうか、皆様のお願いを無下になさいませんよう。[/i]
+Text/d2c005/text,"[i]호텔은, 오래 머무는 분을 사랑합니다.[/i]",[i]The hotel loves those who stay a long time.[/i],[i]ホテルは、長く留まる方を愛しております。[/i]
+Choice/d2c006/text,감사합니다. 열심히 하겠습니다.,Thank you. I'll do my best.,ありがとうございます。精一杯やります。
+Text/d2c007/text,"[i]그 마음, 손님들께 잘 전하겠습니다.[/i]",[i]I'll be sure to pass that sentiment on to the guests.[/i],[i]そのお気持ち、お客様方にしかとお伝えいたします。[/i]
+Choice/d2c008/text,6시에는 퇴근합니다. 수칙 1번이니까요.,I clock out at six. That's Rule 1.,六時には退勤します。規則一ですから。
+Text/d2c009/text,[i]물론입니다. 수칙은 언제나 앨리스 님을 위해 존재하니까요.[/i],"[i]Of course. The rules exist for your sake, always.[/i]",[i]もちろんでございます。規則はいつだって、アリス様のためにあるのですから。[/i]
+Choice/d2c010/text,오래 머물면 수당이 더 붙나요?,Do I get extra pay if I stay longer?,長く留まったら手当が増えますか？
+Text/d2c011/text,[i]앨리스 님이 원하시는 만큼.[/i],"[i]As much as you wish, Miss Alice.[/i]",[i]アリス様のお望みのままに。[/i]
+Text/d2c012/text,뚜. 전화가 끊겼다. 다이얼 옆 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다.,"Click. The line went dead. In the caller display beside the dial, instead of a room number, there was a single 0.",プツッ。電話が切れた。ダイヤルの横の発信表示には、部屋番号の代わりに0がひとつ浮かんでいた。
+Text/d2h030/text,다섯 시 반. 초침 소리가 귓속에서 뛰었다.,Five-thirty. The ticking pounded in my ears.,五時半。秒針の音が耳の奥で跳ねた。
+Choice/d2h031/text,카트를 두고 로비로 달린다.,Leave the cart and run for the lobby.,カートを置いてロビーへ走る。
+Choice/d2h032/text,…조금만 더. 하던 일은 끝내고 간다.,…Just a little longer. Finish the job first.,……もう少しだけ。やりかけの仕事を終えてから。
+Text/d2r001/text,스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 내가 앉았던 자리 앞에.,Two teacups sat on the suite's table. One in front of the seat I'd taken yesterday.,スイートのテーブルにティーカップがふたつ置かれていた。ひとつは昨日私が座った席の前に。
+Text/d2r002/text,스위티 자리예요. 의자는 계속 데워 뒀어요. 식으면 안 되니까요.,"That's your seat, Sweetie. I kept the chair warm the whole time. It mustn't go cold.",スウィーティの席です。椅子はずっと温めておきました。冷めてはいけませんから。
+Text/d2r003/text,"오늘은 마카롱도 구웠어요. 한 입만, 네?","I baked macarons today, too. Just one bite, won't you?",今日はマカロンも焼いたんです。ひと口だけ、ね？
+Choice/d2r004/text,한 입만요.,Just one bite.,ひと口だけ。
+Text/d2r005/text,분홍색 마카롱은 입안에서 사라지듯 녹았다. 한 입. 수칙대로. 손가락에 묻은 가루까지 달았다.,The pink macaron melted away in my mouth. One bite. By the rules. Even the crumbs on my fingers were sweet.,ピンクのマカロンは口の中で消えるように溶けた。ひと口。規則どおり。指についた粉まで甘かった。
+Text/d2r006/text,"맛있죠? 내일은 다른 맛으로 할게요. 모레도, 그다음 날도.","Delicious, isn't it? Tomorrow I'll make another flavor. And the day after, and the day after that.",おいしいでしょう？明日は別の味にしますね。明後日も、その次の日も。
+Choice/d2r007/text,수칙 3번이요. 오늘은 사양할게요.,Rule 3. I'll pass tonight.,規則三です。今日は遠慮します。
+Text/d2r008/text,스위티는 수칙을 너무 잘 지켜요. 미울 만큼요.,"You keep the rules too well, Sweetie. Annoyingly well.",スウィーティは規則を守りすぎです。憎らしいくらいに。
+Choice/d2r009/text,포장해 주세요. 퇴근하고 먹게요.,Could you wrap one up? I'll eat it after work.,包んでもらえますか？退勤後に食べます。
+Text/d2r010/text,포장… 들고 나가시겠다는 거네요. 이 방 밖으로.,Wrapped… So you mean to carry it out. Out of this room.,包む……持ち出すおつもりなんですね。この部屋の外へ。
+Text/d2r011/text,"후후, 농담이에요. 리본도 달아 드릴게요.","Hehe, I'm only teasing. I'll even tie a ribbon on it.",ふふ、冗談です。リボンもお付けしますね。
+Text/d2r012/text,엽서들을 하나씩 닦았다. 그는 내 손이 닿은 엽서를 한 장 한 장 원래 자리에 다시 꽂았다.,I dusted the postcards one by one. He put each one I'd touched back exactly where it had been.,葉書を一枚ずつ拭いた。彼は私の手が触れた葉書を、一枚一枚元の場所に挿し直した。
+Text/d2r013/text,다들 또 온다고 했어요. 그래서 저는 ‘또’라는 말이 제일 무서워요.,"They all said they'd come again. That's why ""again"" is the word I fear most.",みなさん、また来るとおっしゃいました。だから私は「また」という言葉が一番怖いんです。
+Text/d2r014/text,"그 손목시계, 제가 맡아 둘까요? 그럼 6시가 언제인지 신경 쓰지 않아도 되잖아요.",Shall I hold on to your wristwatch for you? Then you wouldn't have to worry about when six o'clock comes.,その腕時計、私がお預かりしましょうか？そうすれば六時がいつか、気にしなくて済むでしょう？
+Text/d2r015/text,그는 웃고 있었다. 그런데 그 시선은 내 손목에서 떨어지지 않았다.,He was smiling. But his gaze never left my wrist.,彼は笑っていた。けれど、その視線は私の手首から離れなかった。
+Choice/d2r016/text,"시계는 못 드려요. 대신, 내일 봐요.",I can't give you the watch. But—see you tomorrow.,時計は渡せません。その代わり、明日会いましょう。
+Text/d2r017/text,"…‘또 올게요’가 아니라, ‘내일 봐요’.","…Not ""I'll come again,"" but ""see you tomorrow.""",……「また来ます」じゃなくて、「明日会いましょう」。
+Text/d2r018/text,"그 말은, 무섭지 않네요.",That one doesn't frighten me.,その言葉は、怖くないですね。
+Choice/d2r019/text,이건 제 시계예요. 6시는 제가 셀게요.,This is my watch. I'll count to six myself.,これは私の時計です。六時は自分で数えます。
+Text/d2r020/text,…그래요.,…I see.,……そうですか。
+Text/d2r021/text,"스위티 시계는 1분 늦게 가니까, 제가 친 종이 조금 일찍 들리겠네요. 조심해요.","Your watch runs a minute slow, so my bell will sound a little early to you. Be careful.",スウィーティの時計は一分遅れていますから、私の鐘は少し早く聞こえるはずです。気をつけて。
+Choice/d2r022/text,맡기면 보관료 받으실 거죠? 각설탕으로요.,"You'd charge a storage fee, right? In sugar cubes.",預けたら保管料取るんでしょう？角砂糖で。
+Text/d2r023/text,들켰네요. 하루에 각설탕 세 개. 백 년이면… 계산은 스위티가 해 줘요.,"Caught me. Three sugar cubes a day. For a hundred years, that's… you do the math, Sweetie.",ばれましたね。一日に角砂糖三つ。百年なら……計算はスウィーティがしてください。
+Text/d2j001/text,카니발 홀 무대 위에 의자가 딱 하나 놓여 있었다. 객석 쪽이 아니라 무대 쪽을 향해서.,"A single chair sat on the Carnival Hall stage. Facing not the audience, but the stage.",カーニバルホールの舞台に、椅子がひとつだけ置かれていた。客席ではなく、舞台のほうを向いて。
+Text/d2j002/text,아가씨 전용 관객석! 오늘은 앞자리야. 도망 못 가게.,Your very own seat! Front row tonight. So you can't run off.,お嬢さん専用の客席！今日は最前列。逃げられないようにね。
+Text/d2j003/text,"어, 근데 그 명찰. ALICE? 에이, 거짓말. 아가씨 얼굴은 앨리스 얼굴이 아닌데.","Oh, but that nametag. ALICE? Come on, liar. Your face isn't an Alice face.",あ、でもその名札。ALICE？えー、うそだあ。お嬢さんの顔はアリスの顔じゃないよ。
+Text/d2j004/text,"진짜 이름 맞히기 게임 하자! 하나, 김밥. 둘, 명란. 셋, 월세!",Let's play guess-your-real-name! One: Kimbap. Two: Cod Roe. Three: Rent!,ほんとの名前当てゲームしよ！いち、キンパ。に、明太子。さん、家賃！
+Text/d2j005/text,"수칙 2. 손님이 이름을 물으면, 명찰의 이름으로.","Rule 2. If a guest asks your name, the name on your nametag.",規則二。客に名前を聞かれたら、名札の名前で。
+Choice/d2j006/text,여기선 앨리스예요. 그렇게 불러 줘요.,"Here, I'm Alice. Call me that.",ここではアリスです。そう呼んでください。
+Text/d2j007/text,칫. 앨리스는 너무 많단 말이야. 복도에만 수십 명이라고.,Tch. There are way too many Alices. Dozens in the corridor alone.,ちぇっ。アリスは多すぎるんだってば。廊下だけで何十人もいるんだよ。
+Choice/d2j008/text,수칙 2번. 이름은 안 알려 줘요.,Rule 2. I'm not telling you my name.,規則二。名前は教えません。
+Text/d2j009/text,수칙서 낙서한 사람한테 수칙을 들이대다니. 아가씨 무섭다?,"Quoting the rulebook at the guy who doodled all over it? You're scary, miss.",規則書に落書きした本人に規則を突きつけるなんて。お嬢さん、怖いね？
+Choice/d2j010/text,맞히면 알려 줄게요. 힌트는 없어요.,Guess it and I'll tell you. No hints.,当てたら教えます。ヒントはなし。
+Text/d2j011/text,진짜? 약속했다? 백 년이 걸려도 맞힌다!,Really? You promise? I'll get it even if it takes a hundred years!,ほんと？約束したね？百年かかっても当てるから！
+Text/d2j012/text,"근데 아가씨, 이름은 아무한테나 알려 주면 안 되는 거 알지? 이름 아는 놈은 그 사람을 꽉 붙잡을 수 있거든~","But you know you can't just tell anyone your name, right, miss? Whoever knows your name can hold on to you real tight~",でもお嬢さん、名前って誰にでも教えちゃだめなの知ってる？名前を知ってるやつは、その人をぎゅっと掴まえられるんだよ〜
+Text/d2j013/text,농담! 아하하.,Kidding! Ahaha.,冗談！あはは。
+Text/d2j014/text,"진실은 농담처럼, 거짓은 진담처럼. 수칙서 여백의 글씨를 떠올리며 무대 바닥을 닦았다.","Truth told like a joke, lies told in earnest. I thought of the scrawl in the rulebook margins as I mopped the stage.",真実は冗談のように、嘘は本気のように。規則書の余白の字を思い出しながら、舞台の床を拭いた。
+Text/d2j015/text,"그의 한쪽 뺨에 그려진 눈물 모양 분장이, 조명 아래서 번들거렸다.",The teardrop painted on one of his cheeks glistened under the stage lights.,彼の片頬に描かれた涙の化粧が、照明の下でてらてらと光った。
+Text/d2j016/text,"아, 이거? 그린 거야. 진짜 눈물은 옛날에 팔았어. 관객이랑 바꿨지.","Oh, this? It's painted on. I sold my real tears long ago. Traded them for an audience.",ああ、これ？描いたやつ。本物の涙は昔売っちゃった。お客さんと交換したんだ。
+Text/d2j017/text,…이것도 농담. 그러니까 아가씨 웃는 얼굴은 나만 볼 거야. 다른 놈들 앞에선 웃지 마. 응?,…That's a joke too. So your smile is for my eyes only. Don't smile in front of the others. Okay?,……これも冗談。だからお嬢さんの笑顔はボクだけが見るの。他のやつの前で笑っちゃだめ。ね？
+Choice/d2j018/text,"그 그림 눈물, 지워 줄까요? 청소부니까요.",Want me to wipe off that painted tear? I am a cleaner.,その描いた涙、拭いてあげましょうか？掃除係なので。
+Text/d2j019/text,…지우지 마.,…Don't wipe it off.,……消さないで。
+Text/d2j020/text,그거라도 있어야 해. 없으면 내가 운 적이 있었다는 것도 잊어버릴 테니까.,"I need at least that much. Without it, I'd forget I ever cried at all.",それくらいはないと。なくなったら、泣いたことがあるってことまで忘れちゃうから。
+Choice/d2j021/text,제 얼굴은 제 거예요. 웃든 말든 제가 정해요.,My face is mine. I decide whether to smile.,私の顔は私のものです。笑うかどうかは私が決めます。
+Text/d2j022/text,…쳇. 맞는 말이라 더 재미없네.,…Tch. It's even less fun because you're right.,……ちぇっ。正論だから余計つまんない。
+Choice/d2j023/text,웃음은 유료예요. 어제 동전 두 개 아직 못 받았거든요.,Smiles cost extra. And I still haven't gotten yesterday's two coins.,笑顔は有料です。昨日の小銭ふたつ、まだもらってないので。
+Text/d2j024/text,"아하하! 빚쟁이 아가씨! 좋아, 다음엔 금화로 갚는다!","Ahaha! A debt collector! Fine, next time I'll pay in gold!",あはは！取り立てお嬢さん！いいよ、次は金貨で払う！
+Text/d2k001/text,"세 번째 층계참의 문 앞에서, 기사는 이미 기다리고 있었다.",The knight was already waiting at the door on the third landing.,三つ目の踊り場の扉の前で、騎士はもう待っていた。
+Text/d2k002/text,왔군. 오늘은 계단부터 연습한다.,You came. Tonight we practice the stairs first.,来たか。今日は階段から練習する。
+Text/d2k003/text,여기서 로비까지. 네 시계로 잰다.,From here to the lobby. Timed on your watch.,ここからロビーまで。お前の時計で計る。
+Choice/d2k004/text,같이 뛰어 줄래요?,Will you run it with me?,一緒に走ってくれますか？
+Text/d2k005/text,…나는 갑옷이라 느리다.,…I'm slow in this armor.,……俺は甲冑だから遅い。
+Text/d2k006/text,그래도 뛰겠다. 네 옆에서.,I'll run anyway. Beside you.,それでも走る。お前の横で。
+Text/d2k007/text,쇳소리가 계단을 울렸다. 그는 끝까지 내 반 발짝 뒤에 있었다. 넘어지면 받아 낼 수 있는 거리였다.,The clang of metal echoed down the stairwell. He stayed half a step behind me the whole way. Close enough to catch me if I fell.,鉄の音が階段に響いた。彼は最後まで私の半歩後ろにいた。転んだら受け止められる距離だった。
+Choice/d2k008/text,혼자 뛰어 볼게요. 시간 재 줘요.,I'll run it alone. You time me.,ひとりで走ってみます。時間を計ってください。
+Text/d2k009/text,3분 40초. …나쁘지 않다. 매일 줄여.,Three minutes forty. …Not bad. Shave it down every day.,三分四十秒。……悪くない。毎日縮めろ。
+Choice/d2k010/text,업히는 걸로 연습하면 안 돼요?,Can't we practice with you carrying me?,おんぶで練習しちゃだめですか？
+Text/d2k011/text,…….,……,……
+Text/d2k012/text,…실전에서만 업는다. 연습은 네 발로.,…I only carry you for real. Practice is on your own feet.,……背負うのは本番だけだ。練習は自分の足で。
+Text/d2k013/text,"돌아온 숨겨진 복도에서, 그는 계단 쪽 문을 닫고 빗장을 질렀다.","Back in the hidden corridor, he shut the door to the stairs and slid the bolt home.",隠し回廊に戻ると、彼は階段側の扉を閉めて閂を掛けた。
+Text/d2k014/text,늦게 보낸 사람이 있었다. 계단 하나 차이로.,There was someone I sent off too late. By one flight of stairs.,遅れて送り出した人がいた。階段ひとつの差で。
+Text/d2k015/text,여긴 안전하다. 아무것도 못 들어온다. 6시까지 여기 있어. 종 치기 직전에 내가 업고 뛴다.,"It's safe here. Nothing can get in. Stay here until six. Right before the bell, I'll carry you down.",ここは安全だ。何も入ってこられない。六時までここにいろ。鐘の直前に俺が背負って走る。
+Text/d2k016/text,"빗장은 안에서 잠겨 있었다. 지키는 것과 가두는 것은, 문 하나 차이였다.",The bolt was locked from the inside. Guarding and confining were one door apart.,閂は内側から掛かっていた。守ることと閉じ込めることは、扉ひとつの差だった。
+Choice/d2k017/text,걱정해 줘서 고마워요. 그래도 문은 열어 줘요.,Thanks for worrying. But please open the door.,心配してくれてありがとう。でも扉は開けてください。
+Text/d2k018/text,…그래. 네 발로 가는 게 맞다.,…Right. It's better you go on your own feet.,……そうだな。自分の足で行くのが正しい。
+Text/d2k019/text,"철컥. 빗장이 풀렸다. 그는 문 옆에 서서, 내가 지나갈 때까지 고개를 숙이고 있었다.","Clunk. The bolt came free. He stood by the door, head bowed, until I had passed.",ガチャリ。閂が外れた。彼は扉の横に立ち、私が通り過ぎるまで頭を垂れていた。
+Choice/d2k020/text,문 열어요. 지금요.,Open the door. Now.,扉を開けて。今すぐ。
+Text/d2k021/text,…!,…!,……！
+Text/d2k022/text,미안하다. 내가 잘못했다.,I'm sorry. I was wrong.,すまない。俺が悪かった。
+Choice/d2k023/text,"6시까지 여기 있으면, 시급은 누가 줘요?","If I stay here till six, who's paying my wages?",六時までここにいたら、時給は誰が払ってくれるんですか？
+Text/d2k024/text,…시급.,…Wages.,……時給。
+Text/d2k025/text,그건 생각 못 했다. 열겠다. 일은 해야지.,I hadn't thought of that. I'll open it. You have work to do.,それは考えていなかった。開ける。仕事はしないとな。
+Text/d2a001/text,"0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 허밍하던 자리였다.",In the center of the Banquet Hall Zero stage was an X drawn in chalk. Right where I'd stood humming yesterday.,第零宴会場の舞台の真ん中に、チョークで描いたバツ印があった。昨日私がハミングしていた場所だった。
+Text/d2a002/text,"어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까?","Welcome, my lady. Tonight is a rehearsal. Would you stand on that mark?",ようこそ、お嬢さん。今夜はリハーサルです。あの印の上に立っていただけますか？
+Choice/d2a003/text,여기 서면 돼요?,Here?,ここに立てばいいですか？
+Text/d2a004/text,완벽합니다. 어제와 한 치도 다르지 않군요.,Perfect. Not an inch different from yesterday.,完璧です。昨日と寸分違わない。
+Text/d2a005/text,그는 오르간 대신 목탄을 들었다. 사각사각. 내 윤곽이 악보 뒷면에 옮겨졌다.,"Instead of the organ, he picked up charcoal. Scratch, scratch. My outline transferred to the back of a score.",彼はオルガンの代わりに木炭を手にした。さらさら。私の輪郭が楽譜の裏に写されていく。
+Choice/d2a006/text,청소할 자리부터 정할게요.,Let me decide where I'm cleaning first.,掃除する場所から決めます。
+Text/d2a007/text,물론입니다. 무대는 기다릴 줄 압니다. 저처럼요.,Of course. The stage knows how to wait. As do I.,もちろんです。舞台は待つことを知っています。私と同じく。
+Choice/d2a008/text,출연료는 따로죠?,"Performance fee's separate, right?",出演料は別ですよね？
+Text/d2a009/text,출연료….,A performance fee….,出演料……。
+Text/d2a010/text,지불할 수 있는 건 박수뿐입니다. 아가씨가 가르쳐 준 대로요.,All I can pay you in is applause. Just as you taught me.,お支払いできるのは拍手だけです。お嬢さんに教わった通りに。
+Text/d2a011/text,"악보를 정리하다가 그의 가면 가장자리를 보았다. 가면 아래 뺨이 매끄러운 피부가 아니라, 연필 선처럼 보였다. 그리다 만 선.","Tidying the scores, I caught sight of the edge of his mask. The cheek beneath didn't look like smooth skin. It looked like pencil lines. Lines left unfinished.",楽譜を整理していて、彼の仮面の縁が目に入った。仮面の下の頬は、なめらかな肌ではなく鉛筆の線のように見えた。描きかけの線。
+Text/d2a012/text,"곡을 끝내면, 저도 끝납니다. 그래서 끝내지 않습니다.","When the piece is finished, so am I. That's why I don't finish it.",曲を終えれば、私も終わります。だから終わらせないのです。
+Text/d2a013/text,"이 순간을 액자에 넣을 수 있다면, 영원히 리허설할 텐데요. 아가씨와.","If I could put this moment in a frame, I'd rehearse it forever. With you.",この瞬間を額縁に収められたら、永遠にリハーサルを続けるのに。お嬢さんと。
+Text/d2a014/text,"매일 밤, 같은 시각에 와 주시겠습니까?","Will you come every night, at the same hour?",毎晩、同じ時刻に来ていただけますか？
+Choice/d2a015/text,올 수 있는 밤엔 올게요.,"On the nights I can, I'll come.",来られる夜には来ます。
+Text/d2a016/text,"그 ‘올 수 있는 밤’을, 저는 매일 기다리겠습니다.","I'll wait for those nights you can, every single night.",その「来られる夜」を、私は毎晩待ちましょう。
+Choice/d2a017/text,약속은 못 해요. 지킬 수 있는 것만 해요.,I can't promise. I only promise what I can keep.,約束はできません。守れることしか約束しないので。
+Text/d2a018/text,"…정직하시군요. 그 정직이, 조금 아픕니다.",…You're honest. That honesty stings a little.,……正直な方ですね。その正直さが、少し痛い。
+Choice/d2a019/text,결근하는 날엔 대타로 광대 씨를 보내 드릴게요.,"On days I'm off, I'll send the Jester as my stand-in.",欠勤する日は、代わりに道化さんを寄こしますね。
+Text/d2a020/text,그 광대는 박자를 모릅니다.,That clown has no sense of rhythm.,あの道化は拍子というものを知りません。
+Text/d2a021/text,"…실례. 그러니 부디, 결근하지 마십시오.","…Pardon me. So please, don't take a day off.",……失礼。ですからどうか、欠勤なさらないでください。
+Text/d2e001/text,"로비 바닥을 짚는 순간, 큰 바늘이 마지막 칸에 닿기 직전이었다.","The moment my hand hit the lobby floor, the big hand was just about to touch the final mark.",ロビーの床に手をついた瞬間、長針は最後の目盛りに触れる寸前だった。
+Text/d2e002/text,"괘종시계 아래 소파에서, 날개가 반쯤 접힌 채 사장님이 하품을 했다.","On the sofa beneath the grandfather clock, the boss yawned, wings half folded.",柱時計の下のソファで、翼を半分たたんだ社長があくびをした。
+Text/d2e003/text,"둘째 날도 무사 귀환. 장하다, 우리 알바생.","Safe and sound on the second day, too. Well done, my part-timer.",二日目も無事帰還。えらいぞ、うちのバイトちゃん。
+Text/d2e004/text,"오늘 밤, 오너 전화 받았지?","You got a call from the owner tonight, didn't you?",今夜、オーナーから電話があっただろ？
+Text/d2e005/text,"…그 양반 말은 수칙서보다 반만 믿어. 아니, 반의반.","…Believe that one half as much as the rulebook. No, a quarter.",……あの人の言うことは規則書の半分だけ信じな。いや、四分の一だ。
+Text/d2e006/text,여섯 번째 종. 원더랜드가 썰물처럼 빠져나갔다.,The sixth bell. Wonderland drained away like an ebbing tide.,六つ目の鐘。ワンダーランドが引き潮のように去っていった。
+Text/d2e010/text,첫 번째 종이 울렸다. 계단은 끝없이 길어지고 있었다.,The first bell rang. The stairs kept stretching on and on.,一つ目の鐘が鳴った。階段は果てしなく伸び続けていた。
+Text/d2e011/text,"이틀 연속이냐, 꼬맹이! 손 내밀어!","Two nights in a row, kiddo?! Give me your hand!",二晩連続か、チビ！手を出せ！
+Text/d2e012/text,발톱이 내 손목을 낚아챘다. 아프도록 꽉. 놓치지 않겠다는 듯이.,Talons snatched my wrist. Tight enough to hurt. As if he refused to let go.,鉤爪が私の手首をつかんだ。痛いほど強く。離すまいとするように。
+Text/d2e013/text,"…손목, 멍들겠다. 미안하다. 그래도 놓는 것보단 낫지.",…That wrist's going to bruise. Sorry. Still beats letting go.,……手首、痣になるな。すまん。それでも離すよりはましだ。
+Text/d2e020/text,"여섯 번째 종을, 로비가 아닌 곳에서 들었다.",I heard the sixth bell somewhere other than the lobby.,六つ目の鐘を、ロビーではない場所で聞いた。
+Text/d2e021/text,손목시계가 멈췄다. 1분 늦은 채로. 그리고 나도.,My wristwatch stopped. One minute behind. And so did I.,腕時計が止まった。一分遅れたまま。そして、私も。
+Text/d2e022/text,"아침. 직원용 복도 끝의 빈 액자가, 더는 비어 있지 않았다.",Morning. The empty frame at the end of the staff corridor was empty no longer.,朝。従業員用の廊下の奥の空の額縁は、もう空っぽではなかった。
+Text/d2e023/text,〈앨리〉 이상하면 말한다며. 〈앨리〉 …말해 줘.,〈Ally〉 you said you'd tell me if it got weird. 〈Ally〉 …tell me.,〈アリー〉 変だったら言うって言ったじゃん。〈アリー〉 ……言ってよ。
+Text/d2e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
+Text/d2m001/text,"로비를 나서다가, 문을 보는 여인 앞을 지났다. 수칙 6. 걸음을 멈추지 말 것.","On my way out of the lobby, I passed the Woman Who Watches the Door. Rule 6. Don't stop walking.",ロビーを出るとき、扉を見る女の前を通った。規則六。足を止めないこと。
+Text/d2m002/text,"멈추지 않았다. 그런데 문을 나서는 내 등에, 그 시선이 닿는 것 같았다.","I didn't stop. But as I went out the door, I could almost feel her gaze on my back.",止まらなかった。けれど扉を出ていく私の背中に、その視線が届いている気がした。
+Text/d2m003/text,첫차에서 앨리에게 문자를 보냈다.,"On the first train, I texted Ally.",始発でアリーにメッセージを送った。
+Text/d2m004/text,〈나〉 오늘 이상한 거 하나 있었어. 그림이 나를 보는 것 같았어.,〈Me〉 one weird thing today. felt like a painting was looking at me.,〈私〉 今日、変なことがひとつあった。絵に見られてる気がした。
+Text/d2m005/text,〈앨리〉 오 진짜 말했네. 약속 지키는 사람 멋있다. 그림은 원래 보는 거야 바보야.,"〈Ally〉 whoa you actually told me. people who keep promises are cool. paintings always look at you, dummy.",〈アリー〉 お、ほんとに言った。約束守る人かっこいい。絵ってのはもともと見てくるもんだよ、ばか。
+Text/d2m006/text,"나는 휴대폰 화면을 오래 내려다보았다. 원래 보는 거라면, 왜 하필 문을 보고 있었을까.","I stared down at my phone screen for a long time. If paintings always look, why was she looking at the door?",私はスマホの画面を長いこと見下ろしていた。もともと見てくるものなら、どうしてあの人は扉を見ていたんだろう。
+Text/d2m010/text,주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’,"More writing had appeared on the back of the joker card in my pocket. ""Name guess #1, wrong! #2, wrong! I'll try again tomorrow~""",ポケットのジョーカーの裏に、文字が増えていた。「名前候補一番ハズレ！二番もハズレ！明日また当てるね〜」
+Text/d2m011/text,계단을 오를 때마다 시간을 재는 버릇이 생겼다. 우리 집 반지하 계단은 11초였다.,I'd picked up a habit of timing every staircase I climbed. The steps down to my semi-basement took eleven seconds.,階段を上るたびに時間を計る癖がついた。うちの半地下の階段は十一秒だった。
+Text/d2m012/text,앞치마 주머니에 접힌 종이가 들어 있었다. 펼치니 목탄으로 그린 내 옆얼굴이었다. 아직 덜 그려진.,"There was a folded sheet in my apron pocket. Unfolded, it was my profile in charcoal. Not yet finished.",エプロンのポケットに折りたたんだ紙が入っていた。広げると、木炭で描かれた私の横顔だった。まだ描きかけの。
+Text/d2m013/text,앞치마 주머니에 리본 묶인 작은 상자가 들어 있었다. 넣은 기억은 없었다. 안에는 쪽지 한 장. ‘내일 봐요. 무섭지 않은 말로.’,"A small ribbon-tied box was in my apron pocket. I didn't remember putting it there. Inside, a single note. ""See you tomorrow. In words that don't frighten.""",エプロンのポケットに、リボンの結ばれた小箱が入っていた。入れた覚えはない。中にはメモが一枚。「明日会いましょう。怖くない言葉で」
+Text/d2m014/text,"— 둘째 밤, 끝. 다음 밤에 계속.","— The second night, end. To be continued.",——二日目の夜、了。次の夜へ続く。

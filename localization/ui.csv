@@ -2,10 +2,14 @@ keys,ko,en,ja
 ui/role/char_rabbit,로열 스위트의 주인,Master of the Royal Suite,ロイヤルスイートの主
 ui/role/char_jester,카니발 홀의 광대,Jester of the Carnival Hall,カーニバルホールの道化
 ui/role/char_knight,숨겨진 복도의 파수꾼,Warden of the Hidden Corridor,隠し回廊の番人
-ui/role/char_arthur,0번 연회장의 마에스트로,Maestro of Banquet Hall Zero,第零宴会場のマエストロ
-ui/role/char_manager,호텔 아무르의 사장,Owner of Hotel Amour,ホテル・アムールの主
+ui/role/char_arthur,0번 연회장의 작곡가,Composer of Banquet Hall Zero,第零宴会場の作曲家
+ui/role/char_manager,호텔 아무르의 사장,Manager of Hotel Amour,ホテル・アムールの支配人
+ui/role/char_owner,호텔 아무르의 오너,Owner of Hotel Amour,ホテル・アムールのオーナー
 ui/time_passed,+%d분,+%d min,+%d分
 ui/dawn_warning,새벽 6시까지 %d분,%d minutes until six,夜明けの六時まで%d分
 ui/time_rewound,-%d분,-%d min,-%d分
 ui/content_loading,호텔 문을 여는 중…,Opening the hotel doors…,ホテルの扉を開けています…
 ui/content_failed,연결이 불안정해요. 다시 시도하는 중…,Connection hiccup — retrying…,接続が不安定です。再試行しています…
+ui/name_prompt,직원 명부에 이름을 적어 주세요.,Write your name in the staff register.,職員名簿に名前を記入してください。
+ui/name_hint,Enter로 확인 · 비워 두면 기본 이름,Enter to confirm · leave blank for the default name,Enterで決定　·　空欄なら既定の名前
+ui/name_default,페르데르시,Perdersi,ペルデルシ

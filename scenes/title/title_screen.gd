@@ -10,7 +10,7 @@ extends Control
 ## Idle: fog drifts, cards tumble, gold dust rises, the hotel clock and moon
 ## breathe, a light sweep crosses the logo every few seconds, mouse parallax.
 ## New shift: the hands race to midnight, a gold bell flash, fade to black,
-## then the prologue starts.
+## then the first night (day1) starts.
 
 const UI := preload("res://scenes/ui/common/amour_ui.gd")
 const MenuItem := preload("res://scenes/title/title_menu_item.gd")
@@ -25,7 +25,7 @@ const EMBLEM_PATH := "res://assets/ui/title_emblem.webp"
 ## title reads cleaner with the wordmark alone over the hotel.
 const SHOW_EMBLEM := false
 const SAVE_SERVICE_PATH := "res://scenes/ui/menus/save_service.gd"
-const FIRST_TIMELINE := "prologue"
+const FIRST_TIMELINE := "day1"
 const VERSION := "v0.3 · vertical slice"
 
 const STAGE := Vector2(1920, 1080)

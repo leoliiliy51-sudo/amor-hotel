@@ -92,13 +92,21 @@ func _ready() -> void:
 		dialogic.VAR.variable_changed.connect(_on_dialogic_variable_changed)
 
 
-## Start a fresh night shift.
+## New game: every stat back to zero (first night).
 func reset_night() -> void:
 	_warned = false
 	_dawned = false
 	is_wonderland = false
 	for stat in TRACKED_STATS:
 		set(stat, 0)
+
+
+## Next night shift: the clock starts again at 00:00, bonds and stats carry over.
+func start_night() -> void:
+	_warned = false
+	_dawned = false
+	is_wonderland = false
+	current_minute = 0
 
 
 ## Midnight bell: the hotel turns into Wonderland (`do GameState.enter_wonderland()`).

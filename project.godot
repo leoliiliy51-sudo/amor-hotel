@@ -43,8 +43,8 @@ directories/dch_directory={
 "char_rabbit": "res://dialogic/characters/char_rabbit.dch"
 }
 directories/dtl_directory={
-"chapter1": "res://dialogic/timelines/chapter1.dtl",
-"prologue": "res://dialogic/timelines/prologue.dtl"
+"day1": "res://dialogic/timelines/day1.dtl",
+"day2": "res://dialogic/timelines/day2.dtl"
 }
 variables={
 "affection_arthur": 0,
@@ -61,13 +61,23 @@ variables={
 "steel": "99a6cc",
 "violet": "a37ae0"
 },
+"mc_name": "페르데르시",
 "night1": {
-"arthur": 0,
 "jester": 0,
 "knight": 0,
+"phantom": 0,
 "rabbit": 0,
 "rescued": 0,
 "tower": 0,
+"visits": 0
+},
+"night2": {
+"call": 0,
+"jester": 0,
+"knight": 0,
+"phantom": 0,
+"rabbit": 0,
+"rescued": 0,
 "visits": 0
 },
 "reality_anchor": 0

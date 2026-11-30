@@ -15,6 +15,7 @@ extends Node
 ##   do ScreenFX.shake(14, 0.4)
 ##   do ScreenFX.flash("gold", 0.5)            colour by palette name or "#rrggbb"
 ##   do ScreenFX.closeup("char_rabbit")         push the camera in on a speaker
+##   do ScreenFX.ask_name()                     the heroine signs the staff register ({mc_name})
 ##   do ScreenFX.closeup_end("char_rabbit")
 ##   do ScreenFX.rewind(50)                     the Clocktower turning time back
 
@@ -124,6 +125,16 @@ func _on_background_changed(info: Dictionary) -> void:
 		for node in Dialogic.Text.get_textboxes():
 			node.text = ""
 		Dialogic.Text.update_name_label(null)
+
+
+## The heroine writes her name on the staff register (awaited).
+## Stores it in the Dialogic variable {mc_name}; automated runs keep the default.
+func ask_name() -> void:
+	var node := NameEntry.new()
+	_overlay_layer.add_child(node)
+	var auto := bool(Dialogic.Inputs.auto_advance.enabled_forced)
+	var entered: String = await node.run(auto)
+	Dialogic.VAR.set_variable("mc_name", entered)
 
 
 ## Camera push-in on a joined character (reference: close-up at the climax).

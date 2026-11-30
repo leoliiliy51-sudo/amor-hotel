@@ -1,0 +1,774 @@
+# Day 2 — the second night. Generated from story/day2.src.
+# Public schedule (day 1–2): rulebook, portraits exist, ALICE. Truths only hinted.
+# New tonight: rule 6, the owner's first room-phone call, the lobby portrait
+# "The Woman Who Watches the Door" (no identity yet), an empty frame.
+# Each lead shows his wound once before any sign of obsession.
+do GameState.start_night()
+set {night2.rabbit} = 0
+set {night2.jester} = 0
+set {night2.knight} = 0
+set {night2.phantom} = 0
+set {night2.call} = 0
+set {night2.visits} = 0
+set {night2.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+오후 두 시. 반지하 원룸의 창으로 남의 발목들이 지나갔다. #id:d2o001
+@en Two in the afternoon. Strangers' ankles passed by the window of my semi-basement studio.
+@ja 午後二時。半地下のワンルームの窓を、他人の足首が通り過ぎていく。
+어제 받은 시급으로 월세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
+@en I sent half the rent with last night's wages. The number left in my account was still small. Bigger than yesterday, though.
+@ja 昨日もらった時給で家賃の半分を送った。口座に残った数字は相変わらず小さい。それでも昨日よりは大きかった。
+〈앨리〉 오늘도 출근? 너 어제 편의점에서 명란 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
+@en 〈Ally〉 working again tonight? first time I've seen you make a face, when you ate the cod roe yesterday lol
+@ja 〈アリー〉 今日も出勤？昨日明太子食べてたときの顔、初めて見たわw
+〈앨리〉 근데 진짜 괜찮은 데 맞지? 이상하면 그만둬. 돈은 또 벌면 되잖아. #id:d2o004
+@en 〈Ally〉 but it's really an ok place right? if it's weird just quit. you can always make money again.
+@ja 〈アリー〉 でもほんとに大丈夫なとこなんだよね？変だったら辞めなよ。お金はまた稼げばいいじゃん。
+또 벌면 된다. 앨리는 그런 말을 쉽게 한다. 나는 그런 말을 할 자격이 없다고 생각해 왔다. #id:d2o005
+@en You can always make it again. Ally says things like that easily. I've always thought I wasn't entitled to say them.
+@ja また稼げばいい。アリーはそういうことを簡単に言う。私はそんなことを言う資格がないと思ってきた。
+- 〈나〉 걱정해 줘서 고마워. 이상하면 진짜 말할게. #id:d2o006
+@en 〈Me〉 thanks for worrying. if it gets weird I'll actually tell you.
+@ja 〈私〉 心配してくれてありがと。変だったらちゃんと言う。
+	set {reality_anchor} += 3
+	〈앨리〉 오 약속했다? 캡처함. #id:d2o007
+	@en 〈Ally〉 ooh that's a promise? screenshotted.
+	@ja 〈アリー〉 お、約束したね？スクショした。
+- 〈나〉 괜찮아. 일주일만 버티면 돼. #id:d2o008
+@en 〈Me〉 it's fine. I just have to hold out for a week.
+@ja 〈私〉 大丈夫。一週間耐えればいいだけ。
+	set {reality_anchor} += 1
+	〈앨리〉 너는 맨날 버틴대. 버티는 거 말고 하고 싶은 건 없냐. #id:d2o009
+	@en 〈Ally〉 you always say hold out. isn't there anything you WANT to do instead?
+	@ja 〈アリー〉 あんたいつも耐えるって言う。耐える以外にしたいことないの？
+- 〈나〉 이상한 건 손님들이지 나는 아니야. #id:d2o010
+@en 〈Me〉 the guests are weird. not me.
+@ja 〈私〉 変なのはお客さんで、私じゃない。
+	set {reality_anchor} += 2
+	〈앨리〉 ㅋㅋ 그 말이 제일 수상함. #id:d2o011
+	@en 〈Ally〉 lol that's the most suspicious thing you could say.
+	@ja 〈アリー〉 wwそれが一番怪しい。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+밤 11시 40분. 프런트 맞은편 벽에, 어제는 미처 못 본 초상화가 걸려 있었다. #id:d2o012
+@en 11:40 p.m. On the wall across from the front desk hung a portrait I hadn't noticed yesterday.
+@ja 夜十一時四十分。フロントの向かいの壁に、昨日は気づかなかった肖像画が掛かっていた。
+청소부 앞치마를 두른 여자가 정문 쪽을 보고 있었다. 액자 아래 작은 명패. 문을 보는 여인. #id:d2o013
+@en A woman in a cleaner's apron, looking toward the front doors. A small plate beneath the frame. The Woman Who Watches the Door.
+@ja 清掃係のエプロンを着けた女が、正面玄関のほうを見ていた。額縁の下の小さな名札。扉を見る女。
+수칙 4는 복도의 초상화 이야기였다. 로비는 괜찮겠지. 이상하게 발이 떨어지지 않았다. #id:d2o014
+@en Rule 4 was about portraits in the corridors. The lobby should be fine. Strangely, my feet wouldn't move.
+@ja 規則四は廊下の肖像画の話だった。ロビーなら大丈夫だろう。なぜか足が動かなかった。
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 그 그림 앞에 오래 서 있지 마. #id:d2o015
+@en Don't stand in front of that painting too long.
+@ja その絵の前に長く立ってるんじゃない。
+char_manager (lazy): …오래된 그림이야. 이 호텔에선 오래된 건 다 예민하거든. #id:d2o016
+@en …It's an old painting. In this hotel, everything old is touchy.
+@ja ……古い絵だ。このホテルじゃ、古いもんはみんな神経質でね。
+- 저분, 누군지 아세요? #id:d2o017
+@en Do you know who she is?
+@ja あの人、誰だか知ってますか？
+	set {reality_anchor} += 2
+	char_manager (sigh): …제목 그대로야. 문을 보는 여인. #id:d2o018
+	@en …Just what the title says. The Woman Who Watches the Door.
+	@ja ……題名の通りさ。扉を見る女。
+	그는 대답하는 동안 그림이 아니라 자기 손바닥을 내려다보고 있었다. #id:d2o019
+	@en While he answered, he wasn't looking at the painting. He was looking down at his own palm.
+	@ja 答えるあいだ、彼は絵ではなく自分の手のひらを見下ろしていた。
+- 네. 근무 준비하겠습니다. #id:d2o020
+@en Yes, sir. I'll get ready for my shift.
+@ja はい。勤務の準備をします。
+	set {reality_anchor} += 4
+	char_manager (grin): 그래, 그거야. 너는 그렇게 앞만 보고 다녀. #id:d2o021
+	@en Yeah, that's it. You keep your eyes straight ahead like that.
+	@ja そう、それでいい。あんたはそうやって前だけ見てな。
+- 그림한테도 지켜야 할 수칙이 있나 보네요. #id:d2o022
+@en Seems even paintings have rules to keep.
+@ja 絵にも守るべき規則があるみたいですね。
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	char_manager (lazy): 있지. 그림들은 수칙을 아주 잘 지켜. 움직이질 않으니까. #id:d2o023
+	@en Sure do. Paintings keep their rules very well. They never move.
+	@ja あるさ。絵は規則をよーく守る。動かないからな。
+char_manager (lazy): 자, 어제 시급. 현금이다. 그리고 수칙서에 한 장 붙었더라. 오너님이 부지런하셔. #id:d2o024
+@en Here, last night's wages. Cash. And a page got added to the rulebook. The owner's been busy.
+@ja ほら、昨日の時給。現金だ。それと規則書に一枚増えてたぞ。オーナーはまめでね。
+leave char_manager [animation="fade out down" length="0.5"]
+새 장에는 어제와 같은 필체로 한 줄이 적혀 있었다. #id:d2o025
+@en The new page held a single line in yesterday's handwriting.
+@ja 新しいページには、昨日と同じ筆跡で一行だけ書かれていた。
+수칙 6 신설. 로비의 초상화 앞에서 걸음을 멈추지 말 것. #id:d2o026
+@en Rule 6, added. Do not stop walking in front of the portrait in the lobby.
+@ja 規則六、新設。ロビーの肖像画の前で足を止めないこと。
+char_owner: [i]앨리스 님의 안전을 위해 추가하였습니다. — 오너[/i] #id:d2o027
+@en [i]Added for your safety, Miss Alice. — The Owner[/i]
+@ja [i]アリス様の安全のため、追加いたしました。——オーナー[/i]
+방금 멈췄었다. 수칙은 내가 어긴 다음에 생겼다. #id:d2o028
+@en I had just stopped. The rule appeared after I'd broken it.
+@ja ついさっき、止まっていた。規則は、私が破ったあとにできた。
+여백에는 역시 빨간 크레용. ‘이거 오늘 새로 생김! 오너 아저씨 부지런~ 근데 왜 하필 오늘일까? 히히’ #id:d2o029
+@en In the margin, red crayon again: "this one's new today! mr. owner's so busy~ but why TODAY, i wonder? hehe"
+@ja 余白にはやはり赤いクレヨン。「これ今日できたやつ！オーナーのおじさんまめ〜 でもなんで今日なんだろね？ひひ」
+do ScreenFX.bell(3)
+댕——. 자정. 공기가 다시 뒤집혔다. #id:d2o030
+@en Dong——. Midnight. The air turned inside out again.
+@ja ゴーン——。零時。空気がまた裏返った。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+[wait time="0.4"]
+원더랜드의 로비에서, 그 초상화는 보이지 않았다. 액자가 걸려 있던 자리엔 벽지의 덩굴무늬만 있었다. #id:d2o031
+@en In the Wonderland lobby, the portrait was nowhere to be seen. Where the frame had hung, there was only the vine-patterned wallpaper.
+@ja ワンダーランドのロビーには、あの肖像画が見当たらなかった。額縁が掛かっていた場所には、壁紙の蔦模様があるだけだった。
+join char_rabbit (sweet) center [animation="fade in up" length="0.6"]
+char_rabbit (sweet): 1분 늦었죠? 오늘도요. 다시 와 주셨네요, 스위티. #id:d2o032
+@en A minute late, wasn't I? Again today. You came back, Sweetie.
+@ja 一分遅れましたよね？今日も。また来てくださったんですね、スウィーティ。
+char_rabbit (blush): 다시 온 사람은 오랜만이에요. 정말로요. #id:d2o033
+@en It's been a long time since anyone came back. Truly.
+@ja また来てくれた人は久しぶりです。本当に。
+leave char_rabbit [animation="fade out down" length="0.5"]
+do GameState.advance_time(10)
+
+label hub
+if {current_minute} >= 360:
+	jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+if {night2.visits} == 0:
+	jump hub_first
+if {night2.call} == 0:
+	jump owner_call
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
+if {current_minute} >= 270:
+	손목시계는 세상보다 늦게 가는 것 같았다. 서둘러야 한다. #id:d2h011
+	@en My wristwatch seemed to run behind the world. I had to hurry.
+	@ja 腕時計は世界より遅れて進んでいる気がした。急がないと。
+else:
+	빈 액자 앞을 지나쳤다. 명패의 Alice가, 어쩐지 아까보다 반짝였다. #id:d2h012
+	@en I passed the empty frame. The Alice on its plate seemed to gleam more than before.
+	@ja 空の額縁の前を通り過ぎた。名札のAliceが、さっきより光って見えた。
+다음은 어디로 갈까. #id:d2h013
+@en Where to next?
+@ja 次はどこへ行こう。
+- 로비로 돌아간다 | [if {night2.visits} >= 3 or {current_minute} >= 270] [else="hide"] #id:d2h014
+@en Head back to the lobby
+@ja ロビーへ戻る
+	jump return_lobby
+- 최상층 · 로열 스위트룸 | [if {night2.rabbit} == 0 and {current_minute} < 270] [else="hide"] #id:d2h015
+@en Top floor · Royal Suite
+@ja 最上階・ロイヤルスイート
+	jump rabbit
+- 1층 · 카니발 홀 | [if {night2.jester} == 0 and {current_minute} < 270] [else="hide"] #id:d2h016
+@en Ground floor · Carnival Hall
+@ja 一階・カーニバルホール
+	jump jester
+- 비상계단 · 숨겨진 복도 | [if {night2.knight} == 0 and {current_minute} < 270] [else="hide"] #id:d2h017
+@en Emergency stairs · Hidden Corridor
+@ja 非常階段・隠し回廊
+	jump knight
+- 지하 1층 · 0번 연회장 | [if {night2.phantom} == 0 and {current_minute} < 270] [else="hide"] #id:d2h018
+@en Basement · Banquet Hall Zero
+@ja 地下一階・第零宴会場
+	jump phantom
+- 로비로 돌아간다 | [if {night2.visits} >= 1 and {night2.visits} < 3 and {current_minute} < 270] [else="hide"] #id:d2h019
+@en Head back to the lobby
+@ja ロビーへ戻る
+	jump return_lobby
+
+label hub_first
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
+직원용 복도의 초상화들은 어제와 같았다. 하나만 빼고. #id:d2h001
+@en The portraits in the staff corridor were the same as yesterday. All but one.
+@ja 従業員用の廊下の肖像画は昨日と同じだった。ひとつを除いて。
+줄 맨 끝에 금박 액자가 하나 늘어 있었다. 안은 비어 있었다. 명패에는 Alice. #id:d2h002
+@en At the very end of the row hung one more gilt frame. It was empty. The plate read Alice.
+@ja 列のいちばん端に、金箔の額縁がひとつ増えていた。中は空っぽだった。名札にはAlice。
+빈 액자와는 눈을 맞출 수 없다. 그런데도 시선을 피하게 되었다. #id:d2h003
+@en You can't meet the eyes of an empty frame. Even so, I found myself looking away.
+@ja 空の額縁と目を合わせることはできない。それでも、視線をそらしてしまった。
+- 최상층 · 로열 스위트룸 #id:d2h004
+@en Top floor · Royal Suite
+@ja 最上階・ロイヤルスイート
+	jump rabbit
+- 1층 · 카니발 홀 #id:d2h005
+@en Ground floor · Carnival Hall
+@ja 一階・カーニバルホール
+	jump jester
+- 비상계단 · 숨겨진 복도 #id:d2h006
+@en Emergency stairs · Hidden Corridor
+@ja 非常階段・隠し回廊
+	jump knight
+- 지하 1층 · 0번 연회장 #id:d2h007
+@en Basement · Banquet Hall Zero
+@ja 地下一階・第零宴会場
+	jump phantom
+
+label owner_call
+set {night2.call} = 1
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
+do GameState.advance_time(10)
+복도 끝 벽걸이 전화가 울렸다. 이 호텔에 전화선이 남아 있을 리 없는데. #id:d2c001
+@en The wall phone at the end of the corridor rang. There was no way this hotel still had a working line.
+@ja 廊下の奥の壁掛け電話が鳴った。このホテルに電話線が残っているはずがないのに。
+수화기 너머는 아주 조용했다. 숨소리도, 잡음도 없이. #id:d2c002
+@en It was very quiet on the other end. No breathing, no static.
+@ja 受話器の向こうはとても静かだった。息づかいも、雑音もなく。
+char_owner: [i]앨리스 님. 둘째 밤을 축하드립니다.[/i] #id:d2c003
+@en [i]Miss Alice. Congratulations on your second night.[/i]
+@ja [i]アリス様。二日目の夜、おめでとうございます。[/i]
+char_owner: [i]손님들께서 앨리스 님을 몹시 마음에 들어 하십니다. 부디 그분들의 청을 매정하게 거절하지는 마시길.[/i] #id:d2c004
+@en [i]The guests are terribly fond of you. Please don't refuse their requests too coldly.[/i]
+@ja [i]お客様方はアリス様をたいそうお気に召しております。どうか、皆様のお願いを無下になさいませんよう。[/i]
+char_owner: [i]호텔은, 오래 머무는 분을 사랑합니다.[/i] #id:d2c005
+@en [i]The hotel loves those who stay a long time.[/i]
+@ja [i]ホテルは、長く留まる方を愛しております。[/i]
+- 감사합니다. 열심히 하겠습니다. #id:d2c006
+@en Thank you. I'll do my best.
+@ja ありがとうございます。精一杯やります。
+	set {encroachment} += 2
+	char_owner: [i]그 마음, 손님들께 잘 전하겠습니다.[/i] #id:d2c007
+	@en [i]I'll be sure to pass that sentiment on to the guests.[/i]
+	@ja [i]そのお気持ち、お客様方にしかとお伝えいたします。[/i]
+- 6시에는 퇴근합니다. 수칙 1번이니까요. #id:d2c008
+@en I clock out at six. That's Rule 1.
+@ja 六時には退勤します。規則一ですから。
+	set {reality_anchor} += 3
+	char_owner: [i]물론입니다. 수칙은 언제나 앨리스 님을 위해 존재하니까요.[/i] #id:d2c009
+	@en [i]Of course. The rules exist for your sake, always.[/i]
+	@ja [i]もちろんでございます。規則はいつだって、アリス様のためにあるのですから。[/i]
+- 오래 머물면 수당이 더 붙나요? #id:d2c010
+@en Do I get extra pay if I stay longer?
+@ja 長く留まったら手当が増えますか？
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	char_owner: [i]앨리스 님이 원하시는 만큼.[/i] #id:d2c011
+	@en [i]As much as you wish, Miss Alice.[/i]
+	@ja [i]アリス様のお望みのままに。[/i]
+뚜. 전화가 끊겼다. 다이얼 옆 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d2c012
+@en Click. The line went dead. In the caller display beside the dial, instead of a room number, there was a single 0.
+@ja プツッ。電話が切れた。ダイヤルの横の発信表示には、部屋番号の代わりに0がひとつ浮かんでいた。
+jump hub
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반. 초침 소리가 귓속에서 뛰었다. #id:d2h030
+@en Five-thirty. The ticking pounded in my ears.
+@ja 五時半。秒針の音が耳の奥で跳ねた。
+- 카트를 두고 로비로 달린다. #id:d2h031
+@en Leave the cart and run for the lobby.
+@ja カートを置いてロビーへ走る。
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …조금만 더. 하던 일은 끝내고 간다. #id:d2h032
+@en …Just a little longer. Finish the job first.
+@ja ……もう少しだけ。やりかけの仕事を終えてから。
+	set {encroachment} += 3
+	jump ending_dawn
+
+label rabbit
+set {night2.rabbit} = 1
+set {night2.visits} += 1
+[background arg="res://assets/bg/bg_royal_suite.webp" fade="1.0" wait="true"]
+do GameState.advance_time(20)
+스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 내가 앉았던 자리 앞에. #id:d2r001
+@en Two teacups sat on the suite's table. One in front of the seat I'd taken yesterday.
+@ja スイートのテーブルにティーカップがふたつ置かれていた。ひとつは昨日私が座った席の前に。
+join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
+char_rabbit (sweet): 스위티 자리예요. 의자는 계속 데워 뒀어요. 식으면 안 되니까요. #id:d2r002
+@en That's your seat, Sweetie. I kept the chair warm the whole time. It mustn't go cold.
+@ja スウィーティの席です。椅子はずっと温めておきました。冷めてはいけませんから。
+char_rabbit (teasing): 오늘은 마카롱도 구웠어요. 한 입만, 네? #id:d2r003
+@en I baked macarons today, too. Just one bite, won't you?
+@ja 今日はマカロンも焼いたんです。ひと口だけ、ね？
+- 한 입만요. #id:d2r004
+@en Just one bite.
+@ja ひと口だけ。
+	set {affection_rabbit} += 6
+	set {encroachment} += 3
+	do GameState.advance_time(15)
+	분홍색 마카롱은 입안에서 사라지듯 녹았다. 한 입. 수칙대로. 손가락에 묻은 가루까지 달았다. #id:d2r005
+	@en The pink macaron melted away in my mouth. One bite. By the rules. Even the crumbs on my fingers were sweet.
+	@ja ピンクのマカロンは口の中で消えるように溶けた。ひと口。規則どおり。指についた粉まで甘かった。
+	char_rabbit (blush): 맛있죠? 내일은 다른 맛으로 할게요. 모레도, 그다음 날도. #id:d2r006
+	@en Delicious, isn't it? Tomorrow I'll make another flavor. And the day after, and the day after that.
+	@ja おいしいでしょう？明日は別の味にしますね。明後日も、その次の日も。
+- 수칙 3번이요. 오늘은 사양할게요. #id:d2r007
+@en Rule 3. I'll pass tonight.
+@ja 規則三です。今日は遠慮します。
+	set {reality_anchor} += 4
+	set {affection_rabbit} += 2
+	do GameState.advance_time(10)
+	char_rabbit (pout): 스위티는 수칙을 너무 잘 지켜요. 미울 만큼요. #id:d2r008
+	@en You keep the rules too well, Sweetie. Annoyingly well.
+	@ja スウィーティは規則を守りすぎです。憎らしいくらいに。
+- 포장해 주세요. 퇴근하고 먹게요. #id:d2r009
+@en Could you wrap one up? I'll eat it after work.
+@ja 包んでもらえますか？退勤後に食べます。
+	set {affection_rabbit} += 4
+	do GameState.advance_time(5)
+	char_rabbit (cold): 포장… 들고 나가시겠다는 거네요. 이 방 밖으로. #id:d2r010
+	@en Wrapped… So you mean to carry it out. Out of this room.
+	@ja 包む……持ち出すおつもりなんですね。この部屋の外へ。
+	char_rabbit (sweet): 후후, 농담이에요. 리본도 달아 드릴게요. #id:d2r011
+	@en Hehe, I'm only teasing. I'll even tie a ribbon on it.
+	@ja ふふ、冗談です。リボンもお付けしますね。
+do GameState.advance_time(20)
+엽서들을 하나씩 닦았다. 그는 내 손이 닿은 엽서를 한 장 한 장 원래 자리에 다시 꽂았다. #id:d2r012
+@en I dusted the postcards one by one. He put each one I'd touched back exactly where it had been.
+@ja 葉書を一枚ずつ拭いた。彼は私の手が触れた葉書を、一枚一枚元の場所に挿し直した。
+char_rabbit (worried): 다들 또 온다고 했어요. 그래서 저는 ‘또’라는 말이 제일 무서워요. #id:d2r013
+@en They all said they'd come again. That's why "again" is the word I fear most.
+@ja みなさん、また来るとおっしゃいました。だから私は「また」という言葉が一番怖いんです。
+char_rabbit (sweet): 그 손목시계, 제가 맡아 둘까요? 그럼 6시가 언제인지 신경 쓰지 않아도 되잖아요. #id:d2r014
+@en Shall I hold on to your wristwatch for you? Then you wouldn't have to worry about when six o'clock comes.
+@ja その腕時計、私がお預かりしましょうか？そうすれば六時がいつか、気にしなくて済むでしょう？
+그는 웃고 있었다. 그런데 그 시선은 내 손목에서 떨어지지 않았다. #id:d2r015
+@en He was smiling. But his gaze never left my wrist.
+@ja 彼は笑っていた。けれど、その視線は私の手首から離れなかった。
+- 시계는 못 드려요. 대신, 내일 봐요. #id:d2r016
+@en I can't give you the watch. But—see you tomorrow.
+@ja 時計は渡せません。その代わり、明日会いましょう。
+	set {affection_rabbit} += 4
+	set {encroachment} += 1
+	char_rabbit (surprised): …‘또 올게요’가 아니라, ‘내일 봐요’. #id:d2r017
+	@en …Not "I'll come again," but "see you tomorrow."
+	@ja ……「また来ます」じゃなくて、「明日会いましょう」。
+	char_rabbit (blush): 그 말은, 무섭지 않네요. #id:d2r018
+	@en That one doesn't frighten me.
+	@ja その言葉は、怖くないですね。
+- 이건 제 시계예요. 6시는 제가 셀게요. #id:d2r019
+@en This is my watch. I'll count to six myself.
+@ja これは私の時計です。六時は自分で数えます。
+	set {reality_anchor} += 4
+	char_rabbit (cold): …그래요. #id:d2r020
+	@en …I see.
+	@ja ……そうですか。
+	char_rabbit (sweet): 스위티 시계는 1분 늦게 가니까, 제가 친 종이 조금 일찍 들리겠네요. 조심해요. #id:d2r021
+	@en Your watch runs a minute slow, so my bell will sound a little early to you. Be careful.
+	@ja スウィーティの時計は一分遅れていますから、私の鐘は少し早く聞こえるはずです。気をつけて。
+- 맡기면 보관료 받으실 거죠? 각설탕으로요. #id:d2r022
+@en You'd charge a storage fee, right? In sugar cubes.
+@ja 預けたら保管料取るんでしょう？角砂糖で。
+	set {affection_rabbit} += 3
+	char_rabbit (teasing): 들켰네요. 하루에 각설탕 세 개. 백 년이면… 계산은 스위티가 해 줘요. #id:d2r023
+	@en Caught me. Three sugar cubes a day. For a hundred years, that's… you do the math, Sweetie.
+	@ja ばれましたね。一日に角砂糖三つ。百年なら……計算はスウィーティがしてください。
+leave char_rabbit [animation="fade out down" length="0.5"]
+jump hub
+
+label jester
+set {night2.jester} = 1
+set {night2.visits} += 1
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="1.0" wait="true"]
+do GameState.advance_time(20)
+카니발 홀 무대 위에 의자가 딱 하나 놓여 있었다. 객석 쪽이 아니라 무대 쪽을 향해서. #id:d2j001
+@en A single chair sat on the Carnival Hall stage. Facing not the audience, but the stage.
+@ja カーニバルホールの舞台に、椅子がひとつだけ置かれていた。客席ではなく、舞台のほうを向いて。
+join char_jester (grin) center [animation="fade in down" length="0.5"]
+char_jester (grin): 아가씨 전용 관객석! 오늘은 앞자리야. 도망 못 가게. #id:d2j002
+@en Your very own seat! Front row tonight. So you can't run off.
+@ja お嬢さん専用の客席！今日は最前列。逃げられないようにね。
+char_jester (surprised): 어, 근데 그 명찰. ALICE? 에이, 거짓말. 아가씨 얼굴은 앨리스 얼굴이 아닌데. #id:d2j003
+@en Oh, but that nametag. ALICE? Come on, liar. Your face isn't an Alice face.
+@ja あ、でもその名札。ALICE？えー、うそだあ。お嬢さんの顔はアリスの顔じゃないよ。
+char_jester (laugh): 진짜 이름 맞히기 게임 하자! 하나, 김밥. 둘, 명란. 셋, 월세! #id:d2j004
+@en Let's play guess-your-real-name! One: Kimbap. Two: Cod Roe. Three: Rent!
+@ja ほんとの名前当てゲームしよ！いち、キンパ。に、明太子。さん、家賃！
+수칙 2. 손님이 이름을 물으면, 명찰의 이름으로. #id:d2j005
+@en Rule 2. If a guest asks your name, the name on your nametag.
+@ja 規則二。客に名前を聞かれたら、名札の名前で。
+- 여기선 앨리스예요. 그렇게 불러 줘요. #id:d2j006
+@en Here, I'm Alice. Call me that.
+@ja ここではアリスです。そう呼んでください。
+	set {affection_jester} += 4
+	set {reality_anchor} += 1
+	char_jester (sulk): 칫. 앨리스는 너무 많단 말이야. 복도에만 수십 명이라고. #id:d2j007
+	@en Tch. There are way too many Alices. Dozens in the corridor alone.
+	@ja ちぇっ。アリスは多すぎるんだってば。廊下だけで何十人もいるんだよ。
+- 수칙 2번. 이름은 안 알려 줘요. #id:d2j008
+@en Rule 2. I'm not telling you my name.
+@ja 規則二。名前は教えません。
+	set {reality_anchor} += 4
+	set {affection_jester} += 2
+	char_jester (annoyed): 수칙서 낙서한 사람한테 수칙을 들이대다니. 아가씨 무섭다? #id:d2j009
+	@en Quoting the rulebook at the guy who doodled all over it? You're scary, miss.
+	@ja 規則書に落書きした本人に規則を突きつけるなんて。お嬢さん、怖いね？
+- 맞히면 알려 줄게요. 힌트는 없어요. #id:d2j010
+@en Guess it and I'll tell you. No hints.
+@ja 当てたら教えます。ヒントはなし。
+	set {affection_jester} += 6
+	set {encroachment} += 2
+	do GameState.advance_time(10)
+	char_jester (laugh): 진짜? 약속했다? 백 년이 걸려도 맞힌다! #id:d2j011
+	@en Really? You promise? I'll get it even if it takes a hundred years!
+	@ja ほんと？約束したね？百年かかっても当てるから！
+do GameState.advance_time(20)
+char_jester (grin): 근데 아가씨, 이름은 아무한테나 알려 주면 안 되는 거 알지? 이름 아는 놈은 그 사람을 꽉 붙잡을 수 있거든~ #id:d2j012
+@en But you know you can't just tell anyone your name, right, miss? Whoever knows your name can hold on to you real tight~
+@ja でもお嬢さん、名前って誰にでも教えちゃだめなの知ってる？名前を知ってるやつは、その人をぎゅっと掴まえられるんだよ〜
+char_jester (laugh): 농담! 아하하. #id:d2j013
+@en Kidding! Ahaha.
+@ja 冗談！あはは。
+진실은 농담처럼, 거짓은 진담처럼. 수칙서 여백의 글씨를 떠올리며 무대 바닥을 닦았다. #id:d2j014
+@en Truth told like a joke, lies told in earnest. I thought of the scrawl in the rulebook margins as I mopped the stage.
+@ja 真実は冗談のように、嘘は本気のように。規則書の余白の字を思い出しながら、舞台の床を拭いた。
+그의 한쪽 뺨에 그려진 눈물 모양 분장이, 조명 아래서 번들거렸다. #id:d2j015
+@en The teardrop painted on one of his cheeks glistened under the stage lights.
+@ja 彼の片頬に描かれた涙の化粧が、照明の下でてらてらと光った。
+char_jester (blank): 아, 이거? 그린 거야. 진짜 눈물은 옛날에 팔았어. 관객이랑 바꿨지. #id:d2j016
+@en Oh, this? It's painted on. I sold my real tears long ago. Traded them for an audience.
+@ja ああ、これ？描いたやつ。本物の涙は昔売っちゃった。お客さんと交換したんだ。
+char_jester (grin): …이것도 농담. 그러니까 아가씨 웃는 얼굴은 나만 볼 거야. 다른 놈들 앞에선 웃지 마. 응? #id:d2j017
+@en …That's a joke too. So your smile is for my eyes only. Don't smile in front of the others. Okay?
+@ja ……これも冗談。だからお嬢さんの笑顔はボクだけが見るの。他のやつの前で笑っちゃだめ。ね？
+- 그 그림 눈물, 지워 줄까요? 청소부니까요. #id:d2j018
+@en Want me to wipe off that painted tear? I am a cleaner.
+@ja その描いた涙、拭いてあげましょうか？掃除係なので。
+	set {affection_jester} += 4
+	set {encroachment} += 1
+	char_jester (blank): …지우지 마. #id:d2j019
+	@en …Don't wipe it off.
+	@ja ……消さないで。
+	char_jester (gentle): 그거라도 있어야 해. 없으면 내가 운 적이 있었다는 것도 잊어버릴 테니까. #id:d2j020
+	@en I need at least that much. Without it, I'd forget I ever cried at all.
+	@ja それくらいはないと。なくなったら、泣いたことがあるってことまで忘れちゃうから。
+- 제 얼굴은 제 거예요. 웃든 말든 제가 정해요. #id:d2j021
+@en My face is mine. I decide whether to smile.
+@ja 私の顔は私のものです。笑うかどうかは私が決めます。
+	set {reality_anchor} += 3
+	char_jester (annoyed): …쳇. 맞는 말이라 더 재미없네. #id:d2j022
+	@en …Tch. It's even less fun because you're right.
+	@ja ……ちぇっ。正論だから余計つまんない。
+- 웃음은 유료예요. 어제 동전 두 개 아직 못 받았거든요. #id:d2j023
+@en Smiles cost extra. And I still haven't gotten yesterday's two coins.
+@ja 笑顔は有料です。昨日の小銭ふたつ、まだもらってないので。
+	set {affection_jester} += 3
+	char_jester (laugh): 아하하! 빚쟁이 아가씨! 좋아, 다음엔 금화로 갚는다! #id:d2j024
+	@en Ahaha! A debt collector! Fine, next time I'll pay in gold!
+	@ja あはは！取り立てお嬢さん！いいよ、次は金貨で払う！
+leave char_jester [animation="fade out up" length="0.5"]
+jump hub
+
+label knight
+set {night2.knight} = 1
+set {night2.visits} += 1
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do GameState.advance_time(20)
+세 번째 층계참의 문 앞에서, 기사는 이미 기다리고 있었다. #id:d2k001
+@en The knight was already waiting at the door on the third landing.
+@ja 三つ目の踊り場の扉の前で、騎士はもう待っていた。
+join char_knight (idle) center [animation="fade in" length="0.7"]
+char_knight (idle): 왔군. 오늘은 계단부터 연습한다. #id:d2k002
+@en You came. Tonight we practice the stairs first.
+@ja 来たか。今日は階段から練習する。
+char_knight (guard): 여기서 로비까지. 네 시계로 잰다. #id:d2k003
+@en From here to the lobby. Timed on your watch.
+@ja ここからロビーまで。お前の時計で計る。
+- 같이 뛰어 줄래요? #id:d2k004
+@en Will you run it with me?
+@ja 一緒に走ってくれますか？
+	set {affection_knight} += 6
+	do GameState.advance_time(10)
+	char_knight (tilt): …나는 갑옷이라 느리다. #id:d2k005
+	@en …I'm slow in this armor.
+	@ja ……俺は甲冑だから遅い。
+	char_knight (blush_turn): 그래도 뛰겠다. 네 옆에서. #id:d2k006
+	@en I'll run anyway. Beside you.
+	@ja それでも走る。お前の横で。
+	쇳소리가 계단을 울렸다. 그는 끝까지 내 반 발짝 뒤에 있었다. 넘어지면 받아 낼 수 있는 거리였다. #id:d2k007
+	@en The clang of metal echoed down the stairwell. He stayed half a step behind me the whole way. Close enough to catch me if I fell.
+	@ja 鉄の音が階段に響いた。彼は最後まで私の半歩後ろにいた。転んだら受け止められる距離だった。
+- 혼자 뛰어 볼게요. 시간 재 줘요. #id:d2k008
+@en I'll run it alone. You time me.
+@ja ひとりで走ってみます。時間を計ってください。
+	set {reality_anchor} += 4
+	set {affection_knight} += 2
+	do GameState.advance_time(10)
+	char_knight (resolve): 3분 40초. …나쁘지 않다. 매일 줄여. #id:d2k009
+	@en Three minutes forty. …Not bad. Shave it down every day.
+	@ja 三分四十秒。……悪くない。毎日縮めろ。
+- 업히는 걸로 연습하면 안 돼요? #id:d2k010
+@en Can't we practice with you carrying me?
+@ja おんぶで練習しちゃだめですか？
+	set {affection_knight} += 4
+	set {encroachment} += 1
+	do GameState.advance_time(5)
+	char_knight (blush_turn): ……. #id:d2k011
+	@en ……
+	@ja ……
+	char_knight (guard): …실전에서만 업는다. 연습은 네 발로. #id:d2k012
+	@en …I only carry you for real. Practice is on your own feet.
+	@ja ……背負うのは本番だけだ。練習は自分の足で。
+do GameState.advance_time(20)
+돌아온 숨겨진 복도에서, 그는 계단 쪽 문을 닫고 빗장을 질렀다. #id:d2k013
+@en Back in the hidden corridor, he shut the door to the stairs and slid the bolt home.
+@ja 隠し回廊に戻ると、彼は階段側の扉を閉めて閂を掛けた。
+char_knight (downcast): 늦게 보낸 사람이 있었다. 계단 하나 차이로. #id:d2k014
+@en There was someone I sent off too late. By one flight of stairs.
+@ja 遅れて送り出した人がいた。階段ひとつの差で。
+char_knight (guard): 여긴 안전하다. 아무것도 못 들어온다. 6시까지 여기 있어. 종 치기 직전에 내가 업고 뛴다. #id:d2k015
+@en It's safe here. Nothing can get in. Stay here until six. Right before the bell, I'll carry you down.
+@ja ここは安全だ。何も入ってこられない。六時までここにいろ。鐘の直前に俺が背負って走る。
+빗장은 안에서 잠겨 있었다. 지키는 것과 가두는 것은, 문 하나 차이였다. #id:d2k016
+@en The bolt was locked from the inside. Guarding and confining were one door apart.
+@ja 閂は内側から掛かっていた。守ることと閉じ込めることは、扉ひとつの差だった。
+- 걱정해 줘서 고마워요. 그래도 문은 열어 줘요. #id:d2k017
+@en Thanks for worrying. But please open the door.
+@ja 心配してくれてありがとう。でも扉は開けてください。
+	set {affection_knight} += 4
+	set {reality_anchor} += 1
+	char_knight (downcast): …그래. 네 발로 가는 게 맞다. #id:d2k018
+	@en …Right. It's better you go on your own feet.
+	@ja ……そうだな。自分の足で行くのが正しい。
+	철컥. 빗장이 풀렸다. 그는 문 옆에 서서, 내가 지나갈 때까지 고개를 숙이고 있었다. #id:d2k019
+	@en Clunk. The bolt came free. He stood by the door, head bowed, until I had passed.
+	@ja ガチャリ。閂が外れた。彼は扉の横に立ち、私が通り過ぎるまで頭を垂れていた。
+- 문 열어요. 지금요. #id:d2k020
+@en Open the door. Now.
+@ja 扉を開けて。今すぐ。
+	set {reality_anchor} += 4
+	char_knight (alert): …! #id:d2k021
+	@en …!
+	@ja ……！
+	char_knight (kneel): 미안하다. 내가 잘못했다. #id:d2k022
+	@en I'm sorry. I was wrong.
+	@ja すまない。俺が悪かった。
+- 6시까지 여기 있으면, 시급은 누가 줘요? #id:d2k023
+@en If I stay here till six, who's paying my wages?
+@ja 六時までここにいたら、時給は誰が払ってくれるんですか？
+	set {affection_knight} += 3
+	set {encroachment} += 1
+	char_knight (tilt): …시급. #id:d2k024
+	@en …Wages.
+	@ja ……時給。
+	char_knight (idle): 그건 생각 못 했다. 열겠다. 일은 해야지. #id:d2k025
+	@en I hadn't thought of that. I'll open it. You have work to do.
+	@ja それは考えていなかった。開ける。仕事はしないとな。
+leave char_knight [animation="fade out" length="0.7"]
+jump hub
+
+label phantom
+set {night2.phantom} = 1
+set {night2.visits} += 1
+[background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
+do GameState.advance_time(20)
+0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 허밍하던 자리였다. #id:d2a001
+@en In the center of the Banquet Hall Zero stage was an X drawn in chalk. Right where I'd stood humming yesterday.
+@ja 第零宴会場の舞台の真ん中に、チョークで描いたバツ印があった。昨日私がハミングしていた場所だった。
+join char_arthur (grace) center [animation="fade in up" length="0.6"]
+char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까? #id:d2a002
+@en Welcome, my lady. Tonight is a rehearsal. Would you stand on that mark?
+@ja ようこそ、お嬢さん。今夜はリハーサルです。あの印の上に立っていただけますか？
+- 여기 서면 돼요? #id:d2a003
+@en Here?
+@ja ここに立てばいいですか？
+	set {affection_arthur} += 6
+	set {encroachment} += 2
+	do GameState.advance_time(15)
+	char_arthur (muse): 완벽합니다. 어제와 한 치도 다르지 않군요. #id:d2a004
+	@en Perfect. Not an inch different from yesterday.
+	@ja 完璧です。昨日と寸分違わない。
+	그는 오르간 대신 목탄을 들었다. 사각사각. 내 윤곽이 악보 뒷면에 옮겨졌다. #id:d2a005
+	@en Instead of the organ, he picked up charcoal. Scratch, scratch. My outline transferred to the back of a score.
+	@ja 彼はオルガンの代わりに木炭を手にした。さらさら。私の輪郭が楽譜の裏に写されていく。
+- 청소할 자리부터 정할게요. #id:d2a006
+@en Let me decide where I'm cleaning first.
+@ja 掃除する場所から決めます。
+	set {reality_anchor} += 4
+	set {affection_arthur} += 2
+	do GameState.advance_time(10)
+	char_arthur (melancholy): 물론입니다. 무대는 기다릴 줄 압니다. 저처럼요. #id:d2a007
+	@en Of course. The stage knows how to wait. As do I.
+	@ja もちろんです。舞台は待つことを知っています。私と同じく。
+- 출연료는 따로죠? #id:d2a008
+@en Performance fee's separate, right?
+@ja 出演料は別ですよね？
+	set {affection_arthur} += 4
+	do GameState.advance_time(5)
+	char_arthur (surprised): 출연료…. #id:d2a009
+	@en A performance fee….
+	@ja 出演料……。
+	char_arthur (grace): 지불할 수 있는 건 박수뿐입니다. 아가씨가 가르쳐 준 대로요. #id:d2a010
+	@en All I can pay you in is applause. Just as you taught me.
+	@ja お支払いできるのは拍手だけです。お嬢さんに教わった通りに。
+do GameState.advance_time(20)
+악보를 정리하다가 그의 가면 가장자리를 보았다. 가면 아래 뺨이 매끄러운 피부가 아니라, 연필 선처럼 보였다. 그리다 만 선. #id:d2a011
+@en Tidying the scores, I caught sight of the edge of his mask. The cheek beneath didn't look like smooth skin. It looked like pencil lines. Lines left unfinished.
+@ja 楽譜を整理していて、彼の仮面の縁が目に入った。仮面の下の頬は、なめらかな肌ではなく鉛筆の線のように見えた。描きかけの線。
+char_arthur (melancholy): 곡을 끝내면, 저도 끝납니다. 그래서 끝내지 않습니다. #id:d2a012
+@en When the piece is finished, so am I. That's why I don't finish it.
+@ja 曲を終えれば、私も終わります。だから終わらせないのです。
+char_arthur (tender): 이 순간을 액자에 넣을 수 있다면, 영원히 리허설할 텐데요. 아가씨와. #id:d2a013
+@en If I could put this moment in a frame, I'd rehearse it forever. With you.
+@ja この瞬間を額縁に収められたら、永遠にリハーサルを続けるのに。お嬢さんと。
+char_arthur (grace): 매일 밤, 같은 시각에 와 주시겠습니까? #id:d2a014
+@en Will you come every night, at the same hour?
+@ja 毎晩、同じ時刻に来ていただけますか？
+- 올 수 있는 밤엔 올게요. #id:d2a015
+@en On the nights I can, I'll come.
+@ja 来られる夜には来ます。
+	set {affection_arthur} += 4
+	set {encroachment} += 1
+	char_arthur (tender): 그 ‘올 수 있는 밤’을, 저는 매일 기다리겠습니다. #id:d2a016
+	@en I'll wait for those nights you can, every single night.
+	@ja その「来られる夜」を、私は毎晩待ちましょう。
+- 약속은 못 해요. 지킬 수 있는 것만 해요. #id:d2a017
+@en I can't promise. I only promise what I can keep.
+@ja 約束はできません。守れることしか約束しないので。
+	set {reality_anchor} += 3
+	char_arthur (despair): …정직하시군요. 그 정직이, 조금 아픕니다. #id:d2a018
+	@en …You're honest. That honesty stings a little.
+	@ja ……正直な方ですね。その正直さが、少し痛い。
+- 결근하는 날엔 대타로 광대 씨를 보내 드릴게요. #id:d2a019
+@en On days I'm off, I'll send the Jester as my stand-in.
+@ja 欠勤する日は、代わりに道化さんを寄こしますね。
+	set {affection_arthur} += 3
+	char_arthur (cold_anger): 그 광대는 박자를 모릅니다. #id:d2a020
+	@en That clown has no sense of rhythm.
+	@ja あの道化は拍子というものを知りません。
+	char_arthur (grace): …실례. 그러니 부디, 결근하지 마십시오. #id:d2a021
+	@en …Pardon me. So please, don't take a day off.
+	@ja ……失礼。ですからどうか、欠勤なさらないでください。
+leave char_arthur [animation="fade out down" length="0.6"]
+jump hub
+
+label return_lobby
+do GameState.advance_time(15)
+if {current_minute} < 360:
+	jump ending_return
+elif {reality_anchor} >= 8:
+	jump rescue
+else:
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+if {current_minute} >= 330:
+	로비 바닥을 짚는 순간, 큰 바늘이 마지막 칸에 닿기 직전이었다. #id:d2e001
+	@en The moment my hand hit the lobby floor, the big hand was just about to touch the final mark.
+	@ja ロビーの床に手をついた瞬間、長針は最後の目盛りに触れる寸前だった。
+else:
+	괘종시계 아래 소파에서, 날개가 반쯤 접힌 채 사장님이 하품을 했다. #id:d2e002
+	@en On the sofa beneath the grandfather clock, the boss yawned, wings half folded.
+	@ja 柱時計の下のソファで、翼を半分たたんだ社長があくびをした。
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+char_manager (harpy_wings): 둘째 날도 무사 귀환. 장하다, 우리 알바생. #id:d2e003
+@en Safe and sound on the second day, too. Well done, my part-timer.
+@ja 二日目も無事帰還。えらいぞ、うちのバイトちゃん。
+char_manager (serious): 오늘 밤, 오너 전화 받았지? #id:d2e004
+@en You got a call from the owner tonight, didn't you?
+@ja 今夜、オーナーから電話があっただろ？
+char_manager (sigh): …그 양반 말은 수칙서보다 반만 믿어. 아니, 반의반. #id:d2e005
+@en …Believe that one half as much as the rulebook. No, a quarter.
+@ja ……あの人の言うことは規則書の半分だけ信じな。いや、四分の一だ。
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 원더랜드가 썰물처럼 빠져나갔다. #id:d2e006
+@en The sixth bell. Wonderland drained away like an ebbing tide.
+@ja 六つ目の鐘。ワンダーランドが引き潮のように去っていった。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night2.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+첫 번째 종이 울렸다. 계단은 끝없이 길어지고 있었다. #id:d2e010
+@en The first bell rang. The stairs kept stretching on and on.
+@ja 一つ目の鐘が鳴った。階段は果てしなく伸び続けていた。
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 이틀 연속이냐, 꼬맹이! 손 내밀어! #id:d2e011
+@en Two nights in a row, kiddo?! Give me your hand!
+@ja 二晩連続か、チビ！手を出せ！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 내 손목을 낚아챘다. 아프도록 꽉. 놓치지 않겠다는 듯이. #id:d2e012
+@en Talons snatched my wrist. Tight enough to hurt. As if he refused to let go.
+@ja 鉤爪が私の手首をつかんだ。痛いほど強く。離すまいとするように。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …손목, 멍들겠다. 미안하다. 그래도 놓는 것보단 낫지. #id:d2e013
+@en …That wrist's going to bruise. Sorry. Still beats letting go.
+@ja ……手首、痣になるな。すまん。それでも離すよりはましだ。
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종을, 로비가 아닌 곳에서 들었다. #id:d2e020
+@en I heard the sixth bell somewhere other than the lobby.
+@ja 六つ目の鐘を、ロビーではない場所で聞いた。
+do ScreenFX.glitch(1.0, 1.4)
+손목시계가 멈췄다. 1분 늦은 채로. 그리고 나도. #id:d2e021
+@en My wristwatch stopped. One minute behind. And so did I.
+@ja 腕時計が止まった。一分遅れたまま。そして、私も。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 직원용 복도 끝의 빈 액자가, 더는 비어 있지 않았다. #id:d2e022
+@en Morning. The empty frame at the end of the staff corridor was empty no longer.
+@ja 朝。従業員用の廊下の奥の空の額縁は、もう空っぽではなかった。
+〈앨리〉 이상하면 말한다며. 〈앨리〉 …말해 줘. #id:d2e023
+@en 〈Ally〉 you said you'd tell me if it got weird. 〈Ally〉 …tell me.
+@ja 〈アリー〉 変だったら言うって言ったじゃん。〈アリー〉 ……言ってよ。
+— BAD END · 내일을 잃다 #id:d2e024
+@en — BAD END · Tomorrow, Lost
+@ja ——BAD END・明日を失う
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+로비를 나서다가, 문을 보는 여인 앞을 지났다. 수칙 6. 걸음을 멈추지 말 것. #id:d2m001
+@en On my way out of the lobby, I passed the Woman Who Watches the Door. Rule 6. Don't stop walking.
+@ja ロビーを出るとき、扉を見る女の前を通った。規則六。足を止めないこと。
+멈추지 않았다. 그런데 문을 나서는 내 등에, 그 시선이 닿는 것 같았다. #id:d2m002
+@en I didn't stop. But as I went out the door, I could almost feel her gaze on my back.
+@ja 止まらなかった。けれど扉を出ていく私の背中に、その視線が届いている気がした。
+[background arg="" fade="1.2" wait="true"]
+첫차에서 앨리에게 문자를 보냈다. #id:d2m003
+@en On the first train, I texted Ally.
+@ja 始発でアリーにメッセージを送った。
+〈나〉 오늘 이상한 거 하나 있었어. 그림이 나를 보는 것 같았어. #id:d2m004
+@en 〈Me〉 one weird thing today. felt like a painting was looking at me.
+@ja 〈私〉 今日、変なことがひとつあった。絵に見られてる気がした。
+〈앨리〉 오 진짜 말했네. 약속 지키는 사람 멋있다. 그림은 원래 보는 거야 바보야. #id:d2m005
+@en 〈Ally〉 whoa you actually told me. people who keep promises are cool. paintings always look at you, dummy.
+@ja 〈アリー〉 お、ほんとに言った。約束守る人かっこいい。絵ってのはもともと見てくるもんだよ、ばか。
+나는 휴대폰 화면을 오래 내려다보았다. 원래 보는 거라면, 왜 하필 문을 보고 있었을까. #id:d2m006
+@en I stared down at my phone screen for a long time. If paintings always look, why was she looking at the door?
+@ja 私はスマホの画面を長いこと見下ろしていた。もともと見てくるものなら、どうしてあの人は扉を見ていたんだろう。
+if GameState.leading_route() == "char_jester":
+	주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’ #id:d2m010
+	@en More writing had appeared on the back of the joker card in my pocket. "Name guess #1, wrong! #2, wrong! I'll try again tomorrow~"
+	@ja ポケットのジョーカーの裏に、文字が増えていた。「名前候補一番ハズレ！二番もハズレ！明日また当てるね〜」
+elif GameState.leading_route() == "char_knight":
+	계단을 오를 때마다 시간을 재는 버릇이 생겼다. 우리 집 반지하 계단은 11초였다. #id:d2m011
+	@en I'd picked up a habit of timing every staircase I climbed. The steps down to my semi-basement took eleven seconds.
+	@ja 階段を上るたびに時間を計る癖がついた。うちの半地下の階段は十一秒だった。
+elif GameState.leading_route() == "char_arthur":
+	앞치마 주머니에 접힌 종이가 들어 있었다. 펼치니 목탄으로 그린 내 옆얼굴이었다. 아직 덜 그려진. #id:d2m012
+	@en There was a folded sheet in my apron pocket. Unfolded, it was my profile in charcoal. Not yet finished.
+	@ja エプロンのポケットに折りたたんだ紙が入っていた。広げると、木炭で描かれた私の横顔だった。まだ描きかけの。
+else:
+	앞치마 주머니에 리본 묶인 작은 상자가 들어 있었다. 넣은 기억은 없었다. 안에는 쪽지 한 장. ‘내일 봐요. 무섭지 않은 말로.’ #id:d2m013
+	@en A small ribbon-tied box was in my apron pocket. I didn't remember putting it there. Inside, a single note. "See you tomorrow. In words that don't frighten."
+	@ja エプロンのポケットに、リボンの結ばれた小箱が入っていた。入れた覚えはない。中にはメモが一枚。「明日会いましょう。怖くない言葉で」
+— 둘째 밤, 끝. 다음 밤에 계속. #id:d2m014
+@en — The second night, end. To be continued.
+@ja ——二日目の夜、了。次の夜へ続く。

@@ -36,9 +36,9 @@
 | 캐릭터 | 표정 (기본 → 추가) |
 |---|---|
 | 시계토끼 | sweet, pout, cold, yandere → surprised, blush, teasing, worried |
-| 광대 | grin, laugh, blank, mad_smile → surprised, sulk, gentle, annoyed |
+| 제스터 | grin, laugh, blank, mad_smile → surprised, sulk, gentle, annoyed |
 | 철갑 기사 | idle, guard, blush_turn, kneel → alert, tilt, downcast, resolve (자세·투구 틈 눈빛으로 표현) |
-| 아서 | grace, melancholy, muse, obsessed → surprised, cold_anger, tender, despair |
+| 팬텀 (char_arthur) | grace, melancholy, muse, obsessed → surprised, cold_anger, tender, despair |
 | 사장님 | lazy, sigh, harpy_wings → grin, serious, worried, surprised |
 
 표정 이미지가 아직 없으면 기준 스프라이트로 대체되므로 시나리오는 지금부터 모든 표정 태그를 쓸 수 있다.

@@ -20,13 +20,13 @@ CHARACTERS = [
     ("char_rabbit", "rabbit", "시계토끼", "d9a441", "sweet", {
         "sweet": "", "pout": "drop", "cold": "", "yandere": "flash",
         "surprised": "hop", "blush": "", "teasing": "lean", "worried": "drop"}),
-    ("char_jester", "jester", "광대", "c0283c", "grin", {
+    ("char_jester", "jester", "제스터", "c0283c", "grin", {
         "grin": "", "laugh": "hop", "blank": "", "mad_smile": "flash",
         "surprised": "hop", "sulk": "drop", "gentle": "", "annoyed": "shake"}),
     ("char_knight", "knight", "이름 없는 기사", "9aa6b8", "idle", {
         "idle": "", "guard": "lean", "blush_turn": "", "kneel": "drop",
         "alert": "hop", "tilt": "", "downcast": "drop", "resolve": ""}),
-    ("char_arthur", "arthur", "아서", "a37be0", "grace", {
+    ("char_arthur", "arthur", "팬텀", "a37be0", "grace", {
         "grace": "", "melancholy": "drop", "muse": "", "obsessed": "flash",
         "surprised": "hop", "cold_anger": "shake", "tender": "", "despair": "drop"}),
     ("char_manager", "manager", "사장님", "e0b43a", "lazy", {
