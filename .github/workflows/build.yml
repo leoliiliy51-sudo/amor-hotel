@@ -21,8 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch the audio pack (private repo; skipped until AUDIO_REPO_TOKEN is set)
+        # no continue-on-error: if the token is set but expired/revoked, the build stops here,
+        # so a silent game is never deployed over the current one (renew AUDIO_REPO_TOKEN)
         if: env.AUDIO_TOKEN != ''
-        continue-on-error: true
         uses: actions/checkout@v4
         with:
           repository: leoliiliy51-sudo/amor-hotel-audio
@@ -78,8 +79,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch the audio pack (private repo; skipped until AUDIO_REPO_TOKEN is set)
+        # no continue-on-error: if the token is set but expired/revoked, the build stops here,
+        # so a silent game is never deployed over the current one (renew AUDIO_REPO_TOKEN)
         if: env.AUDIO_TOKEN != ''
-        continue-on-error: true
         uses: actions/checkout@v4
         with:
           repository: leoliiliy51-sudo/amor-hotel-audio

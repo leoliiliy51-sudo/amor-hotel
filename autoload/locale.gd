@@ -101,9 +101,13 @@ func _make(paths: Array, weight: int) -> FontVariation:
 	return fv
 
 
-## Synthetic italic: shear the glyphs, as Godot's docs suggest for fonts without an italic face.
+## Synthetic italic: slant the glyph outlines, exactly as the FontVariation docs
+## give it: Transform2D(1.0, slant, 0.0, 1.0, 0.0, 0.0). (Swapping the axes
+## shears glyphs vertically instead, which clips their tops.)
+const ITALIC_SLANT := 0.2
+
 func _slanted(fv: FontVariation) -> FontVariation:
-	fv.variation_transform = Transform2D(Vector2(1.0, 0.0), Vector2(0.2, 1.0), Vector2.ZERO)
+	fv.variation_transform = Transform2D(1.0, ITALIC_SLANT, 0.0, 1.0, 0.0, 0.0)
 	return fv
 
 
