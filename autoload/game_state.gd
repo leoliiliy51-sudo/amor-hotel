@@ -188,7 +188,9 @@ func _changed(stat: StringName, old: int, value: int) -> void:
 func _check_deadlines(minute: int) -> void:
 	if not _warned and minute >= WARNING_MINUTE:
 		_warned = true
-		dawn_warning.emit(DAWN_MINUTE - minute)
+		# a jump straight to 06:00 (the bell at the end of a night) is not a warning
+		if minute < DAWN_MINUTE:
+			dawn_warning.emit(DAWN_MINUTE - minute)
 	if not _dawned and minute >= DAWN_MINUTE:
 		_dawned = true
 		dawn_reached.emit()

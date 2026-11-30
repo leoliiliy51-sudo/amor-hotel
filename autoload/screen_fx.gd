@@ -29,6 +29,7 @@ var _flash: ColorRect
 var _hud_root: Control
 var _clock: NightClock
 var _warning: Label
+var _danger_tween: Tween
 var _sparkles: CPUParticles2D
 var _overlay_layer: CanvasLayer
 
@@ -254,8 +255,20 @@ func _layout() -> CanvasLayer:
 	return null
 
 
+## A jump back this large is a new night (GameState.start_night / reset_night),
+## not the clock tower's rewind: the clock snaps to 00:00 instead of unwinding.
+const NEW_NIGHT_JUMP := -120
+
+
 func _on_minute_changed(minute: int, delta: int) -> void:
-	_clock.set_minute(minute, _hud_visible)
+	var new_night := delta <= NEW_NIGHT_JUMP
+	_clock.set_minute(minute, _hud_visible and not new_night)
+	# every night starts calm: the crimson 05:30 state belongs to one night only
+	if minute < GameState.WARNING_MINUTE and _clock.danger > 0.0:
+		if _danger_tween:
+			_danger_tween.kill()
+		_clock.reset_danger()
+		_warning.modulate.a = 0.0
 	if delta > 0 and _hud_visible:  # negative deltas are announced by rewind()
 		_float_text(tr("ui/time_passed") % delta)
 
@@ -266,6 +279,7 @@ func _on_wonderland_changed(active: bool) -> void:
 
 func _on_dawn_warning(minutes_left: int) -> void:
 	var t := create_tween().set_parallel(true)
+	_danger_tween = t
 	t.tween_property(_clock, "danger", 1.0, 1.2)
 	_warning.text = tr("ui/dawn_warning") % minutes_left
 	_warning.modulate.a = 0.0

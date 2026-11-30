@@ -2,8 +2,8 @@ class_name NightClock
 extends Control
 ## Analog + digital night clock for the 00:00 → 06:00 shift.
 ## - the hands tick to the new time with an overshoot (feels mechanical)
-## - an outer arc fills as the night runs out
-## - after 05:30 the ring beats crimson like a heart
+## - one outer ring: a faint track that fills as the night runs out
+## - after 05:30 that ring beats crimson like a heart (reset_danger() each new night)
 
 const GOLD := Color(0.86, 0.69, 0.38)
 const IVORY := Color(0.96, 0.93, 0.88)
@@ -63,6 +63,13 @@ func set_minute(minute: int, animate := true) -> void:
 	_move_tween.tween_property(self, "display_minute", float(minute), 0.9).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 
 
+## Back to the calm gold look (a new night starts).
+func reset_danger() -> void:
+	danger = 0.0
+	_beat = 0.0
+	queue_redraw()
+
+
 func _process(delta: float) -> void:
 	if danger > 0.0:
 		_beat += delta
@@ -87,13 +94,13 @@ func _draw() -> void:
 	var ring := GOLD.lerp(DANGER, clamp(danger * 0.55 + beat * 0.45, 0.0, 1.0))
 	draw_circle(c, RADIUS + 16, Color(0.01, 0.0, 0.03, 0.45))
 	draw_circle(c, RADIUS, Color(0.04, 0.03, 0.09, 0.86))
-	# night progress arc
+	# a single ring: faint track + night progress, thickening on each heartbeat
 	var frac := clampf(display_minute / 360.0, 0.0, 1.0)
-	draw_arc(c, RADIUS + 9, 0, TAU, 96, Color(ring, 0.18), 3.0, true)
+	var ring_r := RADIUS + 6.0
+	var width := 3.0 + beat * 2.5
+	draw_arc(c, ring_r, 0, TAU, 96, Color(ring, 0.22), width, true)
 	if frac > 0.0:
-		draw_arc(c, RADIUS + 9, -PI / 2.0, -PI / 2.0 + TAU * frac, 96, Color(ring, 0.95), 3.0, true)
-	draw_arc(c, RADIUS + 2 + beat * 4.0, 0, TAU, 96, ring, 2.5, true)
-	draw_arc(c, RADIUS - 7, 0, TAU, 96, Color(ring, 0.3), 1.0, true)
+		draw_arc(c, ring_r, -PI / 2.0, -PI / 2.0 + TAU * frac, 96, Color(ring, 0.95), width, true)
 	for i in 60:
 		var a := i / 60.0 * TAU
 		var dir := Vector2(sin(a), -cos(a))
