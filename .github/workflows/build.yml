@@ -21,9 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch the audio pack (private repo; skipped until AUDIO_REPO_TOKEN is set)
-        # no continue-on-error: if the token is set but expired/revoked, the build stops here,
-        # so a silent game is never deployed over the current one (renew AUDIO_REPO_TOKEN)
+        # tests don't need the audio, so a broken token doesn't block them (the web job is strict)
         if: env.AUDIO_TOKEN != ''
+        continue-on-error: true
         uses: actions/checkout@v4
         with:
           repository: leoliiliy51-sudo/amor-hotel-audio
@@ -54,7 +54,9 @@ jobs:
       - name: Play day 1 + day 2 (${{ matrix.locale }}, both branches)
         run: |
           set -e
-          for C in 0 1; do
+          # choice index 0..3 = route card 1..4 on night 3 (rabbit, jester, knight, phantom); ko runs all four
+          CHOICES="0 1"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 3"
+          for C in $CHOICES; do
             echo "::group::locale=${{ matrix.locale }} choice=$C"
             timeout 600 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
             grep -q "\[autoplay\] END" run.log
