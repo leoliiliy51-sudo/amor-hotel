@@ -14,7 +14,6 @@ extends Node
 ##   do ScreenFX.glitch(0.6)        madness spike
 ##   do ScreenFX.shake(14, 0.4)
 ##   do ScreenFX.flash("gold", 0.5)            colour by palette name or "#rrggbb"
-##   do ScreenFX.cut_in("char_rabbit", "yandere", "heart")   emotional-peak cut-in
 ##   do ScreenFX.closeup("char_rabbit")         push the camera in on a speaker
 ##   do ScreenFX.closeup_end("char_rabbit")
 ##   do ScreenFX.rewind(50)                     the Clocktower turning time back
@@ -61,8 +60,6 @@ const PALETTE := {
 	"violet": Color(0.55, 0.3, 0.95), "steel": Color(0.75, 0.82, 0.9), "dawn": Color(1.0, 0.88, 0.75),
 	"black": Color(0, 0, 0), "teal": Color(0.2, 0.75, 0.7),
 }
-const CUT_IN := preload("res://scenes/fx/cut_in.gd")
-const PORTRAIT_SCRIPT := preload("res://scenes/portraits/amour_portrait.gd")
 
 
 static func to_color(c: Variant) -> Color:
@@ -127,36 +124,6 @@ func _on_background_changed(info: Dictionary) -> void:
 		for node in Dialogic.Text.get_textboxes():
 			node.text = ""
 		Dialogic.Text.update_name_label(null)
-
-
-## Full-screen character cut-in for emotional peaks (awaited).
-## `expression` falls back to the character's current portrait image.
-func cut_in(character: String, expression := "", suit := "heart") -> void:
-	var node: Control = CUT_IN.new()
-	node.texture = _expression_texture(character, expression)
-	node.suit = suit
-	_overlay_layer.add_child(node)
-	shake(18.0, 0.45)
-	glitch(0.35, 0.4)
-	await node.play(maxf(_strength(), 0.35))
-
-
-## Whole-figure texture of a character expression, rebuilt from the packed
-## body + face patch layout the portraits use.
-func _expression_texture(character: String, expression: String) -> Texture2D:
-	var res := DialogicResourceUtil.get_character_resource(character)
-	if res == null:
-		return null
-	if expression.is_empty() or not res.portraits.has(expression):
-		expression = res.default_portrait
-	var ov: Dictionary = res.portraits.get(expression, {}).get("export_overrides", {})
-	var img_path: String = str_to_var(ov.get("image", '""'))
-	if img_path.is_empty() or not ResourceLoader.exists(img_path):
-		return null
-	var patch_path: String = str_to_var(ov.get("patch_image", '""'))
-	var patch: Texture2D = load(patch_path) if not patch_path.is_empty() and ResourceLoader.exists(patch_path) else null
-	var pos: Vector2 = str_to_var(ov.get("patch_pos", "Vector2(0, 0)"))
-	return PORTRAIT_SCRIPT.compose_expression(load(img_path), patch, pos)
 
 
 ## Camera push-in on a joined character (reference: close-up at the climax).

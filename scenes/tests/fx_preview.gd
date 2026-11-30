@@ -1,5 +1,5 @@
 extends Node
-## Preview of the peak-moment effects (cut-in, close-up, rewind) for renders:
+## Preview of the peak-moment effects (close-up, rewind) for renders:
 ##   godot --path . --write-movie /tmp/fx/f.png --fixed-fps 20 res://scenes/tests/fx_preview.tscn
 ## Also usable headless as a crash test; quits when done.
 
@@ -8,7 +8,6 @@ const SCRIPT := """
 do GameState.enter_wonderland()
 join char_rabbit (sweet) center [animation="fade in" length="0.3"]
 char_rabbit (sweet): 또 와 주셨네요, 스위티.
-do ScreenFX.cut_in("char_rabbit", "yandere", "heart")
 do ScreenFX.closeup("char_rabbit", 1.35)
 char_rabbit (yandere): 그러니까… 저한테 주세요. 네?
 do ScreenFX.closeup_end("char_rabbit")

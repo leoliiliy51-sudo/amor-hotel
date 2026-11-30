@@ -138,7 +138,6 @@ char_rabbit (teasing): 청소는 나중에 해도 돼요. 일단 앉으세요. �
 do GameState.advance_time(25)
 걸레를 쥔 손목에서 째깍, 하고 손목시계가 울었다. 벼룩시장에서 산 싸구려 시계였다. #id:c1r017
 char_rabbit (cold): …그 시계. 시끄럽네요. #id:c1r018
-do ScreenFX.cut_in("char_rabbit", "yandere", "heart")
 do ScreenFX.closeup("char_rabbit", 1.35)
 char_rabbit (yandere): 6시를 향해 가는 소리잖아요. 스위티가 저를 두고 떠나는 소리. 저, 그 소리가 정말 싫어요. #id:c1r019
 char_rabbit (yandere): 그러니까… 저한테 주세요. 네? #id:c1r020
@@ -190,7 +189,6 @@ char_jester (grin): 카드 한 장 뽑았어. 무늬를 맞혀 봐. 하트일까
 	set {affection_jester} += 1
 	set {encroachment} += 1
 	do GameState.advance_time(10)
-	do ScreenFX.cut_in("char_jester", "mad_smile", "diamond")
 	char_jester (mad_smile): 땡. 정답은… 조커. #id:c1j016
 	char_jester (laugh): 처음부터 조커밖에 없었어! 이 카니발에서 이기는 사람은 아무도 없거든. 아하하! #id:c1j017
 do GameState.advance_time(25)
@@ -319,7 +317,6 @@ char_arthur (tender): 아가씨. 단 한 음이라도 좋습니다. 저를 위�
 	set {encroachment} += 1
 	do GameState.advance_time(15)
 	서툰 허밍이 텅 빈 홀에 번졌다. 오르간이 숨을 죽이고, 그 음을 조심스럽게 따라왔다. #id:c1a021
-	do ScreenFX.cut_in("char_arthur", "obsessed", "spade")
 	do ScreenFX.closeup("char_arthur", 1.3)
 	char_arthur (obsessed): 이것이었습니다. 이 한 음을 오십 년 동안… 나의 뮤즈. #id:c1a022
 	do ScreenFX.closeup_end("char_arthur")
@@ -388,7 +385,6 @@ elif {current_minute} < 270:
 	로비의 괘종시계는 아직 한참 남은 시간을 가리키고 있었다. 너무 일찍 돌아온 걸까. #id:c1e002
 else:
 	카트 바퀴 소리가 로비에 길게 울렸다. 괘종시계 아래 소파에, 누군가 다리를 꼬고 앉아 있었다. #id:c1e003
-do ScreenFX.cut_in("char_manager", "harpy_wings", "club")
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 char_manager (harpy_wings): 어이구, 우리 알바생. 무사히 돌아왔네. #id:c1e004
 등 뒤로 펼쳐진 거대한 검은 날개가 로비의 샹들리에 빛을 통째로 가리고 있었다. #id:c1e005
