@@ -22,10 +22,13 @@ jobs:
         run: |
           curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
           unzip -q godot.zip && sudo mv "Godot_v${GODOT_VERSION}-stable_linux.x86_64" /usr/local/bin/godot
-      - name: Subset fonts like the Web build (so the tofu check sees the shipped glyphs)
+      - name: Static checks (every displayed character exists in the fonts; dialogue table complete)
         run: |
           pip install --quiet fonttools
-          python3 tools/subset_fonts.py --in-place
+          python3 tools/check_glyphs.py
+          python3 tools/check_translations.py
+      - name: Subset fonts like the Web build (so the tofu check sees the shipped glyphs)
+        run: python3 tools/subset_fonts.py --in-place
       - name: Import project
         # the editor occasionally aborts during a cold headless import; a second pass succeeds (same as tools/build_web.sh)
         run: godot --headless --path . --import || godot --headless --path . --import

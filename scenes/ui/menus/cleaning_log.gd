@@ -171,7 +171,7 @@ func _apply_fonts() -> void:
 	_style(_empty, Locale.body_font, 30, Color(INK_SOFT, 0.8))
 	_empty.text = tr("ui/ledger/log_empty")
 	_style(_end_mark, Locale.display_font, 20, Color(INK_SOFT, 0.0))
-	_end_mark.text = "—   ✦   —"
+	_end_mark.text = "—   ◆   —"
 	_style(_hint, Locale.body_font, 20 if code != "en" else 22, Color(IVORY, 0.7))
 	_hint.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.85))
 	_hint.add_theme_constant_override(&"shadow_offset_y", 2)

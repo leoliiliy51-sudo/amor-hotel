@@ -154,7 +154,7 @@ func rewind(minutes := 50) -> void:
 	flash("violet", 0.55, 0.9)
 	glitch(0.8, 1.1)
 	shake(10.0, 0.6)
-	_float_text("⟲ " + tr("ui/time_rewound") % minutes)
+	_float_text("« " + tr("ui/time_rewound") % minutes)   # (⟲ is in none of the bundled fonts)
 	await get_tree().create_timer(0.9).timeout
 
 
