@@ -42,6 +42,8 @@ func _ready() -> void:
 			Dialogic.Inputs.auto_advance.per_character_delay = 0.0
 			Dialogic.Inputs.auto_advance.per_word_delay = 0.0
 			Dialogic.Settings.set(&"text_speed", 0.0)
+			# CI: shorten fades/transitions too (events honour auto-skip's time budget)
+			_fast_skip()
 		Dialogic.Choices.question_shown.connect(_on_question_shown)
 		Dialogic.timeline_ended.connect(_on_timeline_ended)
 		Dialogic.Text.text_started.connect(_log_text)
@@ -110,6 +112,18 @@ func _on_question_shown(info: Dictionary) -> void:
 		await get_tree().create_timer(0.9).timeout
 	print("[autoplay] choose #%d of %d" % [idx, choices.size()])
 	Dialogic.Choices._on_choice_selected(choices[idx] if not choices.is_empty() else {})
+	if _autoplay and not _demo:
+		_fast_skip()
+
+
+## Auto-skip for headless CI runs: events take at most a few frames instead of
+## their full fade/wait times. (Not used for --demo, which is meant to be watched.)
+func _fast_skip() -> void:
+	var skip = Dialogic.Inputs.auto_skip
+	skip.disable_on_user_input = false
+	skip.disable_on_unread_text = false
+	skip.time_per_event = 0.02
+	skip.enabled = true
 
 
 func _log_text(info: Dictionary) -> void:

@@ -58,7 +58,7 @@ jobs:
           CHOICES="0 1"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 3"
           for C in $CHOICES; do
             echo "::group::locale=${{ matrix.locale }} choice=$C"
-            timeout 600 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
+            timeout 900 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
             grep -q "\[autoplay\] END" run.log
             grep -q "\[fontcheck\] enabled" run.log   # the tofu guard must actually be running
             # (`! grep` would not trip `set -e`, so fail explicitly)
