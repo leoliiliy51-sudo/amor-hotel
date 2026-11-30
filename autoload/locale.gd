@@ -107,7 +107,9 @@ func _make(paths: Array, weight: int) -> FontVariation:
 const ITALIC_SLANT := 0.2
 
 func _slanted(fv: FontVariation) -> FontVariation:
-	fv.variation_transform = Transform2D(1.0, ITALIC_SLANT, 0.0, 1.0, 0.0, 0.0)
+	# same matrix, written as axes (GDScript has no 6-float constructor):
+	# x_axis = (1, slant), y_axis = (0, 1)
+	fv.variation_transform = Transform2D(Vector2(1.0, ITALIC_SLANT), Vector2(0.0, 1.0), Vector2.ZERO)
 	return fv
 
 
