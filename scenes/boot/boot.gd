@@ -31,6 +31,7 @@ func _ready() -> void:
 	_choice_index = int(args.get("choice", 0))
 
 	if _autoplay:
+		add_child(load("res://scenes/tests/font_guard.gd").new())
 		Dialogic.Inputs.auto_advance.enabled_forced = true
 		if _demo:
 			Dialogic.Inputs.auto_advance.fixed_delay = 1.1

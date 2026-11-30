@@ -59,6 +59,12 @@ func set_locale(new_code: String) -> void:
 	theme.default_font = body_font
 	theme.default_font_size = BODY_SIZE[code]
 	get_tree().root.theme = theme
+	# Last line of defence against tofu: controls under a CanvasLayer (Dialogic
+	# layers, HUD, overlays, menus) don't inherit the root theme and would fall
+	# back to the engine font, which has no Hangul or kana. Make the engine-wide
+	# fallback the same serif chain, so any control without an explicit font
+	# still gets every glyph the game ships.
+	ThemeDB.fallback_font = body_font
 	locale_changed.emit(code)
 
 

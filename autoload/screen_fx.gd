@@ -332,6 +332,10 @@ func _build_hud() -> void:
 	_warning.add_theme_color_override(&"font_shadow_color", Color(0, 0, 0, 0.85))
 	_warning.add_theme_constant_override(&"shadow_offset_y", 2)
 	_warning.add_theme_font_size_override(&"font_size", 28)
+	var locale := get_node_or_null(^"/root/Locale")
+	if locale:
+		_warning.add_theme_font_override(&"font", locale.body_font)
+		locale.locale_changed.connect(func(_c: String) -> void: _warning.add_theme_font_override(&"font", locale.body_font))
 	_warning.modulate.a = 0.0
 	_hud_root.add_child(_warning)
 

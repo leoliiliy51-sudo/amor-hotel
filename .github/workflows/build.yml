@@ -22,6 +22,10 @@ jobs:
         run: |
           curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
           unzip -q godot.zip && sudo mv "Godot_v${GODOT_VERSION}-stable_linux.x86_64" /usr/local/bin/godot
+      - name: Subset fonts like the Web build (so the tofu check sees the shipped glyphs)
+        run: |
+          pip install --quiet fonttools
+          python3 tools/subset_fonts.py --in-place
       - name: Import project
         # the editor occasionally aborts during a cold headless import; a second pass succeeds (same as tools/build_web.sh)
         run: godot --headless --path . --import || godot --headless --path . --import
@@ -32,6 +36,7 @@ jobs:
           grep -q "\[test\] input_advance OK" t1.log
           timeout 120 godot --headless --path . res://scenes/tests/save_roundtrip.tscn | tee t2.log
           grep -q "\[test\] save_roundtrip OK" t2.log
+          if grep "\[fontcheck\] MISSING" t2.log; then echo "::error::missing glyphs (tofu)"; exit 1; fi
       - name: Play day 1 + day 2 (${{ matrix.locale }}, both branches)
         run: |
           set -e
@@ -39,7 +44,11 @@ jobs:
             echo "::group::locale=${{ matrix.locale }} choice=$C"
             timeout 600 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
             grep -q "\[autoplay\] END" run.log
-            ! grep -q "SCRIPT ERROR" run.log
+            grep -q "\[fontcheck\] enabled" run.log   # the tofu guard must actually be running
+            # (`! grep` would not trip `set -e`, so fail explicitly)
+            if grep "SCRIPT ERROR" run.log; then echo "::error::script error"; exit 1; fi
+            # any glyph the fonts can't draw (tofu) fails the build
+            if grep "\[fontcheck\] MISSING" run.log; then echo "::error::missing glyphs (tofu)"; exit 1; fi
             echo "::endgroup::"
           done
 

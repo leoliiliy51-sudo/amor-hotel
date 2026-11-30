@@ -16,6 +16,7 @@ var _ending := false
 func _ready() -> void:
 	_register_dialogic_resources()
 	Locale.set_locale("ko")
+	add_child(load("res://scenes/tests/font_guard.gd").new())
 	Dialogic.Inputs.auto_advance.enabled_forced = true
 	Dialogic.Inputs.auto_advance.fixed_delay = 0.05
 	Dialogic.Inputs.auto_advance.per_character_delay = 0.0
