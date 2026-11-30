@@ -31,6 +31,11 @@ const BODY_SIZE := {"ko": 37, "ja": 36, "en": 42}
 var code := "ko"
 var body_font: Font
 var title_font: Font
+## Slanted body font for [i] in dialogue (the serif chains have no italic cut).
+var italic_font: Font
+## Heavier body text for [b] (and slanted for [b][i]).
+var bold_font: Font
+var bold_italic_font: Font
 ## Latin display face for numerals and ornaments (clock, card corners).
 var display_font: Font
 
@@ -47,6 +52,9 @@ func set_locale(new_code: String) -> void:
 	TranslationServer.set_locale(code)
 	body_font = _make(BODY_CHAIN[code], 500)
 	title_font = _make(TITLE_CHAIN[code], 700)
+	italic_font = _slanted(_make(BODY_CHAIN[code], 500))
+	bold_font = _make(TITLE_CHAIN[code], 700)
+	bold_italic_font = _slanted(_make(TITLE_CHAIN[code], 700))
 	var theme := Theme.new()
 	theme.default_font = body_font
 	theme.default_font_size = BODY_SIZE[code]
@@ -85,3 +93,19 @@ func _make(paths: Array, weight: int) -> FontVariation:
 		var ts := TextServerManager.get_primary_interface()
 		fv.variation_opentype = {ts.name_to_tag("wght"): weight}
 	return fv
+
+
+## Synthetic italic: shear the glyphs, as Godot's docs suggest for fonts without an italic face.
+func _slanted(fv: FontVariation) -> FontVariation:
+	fv.variation_transform = Transform2D(Vector2(1.0, 0.0), Vector2(0.2, 1.0), Vector2.ZERO)
+	return fv
+
+
+## Give a RichTextLabel the locale fonts for plain, [i], [b] and [b][i] text, at one size.
+## (Controls under a CanvasLayer don't inherit the root theme, so set them explicitly.)
+func apply_rich_fonts(label: RichTextLabel, size: int) -> void:
+	for pair in [[&"normal_font", body_font], [&"italics_font", italic_font],
+			[&"bold_font", bold_font], [&"bold_italics_font", bold_italic_font]]:
+		label.add_theme_font_override(pair[0], pair[1])
+	for item in [&"normal_font_size", &"italics_font_size", &"bold_font_size", &"bold_italics_font_size"]:
+		label.add_theme_font_size_override(item, size)

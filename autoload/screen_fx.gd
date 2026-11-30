@@ -109,7 +109,7 @@ const SCENE_CHANGE_HIDES_TEXTBOX := 0.6   # seconds of fade at which the textbox
 
 
 func _setup_scene_changes() -> void:
-	var bgs := Dialogic.Backgrounds
+	var bgs = Dialogic.Backgrounds   # untyped: the autoload has no static type during import
 	bgs.default_transition = SCENE_CHANGE_TRANSITION
 	bgs.background_changed.connect(_on_background_changed)
 

@@ -149,8 +149,7 @@ func _apply_fonts() -> void:
 	var locale := get_node_or_null(^"/root/Locale")
 	if locale == null or _text == null:
 		return
-	_text.add_theme_font_override(&"normal_font", locale.body_font)
-	_text.add_theme_font_size_override(&"normal_font_size", locale.body_size())
+	locale.apply_rich_fonts(_text, locale.body_size())
 	_name_label.add_theme_font_override(&"font", locale.title_font)
 	_name_label.add_theme_font_size_override(&"font_size", 50 if locale.code != "en" else 56)
 	_role_label.add_theme_font_override(&"font", locale.body_font)

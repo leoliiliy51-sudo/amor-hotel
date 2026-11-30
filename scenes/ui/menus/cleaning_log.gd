@@ -383,8 +383,7 @@ class LogRow extends Control:
 		_text.scroll_active = false
 		_text.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		_text.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		_text.add_theme_font_override(&"normal_font", Locale.body_font)
-		_text.add_theme_font_size_override(&"normal_font_size", text_size)
+		Locale.apply_rich_fonts(_text, text_size)
 		_text.add_theme_color_override(&"default_color", body_col)
 		_text.add_theme_constant_override(&"line_separation", 4)
 		_text.text = body
