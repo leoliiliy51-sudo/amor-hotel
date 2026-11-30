@@ -74,6 +74,10 @@ func _start_download(name: String) -> void:
 	# memory and write it to user:// ourselves)
 	_http.download_chunk_size = 256 * 1024
 	_http.use_threads = false
+	# Static hosts (GitHub Pages) gzip .pck on the fly. The browser's fetch already
+	# inflates the body but keeps the `Content-Encoding: gzip` header, so letting
+	# HTTPRequest inflate again fails with RESULT_BODY_DECOMPRESS_FAILED (8).
+	_http.accept_gzip = false
 	add_child(_http)
 	_http.request_completed.connect(_on_done)
 	var err := _http.request(_url)
@@ -100,6 +104,11 @@ func _on_done(result: int, code: int, _headers: PackedStringArray, body: PackedB
 	if result != HTTPRequest.RESULT_SUCCESS or code >= 400:
 		_fail("download failed (%d / HTTP %d) %s" % [result, code, _url])
 		return
+	# Some browsers (Safari) hand over the still-compressed body: inflate it here.
+	if _bytes > 0 and body.size() != _bytes and body.size() > 2 and body[0] == 0x1f and body[1] == 0x8b:
+		var inflated := body.decompress_dynamic(-1, FileAccess.COMPRESSION_GZIP)
+		if inflated.size() == _bytes:
+			body = inflated
 	if _bytes > 0 and body.size() != _bytes:
 		_fail("incomplete download (%d of %d bytes)" % [body.size(), _bytes])
 		return
