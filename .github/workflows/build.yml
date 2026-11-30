@@ -23,7 +23,8 @@ jobs:
           curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
           unzip -q godot.zip && sudo mv "Godot_v${GODOT_VERSION}-stable_linux.x86_64" /usr/local/bin/godot
       - name: Import project
-        run: godot --headless --path . --import
+        # the editor occasionally aborts during a cold headless import; a second pass succeeds (same as tools/build_web.sh)
+        run: godot --headless --path . --import || godot --headless --path . --import
       - name: Self-tests (input advance, save/load round trip)
         run: |
           set -e
