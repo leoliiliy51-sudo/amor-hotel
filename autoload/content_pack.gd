@@ -159,6 +159,11 @@ func _show_veil() -> void:
 	_veil_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_veil_label.add_theme_color_override(&"font_color", Color(1.0, 0.86, 0.55))
 	_veil_label.add_theme_font_size_override(&"font_size", 30)
+	# Controls under a CanvasLayer don't inherit the root theme Locale sets,
+	# so without this the label falls back to the engine font (no Hangul/kana).
+	var locale := get_node_or_null(^"/root/Locale")
+	if locale and locale.body_font:
+		_veil_label.add_theme_font_override(&"font", locale.body_font)
 	_veil_label.size = Vector2(1920, 60)
 	_veil_label.position = Vector2(0, 500)
 	_veil_label.text = tr("ui/content_loading")
