@@ -74,7 +74,7 @@ func bgm(name: String, fade := 1.2) -> void:
 		return
 	current_bgm = name
 	_mirror(&"audio_bgm", name)
-	var stream := _load("bgm_" + name, true) if name != "" else null
+	var stream: AudioStream = _load("bgm_" + name, true) if name != "" else null
 	var old := _bgm_players[_bgm_active]
 	if _bgm_tween:
 		_bgm_tween.kill()
@@ -101,7 +101,7 @@ func amb(name: String, fade := 1.5) -> void:
 	if _amb_tween:
 		_amb_tween.kill()
 	_amb_tween = create_tween()
-	var stream := _load("amb_" + name, true) if name != "" else null
+	var stream: AudioStream = _load("amb_" + name, true) if name != "" else null
 	if stream == null:
 		_amb_tween.tween_property(_amb_player, "volume_db", -80.0, fade)
 		_amb_tween.tween_callback(_amb_player.stop)
@@ -148,14 +148,14 @@ func _load(file: String, looping: bool) -> AudioStream:
 	var key := file + ("#loop" if looping else "")
 	if _cache.has(key):
 		return _cache[key]
-	for ext in EXTS:
-		var path := DIR + file + "." + ext
+	for ext: String in EXTS:
+		var path: String = DIR + file + "." + ext
 		if ResourceLoader.exists(path):
 			var s: AudioStream = load(path)
 			if s == null:
 				continue
 			if looping:
-				s = s.duplicate()
+				s = s.duplicate() as AudioStream
 				if "loop" in s:
 					s.set("loop", true)
 				elif s is AudioStreamWAV:
