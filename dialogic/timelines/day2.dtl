@@ -13,8 +13,10 @@ set {night2.visits} = 0
 set {night2.rescued} = 0
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
+do Sound.bgm("reality", 2.0)
 오후 두 시. 반지하 원룸의 창으로 남의 발목들이 지나갔다. #id:d2o001
 어제 받은 시급으로 월세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
+do Sound.sfx("phone_buzz")
 〈앨리〉 오늘도 출근? 너 어제 편의점에서 명란 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
 〈앨리〉 근데 진짜 괜찮은 데 맞지? 이상하면 그만둬. 돈은 또 벌면 되잖아. #id:d2o004
 또 벌면 된다. 앨리는 그런 말을 쉽게 한다. 나는 그런 말을 할 자격이 없다고 생각해 왔다. #id:d2o005
@@ -28,6 +30,7 @@ set {night2.rescued} = 0
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋ 그 말이 제일 수상함. #id:d2o011
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
 밤 11시 40분. 프런트 맞은편 벽에, 어제는 미처 못 본 초상화가 걸려 있었다. #id:d2o012
 청소부 앞치마를 두른 여자가 정문 쪽을 보고 있었다. 액자 아래 작은 명패. 문을 보는 여인. #id:d2o013
 수칙 4는 복도의 초상화 이야기였다. 로비는 괜찮겠지. 이상하게 발이 떨어지지 않았다. #id:d2o014
@@ -47,6 +50,7 @@ char_manager (lazy): …오래된 그림이야. 이 호텔에선 오래된 건 �
 	char_manager (lazy): 있지. 그림들은 수칙을 아주 잘 지켜. 움직이질 않으니까. #id:d2o023
 char_manager (lazy): 자, 어제 시급. 현금이다. 그리고 수칙서에 한 장 붙었더라. 오너님이 부지런하셔. #id:d2o024
 leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("page_turn")
 새 장에는 어제와 같은 필체로 한 줄이 적혀 있었다. #id:d2o025
 수칙 6 신설. 로비의 초상화 앞에서 걸음을 멈추지 말 것. #id:d2o026
 char_owner: [i]앨리스 님의 안전을 위해 추가하였습니다. — 오너[/i] #id:d2o027
@@ -59,6 +63,7 @@ do ScreenFX.midnight_begin()
 do GameState.enter_wonderland()
 do ScreenFX.midnight_reveal()
 [wait time="0.4"]
+do Sound.bgm("wonderland", 2.0)
 원더랜드의 로비에서, 그 초상화는 보이지 않았다. 액자가 걸려 있던 자리엔 벽지의 덩굴무늬만 있었다. #id:d2o031
 join char_rabbit (sweet) center [animation="fade in up" length="0.6"]
 char_rabbit (sweet): 1분 늦었죠? 오늘도요. 다시 와 주셨네요, 스위티. #id:d2o032
@@ -80,6 +85,8 @@ if {current_minute} >= 270:
 	손목시계는 세상보다 늦게 가는 것 같았다. 서둘러야 한다. #id:d2h011
 else:
 	빈 액자 앞을 지나쳤다. 명패의 Alice가, 어쩐지 아까보다 반짝였다. #id:d2h012
+do Sound.bgm("wonderland")
+do Sound.amb("")
 다음은 어디로 갈까. #id:d2h013
 - 로비로 돌아간다 | [if {night2.visits} >= 3 or {current_minute} >= 270] [else="hide"] #id:d2h014
 	jump return_lobby
@@ -96,6 +103,7 @@ else:
 
 label hub_first
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
+do Sound.bgm("wonderland")
 직원용 복도의 초상화들은 어제와 같았다. 하나만 빼고. #id:d2h001
 줄 맨 끝에 금박 액자가 하나 늘어 있었다. 안은 비어 있었다. 명패에는 Alice. #id:d2h002
 빈 액자와는 눈을 맞출 수 없다. 그런데도 시선을 피하게 되었다. #id:d2h003
@@ -112,6 +120,8 @@ label owner_call
 set {night2.call} = 1
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
 do GameState.advance_time(10)
+do Sound.amb("")
+do Sound.sfx("phone_ring")
 복도 끝 벽걸이 전화가 울렸다. 이 호텔에 전화선이 남아 있을 리 없는데. #id:d2c001
 수화기 너머는 아주 조용했다. 숨소리도, 잡음도 없이. #id:d2c002
 char_owner: [i]앨리스 님. 둘째 밤을 축하드립니다.[/i] #id:d2c003
@@ -127,6 +137,7 @@ char_owner: [i]호텔은, 오래 머무는 분을 사랑합니다.[/i] #id:d2c00
 	set {reality_anchor} += 1
 	set {encroachment} += 1
 	char_owner: [i]앨리스 님이 원하시는 만큼.[/i] #id:d2c011
+do Sound.sfx("phone_hangup")
 뚜. 전화가 끊겼다. 다이얼 옆 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d2c012
 jump hub
 
@@ -150,6 +161,9 @@ set {night2.rabbit} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_royal_suite.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.sfx("elevator")
+do Sound.bgm("rabbit")
+do Sound.amb("ticking")
 스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 내가 앉았던 자리 앞에. #id:d2r001
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 스위티 자리예요. 의자는 계속 데워 뒀어요. 식으면 안 되니까요. #id:d2r002
@@ -173,6 +187,7 @@ char_rabbit (teasing): 오늘은 마카롱도 구웠어요. 한 입만, 네? #id
 do GameState.advance_time(20)
 엽서들을 하나씩 닦았다. 그는 내 손이 닿은 엽서를 한 장 한 장 원래 자리에 다시 꽂았다. #id:d2r012
 char_rabbit (worried): 다들 또 온다고 했어요. 그래서 저는 ‘또’라는 말이 제일 무서워요. #id:d2r013
+do Sound.sfx("watch_tick")
 char_rabbit (sweet): 그 손목시계, 제가 맡아 둘까요? 그럼 6시가 언제인지 신경 쓰지 않아도 되잖아요. #id:d2r014
 그는 웃고 있었다. 그런데 그 시선은 내 손목에서 떨어지지 않았다. #id:d2r015
 - 시계는 못 드려요. 대신, 내일 봐요. #id:d2r016
@@ -195,6 +210,7 @@ set {night2.jester} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("jester")
 카니발 홀 무대 위에 의자가 딱 하나 놓여 있었다. 객석 쪽이 아니라 무대 쪽을 향해서. #id:d2j001
 join char_jester (grin) center [animation="fade in down" length="0.5"]
 char_jester (grin): 아가씨 전용 관객석! 오늘은 앞자리야. 도망 못 가게. #id:d2j002
@@ -240,6 +256,8 @@ set {night2.knight} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("knight")
+do Sound.sfx("armor")
 세 번째 층계참의 문 앞에서, 기사는 이미 기다리고 있었다. #id:d2k001
 join char_knight (idle) center [animation="fade in" length="0.7"]
 char_knight (idle): 왔군. 오늘은 계단부터 연습한다. #id:d2k002
@@ -262,6 +280,7 @@ char_knight (guard): 여기서 로비까지. 네 시계로 잰다. #id:d2k003
 	char_knight (blush_turn): ……. #id:d2k011
 	char_knight (guard): …실전에서만 업는다. 연습은 네 발로. #id:d2k012
 do GameState.advance_time(20)
+do Sound.sfx("bolt")
 돌아온 숨겨진 복도에서, 그는 계단 쪽 문을 닫고 빗장을 질렀다. #id:d2k013
 char_knight (downcast): 늦게 보낸 사람이 있었다. 계단 하나 차이로. #id:d2k014
 char_knight (guard): 여긴 안전하다. 아무것도 못 들어온다. 6시까지 여기 있어. 종 치기 직전에 내가 업고 뛴다. #id:d2k015
@@ -270,6 +289,7 @@ char_knight (guard): 여긴 안전하다. 아무것도 못 들어온다. 6시까
 	set {affection_knight} += 4
 	set {reality_anchor} += 1
 	char_knight (downcast): …그래. 네 발로 가는 게 맞다. #id:d2k018
+	do Sound.sfx("bolt")
 	철컥. 빗장이 풀렸다. 그는 문 옆에 서서, 내가 지나갈 때까지 고개를 숙이고 있었다. #id:d2k019
 - 문 열어요. 지금요. #id:d2k020
 	set {reality_anchor} += 4
@@ -288,6 +308,7 @@ set {night2.phantom} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("phantom")
 0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 허밍하던 자리였다. #id:d2a001
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
 char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까? #id:d2a002
@@ -342,11 +363,15 @@ if {current_minute} >= 330:
 else:
 	괘종시계 아래 소파에서, 날개가 반쯤 접힌 채 사장님이 하품을 했다. #id:d2e002
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.amb("")
+do Sound.sfx("wings")
+do Sound.bgm("lobby_night")
 char_manager (harpy_wings): 둘째 날도 무사 귀환. 장하다, 우리 알바생. #id:d2e003
 char_manager (serious): 오늘 밤, 오너 전화 받았지? #id:d2e004
 char_manager (sigh): …그 양반 말은 수칙서보다 반만 믿어. 아니, 반의반. #id:d2e005
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
 여섯 번째 종. 원더랜드가 썰물처럼 빠져나갔다. #id:d2e006
 do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
@@ -361,6 +386,8 @@ do ScreenFX.bell(6)
 do ScreenFX.glitch(0.9, 1.0)
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
+do Sound.amb("")
+do Sound.sfx("wings")
 char_manager (harpy_wings): 이틀 연속이냐, 꼬맹이! 손 내밀어! #id:d2e011
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
@@ -376,8 +403,11 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
 여섯 번째 종을, 로비가 아닌 곳에서 들었다. #id:d2e020
 do ScreenFX.glitch(1.0, 1.4)
+do Sound.sfx("shock")
 손목시계가 멈췄다. 1분 늦은 채로. 그리고 나도. #id:d2e021
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
@@ -393,6 +423,7 @@ leave --All-- [animation="fade out" length="0.6"]
 로비를 나서다가, 문을 보는 여인 앞을 지났다. 수칙 6. 걸음을 멈추지 말 것. #id:d2m001
 멈추지 않았다. 그런데 문을 나서는 내 등에, 그 시선이 닿는 것 같았다. #id:d2m002
 [background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
 첫차에서 앨리에게 문자를 보냈다. #id:d2m003
 〈나〉 오늘 이상한 거 하나 있었어. 그림이 나를 보는 것 같았어. #id:d2m004
 〈앨리〉 오 진짜 말했네. 약속 지키는 사람 멋있다. 그림은 원래 보는 거야 바보야. #id:d2m005

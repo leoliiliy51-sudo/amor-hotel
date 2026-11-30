@@ -68,6 +68,7 @@ func open(id: StringName, args: Dictionary = {}) -> Control:
 	_update_pause()
 	if node.has_method(&"open_menu"):
 		node.call(&"open_menu", merged)
+	Sound.ui("select")
 	menu_opened.emit(id)
 	return node
 
@@ -82,6 +83,7 @@ func close(node: Control) -> void:
 	if idx < 0 or _closing:
 		return
 	_closing = true
+	Sound.ui("cancel")
 	var id: StringName = _stack[idx].id
 	if node.has_method(&"close_menu"):
 		await node.call(&"close_menu")

@@ -97,6 +97,8 @@ func shake(strength := 14.0, duration := 0.4) -> void:
 
 
 func glitch(amount := 0.6, duration := 0.5) -> void:
+	if amount >= 0.5:
+		Sound.sfx("glitch", -10.0)
 	_glitch = amount * _strength()
 	var t := create_tween()
 	t.tween_property(self, "_glitch", 0.0, duration).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_IN)
@@ -152,6 +154,7 @@ func closeup_end(character: String, duration := 0.4) -> void:
 
 ## Time turning backwards: violet flash, reverse glitch, "-N min" floater.
 func rewind(minutes := 50) -> void:
+	Sound.sfx("rewind")
 	flash("violet", 0.55, 0.9)
 	glitch(0.8, 1.1)
 	shake(10.0, 0.6)
@@ -168,6 +171,7 @@ func _portrait(character: String) -> Node:
 
 ## Midnight bell: `count` strikes of gold light and a low shake.
 func bell(count := 3) -> void:
+	Sound.sfx("bell")
 	for i in count:
 		flash(Color(1.0, 0.86, 0.55), 0.32, 0.55)
 		shake(7.0, 0.35)
@@ -176,6 +180,7 @@ func bell(count := 3) -> void:
 
 ## Freeze the current frame under the wipe overlay.
 func midnight_begin() -> void:
+	Sound.sfx("midnight_shift")
 	if DisplayServer.get_name() == "headless":
 		return  # no framebuffer to capture (CI smoke test)
 	await RenderingServer.frame_post_draw

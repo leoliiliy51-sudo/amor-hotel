@@ -21,8 +21,9 @@ PRESETS = ROOT / "export_presets.cfg"
 MANIFEST = ROOT / "content_manifest.cfg"
 
 # heavy art streamed after the title appears; title art and CG thumbnails stay in the boot pack
-CONTENT_GLOBS = ["assets/characters/*/packed/*.webp", "assets/bg/*.webp", "assets/cg/*.webp"]
-KEEP_IN_BOOT = {"assets/bg/bg_title.webp"}
+CONTENT_GLOBS = ["assets/characters/*/packed/*.webp", "assets/bg/*.webp", "assets/cg/*.webp",
+                 "assets/audio/bgm_*.ogg", "assets/audio/amb_*.ogg"]
+KEEP_IN_BOOT = {"assets/bg/bg_title.webp", "assets/audio/bgm_title.ogg"}
 
 
 def content_files() -> list[str]:

@@ -32,6 +32,7 @@ Settings="*res://autoload/settings.gd"
 Menus="*res://autoload/menus.gd"
 LogBook="*res://autoload/log_book.gd"
 ContentPack="*res://autoload/content_pack.gd"
+Sound="*res://autoload/sound.gd"
 
 [dialogic]
 
@@ -51,6 +52,8 @@ variables={
 "affection_jester": 0,
 "affection_knight": 0,
 "affection_rabbit": 0,
+"audio_amb": "",
+"audio_bgm": "",
 "current_minute": 0,
 "encroachment": 0,
 "fx": {

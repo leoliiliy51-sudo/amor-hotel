@@ -54,6 +54,8 @@ func _ready() -> void:
 	mouse_exited.connect(_set_hover.bind(false))
 	focus_entered.connect(_set_hover.bind(true))
 	focus_exited.connect(_set_hover.bind(false))
+	mouse_entered.connect(func() -> void: Sound.ui("hover"))
+	focus_entered.connect(func() -> void: Sound.ui("hover"))
 
 
 func set_choice_text(new_text: String) -> void:

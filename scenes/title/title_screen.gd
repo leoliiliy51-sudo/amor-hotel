@@ -76,6 +76,7 @@ var _last_focus: Button
 func _ready() -> void:
 	set_anchors_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_PASS
+	Sound.bgm("title", 2.0)
 	_build()
 	_relabel()
 	if has_node(^"/root/Locale"):

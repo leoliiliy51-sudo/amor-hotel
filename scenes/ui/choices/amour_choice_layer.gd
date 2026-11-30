@@ -99,6 +99,7 @@ func _on_question_shown(_info: Dictionary) -> void:
 
 
 func _on_choice_selected(info: Dictionary) -> void:
+	Sound.ui("select", -3.0)
 	var shown := _visible_cards()
 	var idx := int(info.get("button_index", 1)) - 1
 	if idx >= 0 and idx < shown.size():

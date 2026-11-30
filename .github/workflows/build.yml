@@ -8,6 +8,8 @@ on:
 
 env:
   GODOT_VERSION: 4.7.2
+  # set only when the repo has the AUDIO_REPO_TOKEN secret (read access to the private audio repo)
+  AUDIO_TOKEN: ${{ secrets.AUDIO_REPO_TOKEN }}
 
 jobs:
   smoke-test:
@@ -18,6 +20,14 @@ jobs:
         locale: [ko, en, ja]
     steps:
       - uses: actions/checkout@v4
+      - name: Fetch the audio pack (private repo; skipped until AUDIO_REPO_TOKEN is set)
+        if: env.AUDIO_TOKEN != ''
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: leoliiliy51-sudo/amor-hotel-audio
+          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          path: assets/audio
       - name: Install Godot ${{ env.GODOT_VERSION }}
         run: |
           curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
@@ -67,6 +77,14 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Fetch the audio pack (private repo; skipped until AUDIO_REPO_TOKEN is set)
+        if: env.AUDIO_TOKEN != ''
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          repository: leoliiliy51-sudo/amor-hotel-audio
+          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          path: assets/audio
       - name: Install Godot + export templates
         run: |
           curl -sSL -o godot.zip "https://github.com/godotengine/godot-builds/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"

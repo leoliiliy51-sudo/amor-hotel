@@ -12,11 +12,14 @@ set {night1.tower} = 0
 set {night1.visits} = 0
 set {night1.rescued} = 0
 [wait time="0.8"]
+do Sound.bgm("reality", 2.0)
 막차 버스 창에 비친 얼굴은 오늘도 별 표정이 없었다. #id:d1o001
+do Sound.sfx("phone_buzz")
 휴대폰이 두 번 울렸다. 은행, 그리고 집주인. #id:d1o002
 〈은행〉 이번 달 상환 예정 금액은 412,000원입니다. #id:d1o003
 대출 명의자는 나. 돈을 빌린 사람은 아버지. 아버지가 지금 어디 있는지는 은행도 나도 모른다. #id:d1o004
 〈집주인〉 월세 이번 주까지예요~ #id:d1o005
+do Sound.sfx("phone_buzz")
 세 번째 진동. 앨리였다. 편의점 야간 알바 동기. #id:d1o006
 〈앨리〉 야 진짜 호텔 야간 붙었냐? 시급 두 배면 사기 아님? 무슨 일 있으면 바로 전화해. 나 6시까지 편의점임. #id:d1o007
 - 〈나〉 고마워. 끝나면 첫차 타고 들를게. #id:d1o008
@@ -29,6 +32,7 @@ set {night1.rescued} = 0
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋㅋ 점장님한테 말해 둠. 꼭 살아서 와라. #id:d1o013
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
 호텔 아무르. 간판의 R 자 하나에만 불이 들어오지 않았다. 로비는 바깥보다 반 박자 느리게 조용했다. #id:d1o014
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 어이쿠, 시간 칼같네. 네가 새 알바생이구나. #id:d1o015
@@ -63,6 +67,7 @@ do GameState.enter_wonderland()
 do ScreenFX.midnight_reveal()
 [wait time="0.6"]
 join char_rabbit (surprised) center [animation="fade in up" length="0.8"]
+do Sound.bgm("wonderland", 2.0)
 char_rabbit (surprised): 어머, 늦었다— 1분이나. #id:d1o033
 char_rabbit (sweet): 실례했어요. 저는 늘 이래요. 반가워요, 새 청소부님. 스위티라고 불러도 될까요? #id:d1o034
 char_rabbit (teasing): 여기 오는 분들은 다 스위티예요. 기억하기 쉽거든요. #id:d1o035
@@ -70,6 +75,7 @@ char_rabbit (teasing): 여기 오는 분들은 다 스위티예요. 기억하기
 char_rabbit (sweet): 수칙서 받으셨죠? 꼭 읽어 보세요. 제일 재미있는 건 여백이지만요. #id:d1o037
 leave char_rabbit [animation="fade out down" length="0.5"]
 딸깍. 회중시계 뚜껑이 닫히는 소리와 함께, 그는 1분 늦게 사라졌다. #id:d1o038
+do Sound.sfx("page_turn")
 수칙서를 펼쳤다. 첫 장은 손글씨 편지였다. #id:d1o039
 char_owner: [i]앨리스 님, 호텔 아무르에 오신 것을 환영합니다. 아래의 수칙은 모두 앨리스 님을 지키기 위한 것입니다.[/i] #id:d1o040
 수칙 1. 근무는 자정부터 새벽 6시까지. 6시 종이 울리기 전에 반드시 로비로 돌아올 것. #id:d1o041
@@ -97,6 +103,8 @@ elif {night1.visits} >= 2:
 	카트 바구니에 수상한 기념품이 늘었다. 이 호텔에서 멀쩡한 건 아무것도 없다. #id:d1h012
 else:
 	액자 속 앞치마들 앞을 다시 지나쳤다. 눈은 바닥에 둔 채로. #id:d1h013
+do Sound.bgm("wonderland")
+do Sound.amb("")
 다음은 어디로 카트를 밀까. #id:d1h014
 - 로비로 돌아간다 | [if {night1.visits} >= 3 or {current_minute} >= 270] [else="hide"] #id:d1h015
 	jump return_lobby
@@ -115,6 +123,7 @@ else:
 
 label hub_first
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
+do Sound.bgm("wonderland")
 직원용 복도 양쪽 벽에 초상화가 줄지어 걸려 있었다. 모두 같은 앞치마를 둘렀다. #id:d1h001
 액자 아래 명패는 하나같이 같은 이름이었다. Alice. Alice. Alice. #id:d1h002
 수칙 4. 눈을 맞추지 말 것. 나는 시선을 카트 손잡이에 고정했다. #id:d1h003
@@ -149,6 +158,9 @@ set {night1.rabbit} = 1
 set {night1.visits} += 1
 [background arg="res://assets/bg/bg_royal_suite.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.sfx("elevator")
+do Sound.bgm("rabbit")
+do Sound.amb("ticking")
 엘리베이터는 버튼을 누르기도 전에 최상층에서 열렸다. 홍차 향과 수백 개의 초침 소리가 밀려 나왔다. #id:d1r001
 join char_rabbit (surprised) center [animation="fade in up" length="0.5"]
 char_rabbit (surprised): 어머, 와 주셨네요. 저보다 1분이나 일찍. #id:d1r002
@@ -183,6 +195,7 @@ do GameState.advance_time(20)
 char_rabbit (cold): 그건 치우지 마세요. #id:d1r017
 char_rabbit (sweet): 손님들이 두고 간 약속이에요. 다들 또 온다고 했거든요. 오시면 보여 드려야죠. #id:d1r018
 엽서는 누렇게 바래 있었다. 아주 오래, 아무도 오지 않은 약속들이었다. #id:d1r019
+do Sound.sfx("watch_tick")
 char_rabbit (teasing): 그런데 스위티. 그 손목시계, 1분 빠르네요. 제 거랑 맞춰 드릴까요? #id:d1r020
 - 맞춰 주세요. #id:d1r021
 	set {affection_rabbit} += 4
@@ -207,6 +220,7 @@ set {night1.jester} = 1
 set {night1.visits} += 1
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("jester")
 연회장 문을 밀자 색종이가 눈보라처럼 쏟아졌다. 텅 빈 무대에서 손풍금이 혼자 왈츠를 켜고 있었다. #id:d1j001
 join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. #id:d1j002
@@ -248,6 +262,7 @@ char_jester (grin): 그러니까 아가씨는 집에 가지 마. …농담! 아�
 	set {reality_anchor} += 1
 	char_jester (laugh): 월세! 아가씨 진짜 웃기다. 본인은 하나도 안 웃으면서! #id:d1j025
 char_jester (grin): 자, 선물. 행운의 카드야. 길을 잃으면 던져. 내가 데리러 갈게. #id:d1j026
+do Sound.sfx("card_flip")
 그가 내민 건 붉은 다이아몬드가 그려진 조커 카드였다. #id:d1j027
 char_jester (laugh): 또 와, 청소부 아가씨. 다음엔 꼭 웃게 해 줄게! #id:d1j028
 leave char_jester [animation="fade out up" length="0.5"]
@@ -258,8 +273,10 @@ set {night1.knight} = 1
 set {night1.visits} += 1
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("knight")
 비상계단 세 번째 층계참. 도면에 없는 문 너머로, 촛불이 끝없이 늘어선 복도가 뻗어 있었다. #id:d1k001
 join char_knight (guard) center [animation="fade in" length="0.7"]
+do Sound.sfx("armor")
 철컥. 어둠 속에서 검은 갑옷의 기사가 길을 막아섰다. #id:d1k002
 char_knight (guard): 돌아가. 여긴 청소할 곳이 아니다. #id:d1k003
 작업 지시서에는 분명히 적혀 있었다. 비상계단, 숨겨진 복도. #id:d1k004
@@ -285,6 +302,7 @@ do GameState.advance_time(20)
 char_knight (alert): 엎드려! #id:d1k015
 do ScreenFX.shake(22.0, 0.6)
 do ScreenFX.flash(Color({fx.steel}), 0.55, 0.45)
+do Sound.sfx("shock")
 그림자가 덮쳐 오는 순간, 망토 자락이 시야를 가렸다. 기사가 몸으로 그것을 받아 냈다. #id:d1k016
 char_knight (guard): …괜찮아. 길 잃은 한 시간짜리 그림자다. #id:d1k017
 char_knight (alert): 지금 몇 시지. #id:d1k018
@@ -312,6 +330,7 @@ set {night1.phantom} = 1
 set {night1.visits} += 1
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("phantom")
 지하 1층, 0번 연회장. 존재하지 않는다고 배운 층의, 존재하지 않는 방. #id:d1a001
 오르간이 같은 소절을 되풀이하고 있었다. 마지막 한 음 직전에서 매번 처음으로 돌아갔다. #id:d1a002
 join char_arthur (melancholy) center [animation="fade in up" length="0.6"]
@@ -359,6 +378,8 @@ set {night1.tower} = 1
 set {night1.visits} += 1
 [background arg="res://assets/bg/bg_clocktower.webp" fade="1.2" wait="true"]
 do GameState.advance_time(15)
+do Sound.bgm("clocktower")
+do Sound.amb("ticking")
 수칙 5. 시계탑에는 올라가지 말 것. 그 문장이 떠오른 건 마지막 계단을 밟은 뒤였다. #id:d1t001
 거대한 톱니바퀴가 머리 위에서 맞물려 돌았다. 문자판의 숫자는 열셋이었다. #id:d1t002
 join char_rabbit (cold) center [animation="fade in" length="0.6"]
@@ -405,6 +426,9 @@ elif {current_minute} < 270:
 else:
 	카트 바퀴 소리가 로비에 길게 울렸다. 괘종시계 아래 소파에 누군가 다리를 꼬고 앉아 있었다. #id:d1e003
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.amb("")
+do Sound.sfx("wings")
+do Sound.bgm("lobby_night")
 char_manager (harpy_wings): 어이구, 우리 알바생. 무사히 돌아왔네. #id:d1e004
 등 뒤로 펼쳐진 거대한 검은 날개가 샹들리에 빛을 통째로 가리고 있었다. #id:d1e005
 char_manager (grin): 놀랐어? 밤에는 좀 이래. 둥지 지키는 새는 덩치가 커야 하거든. #id:d1e006
@@ -412,6 +436,7 @@ if {current_minute} >= 330:
 	char_manager (sigh): …아슬아슬했다, 꼬맹이. 다음엔 내 심장 좀 떨어지게 하지 마. #id:d1e007
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
 여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다. #id:d1e008
 do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
@@ -427,6 +452,8 @@ do ScreenFX.bell(6)
 첫 번째 종이 울렸을 때, 로비는 아직 세 층 아래에 있었다. #id:d1e010
 do ScreenFX.glitch(0.9, 1.0)
 복도가 엿가락처럼 늘어났다. 달려도 달려도 출구가 멀어졌다. #id:d1e011
+do Sound.amb("")
+do Sound.sfx("wings")
 그때, 검은 깃털이 폭풍처럼 쏟아졌다. #id:d1e012
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
@@ -446,8 +473,11 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
 여섯 번째 종소리를, 로비가 아닌 곳에서 들었다. #id:d1e020
 do ScreenFX.glitch(1.0, 1.4)
+do Sound.sfx("shock")
 발끝부터 감각이 사라졌다. 물감 냄새가 났다. 숨을 쉬려는데, 숨 쉬는 법이 생각나지 않았다. #id:d1e021
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
@@ -461,7 +491,9 @@ do GameState.leave_wonderland()
 label morning
 leave --All-- [animation="fade out" length="0.6"]
 [background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
 첫차는 텅 비어 있었다. 손잡이를 잡은 손에서 아직 걸레 냄새가 났다. #id:d1m001
+do Sound.sfx("store_chime")
 편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다. #id:d1m002
 〈앨리〉 살아 왔네. 어땠어? #id:d1m003
 뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 투구 속이 빈 기사가 나를 지켰다고? #id:d1m004

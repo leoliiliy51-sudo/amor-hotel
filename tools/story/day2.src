@@ -13,12 +13,14 @@ set {night2.visits} = 0
 set {night2.rescued} = 0
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
+do Sound.bgm("reality", 2.0)
 오후 두 시. 반지하 원룸의 창으로 남의 발목들이 지나갔다. #id:d2o001
 @en Two in the afternoon. Strangers' ankles passed by the window of my semi-basement studio.
 @ja 午後二時。半地下のワンルームの窓を、他人の足首が通り過ぎていく。
 어제 받은 시급으로 월세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
 @en I sent half the rent with last night's wages. The number left in my account was still small. Bigger than yesterday, though.
 @ja 昨日もらった時給で家賃の半分を送った。口座に残った数字は相変わらず小さい。それでも昨日よりは大きかった。
+do Sound.sfx("phone_buzz")
 〈앨리〉 오늘도 출근? 너 어제 편의점에서 명란 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
 @en 〈Ally〉 working again tonight? first time I've seen you make a face, when you ate the cod roe yesterday lol
 @ja 〈アリー〉 今日も出勤？昨日明太子食べてたときの顔、初めて見たわw
@@ -50,6 +52,7 @@ set {night2.rescued} = 0
 	@en 〈Ally〉 lol that's the most suspicious thing you could say.
 	@ja 〈アリー〉 wwそれが一番怪しい。
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
 밤 11시 40분. 프런트 맞은편 벽에, 어제는 미처 못 본 초상화가 걸려 있었다. #id:d2o012
 @en 11:40 p.m. On the wall across from the front desk hung a portrait I hadn't noticed yesterday.
 @ja 夜十一時四十分。フロントの向かいの壁に、昨日は気づかなかった肖像画が掛かっていた。
@@ -95,6 +98,7 @@ char_manager (lazy): 자, 어제 시급. 현금이다. 그리고 수칙서에 �
 @en Here, last night's wages. Cash. And a page got added to the rulebook. The owner's been busy.
 @ja ほら、昨日の時給。現金だ。それと規則書に一枚増えてたぞ。オーナーはまめでね。
 leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("page_turn")
 새 장에는 어제와 같은 필체로 한 줄이 적혀 있었다. #id:d2o025
 @en The new page held a single line in yesterday's handwriting.
 @ja 新しいページには、昨日と同じ筆跡で一行だけ書かれていた。
@@ -119,6 +123,7 @@ do ScreenFX.midnight_begin()
 do GameState.enter_wonderland()
 do ScreenFX.midnight_reveal()
 [wait time="0.4"]
+do Sound.bgm("wonderland", 2.0)
 원더랜드의 로비에서, 그 초상화는 보이지 않았다. 액자가 걸려 있던 자리엔 벽지의 덩굴무늬만 있었다. #id:d2o031
 @en In the Wonderland lobby, the portrait was nowhere to be seen. Where the frame had hung, there was only the vine-patterned wallpaper.
 @ja ワンダーランドのロビーには、あの肖像画が見当たらなかった。額縁が掛かっていた場所には、壁紙の蔦模様があるだけだった。
@@ -150,6 +155,8 @@ else:
 	빈 액자 앞을 지나쳤다. 명패의 Alice가, 어쩐지 아까보다 반짝였다. #id:d2h012
 	@en I passed the empty frame. The Alice on its plate seemed to gleam more than before.
 	@ja 空の額縁の前を通り過ぎた。名札のAliceが、さっきより光って見えた。
+do Sound.bgm("wonderland")
+do Sound.amb("")
 다음은 어디로 갈까. #id:d2h013
 @en Where to next?
 @ja 次はどこへ行こう。
@@ -180,6 +187,7 @@ else:
 
 label hub_first
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
+do Sound.bgm("wonderland")
 직원용 복도의 초상화들은 어제와 같았다. 하나만 빼고. #id:d2h001
 @en The portraits in the staff corridor were the same as yesterday. All but one.
 @ja 従業員用の廊下の肖像画は昨日と同じだった。ひとつを除いて。
@@ -210,6 +218,8 @@ label owner_call
 set {night2.call} = 1
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
 do GameState.advance_time(10)
+do Sound.amb("")
+do Sound.sfx("phone_ring")
 복도 끝 벽걸이 전화가 울렸다. 이 호텔에 전화선이 남아 있을 리 없는데. #id:d2c001
 @en The wall phone at the end of the corridor rang. There was no way this hotel still had a working line.
 @ja 廊下の奥の壁掛け電話が鳴った。このホテルに電話線が残っているはずがないのに。
@@ -247,6 +257,7 @@ char_owner: [i]호텔은, 오래 머무는 분을 사랑합니다.[/i] #id:d2c00
 	char_owner: [i]앨리스 님이 원하시는 만큼.[/i] #id:d2c011
 	@en [i]As much as you wish, Miss Alice.[/i]
 	@ja [i]アリス様のお望みのままに。[/i]
+do Sound.sfx("phone_hangup")
 뚜. 전화가 끊겼다. 다이얼 옆 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d2c012
 @en Click. The line went dead. In the caller display beside the dial, instead of a room number, there was a single 0.
 @ja プツッ。電話が切れた。ダイヤルの横の発信表示には、部屋番号の代わりに0がひとつ浮かんでいた。
@@ -278,6 +289,9 @@ set {night2.rabbit} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_royal_suite.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.sfx("elevator")
+do Sound.bgm("rabbit")
+do Sound.amb("ticking")
 스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 내가 앉았던 자리 앞에. #id:d2r001
 @en Two teacups sat on the suite's table. One in front of the seat I'd taken yesterday.
 @ja スイートのテーブルにティーカップがふたつ置かれていた。ひとつは昨日私が座った席の前に。
@@ -327,6 +341,7 @@ do GameState.advance_time(20)
 char_rabbit (worried): 다들 또 온다고 했어요. 그래서 저는 ‘또’라는 말이 제일 무서워요. #id:d2r013
 @en They all said they'd come again. That's why "again" is the word I fear most.
 @ja みなさん、また来るとおっしゃいました。だから私は「また」という言葉が一番怖いんです。
+do Sound.sfx("watch_tick")
 char_rabbit (sweet): 그 손목시계, 제가 맡아 둘까요? 그럼 6시가 언제인지 신경 쓰지 않아도 되잖아요. #id:d2r014
 @en Shall I hold on to your wristwatch for you? Then you wouldn't have to worry about when six o'clock comes.
 @ja その腕時計、私がお預かりしましょうか？そうすれば六時がいつか、気にしなくて済むでしょう？
@@ -369,6 +384,7 @@ set {night2.jester} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("jester")
 카니발 홀 무대 위에 의자가 딱 하나 놓여 있었다. 객석 쪽이 아니라 무대 쪽을 향해서. #id:d2j001
 @en A single chair sat on the Carnival Hall stage. Facing not the audience, but the stage.
 @ja カーニバルホールの舞台に、椅子がひとつだけ置かれていた。客席ではなく、舞台のほうを向いて。
@@ -462,6 +478,8 @@ set {night2.knight} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("knight")
+do Sound.sfx("armor")
 세 번째 층계참의 문 앞에서, 기사는 이미 기다리고 있었다. #id:d2k001
 @en The knight was already waiting at the door on the third landing.
 @ja 三つ目の踊り場の扉の前で、騎士はもう待っていた。
@@ -508,6 +526,7 @@ char_knight (guard): 여기서 로비까지. 네 시계로 잰다. #id:d2k003
 	@en …I only carry you for real. Practice is on your own feet.
 	@ja ……背負うのは本番だけだ。練習は自分の足で。
 do GameState.advance_time(20)
+do Sound.sfx("bolt")
 돌아온 숨겨진 복도에서, 그는 계단 쪽 문을 닫고 빗장을 질렀다. #id:d2k013
 @en Back in the hidden corridor, he shut the door to the stairs and slid the bolt home.
 @ja 隠し回廊に戻ると、彼は階段側の扉を閉めて閂を掛けた。
@@ -528,6 +547,7 @@ char_knight (guard): 여긴 안전하다. 아무것도 못 들어온다. 6시까
 	char_knight (downcast): …그래. 네 발로 가는 게 맞다. #id:d2k018
 	@en …Right. It's better you go on your own feet.
 	@ja ……そうだな。自分の足で行くのが正しい。
+	do Sound.sfx("bolt")
 	철컥. 빗장이 풀렸다. 그는 문 옆에 서서, 내가 지나갈 때까지 고개를 숙이고 있었다. #id:d2k019
 	@en Clunk. The bolt came free. He stood by the door, head bowed, until I had passed.
 	@ja ガチャリ。閂が外れた。彼は扉の横に立ち、私が通り過ぎるまで頭を垂れていた。
@@ -560,6 +580,7 @@ set {night2.phantom} = 1
 set {night2.visits} += 1
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
+do Sound.bgm("phantom")
 0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 허밍하던 자리였다. #id:d2a001
 @en In the center of the Banquet Hall Zero stage was an X drawn in chalk. Right where I'd stood humming yesterday.
 @ja 第零宴会場の舞台の真ん中に、チョークで描いたバツ印があった。昨日私がハミングしていた場所だった。
@@ -660,6 +681,9 @@ else:
 	@en On the sofa beneath the grandfather clock, the boss yawned, wings half folded.
 	@ja 柱時計の下のソファで、翼を半分たたんだ社長があくびをした。
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.amb("")
+do Sound.sfx("wings")
+do Sound.bgm("lobby_night")
 char_manager (harpy_wings): 둘째 날도 무사 귀환. 장하다, 우리 알바생. #id:d2e003
 @en Safe and sound on the second day, too. Well done, my part-timer.
 @ja 二日目も無事帰還。えらいぞ、うちのバイトちゃん。
@@ -671,6 +695,7 @@ char_manager (sigh): …그 양반 말은 수칙서보다 반만 믿어. 아니,
 @ja ……あの人の言うことは規則書の半分だけ信じな。いや、四分の一だ。
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
 여섯 번째 종. 원더랜드가 썰물처럼 빠져나갔다. #id:d2e006
 @en The sixth bell. Wonderland drained away like an ebbing tide.
 @ja 六つ目の鐘。ワンダーランドが引き潮のように去っていった。
@@ -689,6 +714,8 @@ do ScreenFX.bell(6)
 do ScreenFX.glitch(0.9, 1.0)
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
+do Sound.amb("")
+do Sound.sfx("wings")
 char_manager (harpy_wings): 이틀 연속이냐, 꼬맹이! 손 내밀어! #id:d2e011
 @en Two nights in a row, kiddo?! Give me your hand!
 @ja 二晩連続か、チビ！手を出せ！
@@ -710,10 +737,13 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
 여섯 번째 종을, 로비가 아닌 곳에서 들었다. #id:d2e020
 @en I heard the sixth bell somewhere other than the lobby.
 @ja 六つ目の鐘を、ロビーではない場所で聞いた。
 do ScreenFX.glitch(1.0, 1.4)
+do Sound.sfx("shock")
 손목시계가 멈췄다. 1분 늦은 채로. 그리고 나도. #id:d2e021
 @en My wristwatch stopped. One minute behind. And so did I.
 @ja 腕時計が止まった。一分遅れたまま。そして、私も。
@@ -741,6 +771,7 @@ leave --All-- [animation="fade out" length="0.6"]
 @en I didn't stop. But as I went out the door, I could almost feel her gaze on my back.
 @ja 止まらなかった。けれど扉を出ていく私の背中に、その視線が届いている気がした。
 [background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
 첫차에서 앨리에게 문자를 보냈다. #id:d2m003
 @en On the first train, I texted Ally.
 @ja 始発でアリーにメッセージを送った。
