@@ -50,6 +50,9 @@ func _ready() -> void:
 		Dialogic.Choices.question_shown.connect(_on_question_shown)
 		Dialogic.timeline_ended.connect(_on_timeline_ended)
 		Dialogic.Text.text_started.connect(_log_text)
+	else:
+		# the story (or a bad end, or "to be continued") is over: back to the title
+		Dialogic.timeline_ended.connect(_return_to_title)
 
 	var direct := args.has("timeline") or args.has("label") or _autoplay
 	if direct and not args.has("menu"):
@@ -139,3 +142,35 @@ func _log_text(info: Dictionary) -> void:
 func _on_timeline_ended() -> void:
 	print("[autoplay] END state=", GameState.snapshot())
 	get_tree().quit()
+
+
+## Fade to black, tidy up the night (wonderland state, clock HUD, music) and
+## open a fresh title screen. Timeline jumps (day1 -> day2 ...) don't end the
+## timeline, so this only runs when the story really stops.
+func _return_to_title() -> void:
+	var layer := CanvasLayer.new()
+	layer.layer = 90
+	add_child(layer)
+	var black := ColorRect.new()
+	black.color = Color(0, 0, 0, 0)
+	black.mouse_filter = Control.MOUSE_FILTER_STOP
+	black.set_anchors_preset(Control.PRESET_FULL_RECT)
+	layer.add_child(black)
+	var t := create_tween()
+	t.tween_property(black, "color:a", 1.0, 1.4).set_trans(Tween.TRANS_SINE)
+	if has_node(^"/root/Sound"):
+		Sound.stop_all(1.4)
+	await t.finished
+	await get_tree().create_timer(0.6).timeout
+	if has_node(^"/root/GameState") and GameState.is_wonderland:
+		GameState.leave_wonderland()
+	if has_node(^"/root/ScreenFX"):
+		ScreenFX.show_hud(false)
+	for child in get_children():
+		if child is Node and child.scene_file_path == TITLE_SCENE:
+			child.queue_free()
+	await get_tree().process_frame
+	_show_title("title")
+	var back := create_tween()
+	back.tween_property(black, "color:a", 0.0, 1.0).set_trans(Tween.TRANS_SINE)
+	back.tween_callback(layer.queue_free)
