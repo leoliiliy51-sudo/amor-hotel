@@ -81,6 +81,18 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Check the audio token (prints only its shape and GitHub's answer, never the value)
+        if: env.AUDIO_TOKEN != ''
+        run: |
+          t="$AUDIO_TOKEN"
+          trimmed="$(printf '%s' "$t" | tr -d '[:space:]')"
+          echo "length=${#t} trimmed_length=${#trimmed} prefix=$(printf '%s' "$trimmed" | cut -c1-11)"
+          [ "$t" != "$trimmed" ] && echo "::warning::AUDIO_REPO_TOKEN contains spaces or line breaks"
+          user=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $trimmed" https://api.github.com/user)
+          repo=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $trimmed" https://api.github.com/repos/leoliiliy51-sudo/amor-hotel-audio)
+          echo "GitHub /user -> $user, /repos/amor-hotel-audio -> $repo"
+          case "$user" in 200) ;; 401) echo "::error::AUDIO_REPO_TOKEN is not a valid token (expired, revoked or mis-pasted): create a new one and update the secret"; exit 1;; esac
+          [ "$repo" = "200" ] || { echo "::error::the token is valid but cannot see leoliiliy51-sudo/amor-hotel-audio: select that repo and Contents: Read-only"; exit 1; }
       - name: Fetch the audio pack (private repo; skipped until AUDIO_REPO_TOKEN is set)
         # no continue-on-error: if the token is set but expired/revoked, the build stops here,
         # so a silent game is never deployed over the current one (renew AUDIO_REPO_TOKEN)
