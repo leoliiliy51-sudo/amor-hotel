@@ -9,6 +9,7 @@ extends DialogicLayoutLayer
 ##   hairline and ornament shift to the speaker's colour
 ## - narration: name block folds away, text turns warm grey
 ## - waiting for input: a clock hand ticks in the corner
+## - text messages (`〈Sender〉 …` lines) go to a phone overlay instead of the band
 
 const BAND_HEIGHT := 300.0
 const TEXT_LEFT := 236.0
@@ -27,6 +28,8 @@ var _text: DialogicNode_DialogText
 var _next: NextHand
 var _speaker_id := "__none__"
 var _accent_color := GOLD
+var _phone: PhoneOverlay
+var _phone_mode := false
 
 
 func _ready() -> void:
@@ -40,6 +43,12 @@ func _ready() -> void:
 	text_system.about_to_show_text.connect(_on_about_to_show_text)
 	text_system.text_started.connect(func(_i: Dictionary) -> void: _next.hide_hand())
 	text_system.text_finished.connect(func(_i: Dictionary) -> void: _next.show_hand())
+	# a reply picked from the choice cards is "sent" from the phone
+	DialogicUtil.autoload().Choices.choice_selected.connect(func(info: Dictionary) -> void:
+		var t := str(info.get("text", ""))
+		if _phone_mode and _phone.is_message(t):
+			_phone.show_line(t, true))
+	DialogicUtil.autoload().timeline_ended.connect(func() -> void: _set_phone_mode(false))
 	var locale := get_node_or_null(^"/root/Locale")
 	if locale:
 		locale.locale_changed.connect(func(_c: String) -> void: _apply_fonts())
@@ -62,6 +71,9 @@ func _build() -> void:
 	_band.offset_top = -BAND_HEIGHT
 	_band.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(_band)
+	_phone = PhoneOverlay.new()
+	_phone.name = "Phone"
+	root.add_child(_phone)
 
 	var shade := TextureRect.new()
 	shade.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -164,7 +176,7 @@ func _on_show() -> void:
 	_ornament.rotation = -PI
 	_ornament.scale = Vector2.ZERO
 	var t := create_tween().set_parallel(true)
-	t.tween_property(_band, "modulate:a", 1.0, 0.35).set_trans(Tween.TRANS_SINE)
+	t.tween_property(_band, "modulate:a", 0.0 if _phone_mode else 1.0, 0.35).set_trans(Tween.TRANS_SINE)
 	t.tween_property(_band, "position:y", _band_rest_y(), 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 	t.tween_property(_hairline, "scale:x", 1.0, 0.7).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT).set_delay(0.12)
 	t.tween_property(_ornament, "rotation", 0.0, 0.6).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT).set_delay(0.05)
@@ -185,6 +197,13 @@ func _on_hide() -> void:
 
 
 func _on_about_to_show_text(info: Dictionary) -> void:
+	var line := str(info.get("text", ""))
+	if _phone.is_message(line):
+		_set_phone_mode(true)
+		var fast := bool(DialogicUtil.autoload().Inputs.auto_skip.enabled)
+		_phone.show_line(line, fast)
+		return
+	_set_phone_mode(false)
 	var character: DialogicCharacter = info.get("character")
 	var id := character.get_identifier() if character else ""
 	_text.add_theme_color_override(&"default_color", IVORY if character else NARRATION)
@@ -277,3 +296,14 @@ class NextHand extends Control:
 		var tail := c + Vector2(0, 6).rotated(_angle)
 		draw_line(tail, tip, Color(0.96, 0.9, 0.78, a), 3.0, true)
 		draw_circle(c, 3.0, Color(0.86, 0.69, 0.38, a))
+
+
+## Text messages: hide the band (the phone shows the line), bring it back after.
+func _set_phone_mode(on: bool) -> void:
+	if on == _phone_mode:
+		return
+	_phone_mode = on
+	var t := create_tween()
+	t.tween_property(_band, "modulate:a", 0.0 if on else 1.0, 0.25)
+	if not on:
+		_phone.close()
