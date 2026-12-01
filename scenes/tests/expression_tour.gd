@@ -43,25 +43,6 @@ update char_jester (gentle)
 update char_jester (annoyed)
 [wait time="0.6"]
 leave char_jester
-join char_knight (idle) center
-[wait time="0.6"]
-update char_knight (idle)
-[wait time="0.6"]
-update char_knight (guard)
-[wait time="0.6"]
-update char_knight (blush_turn)
-[wait time="0.6"]
-update char_knight (kneel)
-[wait time="0.6"]
-update char_knight (alert)
-[wait time="0.6"]
-update char_knight (tilt)
-[wait time="0.6"]
-update char_knight (downcast)
-[wait time="0.6"]
-update char_knight (resolve)
-[wait time="0.6"]
-leave char_knight
 join char_arthur (grace) center
 [wait time="0.6"]
 update char_arthur (grace)

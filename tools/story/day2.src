@@ -6,7 +6,6 @@
 do GameState.start_night()
 set {night2.rabbit} = 0
 set {night2.jester} = 0
-set {night2.knight} = 0
 set {night2.phantom} = 0
 set {night2.call} = 0
 set {night2.visits} = 0
@@ -160,7 +159,7 @@ do Sound.amb("")
 다음은 어디로 갈까. #id:d2h013
 @en Where to next?
 @ja 次はどこへ行こう。
-- 로비로 돌아간다 | [if ({night2.rabbit} == 1 and {night2.jester} == 1 and {night2.knight} == 1 and {night2.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d2h014
+- 로비로 돌아간다 | [if ({night2.rabbit} == 1 and {night2.jester} == 1 and {night2.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d2h014
 @en Head back to the lobby
 @ja ロビーへ戻る
 	jump return_lobby
@@ -172,10 +171,6 @@ do Sound.amb("")
 @en Ground floor · Carnival Hall
 @ja 一階・カーニバルホール
 	jump jester
-- 비상계단 · 숨겨진 복도 | [if {night2.knight} == 0 and {current_minute} < 270] [else="hide"] #id:d2h017
-@en Emergency stairs · Hidden Corridor
-@ja 非常階段・隠し回廊
-	jump knight
 - 지하 1층 · 0번 연회장 | [if {night2.phantom} == 0 and {current_minute} < 270] [else="hide"] #id:d2h018
 @en Basement · Banquet Hall Zero
 @ja 地下一階・第零宴会場
@@ -201,10 +196,6 @@ do Sound.bgm("wonderland")
 @en Ground floor · Carnival Hall
 @ja 一階・カーニバルホール
 	jump jester
-- 비상계단 · 숨겨진 복도 #id:d2h006
-@en Emergency stairs · Hidden Corridor
-@ja 非常階段・隠し回廊
-	jump knight
 - 지하 1층 · 0번 연회장 #id:d2h007
 @en Basement · Banquet Hall Zero
 @ja 地下一階・第零宴会場
@@ -469,108 +460,6 @@ char_jester (grin): …이것도 농담. 그러니까 아가씨 웃는 얼굴은
 leave char_jester [animation="fade out up" length="0.5"]
 jump hub
 
-label knight
-set {night2.knight} = 1
-set {night2.visits} += 1
-[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
-do GameState.advance_time(20)
-do Sound.bgm("knight")
-do Sound.sfx("armor")
-세 번째 층계참의 문 앞에서, 기사는 이미 기다리고 있었다. #id:d2k001
-@en The knight was already waiting at the door on the third landing.
-@ja 三つ目の踊り場の扉の前で、騎士はもう待っていた。
-join char_knight (idle) center [animation="fade in" length="0.7"]
-char_knight (idle): 왔군. 오늘은 계단부터 연습한다. #id:d2k002
-@en You came. Tonight we practice the stairs first.
-@ja 来たか。今日は階段から練習する。
-char_knight (guard): 여기서 로비까지. 네 시계로 잰다. #id:d2k003
-@en From here to the lobby. Timed on your watch.
-@ja ここからロビーまで。お前の時計で計る。
-- 같이 뛰어 줄래요? #id:d2k004
-@en Will you run it with me?
-@ja 一緒に走ってくれますか？
-	set {affection_knight} += 6
-	do GameState.advance_time(10)
-	char_knight (tilt): …나는 갑옷이라 느리다. #id:d2k005
-	@en …I'm slow in this armor.
-	@ja ……俺は甲冑だから遅い。
-	char_knight (blush_turn): 그래도 뛰겠다. 네 옆에서. #id:d2k006
-	@en I'll run anyway. Beside you.
-	@ja それでも走る。お前の横で。
-	쇳소리가 계단을 울렸다. 그는 끝까지 내 반 발짝 뒤에 있었다. 넘어지면 받아 낼 수 있는 거리였다. #id:d2k007
-	@en The clang of metal echoed down the stairwell. He stayed half a step behind me the whole way. Close enough to catch me if I fell.
-	@ja 鉄の音が階段に響いた。彼は最後まで私の半歩後ろにいた。転んだら受け止められる距離だった。
-- 혼자 뛰어 볼게요. 시간 재 줘요. #id:d2k008
-@en I'll run it alone. You time me.
-@ja ひとりで走ってみます。時間を計ってください。
-	set {reality_anchor} += 4
-	set {affection_knight} += 2
-	do GameState.advance_time(10)
-	char_knight (resolve): 3분 40초. …나쁘지 않다. 매일 줄여. #id:d2k009
-	@en Three minutes forty. …Not bad. Shave it down every day.
-	@ja 三分四十秒。……悪くない。毎日縮めろ。
-- 업히는 걸로 연습하면 안 돼요? #id:d2k010
-@en Can't we practice with you carrying me?
-@ja おんぶで練習しちゃだめですか？
-	set {affection_knight} += 4
-	set {encroachment} += 1
-	do GameState.advance_time(5)
-	char_knight (blush_turn): ……. #id:d2k011
-	@en ……
-	@ja ……
-	char_knight (guard): …실전에서만 업는다. 연습은 네 발로. #id:d2k012
-	@en …I only carry you for real. Practice is on your own feet.
-	@ja ……背負うのは本番だけだ。練習は自分の足で。
-do GameState.advance_time(20)
-do Sound.sfx("bolt")
-돌아온 숨겨진 복도에서, 그는 계단 쪽 문을 닫고 빗장을 질렀다. #id:d2k013
-@en Back in the hidden corridor, he shut the door to the stairs and slid the bolt home.
-@ja 隠し回廊に戻ると、彼は階段側の扉を閉めて閂を掛けた。
-char_knight (downcast): 늦게 보낸 사람이 있었다. 계단 하나 차이로. #id:d2k014
-@en There was someone I sent off too late. By one flight of stairs.
-@ja 遅れて送り出した人がいた。階段ひとつの差で。
-char_knight (guard): 여긴 안전하다. 아무것도 못 들어온다. 6시까지 여기 있어. 종 치기 직전에 내가 업고 뛴다. #id:d2k015
-@en It's safe here. Nothing can get in. Stay here until six. Right before the bell, I'll carry you down.
-@ja ここは安全だ。何も入ってこられない。六時までここにいろ。鐘の直前に俺が背負って走る。
-빗장은 안에서 잠겨 있었다. 지키는 것과 가두는 것은, 문 하나 차이였다. #id:d2k016
-@en The bolt was locked from the inside. Guarding and confining were one door apart.
-@ja 閂は内側から掛かっていた。守ることと閉じ込めることは、扉ひとつの差だった。
-- 걱정해 줘서 고마워요. 그래도 문은 열어 줘요. #id:d2k017
-@en Thanks for worrying. But please open the door.
-@ja 心配してくれてありがとう。でも扉は開けてください。
-	set {affection_knight} += 4
-	set {reality_anchor} += 1
-	char_knight (downcast): …그래. 네 발로 가는 게 맞다. #id:d2k018
-	@en …Right. It's better you go on your own feet.
-	@ja ……そうだな。自分の足で行くのが正しい。
-	do Sound.sfx("bolt")
-	철컥. 빗장이 풀렸다. 그는 문 옆에 서서, 내가 지나갈 때까지 고개를 숙이고 있었다. #id:d2k019
-	@en Clunk. The bolt came free. He stood by the door, head bowed, until I had passed.
-	@ja ガチャリ。閂が外れた。彼は扉の横に立ち、私が通り過ぎるまで頭を垂れていた。
-- 문 열어요. 지금요. #id:d2k020
-@en Open the door. Now.
-@ja 扉を開けて。今すぐ。
-	set {reality_anchor} += 4
-	char_knight (alert): …! #id:d2k021
-	@en …!
-	@ja ……！
-	char_knight (kneel): 미안하다. 내가 잘못했다. #id:d2k022
-	@en I'm sorry. I was wrong.
-	@ja すまない。俺が悪かった。
-- 6시까지 여기 있으면, 시급은 누가 줘요? #id:d2k023
-@en If I stay here till six, who's paying my wages?
-@ja 六時までここにいたら、時給は誰が払ってくれるんですか？
-	set {affection_knight} += 3
-	set {encroachment} += 1
-	char_knight (tilt): …시급. #id:d2k024
-	@en …Wages.
-	@ja ……時給。
-	char_knight (idle): 그건 생각 못 했다. 열겠다. 일은 해야지. #id:d2k025
-	@en I hadn't thought of that. I'll open it. You have work to do.
-	@ja それは考えていなかった。開ける。仕事はしないとな。
-leave char_knight [animation="fade out" length="0.7"]
-jump hub
-
 label phantom
 set {night2.phantom} = 1
 set {night2.visits} += 1
@@ -784,10 +673,6 @@ if GameState.leading_route() == "char_jester":
 	주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’ #id:d2m010
 	@en More writing had appeared on the back of the joker card in my pocket. "Name guess #1, wrong! #2, wrong! I'll try again tomorrow~"
 	@ja ポケットのジョーカーの裏に、文字が増えていた。「名前候補一番ハズレ！二番もハズレ！明日また当てるね〜」
-elif GameState.leading_route() == "char_knight":
-	계단을 오를 때마다 시간을 재는 버릇이 생겼다. 우리 집 반지하 계단은 11초였다. #id:d2m011
-	@en I'd picked up a habit of timing every staircase I climbed. The steps down to my semi-basement took eleven seconds.
-	@ja 階段を上るたびに時間を計る癖がついた。うちの半地下の階段は十一秒だった。
 elif GameState.leading_route() == "char_arthur":
 	앞치마 주머니에 접힌 종이가 들어 있었다. 펼치니 목탄으로 그린 내 옆얼굴이었다. 아직 덜 그려진. #id:d2m012
 	@en There was a folded sheet in my apron pocket. Unfolded, it was my profile in charcoal. Not yet finished.

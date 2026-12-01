@@ -258,68 +258,6 @@
    }
   }
  },
- "char_knight": {
-  "canvas": [
-   1152,
-   1536
-  ],
-  "expressions": {
-   "idle": {
-    "image": "res://assets/characters/knight/packed/knight_idle.webp"
-   },
-   "guard": {
-    "image": "res://assets/characters/knight/packed/knight_guard.webp",
-    "blink": "res://assets/characters/knight/packed/knight_guard_blink.webp",
-    "blink_pos": [
-     469,
-     170
-    ]
-   },
-   "blush_turn": {
-    "image": "res://assets/characters/knight/packed/knight_blush_turn.webp",
-    "blink": "res://assets/characters/knight/packed/knight_blush_turn_blink.webp",
-    "blink_pos": [
-     682,
-     197
-    ]
-   },
-   "kneel": {
-    "image": "res://assets/characters/knight/packed/knight_kneel.webp",
-    "blink": "res://assets/characters/knight/packed/knight_kneel_blink.webp",
-    "blink_pos": [
-     571,
-     511
-    ]
-   },
-   "alert": {
-    "image": "res://assets/characters/knight/packed/knight_alert.webp",
-    "blink": "res://assets/characters/knight/packed/knight_alert_blink.webp",
-    "blink_pos": [
-     476,
-     152
-    ]
-   },
-   "tilt": {
-    "image": "res://assets/characters/knight/packed/knight_tilt.webp",
-    "blink": "res://assets/characters/knight/packed/knight_tilt_blink.webp",
-    "blink_pos": [
-     487,
-     141
-    ]
-   },
-   "downcast": {
-    "image": "res://assets/characters/knight/packed/knight_downcast.webp",
-    "blink": "res://assets/characters/knight/packed/knight_downcast_blink.webp",
-    "blink_pos": [
-     636,
-     328
-    ]
-   },
-   "resolve": {
-    "image": "res://assets/characters/knight/packed/knight_resolve.webp"
-   }
-  }
- },
  "char_arthur": {
   "canvas": [
    1152,

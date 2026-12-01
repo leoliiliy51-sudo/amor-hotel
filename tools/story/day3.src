@@ -1,6 +1,6 @@
 # Day 3 — the third night: route lock. Generated from tools/story/day3.src.
-# Public schedule (day 3–4): the route lead's first stain (his past); the knight reacts to the heroine's face.
-# The owner assigns "one guest to look after": the player picks a key card = the route ({route}: 1 rabbit, 2 jester, 3 knight, 4 phantom).
+# Public schedule (day 3–4): the route lead's first stain (his past); the manager reacts to the heroine's face.
+# The owner assigns "one guest to look after": the player picks a key card = the route ({route}: 1 rabbit, 2 jester, 3 phantom).
 # Stain: [erase] affection++, encroachment+ / [give back] affection+, reality+, true flag.
 # Still no madness expressions (day 6); obsession only as a skewed line. Nickname tier 2 at affection >= 30.
 do GameState.start_night()
@@ -102,17 +102,13 @@ char_owner: [i]한 분의 손님만, 정성껏 모셔 주십시오. 손님들께
 @en [i]Look after one guest only, and with all your heart. It is what the guests wish as well.[/i]
 @ja [i]お一人のお客様だけを、心を込めてお世話ください。お客様方もそれを望んでおられます。[/i]
 do Sound.sfx("phone_hangup")
-뚜. 프런트 위에 열쇠 네 개가 놓여 있었다. 금빛 회중시계가 달린 열쇠, 붉은 다이아 장식, 녹슨 쇠 열쇠, 오선지가 감긴 열쇠. #id:d3o025
-@en Click. Four keys lay on the front desk. One with a gold pocket-watch fob, one with a red diamond, a rusted iron key, and one wrapped in a strip of staff paper.
-@ja プツッ。フロントの上に鍵が四本置かれていた。金の懐中時計がついた鍵、赤いダイヤの飾り、錆びた鉄の鍵、五線紙が巻かれた鍵。
+뚜. 프런트 위에 열쇠 세 개가 놓여 있었다. 금빛 회중시계가 달린 열쇠, 붉은 다이아 장식, 오선지가 감긴 열쇠. #id:d3o025
+@en Click. Three keys lay on the front desk. One with a gold pocket-watch fob, one with a red diamond, and one wrapped in a strip of staff paper.
+@ja プツッ。フロントの上に鍵が三本置かれていた。金の懐中時計がついた鍵、赤いダイヤの飾り、五線紙が巻かれた鍵。
 if GameState.leading_route() == "char_jester":
 	붉은 다이아 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼. #id:d3o026
 	@en Only the red-diamond key was warm, as if someone had been holding it until a moment ago.
 	@ja 赤いダイヤの鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
-elif GameState.leading_route() == "char_knight":
-	녹슨 쇠 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼. #id:d3o027
-	@en Only the rusted iron key was warm, as if someone had been holding it until a moment ago.
-	@ja 錆びた鉄の鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
 elif GameState.leading_route() == "char_arthur":
 	오선지가 감긴 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼. #id:d3o028
 	@en Only the key wrapped in staff paper was warm, as if someone had been holding it until a moment ago.
@@ -129,9 +125,6 @@ elif {debug_route} == 2:
 	jump route_jester
 elif {debug_route} == 3:
 	set {route} = 3
-	jump route_knight
-elif {debug_route} == 4:
-	set {route} = 4
 	jump route_phantom
 오늘 밤, 한 사람의 방만. 나는 열쇠 하나를 집었다. #id:d3o030
 @en Tonight, one person's room only. I picked up a key.
@@ -146,15 +139,10 @@ elif {debug_route} == 4:
 @ja 赤いダイヤの鍵・カーニバルホール
 	set {route} = 2
 	jump route_jester
-- 녹슨 쇠 열쇠 · 숨겨진 복도 #id:d3o033
-@en The rusted iron key · Hidden Corridor
-@ja 錆びた鉄の鍵・隠し回廊
-	set {route} = 3
-	jump route_knight
 - 오선지 열쇠 · 0번 연회장 #id:d3o034
 @en The staff-paper key · Banquet Hall Zero
 @ja 五線紙の鍵・第零宴会場
-	set {route} = 4
+	set {route} = 3
 	jump route_phantom
 
 label route_rabbit
@@ -195,9 +183,9 @@ char_rabbit (blush): 오늘 밤 내내 스위티가 이 방에 있다니. 시계
 @ja オーナーが決めたんです。私は言われた通りにしただけで。
 	set {reality_anchor} += 4
 	do GameState.advance_time(5)
-	char_rabbit (pout): 거짓말. 열쇠는 네 개였는걸요. #id:d3r009
-	@en Liar. There were four keys.
-	@ja うそ。鍵は四本あったでしょう。
+	char_rabbit (pout): 거짓말. 열쇠는 세 개였는걸요. #id:d3r009
+	@en Liar. There were three keys.
+	@ja うそ。鍵は三本あったでしょう。
 do GameState.advance_time(85)
 방 안의 시계를 하나씩 닦았다. 가장 큰 벽시계 앞에서 그가 내 손목을 잡았다. #id:d3r010
 @en I wiped the clocks one by one. In front of the largest wall clock, he caught my wrist.
@@ -441,152 +429,6 @@ char_jester (grin): 다음 막은 아가씨를 위한 거야. 다른 방엔 가�
 leave char_jester [animation="fade out up" length="0.5"]
 jump stairs_home
 
-label route_knight
-[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
-do Sound.bgm("knight")
-do GameState.advance_time(20)
-join char_knight (idle) center [animation="fade in" length="0.7"]
-do Sound.sfx("armor")
-char_knight (idle): …왜 이 열쇠를 골랐지. #id:d3k001
-@en …Why did you pick this key?
-@ja ……なぜこの鍵を選んだ。
-char_knight (guard): 여긴 제일 위험한 곳이다. 너는 제일 안전한 곳을 골랐어야 했다. #id:d3k002
-@en This is the most dangerous place. You should have picked the safest one.
-@ja ここは一番危険な場所だ。お前は一番安全な場所を選ぶべきだった。
-- 여기가 제일 안전해요. 당신이 있으니까. #id:d3k003
-@en This is the safest place. Because you're here.
-@ja ここが一番安全です。あなたがいるから。
-	set {affection_knight} += 6
-	set {encroachment} += 1
-	do GameState.advance_time(15)
-	char_knight (blush_turn): ……. #id:d3k004
-	@en ……
-	@ja ……
-	그는 대답 대신 망토 자락을 한 번 움켜쥐었다. #id:d3k005
-	@en Instead of answering, he clutched the hem of his cloak once.
-	@ja 彼は答える代わりに、マントの裾を一度握りしめた。
-- 지시서에 있는 곳을 골랐을 뿐이에요. #id:d3k006
-@en I just picked a place on the work order.
-@ja 指示書にある場所を選んだだけです。
-	set {reality_anchor} += 4
-	set {affection_knight} += 2
-	do GameState.advance_time(5)
-	char_knight (idle): …그래. 규칙대로라면, 지킨다. 규칙대로. #id:d3k007
-	@en …I see. If it's by the rules, I'll protect you. By the rules.
-	@ja ……そうか。規則通りなら、守る。規則通りに。
-- 4분 기록, 오늘 깨러 왔어요. #id:d3k008
-@en I came to beat the four-minute record.
-@ja 四分の記録、今日破りに来ました。
-	set {affection_knight} += 4
-	do GameState.advance_time(10)
-	char_knight (tilt): …그럼 오늘은 내가 잰다. 한 번도 놓치지 않고. #id:d3k009
-	@en …Then tonight I'll time you. Without missing a second.
-	@ja ……なら今夜は俺が計る。一秒も逃さずに。
-do GameState.advance_time(85)
-비상계단의 난간을 닦아 내려가다가, 세 번째 층계참에서 손이 멈췄다. 난간에 녹슨 손자국이 있었다. 미끄러지듯 길게 끌린 자국. #id:d3k010
-@en Wiping the emergency-stair railing on the way down, my hand stopped at the third landing. A rust-colored handprint on the rail. Dragged long, as if slipping.
-@ja 非常階段の手すりを拭きながら下りていくと、三つ目の踊り場で手が止まった。手すりに錆色の手の跡。滑ったように長く引きずられた跡。
-char_knight (alert): 그건 만지지 마. #id:d3k011
-@en Don't touch that.
-@ja それに触るな。
-작업 지시서에는 오너의 글씨로 적혀 있었다. 세 번째 층계참 난간의 얼룩. #id:d3k012
-@en On the work order, in the owner's hand: the stain on the third-landing rail.
-@ja 作業指示書には、オーナーの字でこう書かれていた。三つ目の踊り場の手すりの染み。
-do Sound.bgm("", 1.5)
-do ScreenFX.flash(Color({fx.steel}), 0.7, 1.0)
-걸레가 닿는 순간, 계단 아래에서 바람이 올라왔다. 손전등 불빛. 경비원 제복을 입은 남자가 계단을 뛰어 내려가고 있었다. #id:d3k013
-@en The moment the cloth touched it, a wind rose from the bottom of the stairs. A flashlight beam. A man in a night guard's uniform was running down the stairs.
-@ja 雑巾が触れた瞬間、階段の下から風が上がってきた。懐中電灯の光。警備員の制服を着た男が、階段を駆け下りていた。
-위에서 누군가 외쳤다. 먼저 가요! 남자는 멈췄다가, 다시 계단을 거슬러 올라갔다. #id:d3k014
-@en Someone above shouted: Go on ahead! The man stopped, then turned and ran back up the stairs.
-@ja 上から誰かが叫んだ。先に行って！男は立ち止まり、それから階段を引き返して駆け上がった。
-종이 울렸다. 층계 하나. 손 하나만큼 모자랐다. 바닥에 떨어진 명찰에서 이름이 녹아 사라졌다. #id:d3k015
-@en The bell rang. One flight. One hand's length short. On the name badge that had fallen to the floor, the name melted away.
-@ja 鐘が鳴った。階段ひとつ分。手ひとつ分、足りなかった。床に落ちた名札から、名前が溶けて消えた。
-do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
-do Sound.bgm("knight", 1.5)
-char_knight (downcast): …봤나. 그래. 그게 나다. 늦었던 놈. #id:d3k016
-@en …You saw. Yes. That's me. The one who was late.
-@ja ……見たか。そうだ。あれが俺だ。遅れたやつだ。
-그가 처음으로 투구를 내 쪽으로 돌렸다. 촛불이 내 얼굴을 비추는 순간, 그가 숨을 멈췄다. #id:d3k017
-@en For the first time he turned his helmet toward me. The moment the candlelight fell on my face, he stopped breathing.
-@ja 彼が初めて兜をこちらに向けた。蝋燭の灯りが私の顔を照らした瞬間、彼は息を止めた。
-char_knight (alert): ……. #id:d3k018
-@en ……
-@ja ……
-char_knight (downcast): …아니다. 아무것도. 촛불 탓이다. #id:d3k019
-@en …It's nothing. Nothing at all. The candlelight.
-@ja ……なんでもない。なにも。蝋燭のせいだ。
-얼룩을 어떻게 할까. #id:d3k020
-@en What to do with the stain?
-@ja 染みをどうしよう。
-- 지운다. #id:d3k021
-@en Wipe it away.
-@ja 消す。
-	set {night3.stain} = 1
-	set {affection_knight} += 10
-	set {encroachment} += 5
-	do GameState.advance_time(10)
-	녹이 걸레에 묻어 나왔다. 난간은 처음 칠했을 때처럼 검게 빛났다. #id:d3k022
-	@en The rust came off on the cloth. The rail shone black, as when it was first painted.
-	@ja 錆が雑巾に移った。手すりは塗りたてのころのように黒く光った。
-	char_knight (resolve): …가벼워졌다. 이상하군. 무거워야 맞는 건데. #id:d3k023
-	@en …It's lighter. Strange. It ought to be heavy.
-	@ja ……軽くなった。妙だな。重くて当然のものなのに。
-	char_knight (guard): 이제 늦지 않는다. 다음엔 무슨 일이 있어도. 너를. #id:d3k024
-	@en I won't be late again. Next time, no matter what. Not for you.
-	@ja もう遅れない。次は何があっても。お前のことは。
-- 돌려준다. 이건 당신이 지고 온 거니까. #id:d3k025
-@en Give it back. This is what you've been carrying.
-@ja 返す。これはあなたが背負ってきたものだから。
-	set {night3.stain} = 2
-	set {true_flags.knight} = 1
-	set {affection_knight} += 4
-	set {reality_anchor} += 4
-	do GameState.advance_time(10)
-	걸레를 거두었다. 난간 위의 손자국에 그의 건틀릿이 겹쳐졌다. 크기가 꼭 맞았다. #id:d3k026
-	@en I drew the cloth back. His gauntlet came to rest over the handprint on the rail. It fit exactly.
-	@ja 雑巾を引っ込めた。手すりの手の跡に、彼の籠手が重なった。大きさがぴったりだった。
-	char_knight (kneel): …그래. 이건 내 짐이다. 내가 들고 가야 하는. 고맙다. #id:d3k027
-	@en …Yes. This is my burden. Mine to carry. Thank you.
-	@ja ……ああ。これは俺の荷だ。俺が背負っていくべきものだ。ありがとう。
-if {affection_knight} >= 30:
-	char_knight (kneel): …조심히 가라, 주군. #id:d3k028
-	@en …Go carefully, my liege.
-	@ja ……気をつけて行け、主君。
-	주군. 투구 속에서 나온 그 말은 맹세처럼 무거웠다. #id:d3k029
-	@en My liege. The word that came from inside the helmet was heavy as an oath.
-	@ja 主君。兜の中から出たその言葉は、誓いのように重かった。
-do GameState.advance_time(85)
-char_knight (guard): 오늘은 내가 로비까지 업고 간다. 계단에서 넘어지면 안 되니까. 아니, 그냥 여기 있어도 된다. 6시 직전까지. #id:d3k030
-@en Tonight I'll carry you to the lobby. You mustn't fall on the stairs. No—you can just stay here. Until right before six.
-@ja 今夜は俺がロビーまで背負っていく。階段で転んではいけないから。いや、ここにいてもいい。六時の直前まで。
-- 같이 걸어가요. 옆에서. #id:d3k031
-@en Let's walk together. Side by side.
-@ja 一緒に歩きましょう。隣で。
-	set {affection_knight} += 3
-	set {reality_anchor} += 2
-	char_knight (blush_turn): …옆에서. 그래. #id:d3k032
-	@en …Side by side. All right.
-	@ja ……隣で。ああ。
-- 제 발로 갈게요. 기록 깨야 하니까요. #id:d3k033
-@en I'll go on my own feet. I have a record to beat.
-@ja 自分の足で行きます。記録を破らないといけないので。
-	set {reality_anchor} += 4
-	char_knight (resolve): …그래. 네 발로. 그게 맞다. #id:d3k034
-	@en …Yes. On your own feet. That's right.
-	@ja ……そうだ。自分の足で。それが正しい。
-- 업어 주면 기록은 누구 거예요? #id:d3k035
-@en If you carry me, whose record is it?
-@ja おんぶしてもらったら、記録は誰のものになるんですか？
-	set {affection_knight} += 4
-	set {encroachment} += 1
-	char_knight (tilt): …우리 둘 거다. #id:d3k036
-	@en …Ours.
-	@ja ……ふたりのものだ。
-leave char_knight [animation="fade out" length="0.7"]
-jump lobby_home
-
 label route_phantom
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
 do Sound.bgm("phantom")
@@ -725,29 +567,28 @@ jump stairs_home
 
 label stairs_home
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
-do Sound.bgm("knight", 1.5)
+do Sound.bgm("stairs", 1.5)
 do GameState.advance_time(30)
 로비로 내려가는 비상계단. 세 번째 층계참에 손전등 불빛이 서 있었다. #id:d3s001
 @en The emergency stairs down to the lobby. A flashlight beam stood waiting on the third landing.
 @ja ロビーへ下りる非常階段。三つ目の踊り場に、懐中電灯の光が立っていた。
-join char_knight (guard) center [animation="fade in" length="0.6"]
-do Sound.sfx("armor")
-char_knight (guard): 늦지 않게 내려가라. 여긴 내가 비춘다. #id:d3s002
-@en Get down before it's late. I'll light the way.
-@ja 遅れないうちに下りろ。ここは俺が照らす。
-불빛이 내 얼굴에 닿았다. 기사가 그대로 굳었다. 손전등이 흔들려 벽에 그림자가 크게 일렁였다. #id:d3s003
-@en The beam touched my face. The knight froze where he stood. The flashlight wavered, and shadows swelled huge across the wall.
-@ja 光が私の顔に当たった。騎士はそのまま固まった。懐中電灯が揺れ、壁に影が大きく揺らめいた。
-char_knight (alert): ……. #id:d3s004
+join char_manager (lazy) center [animation="fade in" length="0.6"]
+char_manager (lazy): 순찰 중이야. 늦지 않게 내려가, 꼬맹이. 여긴 내가 비춰 줄게. #id:d3s002
+@en Doing my rounds. Get down before it's late, kid. I'll light the way.
+@ja 見回り中だ。遅れないうちに下りな、ちび。ここは俺が照らしてやる。
+불빛이 내 얼굴에 닿았다. 사장님이 그대로 굳었다. 손전등이 흔들려 벽에 날개 같은 그림자가 크게 일렁였다. #id:d3s003
+@en The beam touched my face. The manager froze where he stood. The flashlight wavered, and a shadow like great wings swelled across the wall.
+@ja 光が私の顔に当たった。支配人はそのまま固まった。懐中電灯が揺れ、壁に翼のような影が大きく揺らめいた。
+char_manager (surprised): ……. #id:d3s004
 @en ……
 @ja ……
-char_knight (downcast): …아니다. 가라. 늦지 마. #id:d3s005
-@en …It's nothing. Go. Don't be late.
-@ja ……なんでもない。行け。遅れるな。
-뒤에서 그가 한 번 더 무언가를 말하려다 삼키는 소리가 들렸다. #id:d3s006
-@en Behind me I heard him start to say something more, then swallow it.
-@ja 背後で、彼がもう一度何かを言いかけて飲み込む音がした。
-leave char_knight [animation="fade out" length="0.6"]
+char_manager (sigh): …아냐. 계단이 어두워서 잘못 봤다. 가. 늦지 마. #id:d3s005
+@en …Nothing. It's dark on these stairs; I saw wrong. Go. Don't be late.
+@ja ……なんでもない。階段が暗くて見間違えた。行け。遅れるな。
+뒤에서 그가 한 번 더 무언가를 말하려다 삼키는 소리가 들렸다. 손전등 불빛은 내가 로비 문을 열 때까지 등 뒤를 비추고 있었다. #id:d3s006
+@en Behind me I heard him start to say something more, then swallow it. The flashlight beam stayed on my back until I opened the lobby door.
+@ja 背後で、彼がもう一度何かを言いかけて飲み込む音がした。懐中電灯の光は、私がロビーの扉を開けるまで背中を照らしていた。
+leave char_manager [animation="fade out" length="0.6"]
 jump lobby_home
 
 label lobby_home
@@ -877,10 +718,6 @@ if {route} == 2:
 	@en To sit in a seat and watch to the end. Someone's show. Someone's life. That was the thought that came.
 	@ja 客席に座って、最後まで見ること。誰かの公演を、誰かの人生を。そんなことを思った。
 elif {route} == 3:
-	계단을 4분 안에 내려가는 것. 그리고 누가 뒤에서 늦지 않게, 손을 잡아 주는 것. #id:d3m003
-	@en Getting down the stairs in under four minutes. And holding a hand behind me, so no one is late.
-	@ja 階段を四分以内に下りること。そして誰かが遅れないよう、後ろの手を握ること。
-elif {route} == 4:
 	끝까지 듣는 것. 미완성인 곡의 다음 소절이 어떤 소리인지. #id:d3m004
 	@en Listening to the end. Hearing what the next bar of an unfinished piece sounds like.
 	@ja 最後まで聴くこと。未完成の曲の次の小節が、どんな音なのか。
@@ -898,5 +735,5 @@ else:
 @en — The third night, end. To be continued.
 @ja ——三日目の夜、了。次の夜へ続く。
 # routes whose fourth night is written continue here (the others end for now)
-if {route} == 4:
+if {route} == 3:
 	jump day4_phantom/

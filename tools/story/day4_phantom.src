@@ -342,7 +342,7 @@ jump lobby_home
 
 label lobby_home
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
-do Sound.bgm("knight", 1.5)
+do Sound.bgm("stairs", 1.5)
 do GameState.advance_time(15)
 계단을 오르는데, 등 뒤에서 오르간이 그 소절을 다시 연주하기 시작했다. 이번엔 마지막 음 직전에서 멈추지 않고, 같은 자리를 계속 맴돌았다. #id:d4p089
 @en As I climbed the stairs, the organ behind me began that phrase again. This time it didn't stop before the last note—it kept circling the same spot.

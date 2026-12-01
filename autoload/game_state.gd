@@ -25,12 +25,11 @@ const STAT_MAX := 100
 const AFFECTION_STATS := {
 	&"affection_rabbit": &"char_rabbit",
 	&"affection_jester": &"char_jester",
-	&"affection_knight": &"char_knight",
 	&"affection_arthur": &"char_arthur",
 }
 const TRACKED_STATS: Array[StringName] = [
 	&"current_minute",
-	&"affection_rabbit", &"affection_jester", &"affection_knight", &"affection_arthur",
+	&"affection_rabbit", &"affection_jester", &"affection_arthur",
 	&"encroachment", &"reality_anchor",
 ]
 
@@ -50,11 +49,6 @@ var affection_jester: int = 0:
 		var old := affection_jester
 		affection_jester = clampi(value, STAT_MIN, STAT_MAX)
 		_changed(&"affection_jester", old, affection_jester)
-var affection_knight: int = 0:
-	set(value):
-		var old := affection_knight
-		affection_knight = clampi(value, STAT_MIN, STAT_MAX)
-		_changed(&"affection_knight", old, affection_knight)
 var affection_arthur: int = 0:
 	set(value):
 		var old := affection_arthur

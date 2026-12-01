@@ -1,7 +1,6 @@
 keys,ko,en,ja
 Character/rabbit/name,시계토끼,White Rabbit,時計ウサギ
 Character/jester/name,제스터,Jester,ジェスター
-Character/knight/name,이름 없는 기사,Nameless Knight,名もなき騎士
 Character/arthur/name,팬텀,Phantom,ファントム
 Character/manager/name,사장님,Boss,支配人
 Character/owner/name,오너,The Owner,オーナー
@@ -61,16 +60,14 @@ Text/d1h014/text,다음은 어디로 카트를 밀까.,Where to push the cart ne
 Choice/d1h015/text,로비로 돌아간다,Head back to the lobby,ロビーへ戻る
 Choice/d1h016/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
 Choice/d1h017/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
-Choice/d1h018/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
 Choice/d1h019/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
 Choice/d1h020/text,중앙 시계탑으로 올라간다,Climb the central clock tower,中央の時計塔へ上る
 Text/d1h001/text,직원용 복도 양쪽 벽에 초상화가 줄지어 걸려 있었다. 모두 같은 앞치마를 둘렀다.,Portraits lined both walls of the staff corridor. Every one of them wore the same apron.,従業員用の廊下の両側に、肖像画がずらりと掛かっていた。みな同じエプロンを着けている。
 Text/d1h002/text,액자 아래 명패는 하나같이 같은 이름이었다. Alice. Alice. Alice.,The plates beneath the frames all bore the same name. Alice. Alice. Alice.,額縁の下の名札は、どれも同じ名前だった。Alice。Alice。Alice。
 Text/d1h003/text,수칙 4. 눈을 맞추지 말 것. 나는 시선을 카트 손잡이에 고정했다.,Rule 4. Don't meet their eyes. I fixed my gaze on the cart handle.,規則四。目を合わせないこと。私は視線をカートの取っ手に固定した。
-Text/d1h004/text,작업 지시서에는 네 곳이 적혀 있었다. 어디부터 시작할까.,The work order listed four places. Where to start?,作業指示書には四か所が書かれていた。どこから始めようか。
+Text/d1h004/text,작업 지시서에는 세 곳이 적혀 있었다. 어디부터 시작할까.,The work order listed three places. Where to start?,作業指示書には三か所が書かれていた。どこから始めようか。
 Choice/d1h005/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
 Choice/d1h006/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
-Choice/d1h007/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
 Choice/d1h008/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
 Text/d1h030/text,"째깍, 째깍. 손목시계 초침이 심장보다 빨리 달렸다. 새벽 다섯 시 반이 넘었다.","Tick, tick. The second hand ran faster than my heart. It was past five-thirty.",チク、タク。秒針が心臓より速く走る。朝の五時半を過ぎていた。
 Text/d1h031/text,"무슨 일이 있어도, 6시 전에 로비로.","No matter what—the lobby, before six.",何があっても、六時までにロビーへ。
@@ -134,36 +131,6 @@ Text/d1j025/text,월세! 아가씨 진짜 웃기다. 본인은 하나도 안 웃
 Text/d1j026/text,"자, 선물. 행운의 카드야. 길을 잃으면 던져. 내가 데리러 갈게.","Here, a present. A lucky card. If you get lost, throw it. I'll come get you.",はい、プレゼント。幸運のカード。迷ったら投げて。迎えに行くから。
 Text/d1j027/text,그가 내민 건 붉은 다이아몬드가 그려진 조커 카드였다.,What he held out was a joker card painted with a red diamond.,彼が差し出したのは、赤いダイヤが描かれたジョーカーのカードだった。
 Text/d1j028/text,"또 와, 청소부 아가씨. 다음엔 꼭 웃게 해 줄게!","Come again, Miss Cleaner. Next time I'll make you laugh for sure!",また来てね、お掃除のお嬢さん。次は絶対笑わせるから！
-Text/d1k001/text,"비상계단 세 번째 층계참. 도면에 없는 문 너머로, 촛불이 끝없이 늘어선 복도가 뻗어 있었다.","The third landing of the emergency stairs. Beyond a door not on any floor plan, a corridor of endless candles stretched away.",非常階段の三つ目の踊り場。図面にない扉の向こうに、蝋燭がどこまでも並ぶ廊下が伸びていた。
-Text/d1k002/text,철컥. 어둠 속에서 검은 갑옷의 기사가 길을 막아섰다.,"Clank. In the dark, a knight in black armor stepped into my path.",ガシャン。闇の中で、黒い甲冑の騎士が道をふさいだ。
-Text/d1k003/text,돌아가. 여긴 청소할 곳이 아니다.,Turn back. This isn't a place to clean.,戻れ。ここは掃除する場所じゃない。
-Text/d1k004/text,"작업 지시서에는 분명히 적혀 있었다. 비상계단, 숨겨진 복도.","The work order clearly said: emergency stairs, hidden corridor.",作業指示書にははっきり書いてあった。非常階段、隠し回廊。
-Choice/d1k005/text,그럼 같이 가 줄래요? 길을 몰라서요.,Then will you come with me? I don't know the way.,じゃあ一緒に来てくれますか？道がわからないので。
-Text/d1k006/text,…….,……,……
-Text/d1k007/text,…마음대로 해. 내 뒤에서 떨어지지 마.,…Suit yourself. Stay behind me.,……好きにしろ。俺の後ろから離れるな。
-Text/d1k008/text,"그는 한 번도 돌아보지 않았지만, 내 걸음이 느려질 때마다 정확히 그만큼 느려졌다.","He never once looked back, but every time I slowed, he slowed by exactly as much.",彼は一度も振り返らなかったが、私の足が遅くなるたび、ちょうど同じだけ歩みを緩めた。
-Choice/d1k009/text,지시서에 있어요. 비켜 주세요.,It's on my work order. Please step aside.,指示書にあるんです。どいてください。
-Text/d1k010/text,…규칙인가. 지나가. 촛불 밖으로는 나가지 마.,"…Rules, is it. Go on. Don't step outside the candlelight.",……規則か。通れ。蝋燭の外には出るな。
-Choice/d1k011/text,투구 안에서 표정 관리하느라 힘드시겠어요.,Must be hard keeping a straight face in that helmet.,兜の中で表情を作るの、大変そうですね。
-Text/d1k012/text,…표정 같은 건 없다.,…I don't have a face to keep straight.,……表情なんてものはない。
-Text/d1k013/text,따라와.,Follow me.,ついて来い。
-Text/d1k014/text,촛대의 먼지를 닦고 있을 때였다. 복도 끝의 어둠이 숨을 들이켜듯 부풀었다.,"I was wiping dust off a candlestick when the darkness at the end of the corridor swelled, as if drawing breath.",燭台の埃を拭いていたときだった。廊下の奥の闇が、息を吸い込むように膨らんだ。
-Text/d1k015/text,엎드려!,Get down!,伏せろ！
-Text/d1k016/text,"그림자가 덮쳐 오는 순간, 망토 자락이 시야를 가렸다. 기사가 몸으로 그것을 받아 냈다.","As the shadow lunged, the hem of a cloak blotted out my view. The knight took the blow with his own body.",影が襲いかかった瞬間、マントの裾が視界を覆った。騎士が身体でそれを受け止めた。
-Text/d1k017/text,…괜찮아. 길 잃은 한 시간짜리 그림자다.,…It's fine. Just a stray hour's shadow.,……大丈夫だ。迷子の一時間ぶんの影だ。
-Text/d1k018/text,지금 몇 시지.,What time is it?,今、何時だ。
-Text/d1k019/text,"손목시계를 보여 주자, 그는 바늘을 오래 들여다보았다.","When I showed him my watch, he stared at the hands for a long time.",腕時計を見せると、彼は針を長いこと見つめていた。
-Text/d1k020/text,여기서 로비까지 비상계단으로 4분. 뛰면 3분.,From here to the lobby by the emergency stairs is four minutes. Three if you run.,ここからロビーまで、非常階段で四分。走れば三分。
-Text/d1k021/text,…늦으면 안 된다. 한 번이면 충분해.,…You can't be late. Once was enough.,……遅れちゃいけない。一度で十分だ。
-Choice/d1k022/text,"한 번이라니, 무슨…?",Once? What do you mean…?,一度って、何が……？
-Text/d1k023/text,…묻지 마.,…Don't ask.,……聞くな。
-Text/d1k024/text,"투구 틈 너머의 어둠이, 대답 대신 조금 흔들렸다.","The dark beyond the gap in his helmet wavered a little, in place of an answer.",兜の隙間の向こうの闇が、答えの代わりに少し揺れた。
-Choice/d1k025/text,4분. 기억할게요.,Four minutes. I'll remember.,四分。覚えておきます。
-Text/d1k026/text,그래. 그거면 됐다.,Good. That's all I need.,ああ。それでいい。
-Choice/d1k027/text,뛰면 3분이요? 저 체력장 5등급이었는데요.,Three minutes running? I failed every fitness test I ever took.,走って三分？私、体力測定いつも最低ランクでしたけど。
-Text/d1k028/text,…업으면 2분이다.,"…Two, if I carry you.",……背負えば二分だ。
-Text/d1k029/text,"진담인지 농담인지, 투구 때문에 알 수가 없었다.","Joke or not, the helmet made it impossible to tell.",本気か冗談か、兜のせいでわからなかった。
-Text/d1k030/text,다음에도 이 길로 와. 내가 있을 테니까.,Come this way next time too. I'll be here.,次もこの道を通れ。俺がいるから。
 Text/d1a001/text,"지하 1층, 0번 연회장. 존재하지 않는다고 배운 층의, 존재하지 않는 방.","Basement level one, Banquet Hall Zero. A room that doesn't exist, on a floor I was told doesn't exist.",地下一階、第零宴会場。存在しないと教わった階の、存在しない部屋。
 Text/d1a002/text,오르간이 같은 소절을 되풀이하고 있었다. 마지막 한 음 직전에서 매번 처음으로 돌아갔다.,"An organ repeated the same phrase over and over, returning to the start every time just before the final note.",オルガンが同じ小節を繰り返していた。最後の一音の直前で、毎回はじめに戻ってしまう。
 Text/d1a003/text,"…또, 마지막 음 앞에서 멈추는군요.",…Again it stops before the final note.,……また、最後の音の手前で止まってしまう。
@@ -229,11 +196,10 @@ Text/d1e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost"
 Text/d1m001/text,첫차는 텅 비어 있었다. 손잡이를 잡은 손에서 아직 걸레 냄새가 났다.,The first train was empty. The hand gripping the strap still smelled of the mop.,始発はがらがらだった。吊り革を握る手から、まだ雑巾の匂いがした。
 Text/d1m002/text,편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다.,"When I opened the store door, Ally waved from where she was slumped over the counter.",コンビニのドアを開けると、アリーがレジに突っ伏したまま手だけ振った。
 Text/d1m003/text,〈앨리〉 살아 왔네. 어땠어?,〈Ally〉 you're alive. how was it?,〈アリー〉 生きて帰ってきた。どうだった？
-Text/d1m004/text,"뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 투구 속이 빈 기사가 나를 지켰다고?","What could I say? That a rabbit offered me tea, a clown juggled, and a knight with an empty helmet protected me?",なんて言えばいいだろう。ウサギが紅茶を勧めて、道化がジャグリングをして、兜の中が空っぽの騎士が私を守ったって？
+Text/d1m004/text,"뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 가면 쓴 유령이 오르간을 쳤다고?","What could I say? That a rabbit offered me tea, a clown juggled, and a masked ghost played the organ?",なんて言えばいいだろう。ウサギが紅茶を勧めて、道化がジャグリングをして、仮面の幽霊がオルガンを弾いたって？
 Text/d1m005/text,〈나〉 …손님들이 좀 특이해. 시급은 진짜 두 배고.,〈Me〉 …the guests are a bit unusual. the pay really is double.,〈私〉 ……お客さんがちょっと変わってる。時給は本当に二倍。
 Text/d1m006/text,"앨리는 폐기 삼각김밥 두 개를 내밀었다. 하나는 참치마요, 하나는 내가 싫어하는 명란. 나는 둘 다 받았다.","Ally held out two expired rice balls. One tuna mayo, one the cod roe I hate. I took both.",アリーは廃棄のおにぎりをふたつ差し出した。ツナマヨと、私の嫌いな明太子。私はふたつとも受け取った。
 Text/d1m010/text,앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’,"The red-diamond joker card turned up in my apron pocket. On the back, in crayon: ""come tomorrow for sure~""",エプロンのポケットから赤いダイヤのジョーカーが出てきた。裏にクレヨンで書いてあった。「明日ぜったい来てね〜」
-Text/d1m011/text,소매 끝에 짙은 감색 실 한 올이 걸려 있었다. 망토의 실이었다. 버리지 못하고 수첩 사이에 끼워 두었다.,"A single thread of deep navy was caught on my cuff. From the cloak. I couldn't throw it away, and tucked it into my notebook.",袖口に濃紺の糸が一本引っかかっていた。マントの糸だった。捨てられずに、手帳に挟んでおいた。
 Text/d1m012/text,"편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지.","Under the store's fluorescent lights, I caught myself humming that melody. Right up to just before the final note.",コンビニの蛍光灯の下で、私は知らず知らずあの旋律を口ずさんでいた。最後の一音の直前まで。
 Text/d1m013/text,휴대폰 시계와 손목시계가 1분 어긋나 있었다. 손목시계 쪽이 늦었다. 고치지 않기로 했다.,My phone and my wristwatch were a minute apart. The watch was behind. I decided not to fix it.,スマホの時計と腕時計が一分ずれていた。腕時計のほうが遅れている。直さないことにした。
 Text/d1m014/text,"— 첫째 밤, 끝.","— The first night, end.",——一日目の夜、了。
@@ -276,14 +242,12 @@ Text/d2h013/text,다음은 어디로 갈까.,Where to next?,次はどこへ行�
 Choice/d2h014/text,로비로 돌아간다,Head back to the lobby,ロビーへ戻る
 Choice/d2h015/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
 Choice/d2h016/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
-Choice/d2h017/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
 Choice/d2h018/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
 Text/d2h001/text,직원용 복도의 초상화들은 어제와 같았다. 하나만 빼고.,The portraits in the staff corridor were the same as yesterday. All but one.,従業員用の廊下の肖像画は昨日と同じだった。ひとつを除いて。
 Text/d2h002/text,줄 맨 끝에 금박 액자가 하나 늘어 있었다. 안은 비어 있었다. 명패에는 Alice.,At the very end of the row hung one more gilt frame. It was empty. The plate read Alice.,列のいちばん端に、金箔の額縁がひとつ増えていた。中は空っぽだった。名札にはAlice。
 Text/d2h003/text,빈 액자와는 눈을 맞출 수 없다. 그런데도 시선을 피하게 되었다.,"You can't meet the eyes of an empty frame. Even so, I found myself looking away.",空の額縁と目を合わせることはできない。それでも、視線をそらしてしまった。
 Choice/d2h004/text,최상층 · 로열 스위트룸,Top floor · Royal Suite,最上階・ロイヤルスイート
 Choice/d2h005/text,1층 · 카니발 홀,Ground floor · Carnival Hall,一階・カーニバルホール
-Choice/d2h006/text,비상계단 · 숨겨진 복도,Emergency stairs · Hidden Corridor,非常階段・隠し回廊
 Choice/d2h007/text,지하 1층 · 0번 연회장,Basement · Banquet Hall Zero,地下一階・第零宴会場
 Text/d2c001/text,복도 끝 벽걸이 전화가 울렸다. 이 호텔에 전화선이 남아 있을 리 없는데.,The wall phone at the end of the corridor rang. There was no way this hotel still had a working line.,廊下の奥の壁掛け電話が鳴った。このホテルに電話線が残っているはずがないのに。
 Text/d2c002/text,"수화기 너머는 아주 조용했다. 숨소리도, 잡음도 없이.","It was very quiet on the other end. No breathing, no static.",受話器の向こうはとても静かだった。息づかいも、雑音もなく。
@@ -347,31 +311,6 @@ Choice/d2j021/text,제 얼굴은 제 거예요. 웃든 말든 제가 정해요.,
 Text/d2j022/text,…쳇. 맞는 말이라 더 재미없네.,…Tch. It's even less fun because you're right.,……ちぇっ。正論だから余計つまんない。
 Choice/d2j023/text,웃음은 유료예요. 동전 두 개부터 받아요.,"Smiles cost extra. Two coins, minimum.",笑顔は有料です。小銭ふたつからです。
 Text/d2j024/text,"아하하! 비싼 관객이네! 좋아, 다음엔 금화로 낸다!","Ahaha! What a pricey audience! Fine, next time I'll pay in gold!",あはは！高いお客さんだね！いいよ、次は金貨で払う！
-Text/d2k001/text,"세 번째 층계참의 문 앞에서, 기사는 이미 기다리고 있었다.",The knight was already waiting at the door on the third landing.,三つ目の踊り場の扉の前で、騎士はもう待っていた。
-Text/d2k002/text,왔군. 오늘은 계단부터 연습한다.,You came. Tonight we practice the stairs first.,来たか。今日は階段から練習する。
-Text/d2k003/text,여기서 로비까지. 네 시계로 잰다.,From here to the lobby. Timed on your watch.,ここからロビーまで。お前の時計で計る。
-Choice/d2k004/text,같이 뛰어 줄래요?,Will you run it with me?,一緒に走ってくれますか？
-Text/d2k005/text,…나는 갑옷이라 느리다.,…I'm slow in this armor.,……俺は甲冑だから遅い。
-Text/d2k006/text,그래도 뛰겠다. 네 옆에서.,I'll run anyway. Beside you.,それでも走る。お前の横で。
-Text/d2k007/text,쇳소리가 계단을 울렸다. 그는 끝까지 내 반 발짝 뒤에 있었다. 넘어지면 받아 낼 수 있는 거리였다.,The clang of metal echoed down the stairwell. He stayed half a step behind me the whole way. Close enough to catch me if I fell.,鉄の音が階段に響いた。彼は最後まで私の半歩後ろにいた。転んだら受け止められる距離だった。
-Choice/d2k008/text,혼자 뛰어 볼게요. 시간 재 줘요.,I'll run it alone. You time me.,ひとりで走ってみます。時間を計ってください。
-Text/d2k009/text,3분 40초. …나쁘지 않다. 매일 줄여.,Three minutes forty. …Not bad. Shave it down every day.,三分四十秒。……悪くない。毎日縮めろ。
-Choice/d2k010/text,업히는 걸로 연습하면 안 돼요?,Can't we practice with you carrying me?,おんぶで練習しちゃだめですか？
-Text/d2k011/text,…….,……,……
-Text/d2k012/text,…실전에서만 업는다. 연습은 네 발로.,…I only carry you for real. Practice is on your own feet.,……背負うのは本番だけだ。練習は自分の足で。
-Text/d2k013/text,"돌아온 숨겨진 복도에서, 그는 계단 쪽 문을 닫고 빗장을 질렀다.","Back in the hidden corridor, he shut the door to the stairs and slid the bolt home.",隠し回廊に戻ると、彼は階段側の扉を閉めて閂を掛けた。
-Text/d2k014/text,늦게 보낸 사람이 있었다. 계단 하나 차이로.,There was someone I sent off too late. By one flight of stairs.,遅れて送り出した人がいた。階段ひとつの差で。
-Text/d2k015/text,여긴 안전하다. 아무것도 못 들어온다. 6시까지 여기 있어. 종 치기 직전에 내가 업고 뛴다.,"It's safe here. Nothing can get in. Stay here until six. Right before the bell, I'll carry you down.",ここは安全だ。何も入ってこられない。六時までここにいろ。鐘の直前に俺が背負って走る。
-Text/d2k016/text,"빗장은 안에서 잠겨 있었다. 지키는 것과 가두는 것은, 문 하나 차이였다.",The bolt was locked from the inside. Guarding and confining were one door apart.,閂は内側から掛かっていた。守ることと閉じ込めることは、扉ひとつの差だった。
-Choice/d2k017/text,걱정해 줘서 고마워요. 그래도 문은 열어 줘요.,Thanks for worrying. But please open the door.,心配してくれてありがとう。でも扉は開けてください。
-Text/d2k018/text,…그래. 네 발로 가는 게 맞다.,…Right. It's better you go on your own feet.,……そうだな。自分の足で行くのが正しい。
-Text/d2k019/text,"철컥. 빗장이 풀렸다. 그는 문 옆에 서서, 내가 지나갈 때까지 고개를 숙이고 있었다.","Clunk. The bolt came free. He stood by the door, head bowed, until I had passed.",ガチャリ。閂が外れた。彼は扉の横に立ち、私が通り過ぎるまで頭を垂れていた。
-Choice/d2k020/text,문 열어요. 지금요.,Open the door. Now.,扉を開けて。今すぐ。
-Text/d2k021/text,…!,…!,……！
-Text/d2k022/text,미안하다. 내가 잘못했다.,I'm sorry. I was wrong.,すまない。俺が悪かった。
-Choice/d2k023/text,"6시까지 여기 있으면, 시급은 누가 줘요?","If I stay here till six, who's paying my wages?",六時までここにいたら、時給は誰が払ってくれるんですか？
-Text/d2k024/text,…시급.,…Wages.,……時給。
-Text/d2k025/text,그건 생각 못 했다. 열겠다. 일은 해야지.,I hadn't thought of that. I'll open it. You have work to do.,それは考えていなかった。開ける。仕事はしないとな。
 Text/d2a001/text,"0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 서 있던 자리였다.",In the center of the Banquet Hall Zero stage was an X drawn in chalk. Right where I'd stood yesterday.,第零宴会場の舞台の真ん中に、チョークで描いたバツ印があった。昨日私が立っていた場所だった。
 Text/d2a002/text,"어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까?","Welcome, my lady. Tonight is a rehearsal. Would you stand on that mark?",ようこそ、お嬢さん。今夜はリハーサルです。あの印の上に立っていただけますか？
 Choice/d2a003/text,여기 서면 돼요?,Here?,ここに立てばいいですか？
@@ -415,7 +354,6 @@ Text/d2m004/text,〈나〉 오늘 이상한 거 하나 있었어. 그림이 나�
 Text/d2m005/text,〈앨리〉 오 진짜 말했네. 약속 지키는 사람 멋있다. 그림은 원래 보는 거야 바보야.,"〈Ally〉 whoa you actually told me. people who keep promises are cool. paintings always look at you, dummy.",〈アリー〉 お、ほんとに言った。約束守る人かっこいい。絵ってのはもともと見てくるもんだよ、ばか。
 Text/d2m006/text,"나는 휴대폰 화면을 오래 내려다보았다. 원래 보는 거라면, 왜 하필 문을 보고 있었을까.","I stared down at my phone screen for a long time. If paintings always look, why was she looking at the door?",私はスマホの画面を長いこと見下ろしていた。もともと見てくるものなら、どうしてあの人は扉を見ていたんだろう。
 Text/d2m010/text,주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’,"More writing had appeared on the back of the joker card in my pocket. ""Name guess #1, wrong! #2, wrong! I'll try again tomorrow~""",ポケットのジョーカーの裏に、文字が増えていた。「名前候補一番ハズレ！二番もハズレ！明日また当てるね〜」
-Text/d2m011/text,계단을 오를 때마다 시간을 재는 버릇이 생겼다. 우리 집 반지하 계단은 11초였다.,I'd picked up a habit of timing every staircase I climbed. The steps down to my semi-basement took eleven seconds.,階段を上るたびに時間を計る癖がついた。うちの半地下の階段は十一秒だった。
 Text/d2m012/text,앞치마 주머니에 접힌 종이가 들어 있었다. 펼치니 목탄으로 그린 내 옆얼굴이었다. 아직 덜 그려진.,"There was a folded sheet in my apron pocket. Unfolded, it was my profile in charcoal. Not yet finished.",エプロンのポケットに折りたたんだ紙が入っていた。広げると、木炭で描かれた私の横顔だった。まだ描きかけの。
 Text/d2m013/text,앞치마 주머니에 리본 묶인 작은 상자가 들어 있었다. 넣은 기억은 없었다. 안에는 쪽지 한 장. ‘내일 봐요. 무섭지 않은 말로.’,"A small ribbon-tied box was in my apron pocket. I didn't remember putting it there. Inside, a single note. ""See you tomorrow. In words that don't frighten.""",エプロンのポケットに、リボンの結ばれた小箱が入っていた。入れた覚えはない。中にはメモが一枚。「明日会いましょう。怖くない言葉で」
 Text/d2m014/text,"— 둘째 밤, 끝.","— The second night, end.",——二日目の夜、了。
@@ -443,15 +381,13 @@ Text/d3o021/text,댕——. 세 번째 자정. 뒤집히는 공기에도 이제 
 Text/d3o022/text,프런트의 낡은 전화가 울렸다. 이번엔 망설이지 않고 받았다.,The old phone at the front desk rang. This time I picked up without hesitating.,フロントの古い電話が鳴った。今度はためらわずに出た。
 Text/d3o023/text,[i]앨리스 님. 오늘 밤부터는 담당 객실을 정해 드리겠습니다.[/i],"[i]Miss Alice. From tonight, you will be assigned a guest of your own.[/i]",[i]アリス様。今夜からは、ご担当のお部屋を決めさせていただきます。[/i]
 Text/d3o024/text,"[i]한 분의 손님만, 정성껏 모셔 주십시오. 손님들께서도 그걸 바라십니다.[/i]","[i]Look after one guest only, and with all your heart. It is what the guests wish as well.[/i]",[i]お一人のお客様だけを、心を込めてお世話ください。お客様方もそれを望んでおられます。[/i]
-Text/d3o025/text,"뚜. 프런트 위에 열쇠 네 개가 놓여 있었다. 금빛 회중시계가 달린 열쇠, 붉은 다이아 장식, 녹슨 쇠 열쇠, 오선지가 감긴 열쇠.","Click. Four keys lay on the front desk. One with a gold pocket-watch fob, one with a red diamond, a rusted iron key, and one wrapped in a strip of staff paper.",プツッ。フロントの上に鍵が四本置かれていた。金の懐中時計がついた鍵、赤いダイヤの飾り、錆びた鉄の鍵、五線紙が巻かれた鍵。
+Text/d3o025/text,"뚜. 프런트 위에 열쇠 세 개가 놓여 있었다. 금빛 회중시계가 달린 열쇠, 붉은 다이아 장식, 오선지가 감긴 열쇠.","Click. Three keys lay on the front desk. One with a gold pocket-watch fob, one with a red diamond, and one wrapped in a strip of staff paper.",プツッ。フロントの上に鍵が三本置かれていた。金の懐中時計がついた鍵、赤いダイヤの飾り、五線紙が巻かれた鍵。
 Text/d3o026/text,붉은 다이아 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼.,"Only the red-diamond key was warm, as if someone had been holding it until a moment ago.",赤いダイヤの鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
-Text/d3o027/text,녹슨 쇠 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼.,"Only the rusted iron key was warm, as if someone had been holding it until a moment ago.",錆びた鉄の鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
 Text/d3o028/text,오선지가 감긴 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼.,"Only the key wrapped in staff paper was warm, as if someone had been holding it until a moment ago.",五線紙の巻かれた鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
 Text/d3o029/text,회중시계가 달린 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼.,"Only the pocket-watch key was warm, as if someone had been holding it until a moment ago.",懐中時計のついた鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
 Text/d3o030/text,"오늘 밤, 한 사람의 방만. 나는 열쇠 하나를 집었다.","Tonight, one person's room only. I picked up a key.",今夜は、ひとりの部屋だけ。私は鍵をひとつ手に取った。
 Choice/d3o031/text,금빛 회중시계 열쇠 · 로열 스위트룸,The gold pocket-watch key · Royal Suite,金の懐中時計の鍵・ロイヤルスイート
 Choice/d3o032/text,붉은 다이아 열쇠 · 카니발 홀,The red-diamond key · Carnival Hall,赤いダイヤの鍵・カーニバルホール
-Choice/d3o033/text,녹슨 쇠 열쇠 · 숨겨진 복도,The rusted iron key · Hidden Corridor,錆びた鉄の鍵・隠し回廊
 Choice/d3o034/text,오선지 열쇠 · 0번 연회장,The staff-paper key · Banquet Hall Zero,五線紙の鍵・第零宴会場
 Text/d3r001/text,저를… 골라 주셨어요?,You… chose me?,私を……選んでくださったんですか？
 Text/d3r002/text,오늘 밤 내내 스위티가 이 방에 있다니. 시계들이 다 같이 숨을 죽였어요. 들려요?,"You, in this room, all night long. Every clock here is holding its breath. Can you hear it?",今夜ずっとスウィーティがこの部屋に。時計たちがみんな息をひそめています。聞こえますか？
@@ -461,7 +397,7 @@ Text/d3r005/text,"골랐다고 말해 주는 게, 일보다 더 좋은데요.",Y
 Choice/d3r006/text,이 방이 제일 따뜻할 것 같았거든요.,I had a feeling this room would be the warmest.,この部屋が一番温かそうだったので。
 Text/d3r007/text,그건… 스위티가 올까 봐 하루 종일 벽난로를 지폈으니까요. 들켰네요.,That's… because I kept the fire going all day in case you came. You caught me.,それは……スウィーティが来るかもしれないと、一日中暖炉を焚いていたからです。ばれちゃいましたね。
 Choice/d3r008/text,오너가 정해 줬어요. 저는 시키는 대로 했을 뿐이에요.,The owner assigned it. I only did what I was told.,オーナーが決めたんです。私は言われた通りにしただけで。
-Text/d3r009/text,거짓말. 열쇠는 네 개였는걸요.,Liar. There were four keys.,うそ。鍵は四本あったでしょう。
+Text/d3r009/text,거짓말. 열쇠는 세 개였는걸요.,Liar. There were three keys.,うそ。鍵は三本あったでしょう。
 Text/d3r010/text,방 안의 시계를 하나씩 닦았다. 가장 큰 벽시계 앞에서 그가 내 손목을 잡았다.,"I wiped the clocks one by one. In front of the largest wall clock, he caught my wrist.",部屋の時計をひとつずつ拭いた。いちばん大きな壁掛け時計の前で、彼が私の手首をつかんだ。
 Text/d3r011/text,그건 닦지 마세요.,Don't wipe that one.,それは拭かないでください。
 Text/d3r012/text,유리 문자판 한가운데에 손바닥 자국이 남아 있었다. 작은 손. 아무리 오래되어도 지워지지 않은 얼룩.,"In the middle of the glass face was a handprint. A small hand. A stain that hadn't faded, however long it had been there.",ガラスの文字盤の真ん中に、手のひらの跡が残っていた。小さな手。どれだけ時が経っても消えなかった染み。
@@ -522,42 +458,6 @@ Choice/d3j030/text,제 자리는 제가 정해요.,I decide where I sit.,私の�
 Text/d3j031/text,…알아. 아가씨는 늘 그렇게 말하지.,…I know. You always say that.,……知ってる。お嬢さんはいつもそう言うよね。
 Choice/d3j032/text,앙코르는 6시 전까지만 받아요.,Encores accepted until six only.,アンコールは六時までしか受け付けません。
 Text/d3j033/text,그럼 5시 59분까지 앙코르! 아하하!,Then encores till 5:59! Ahaha!,じゃあ五時五十九分までアンコール！あはは！
-Text/d3k001/text,…왜 이 열쇠를 골랐지.,…Why did you pick this key?,……なぜこの鍵を選んだ。
-Text/d3k002/text,여긴 제일 위험한 곳이다. 너는 제일 안전한 곳을 골랐어야 했다.,This is the most dangerous place. You should have picked the safest one.,ここは一番危険な場所だ。お前は一番安全な場所を選ぶべきだった。
-Choice/d3k003/text,여기가 제일 안전해요. 당신이 있으니까.,This is the safest place. Because you're here.,ここが一番安全です。あなたがいるから。
-Text/d3k004/text,…….,……,……
-Text/d3k005/text,그는 대답 대신 망토 자락을 한 번 움켜쥐었다.,"Instead of answering, he clutched the hem of his cloak once.",彼は答える代わりに、マントの裾を一度握りしめた。
-Choice/d3k006/text,지시서에 있는 곳을 골랐을 뿐이에요.,I just picked a place on the work order.,指示書にある場所を選んだだけです。
-Text/d3k007/text,"…그래. 규칙대로라면, 지킨다. 규칙대로.","…I see. If it's by the rules, I'll protect you. By the rules.",……そうか。規則通りなら、守る。規則通りに。
-Choice/d3k008/text,"4분 기록, 오늘 깨러 왔어요.",I came to beat the four-minute record.,四分の記録、今日破りに来ました。
-Text/d3k009/text,…그럼 오늘은 내가 잰다. 한 번도 놓치지 않고.,…Then tonight I'll time you. Without missing a second.,……なら今夜は俺が計る。一秒も逃さずに。
-Text/d3k010/text,"비상계단의 난간을 닦아 내려가다가, 세 번째 층계참에서 손이 멈췄다. 난간에 녹슨 손자국이 있었다. 미끄러지듯 길게 끌린 자국.","Wiping the emergency-stair railing on the way down, my hand stopped at the third landing. A rust-colored handprint on the rail. Dragged long, as if slipping.",非常階段の手すりを拭きながら下りていくと、三つ目の踊り場で手が止まった。手すりに錆色の手の跡。滑ったように長く引きずられた跡。
-Text/d3k011/text,그건 만지지 마.,Don't touch that.,それに触るな。
-Text/d3k012/text,작업 지시서에는 오너의 글씨로 적혀 있었다. 세 번째 층계참 난간의 얼룩.,"On the work order, in the owner's hand: the stain on the third-landing rail.",作業指示書には、オーナーの字でこう書かれていた。三つ目の踊り場の手すりの染み。
-Text/d3k013/text,"걸레가 닿는 순간, 계단 아래에서 바람이 올라왔다. 손전등 불빛. 경비원 제복을 입은 남자가 계단을 뛰어 내려가고 있었다.","The moment the cloth touched it, a wind rose from the bottom of the stairs. A flashlight beam. A man in a night guard's uniform was running down the stairs.",雑巾が触れた瞬間、階段の下から風が上がってきた。懐中電灯の光。警備員の制服を着た男が、階段を駆け下りていた。
-Text/d3k014/text,"위에서 누군가 외쳤다. 먼저 가요! 남자는 멈췄다가, 다시 계단을 거슬러 올라갔다.","Someone above shouted: Go on ahead! The man stopped, then turned and ran back up the stairs.",上から誰かが叫んだ。先に行って！男は立ち止まり、それから階段を引き返して駆け上がった。
-Text/d3k015/text,종이 울렸다. 층계 하나. 손 하나만큼 모자랐다. 바닥에 떨어진 명찰에서 이름이 녹아 사라졌다.,"The bell rang. One flight. One hand's length short. On the name badge that had fallen to the floor, the name melted away.",鐘が鳴った。階段ひとつ分。手ひとつ分、足りなかった。床に落ちた名札から、名前が溶けて消えた。
-Text/d3k016/text,…봤나. 그래. 그게 나다. 늦었던 놈.,…You saw. Yes. That's me. The one who was late.,……見たか。そうだ。あれが俺だ。遅れたやつだ。
-Text/d3k017/text,"그가 처음으로 투구를 내 쪽으로 돌렸다. 촛불이 내 얼굴을 비추는 순간, 그가 숨을 멈췄다.","For the first time he turned his helmet toward me. The moment the candlelight fell on my face, he stopped breathing.",彼が初めて兜をこちらに向けた。蝋燭の灯りが私の顔を照らした瞬間、彼は息を止めた。
-Text/d3k018/text,…….,……,……
-Text/d3k019/text,…아니다. 아무것도. 촛불 탓이다.,…It's nothing. Nothing at all. The candlelight.,……なんでもない。なにも。蝋燭のせいだ。
-Text/d3k020/text,얼룩을 어떻게 할까.,What to do with the stain?,染みをどうしよう。
-Choice/d3k021/text,지운다.,Wipe it away.,消す。
-Text/d3k022/text,녹이 걸레에 묻어 나왔다. 난간은 처음 칠했을 때처럼 검게 빛났다.,"The rust came off on the cloth. The rail shone black, as when it was first painted.",錆が雑巾に移った。手すりは塗りたてのころのように黒く光った。
-Text/d3k023/text,…가벼워졌다. 이상하군. 무거워야 맞는 건데.,…It's lighter. Strange. It ought to be heavy.,……軽くなった。妙だな。重くて当然のものなのに。
-Text/d3k024/text,이제 늦지 않는다. 다음엔 무슨 일이 있어도. 너를.,"I won't be late again. Next time, no matter what. Not for you.",もう遅れない。次は何があっても。お前のことは。
-Choice/d3k025/text,돌려준다. 이건 당신이 지고 온 거니까.,Give it back. This is what you've been carrying.,返す。これはあなたが背負ってきたものだから。
-Text/d3k026/text,걸레를 거두었다. 난간 위의 손자국에 그의 건틀릿이 겹쳐졌다. 크기가 꼭 맞았다.,I drew the cloth back. His gauntlet came to rest over the handprint on the rail. It fit exactly.,雑巾を引っ込めた。手すりの手の跡に、彼の籠手が重なった。大きさがぴったりだった。
-Text/d3k027/text,…그래. 이건 내 짐이다. 내가 들고 가야 하는. 고맙다.,…Yes. This is my burden. Mine to carry. Thank you.,……ああ。これは俺の荷だ。俺が背負っていくべきものだ。ありがとう。
-Text/d3k028/text,"…조심히 가라, 주군.","…Go carefully, my liege.",……気をつけて行け、主君。
-Text/d3k029/text,주군. 투구 속에서 나온 그 말은 맹세처럼 무거웠다.,My liege. The word that came from inside the helmet was heavy as an oath.,主君。兜の中から出たその言葉は、誓いのように重かった。
-Text/d3k030/text,"오늘은 내가 로비까지 업고 간다. 계단에서 넘어지면 안 되니까. 아니, 그냥 여기 있어도 된다. 6시 직전까지.",Tonight I'll carry you to the lobby. You mustn't fall on the stairs. No—you can just stay here. Until right before six.,今夜は俺がロビーまで背負っていく。階段で転んではいけないから。いや、ここにいてもいい。六時の直前まで。
-Choice/d3k031/text,같이 걸어가요. 옆에서.,Let's walk together. Side by side.,一緒に歩きましょう。隣で。
-Text/d3k032/text,…옆에서. 그래.,…Side by side. All right.,……隣で。ああ。
-Choice/d3k033/text,제 발로 갈게요. 기록 깨야 하니까요.,I'll go on my own feet. I have a record to beat.,自分の足で行きます。記録を破らないといけないので。
-Text/d3k034/text,…그래. 네 발로. 그게 맞다.,…Yes. On your own feet. That's right.,……そうだ。自分の足で。それが正しい。
-Choice/d3k035/text,업어 주면 기록은 누구 거예요?,"If you carry me, whose record is it?",おんぶしてもらったら、記録は誰のものになるんですか？
-Text/d3k036/text,…우리 둘 거다.,…Ours.,……ふたりのものだ。
 Text/d3a001/text,"오선지의 열쇠를 고르셨군요. 오늘 밤 이 홀은 당신 한 분을 위한 무대입니다, 아가씨.","You chose the staff-paper key. Tonight this hall is a stage for you alone, my lady.",五線紙の鍵をお選びになったのですね。今夜このホールは、あなたおひとりのための舞台です、お嬢さん。
 Text/d3a002/text,분필 표시는 그대로 두었습니다. 어제와 같은 자리에 서 주시겠습니까?,I left the chalk mark as it was. Would you stand in the same place as yesterday?,チョークの印はそのままにしてあります。昨日と同じ場所に立っていただけますか？
 Choice/d3a003/text,서 있을게요. 청소는 그다음에요.,I'll stand there. Cleaning comes after.,立っています。掃除はそのあとで。
@@ -592,11 +492,11 @@ Text/d3a031/text,"…그렇군요. 미완성은 제 전문이니, 기다리지�
 Choice/d3a032/text,모델료는 따로예요.,Modeling fees are separate.,モデル料は別料金です。
 Text/d3a033/text,그럼 평생 갚아 나가겠습니다.,Then I'll pay it off for the rest of my life.,では、一生かけてお支払いしましょう。
 Text/d3s001/text,로비로 내려가는 비상계단. 세 번째 층계참에 손전등 불빛이 서 있었다.,The emergency stairs down to the lobby. A flashlight beam stood waiting on the third landing.,ロビーへ下りる非常階段。三つ目の踊り場に、懐中電灯の光が立っていた。
-Text/d3s002/text,늦지 않게 내려가라. 여긴 내가 비춘다.,Get down before it's late. I'll light the way.,遅れないうちに下りろ。ここは俺が照らす。
-Text/d3s003/text,불빛이 내 얼굴에 닿았다. 기사가 그대로 굳었다. 손전등이 흔들려 벽에 그림자가 크게 일렁였다.,"The beam touched my face. The knight froze where he stood. The flashlight wavered, and shadows swelled huge across the wall.",光が私の顔に当たった。騎士はそのまま固まった。懐中電灯が揺れ、壁に影が大きく揺らめいた。
+Text/d3s002/text,"순찰 중이야. 늦지 않게 내려가, 꼬맹이. 여긴 내가 비춰 줄게.","Doing my rounds. Get down before it's late, kid. I'll light the way.",見回り中だ。遅れないうちに下りな、ちび。ここは俺が照らしてやる。
+Text/d3s003/text,불빛이 내 얼굴에 닿았다. 사장님이 그대로 굳었다. 손전등이 흔들려 벽에 날개 같은 그림자가 크게 일렁였다.,"The beam touched my face. The manager froze where he stood. The flashlight wavered, and a shadow like great wings swelled across the wall.",光が私の顔に当たった。支配人はそのまま固まった。懐中電灯が揺れ、壁に翼のような影が大きく揺らめいた。
 Text/d3s004/text,…….,……,……
-Text/d3s005/text,…아니다. 가라. 늦지 마.,…It's nothing. Go. Don't be late.,……なんでもない。行け。遅れるな。
-Text/d3s006/text,뒤에서 그가 한 번 더 무언가를 말하려다 삼키는 소리가 들렸다.,"Behind me I heard him start to say something more, then swallow it.",背後で、彼がもう一度何かを言いかけて飲み込む音がした。
+Text/d3s005/text,…아냐. 계단이 어두워서 잘못 봤다. 가. 늦지 마.,…Nothing. It's dark on these stairs; I saw wrong. Go. Don't be late.,……なんでもない。階段が暗くて見間違えた。行け。遅れるな。
+Text/d3s006/text,뒤에서 그가 한 번 더 무언가를 말하려다 삼키는 소리가 들렸다. 손전등 불빛은 내가 로비 문을 열 때까지 등 뒤를 비추고 있었다.,"Behind me I heard him start to say something more, then swallow it. The flashlight beam stayed on my back until I opened the lobby door.",背後で、彼がもう一度何かを言いかけて飲み込む音がした。懐中電灯の光は、私がロビーの扉を開けるまで背中を照らしていた。
 Text/d3h030/text,다섯 시 반이 넘었다. 계단이 평소보다 길어 보였다.,It was past five-thirty. The stairs looked longer than usual.,五時半を過ぎていた。階段がいつもより長く見えた。
 Choice/d3h031/text,로비로 달린다.,Run for the lobby.,ロビーへ走る。
 Choice/d3h032/text,…조금만 더. 그 사람 곁에 있고 싶다.,…Just a little longer. I want to stay by him.,……もう少しだけ。あの人のそばにいたい。
@@ -615,7 +515,6 @@ Text/d3e023/text,〈앨리〉 아침 먹기로 했잖아. 〈앨리〉 …예약
 Text/d3e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
 Text/d3m001/text,첫차에서 앨리의 숙제를 생각했다. 하고 싶은 것.,"On the first train, I thought about Ally's homework. Something I want.",始発の中で、アリーの宿題のことを考えた。したいこと。
 Text/d3m002/text,"관객석에 앉아 끝까지 보는 것. 누군가의 공연을, 누군가의 인생을. 그런 생각이 들었다.",To sit in a seat and watch to the end. Someone's show. Someone's life. That was the thought that came.,客席に座って、最後まで見ること。誰かの公演を、誰かの人生を。そんなことを思った。
-Text/d3m003/text,"계단을 4분 안에 내려가는 것. 그리고 누가 뒤에서 늦지 않게, 손을 잡아 주는 것.","Getting down the stairs in under four minutes. And holding a hand behind me, so no one is late.",階段を四分以内に下りること。そして誰かが遅れないよう、後ろの手を握ること。
 Text/d3m004/text,끝까지 듣는 것. 미완성인 곡의 다음 소절이 어떤 소리인지.,Listening to the end. Hearing what the next bar of an unfinished piece sounds like.,最後まで聴くこと。未完成の曲の次の小節が、どんな音なのか。
 Text/d3m005/text,내일 같은 시간에 누군가를 만나는 것. 그리고 그 약속을 지키는 것.,Meeting someone tomorrow at the same time. And keeping that promise.,明日、同じ時間に誰かに会うこと。そして、その約束を守ること。
 Text/d3m006/text,〈나〉 숙제 했어. 하고 싶은 거 하나 생겼어.,〈Me〉 did the homework. there's one thing I want now.,〈私〉 宿題やった。したいことひとつできた。

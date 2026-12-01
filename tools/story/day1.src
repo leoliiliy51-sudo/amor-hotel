@@ -2,11 +2,10 @@
 # Public schedule (day 1–2): the rulebook, that portraits exist, the ALICE nametag. Truths only hinted.
 # Choices are attitudes (warm / firm / joke) and each moves a different parameter.
 # Hub: pick a wing (each visit costs time). Heading back to the lobby is offered once
-# all four have been met (later nights assume she knows them all), or past 04:30.
+# all three have been met (later nights assume she knows them all), or past 04:30.
 do GameState.reset_night()
 set {night1.rabbit} = 0
 set {night1.jester} = 0
-set {night1.knight} = 0
 set {night1.phantom} = 0
 set {night1.tower} = 0
 set {night1.visits} = 0
@@ -212,7 +211,7 @@ do Sound.amb("")
 다음은 어디로 카트를 밀까. #id:d1h014
 @en Where to push the cart next?
 @ja 次はどこへカートを押そうか。
-- 로비로 돌아간다 | [if ({night1.rabbit} == 1 and {night1.jester} == 1 and {night1.knight} == 1 and {night1.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d1h015
+- 로비로 돌아간다 | [if ({night1.rabbit} == 1 and {night1.jester} == 1 and {night1.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d1h015
 @en Head back to the lobby
 @ja ロビーへ戻る
 	jump return_lobby
@@ -224,10 +223,6 @@ do Sound.amb("")
 @en Ground floor · Carnival Hall
 @ja 一階・カーニバルホール
 	jump jester
-- 비상계단 · 숨겨진 복도 | [if {night1.knight} == 0 and {current_minute} < 270] [else="hide"] #id:d1h018
-@en Emergency stairs · Hidden Corridor
-@ja 非常階段・隠し回廊
-	jump knight
 - 지하 1층 · 0번 연회장 | [if {night1.phantom} == 0 and {current_minute} < 270] [else="hide"] #id:d1h019
 @en Basement · Banquet Hall Zero
 @ja 地下一階・第零宴会場
@@ -249,9 +244,9 @@ do Sound.bgm("wonderland")
 수칙 4. 눈을 맞추지 말 것. 나는 시선을 카트 손잡이에 고정했다. #id:d1h003
 @en Rule 4. Don't meet their eyes. I fixed my gaze on the cart handle.
 @ja 規則四。目を合わせないこと。私は視線をカートの取っ手に固定した。
-작업 지시서에는 네 곳이 적혀 있었다. 어디부터 시작할까. #id:d1h004
-@en The work order listed four places. Where to start?
-@ja 作業指示書には四か所が書かれていた。どこから始めようか。
+작업 지시서에는 세 곳이 적혀 있었다. 어디부터 시작할까. #id:d1h004
+@en The work order listed three places. Where to start?
+@ja 作業指示書には三か所が書かれていた。どこから始めようか。
 - 최상층 · 로열 스위트룸 #id:d1h005
 @en Top floor · Royal Suite
 @ja 最上階・ロイヤルスイート
@@ -260,10 +255,6 @@ do Sound.bgm("wonderland")
 @en Ground floor · Carnival Hall
 @ja 一階・カーニバルホール
 	jump jester
-- 비상계단 · 숨겨진 복도 #id:d1h007
-@en Emergency stairs · Hidden Corridor
-@ja 非常階段・隠し回廊
-	jump knight
 - 지하 1층 · 0번 연회장 #id:d1h008
 @en Basement · Banquet Hall Zero
 @ja 地下一階・第零宴会場
@@ -522,123 +513,6 @@ char_jester (laugh): 또 와, 청소부 아가씨. 다음엔 꼭 웃게 해 줄�
 @en Come again, Miss Cleaner. Next time I'll make you laugh for sure!
 @ja また来てね、お掃除のお嬢さん。次は絶対笑わせるから！
 leave char_jester [animation="fade out up" length="0.5"]
-jump hub
-
-label knight
-set {night1.knight} = 1
-set {night1.visits} += 1
-[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
-do GameState.advance_time(20)
-do Sound.bgm("knight")
-비상계단 세 번째 층계참. 도면에 없는 문 너머로, 촛불이 끝없이 늘어선 복도가 뻗어 있었다. #id:d1k001
-@en The third landing of the emergency stairs. Beyond a door not on any floor plan, a corridor of endless candles stretched away.
-@ja 非常階段の三つ目の踊り場。図面にない扉の向こうに、蝋燭がどこまでも並ぶ廊下が伸びていた。
-join char_knight (guard) center [animation="fade in" length="0.7"]
-do Sound.sfx("armor")
-철컥. 어둠 속에서 검은 갑옷의 기사가 길을 막아섰다. #id:d1k002
-@en Clank. In the dark, a knight in black armor stepped into my path.
-@ja ガシャン。闇の中で、黒い甲冑の騎士が道をふさいだ。
-char_knight (guard): 돌아가. 여긴 청소할 곳이 아니다. #id:d1k003
-@en Turn back. This isn't a place to clean.
-@ja 戻れ。ここは掃除する場所じゃない。
-작업 지시서에는 분명히 적혀 있었다. 비상계단, 숨겨진 복도. #id:d1k004
-@en The work order clearly said: emergency stairs, hidden corridor.
-@ja 作業指示書にははっきり書いてあった。非常階段、隠し回廊。
-- 그럼 같이 가 줄래요? 길을 몰라서요. #id:d1k005
-@en Then will you come with me? I don't know the way.
-@ja じゃあ一緒に来てくれますか？道がわからないので。
-	set {affection_knight} += 6
-	do GameState.advance_time(10)
-	char_knight (tilt): ……. #id:d1k006
-	@en ……
-	@ja ……
-	char_knight (blush_turn): …마음대로 해. 내 뒤에서 떨어지지 마. #id:d1k007
-	@en …Suit yourself. Stay behind me.
-	@ja ……好きにしろ。俺の後ろから離れるな。
-	그는 한 번도 돌아보지 않았지만, 내 걸음이 느려질 때마다 정확히 그만큼 느려졌다. #id:d1k008
-	@en He never once looked back, but every time I slowed, he slowed by exactly as much.
-	@ja 彼は一度も振り返らなかったが、私の足が遅くなるたび、ちょうど同じだけ歩みを緩めた。
-- 지시서에 있어요. 비켜 주세요. #id:d1k009
-@en It's on my work order. Please step aside.
-@ja 指示書にあるんです。どいてください。
-	set {reality_anchor} += 4
-	set {affection_knight} += 2
-	do GameState.advance_time(5)
-	char_knight (idle): …규칙인가. 지나가. 촛불 밖으로는 나가지 마. #id:d1k010
-	@en …Rules, is it. Go on. Don't step outside the candlelight.
-	@ja ……規則か。通れ。蝋燭の外には出るな。
-- 투구 안에서 표정 관리하느라 힘드시겠어요. #id:d1k011
-@en Must be hard keeping a straight face in that helmet.
-@ja 兜の中で表情を作るの、大変そうですね。
-	set {affection_knight} += 4
-	set {encroachment} += 1
-	do GameState.advance_time(5)
-	char_knight (blush_turn): …표정 같은 건 없다. #id:d1k012
-	@en …I don't have a face to keep straight.
-	@ja ……表情なんてものはない。
-	char_knight (guard): 따라와. #id:d1k013
-	@en Follow me.
-	@ja ついて来い。
-do GameState.advance_time(20)
-촛대의 먼지를 닦고 있을 때였다. 복도 끝의 어둠이 숨을 들이켜듯 부풀었다. #id:d1k014
-@en I was wiping dust off a candlestick when the darkness at the end of the corridor swelled, as if drawing breath.
-@ja 燭台の埃を拭いていたときだった。廊下の奥の闇が、息を吸い込むように膨らんだ。
-char_knight (alert): 엎드려! #id:d1k015
-@en Get down!
-@ja 伏せろ！
-do ScreenFX.shake(22.0, 0.6)
-do ScreenFX.flash(Color({fx.steel}), 0.55, 0.45)
-do Sound.sfx("shock")
-그림자가 덮쳐 오는 순간, 망토 자락이 시야를 가렸다. 기사가 몸으로 그것을 받아 냈다. #id:d1k016
-@en As the shadow lunged, the hem of a cloak blotted out my view. The knight took the blow with his own body.
-@ja 影が襲いかかった瞬間、マントの裾が視界を覆った。騎士が身体でそれを受け止めた。
-char_knight (guard): …괜찮아. 길 잃은 한 시간짜리 그림자다. #id:d1k017
-@en …It's fine. Just a stray hour's shadow.
-@ja ……大丈夫だ。迷子の一時間ぶんの影だ。
-char_knight (alert): 지금 몇 시지. #id:d1k018
-@en What time is it?
-@ja 今、何時だ。
-손목시계를 보여 주자, 그는 바늘을 오래 들여다보았다. #id:d1k019
-@en When I showed him my watch, he stared at the hands for a long time.
-@ja 腕時計を見せると、彼は針を長いこと見つめていた。
-char_knight (idle): 여기서 로비까지 비상계단으로 4분. 뛰면 3분. #id:d1k020
-@en From here to the lobby by the emergency stairs is four minutes. Three if you run.
-@ja ここからロビーまで、非常階段で四分。走れば三分。
-char_knight (downcast): …늦으면 안 된다. 한 번이면 충분해. #id:d1k021
-@en …You can't be late. Once was enough.
-@ja ……遅れちゃいけない。一度で十分だ。
-- 한 번이라니, 무슨…? #id:d1k022
-@en Once? What do you mean…?
-@ja 一度って、何が……？
-	set {affection_knight} += 4
-	set {encroachment} += 1
-	char_knight (downcast): …묻지 마. #id:d1k023
-	@en …Don't ask.
-	@ja ……聞くな。
-	투구 틈 너머의 어둠이, 대답 대신 조금 흔들렸다. #id:d1k024
-	@en The dark beyond the gap in his helmet wavered a little, in place of an answer.
-	@ja 兜の隙間の向こうの闇が、答えの代わりに少し揺れた。
-- 4분. 기억할게요. #id:d1k025
-@en Four minutes. I'll remember.
-@ja 四分。覚えておきます。
-	set {reality_anchor} += 3
-	char_knight (resolve): 그래. 그거면 됐다. #id:d1k026
-	@en Good. That's all I need.
-	@ja ああ。それでいい。
-- 뛰면 3분이요? 저 체력장 5등급이었는데요. #id:d1k027
-@en Three minutes running? I failed every fitness test I ever took.
-@ja 走って三分？私、体力測定いつも最低ランクでしたけど。
-	set {affection_knight} += 4
-	char_knight (tilt): …업으면 2분이다. #id:d1k028
-	@en …Two, if I carry you.
-	@ja ……背負えば二分だ。
-	진담인지 농담인지, 투구 때문에 알 수가 없었다. #id:d1k029
-	@en Joke or not, the helmet made it impossible to tell.
-	@ja 本気か冗談か、兜のせいでわからなかった。
-char_knight (kneel): 다음에도 이 길로 와. 내가 있을 테니까. #id:d1k030
-@en Come this way next time too. I'll be here.
-@ja 次もこの道を通れ。俺がいるから。
-leave char_knight [animation="fade out" length="0.7"]
 jump hub
 
 label phantom
@@ -942,9 +816,9 @@ do Sound.sfx("store_chime")
 〈앨리〉 살아 왔네. 어땠어? #id:d1m003
 @en 〈Ally〉 you're alive. how was it?
 @ja 〈アリー〉 生きて帰ってきた。どうだった？
-뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 투구 속이 빈 기사가 나를 지켰다고? #id:d1m004
-@en What could I say? That a rabbit offered me tea, a clown juggled, and a knight with an empty helmet protected me?
-@ja なんて言えばいいだろう。ウサギが紅茶を勧めて、道化がジャグリングをして、兜の中が空っぽの騎士が私を守ったって？
+뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 가면 쓴 유령이 오르간을 쳤다고? #id:d1m004
+@en What could I say? That a rabbit offered me tea, a clown juggled, and a masked ghost played the organ?
+@ja なんて言えばいいだろう。ウサギが紅茶を勧めて、道化がジャグリングをして、仮面の幽霊がオルガンを弾いたって？
 〈나〉 …손님들이 좀 특이해. 시급은 진짜 두 배고. #id:d1m005
 @en 〈Me〉 …the guests are a bit unusual. the pay really is double.
 @ja 〈私〉 ……お客さんがちょっと変わってる。時給は本当に二倍。
@@ -956,10 +830,6 @@ if GameState.leading_route() == "char_jester":
 	앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’ #id:d1m010
 	@en The red-diamond joker card turned up in my apron pocket. On the back, in crayon: "come tomorrow for sure~"
 	@ja エプロンのポケットから赤いダイヤのジョーカーが出てきた。裏にクレヨンで書いてあった。「明日ぜったい来てね〜」
-elif GameState.leading_route() == "char_knight":
-	소매 끝에 짙은 감색 실 한 올이 걸려 있었다. 망토의 실이었다. 버리지 못하고 수첩 사이에 끼워 두었다. #id:d1m011
-	@en A single thread of deep navy was caught on my cuff. From the cloak. I couldn't throw it away, and tucked it into my notebook.
-	@ja 袖口に濃紺の糸が一本引っかかっていた。マントの糸だった。捨てられずに、手帳に挟んでおいた。
 elif GameState.leading_route() == "char_arthur":
 	편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지. #id:d1m012
 	@en Under the store's fluorescent lights, I caught myself humming that melody. Right up to just before the final note.

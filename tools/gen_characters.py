@@ -23,9 +23,6 @@ CHARACTERS = [
     ("char_jester", "jester", "제스터", "c0283c", "grin", {
         "grin": "", "laugh": "hop", "blank": "", "mad_smile": "flash",
         "surprised": "hop", "sulk": "drop", "gentle": "", "annoyed": "shake"}),
-    ("char_knight", "knight", "이름 없는 기사", "9aa6b8", "idle", {
-        "idle": "", "guard": "lean", "blush_turn": "", "kneel": "drop",
-        "alert": "hop", "tilt": "", "downcast": "drop", "resolve": ""}),
     ("char_arthur", "arthur", "팬텀", "a37be0", "grace", {
         "grace": "", "melancholy": "drop", "muse": "", "obsessed": "flash",
         "surprised": "hop", "cold_anger": "shake", "tender": "", "despair": "drop"}),

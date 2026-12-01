@@ -6,7 +6,6 @@
 do GameState.start_night()
 set {night2.rabbit} = 0
 set {night2.jester} = 0
-set {night2.knight} = 0
 set {night2.phantom} = 0
 set {night2.call} = 0
 set {night2.visits} = 0
@@ -88,14 +87,12 @@ else:
 do Sound.bgm("wonderland")
 do Sound.amb("")
 다음은 어디로 갈까. #id:d2h013
-- 로비로 돌아간다 | [if ({night2.rabbit} == 1 and {night2.jester} == 1 and {night2.knight} == 1 and {night2.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d2h014
+- 로비로 돌아간다 | [if ({night2.rabbit} == 1 and {night2.jester} == 1 and {night2.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d2h014
 	jump return_lobby
 - 최상층 · 로열 스위트룸 | [if {night2.rabbit} == 0 and {current_minute} < 270] [else="hide"] #id:d2h015
 	jump rabbit
 - 1층 · 카니발 홀 | [if {night2.jester} == 0 and {current_minute} < 270] [else="hide"] #id:d2h016
 	jump jester
-- 비상계단 · 숨겨진 복도 | [if {night2.knight} == 0 and {current_minute} < 270] [else="hide"] #id:d2h017
-	jump knight
 - 지하 1층 · 0번 연회장 | [if {night2.phantom} == 0 and {current_minute} < 270] [else="hide"] #id:d2h018
 	jump phantom
 
@@ -109,8 +106,6 @@ do Sound.bgm("wonderland")
 	jump rabbit
 - 1층 · 카니발 홀 #id:d2h005
 	jump jester
-- 비상계단 · 숨겨진 복도 #id:d2h006
-	jump knight
 - 지하 1층 · 0번 연회장 #id:d2h007
 	jump phantom
 
@@ -249,58 +244,6 @@ char_jester (grin): …이것도 농담. 그러니까 아가씨 웃는 얼굴은
 leave char_jester [animation="fade out up" length="0.5"]
 jump hub
 
-label knight
-set {night2.knight} = 1
-set {night2.visits} += 1
-[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
-do GameState.advance_time(20)
-do Sound.bgm("knight")
-do Sound.sfx("armor")
-세 번째 층계참의 문 앞에서, 기사는 이미 기다리고 있었다. #id:d2k001
-join char_knight (idle) center [animation="fade in" length="0.7"]
-char_knight (idle): 왔군. 오늘은 계단부터 연습한다. #id:d2k002
-char_knight (guard): 여기서 로비까지. 네 시계로 잰다. #id:d2k003
-- 같이 뛰어 줄래요? #id:d2k004
-	set {affection_knight} += 6
-	do GameState.advance_time(10)
-	char_knight (tilt): …나는 갑옷이라 느리다. #id:d2k005
-	char_knight (blush_turn): 그래도 뛰겠다. 네 옆에서. #id:d2k006
-	쇳소리가 계단을 울렸다. 그는 끝까지 내 반 발짝 뒤에 있었다. 넘어지면 받아 낼 수 있는 거리였다. #id:d2k007
-- 혼자 뛰어 볼게요. 시간 재 줘요. #id:d2k008
-	set {reality_anchor} += 4
-	set {affection_knight} += 2
-	do GameState.advance_time(10)
-	char_knight (resolve): 3분 40초. …나쁘지 않다. 매일 줄여. #id:d2k009
-- 업히는 걸로 연습하면 안 돼요? #id:d2k010
-	set {affection_knight} += 4
-	set {encroachment} += 1
-	do GameState.advance_time(5)
-	char_knight (blush_turn): ……. #id:d2k011
-	char_knight (guard): …실전에서만 업는다. 연습은 네 발로. #id:d2k012
-do GameState.advance_time(20)
-do Sound.sfx("bolt")
-돌아온 숨겨진 복도에서, 그는 계단 쪽 문을 닫고 빗장을 질렀다. #id:d2k013
-char_knight (downcast): 늦게 보낸 사람이 있었다. 계단 하나 차이로. #id:d2k014
-char_knight (guard): 여긴 안전하다. 아무것도 못 들어온다. 6시까지 여기 있어. 종 치기 직전에 내가 업고 뛴다. #id:d2k015
-빗장은 안에서 잠겨 있었다. 지키는 것과 가두는 것은, 문 하나 차이였다. #id:d2k016
-- 걱정해 줘서 고마워요. 그래도 문은 열어 줘요. #id:d2k017
-	set {affection_knight} += 4
-	set {reality_anchor} += 1
-	char_knight (downcast): …그래. 네 발로 가는 게 맞다. #id:d2k018
-	do Sound.sfx("bolt")
-	철컥. 빗장이 풀렸다. 그는 문 옆에 서서, 내가 지나갈 때까지 고개를 숙이고 있었다. #id:d2k019
-- 문 열어요. 지금요. #id:d2k020
-	set {reality_anchor} += 4
-	char_knight (alert): …! #id:d2k021
-	char_knight (kneel): 미안하다. 내가 잘못했다. #id:d2k022
-- 6시까지 여기 있으면, 시급은 누가 줘요? #id:d2k023
-	set {affection_knight} += 3
-	set {encroachment} += 1
-	char_knight (tilt): …시급. #id:d2k024
-	char_knight (idle): 그건 생각 못 했다. 열겠다. 일은 해야지. #id:d2k025
-leave char_knight [animation="fade out" length="0.7"]
-jump hub
-
 label phantom
 set {night2.phantom} = 1
 set {night2.visits} += 1
@@ -428,8 +371,6 @@ do Sound.bgm("morning", 2.0)
 나는 휴대폰 화면을 오래 내려다보았다. 원래 보는 거라면, 왜 하필 문을 보고 있었을까. #id:d2m006
 if GameState.leading_route() == "char_jester":
 	주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’ #id:d2m010
-elif GameState.leading_route() == "char_knight":
-	계단을 오를 때마다 시간을 재는 버릇이 생겼다. 우리 집 반지하 계단은 11초였다. #id:d2m011
 elif GameState.leading_route() == "char_arthur":
 	앞치마 주머니에 접힌 종이가 들어 있었다. 펼치니 목탄으로 그린 내 옆얼굴이었다. 아직 덜 그려진. #id:d2m012
 else:

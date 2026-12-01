@@ -2,11 +2,10 @@
 # Public schedule (day 1–2): the rulebook, that portraits exist, the ALICE nametag. Truths only hinted.
 # Choices are attitudes (warm / firm / joke) and each moves a different parameter.
 # Hub: pick a wing (each visit costs time). Heading back to the lobby is offered once
-# all four have been met (later nights assume she knows them all), or past 04:30.
+# all three have been met (later nights assume she knows them all), or past 04:30.
 do GameState.reset_night()
 set {night1.rabbit} = 0
 set {night1.jester} = 0
-set {night1.knight} = 0
 set {night1.phantom} = 0
 set {night1.tower} = 0
 set {night1.visits} = 0
@@ -106,14 +105,12 @@ else:
 do Sound.bgm("wonderland")
 do Sound.amb("")
 다음은 어디로 카트를 밀까. #id:d1h014
-- 로비로 돌아간다 | [if ({night1.rabbit} == 1 and {night1.jester} == 1 and {night1.knight} == 1 and {night1.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d1h015
+- 로비로 돌아간다 | [if ({night1.rabbit} == 1 and {night1.jester} == 1 and {night1.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d1h015
 	jump return_lobby
 - 최상층 · 로열 스위트룸 | [if {night1.rabbit} == 0 and {current_minute} < 270] [else="hide"] #id:d1h016
 	jump rabbit
 - 1층 · 카니발 홀 | [if {night1.jester} == 0 and {current_minute} < 270] [else="hide"] #id:d1h017
 	jump jester
-- 비상계단 · 숨겨진 복도 | [if {night1.knight} == 0 and {current_minute} < 270] [else="hide"] #id:d1h018
-	jump knight
 - 지하 1층 · 0번 연회장 | [if {night1.phantom} == 0 and {current_minute} < 270] [else="hide"] #id:d1h019
 	jump phantom
 - 중앙 시계탑으로 올라간다 | [if {night1.visits} >= 2 and {night1.tower} == 0 and {current_minute} < 270] [else="hide"] #id:d1h020
@@ -125,13 +122,11 @@ do Sound.bgm("wonderland")
 직원용 복도 양쪽 벽에 초상화가 줄지어 걸려 있었다. 모두 같은 앞치마를 둘렀다. #id:d1h001
 액자 아래 명패는 하나같이 같은 이름이었다. Alice. Alice. Alice. #id:d1h002
 수칙 4. 눈을 맞추지 말 것. 나는 시선을 카트 손잡이에 고정했다. #id:d1h003
-작업 지시서에는 네 곳이 적혀 있었다. 어디부터 시작할까. #id:d1h004
+작업 지시서에는 세 곳이 적혀 있었다. 어디부터 시작할까. #id:d1h004
 - 최상층 · 로열 스위트룸 #id:d1h005
 	jump rabbit
 - 1층 · 카니발 홀 #id:d1h006
 	jump jester
-- 비상계단 · 숨겨진 복도 #id:d1h007
-	jump knight
 - 지하 1층 · 0번 연회장 #id:d1h008
 	jump phantom
 
@@ -264,63 +259,6 @@ do Sound.sfx("card_flip")
 그가 내민 건 붉은 다이아몬드가 그려진 조커 카드였다. #id:d1j027
 char_jester (laugh): 또 와, 청소부 아가씨. 다음엔 꼭 웃게 해 줄게! #id:d1j028
 leave char_jester [animation="fade out up" length="0.5"]
-jump hub
-
-label knight
-set {night1.knight} = 1
-set {night1.visits} += 1
-[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
-do GameState.advance_time(20)
-do Sound.bgm("knight")
-비상계단 세 번째 층계참. 도면에 없는 문 너머로, 촛불이 끝없이 늘어선 복도가 뻗어 있었다. #id:d1k001
-join char_knight (guard) center [animation="fade in" length="0.7"]
-do Sound.sfx("armor")
-철컥. 어둠 속에서 검은 갑옷의 기사가 길을 막아섰다. #id:d1k002
-char_knight (guard): 돌아가. 여긴 청소할 곳이 아니다. #id:d1k003
-작업 지시서에는 분명히 적혀 있었다. 비상계단, 숨겨진 복도. #id:d1k004
-- 그럼 같이 가 줄래요? 길을 몰라서요. #id:d1k005
-	set {affection_knight} += 6
-	do GameState.advance_time(10)
-	char_knight (tilt): ……. #id:d1k006
-	char_knight (blush_turn): …마음대로 해. 내 뒤에서 떨어지지 마. #id:d1k007
-	그는 한 번도 돌아보지 않았지만, 내 걸음이 느려질 때마다 정확히 그만큼 느려졌다. #id:d1k008
-- 지시서에 있어요. 비켜 주세요. #id:d1k009
-	set {reality_anchor} += 4
-	set {affection_knight} += 2
-	do GameState.advance_time(5)
-	char_knight (idle): …규칙인가. 지나가. 촛불 밖으로는 나가지 마. #id:d1k010
-- 투구 안에서 표정 관리하느라 힘드시겠어요. #id:d1k011
-	set {affection_knight} += 4
-	set {encroachment} += 1
-	do GameState.advance_time(5)
-	char_knight (blush_turn): …표정 같은 건 없다. #id:d1k012
-	char_knight (guard): 따라와. #id:d1k013
-do GameState.advance_time(20)
-촛대의 먼지를 닦고 있을 때였다. 복도 끝의 어둠이 숨을 들이켜듯 부풀었다. #id:d1k014
-char_knight (alert): 엎드려! #id:d1k015
-do ScreenFX.shake(22.0, 0.6)
-do ScreenFX.flash(Color({fx.steel}), 0.55, 0.45)
-do Sound.sfx("shock")
-그림자가 덮쳐 오는 순간, 망토 자락이 시야를 가렸다. 기사가 몸으로 그것을 받아 냈다. #id:d1k016
-char_knight (guard): …괜찮아. 길 잃은 한 시간짜리 그림자다. #id:d1k017
-char_knight (alert): 지금 몇 시지. #id:d1k018
-손목시계를 보여 주자, 그는 바늘을 오래 들여다보았다. #id:d1k019
-char_knight (idle): 여기서 로비까지 비상계단으로 4분. 뛰면 3분. #id:d1k020
-char_knight (downcast): …늦으면 안 된다. 한 번이면 충분해. #id:d1k021
-- 한 번이라니, 무슨…? #id:d1k022
-	set {affection_knight} += 4
-	set {encroachment} += 1
-	char_knight (downcast): …묻지 마. #id:d1k023
-	투구 틈 너머의 어둠이, 대답 대신 조금 흔들렸다. #id:d1k024
-- 4분. 기억할게요. #id:d1k025
-	set {reality_anchor} += 3
-	char_knight (resolve): 그래. 그거면 됐다. #id:d1k026
-- 뛰면 3분이요? 저 체력장 5등급이었는데요. #id:d1k027
-	set {affection_knight} += 4
-	char_knight (tilt): …업으면 2분이다. #id:d1k028
-	진담인지 농담인지, 투구 때문에 알 수가 없었다. #id:d1k029
-char_knight (kneel): 다음에도 이 길로 와. 내가 있을 테니까. #id:d1k030
-leave char_knight [animation="fade out" length="0.7"]
 jump hub
 
 label phantom
@@ -494,14 +432,12 @@ do Sound.bgm("morning", 2.0)
 do Sound.sfx("store_chime")
 편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다. #id:d1m002
 〈앨리〉 살아 왔네. 어땠어? #id:d1m003
-뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 투구 속이 빈 기사가 나를 지켰다고? #id:d1m004
+뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 가면 쓴 유령이 오르간을 쳤다고? #id:d1m004
 〈나〉 …손님들이 좀 특이해. 시급은 진짜 두 배고. #id:d1m005
 앨리는 폐기 삼각김밥 두 개를 내밀었다. 하나는 참치마요, 하나는 내가 싫어하는 명란. 나는 둘 다 받았다. #id:d1m006
 leave --All-- [animation="fade out" length="0.4"]
 if GameState.leading_route() == "char_jester":
 	앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’ #id:d1m010
-elif GameState.leading_route() == "char_knight":
-	소매 끝에 짙은 감색 실 한 올이 걸려 있었다. 망토의 실이었다. 버리지 못하고 수첩 사이에 끼워 두었다. #id:d1m011
 elif GameState.leading_route() == "char_arthur":
 	편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지. #id:d1m012
 else:

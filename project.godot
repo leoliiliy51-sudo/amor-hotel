@@ -39,7 +39,6 @@ Sound="*res://autoload/sound.gd"
 directories/dch_directory={
 "char_arthur": "res://dialogic/characters/char_arthur.dch",
 "char_jester": "res://dialogic/characters/char_jester.dch",
-"char_knight": "res://dialogic/characters/char_knight.dch",
 "char_manager": "res://dialogic/characters/char_manager.dch",
 "char_rabbit": "res://dialogic/characters/char_rabbit.dch"
 }
@@ -52,7 +51,6 @@ directories/dtl_directory={
 variables={
 "affection_arthur": 0,
 "affection_jester": 0,
-"affection_knight": 0,
 "affection_rabbit": 0,
 "audio_amb": "",
 "audio_bgm": "",
@@ -70,7 +68,6 @@ variables={
 "mc_name": "페르데르시",
 "night1": {
 "jester": 0,
-"knight": 0,
 "phantom": 0,
 "rabbit": 0,
 "rescued": 0,
@@ -88,7 +85,6 @@ variables={
 "night2": {
 "call": 0,
 "jester": 0,
-"knight": 0,
 "phantom": 0,
 "rabbit": 0,
 "rescued": 0,
@@ -98,7 +94,6 @@ variables={
 "route": 0,
 "true_flags": {
 "jester": 0,
-"knight": 0,
 "phantom": 0,
 "rabbit": 0
 }

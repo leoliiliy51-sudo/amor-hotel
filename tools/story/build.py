@@ -55,7 +55,7 @@ chars["Character/owner/name"] = ["Character/owner/name", "오너", "The Owner", 
 with csv_path.open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(header)
-    for k in ["Character/rabbit/name","Character/jester/name","Character/knight/name","Character/arthur/name","Character/manager/name","Character/owner/name"]:
+    for k in ["Character/rabbit/name","Character/jester/name","Character/arthur/name","Character/manager/name","Character/owner/name"]:
         w.writerow(chars[k])
     for k, (ko, en, ja) in rows.items():
         w.writerow([k, ko, en, ja])
