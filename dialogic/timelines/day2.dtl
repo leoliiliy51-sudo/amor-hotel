@@ -208,7 +208,7 @@ do Sound.bgm("jester")
 join char_jester (grin) center [animation="fade in down" length="0.5"]
 char_jester (grin): 아가씨 전용 관객석! 오늘은 앞자리야. 도망 못 가게. #id:d2j002
 char_jester (surprised): 어, 근데 그 명찰. ALICE? 에이, 거짓말. 아가씨 얼굴은 앨리스 얼굴이 아닌데. #id:d2j003
-char_jester (laugh): 진짜 이름 맞히기 게임 하자! 하나, 김밥. 둘, 명란. 셋, 월세! #id:d2j004
+char_jester (laugh): 진짜 이름 맞히기 게임 하자! 하나, 세라. 둘, 도린. 셋, 마고! #id:d2j004
 수칙 2. 손님이 이름을 물으면, 명찰의 이름으로. #id:d2j005
 - 여기선 앨리스예요. 그렇게 불러 줘요. #id:d2j006
 	set {affection_jester} += 4

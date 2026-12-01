@@ -382,9 +382,9 @@ char_jester (grin): 아가씨 전용 관객석! 오늘은 앞자리야. 도망 �
 char_jester (surprised): 어, 근데 그 명찰. ALICE? 에이, 거짓말. 아가씨 얼굴은 앨리스 얼굴이 아닌데. #id:d2j003
 @en Oh, but that nametag. ALICE? Come on, liar. Your face isn't an Alice face.
 @ja あ、でもその名札。ALICE？えー、うそだあ。お嬢さんの顔はアリスの顔じゃないよ。
-char_jester (laugh): 진짜 이름 맞히기 게임 하자! 하나, 김밥. 둘, 명란. 셋, 월세! #id:d2j004
-@en Let's play guess-your-real-name! One: Kimbap. Two: Cod Roe. Three: Rent!
-@ja ほんとの名前当てゲームしよ！いち、キンパ。に、明太子。さん、家賃！
+char_jester (laugh): 진짜 이름 맞히기 게임 하자! 하나, 세라. 둘, 도린. 셋, 마고! #id:d2j004
+@en Let's play guess-your-real-name! One: Sera. Two: Doreen. Three: Margot!
+@ja ほんとの名前当てゲームしよ！いち、セラ。に、ドリーン。さん、マーゴ！
 수칙 2. 손님이 이름을 물으면, 명찰의 이름으로. #id:d2j005
 @en Rule 2. If a guest asks your name, the name on your nametag.
 @ja 規則二。客に名前を聞かれたら、名札の名前で。
