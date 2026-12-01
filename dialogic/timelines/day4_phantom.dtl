@@ -1,0 +1,266 @@
+# Day 4 — Phantom route. Generated from tools/story/day4_phantom.src.
+# Public schedule (day 3–4): the lead's past through stains. No mother / 19-years-ago yet (day 5).
+# Day 4–5: if encroachment >= 30, the lead's inner monologue (yandere seed) appears. No madness expressions before day 6.
+# Phantom: wound = finishing means ending; wants a muse to rehearse forever; obsession = preserving her as a work.
+# Address: "아가씨" -> "나의 뮤즈" (affection >= 30, an obsession signal). His real-name / speech-break moments are saved for later days.
+do GameState.start_night()
+set {night4.stain} = 0
+set {night4.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 네 시. 설거지를 하다가 손이 멈췄다. 내가 흥얼거리고 있던 건, 끝나지 않는 그 소절이었다. #id:d4p001
+마지막 음 직전에서 숨이 막혔다. 다음 음이 뭔지 알 것 같은데, 입이 거기서 멈췄다. #id:d4p002
+do Sound.sfx("phone_buzz")
+〈은행〉 상환일이 이틀 남았습니다. #id:d4p003
+〈앨리〉 야 아까 전화할 때 뒤에서 무슨 노래 불렀어? 엄청 슬픈 거. 끝이 이상하게 끊기던데. #id:d4p004
+- 〈나〉 일하는 곳에서 들은 곡이야. 아직 미완성이래. #id:d4p005
+	set {affection_arthur} += 2
+	set {reality_anchor} += 2
+	〈앨리〉 오 호텔에 작곡가도 있어? 완성되면 들려줘. #id:d4p006
+- 〈나〉 몰라. 그냥 귀에 붙었어. #id:d4p007
+	set {reality_anchor} += 3
+	〈앨리〉 그런 노래가 제일 무섭더라. 계속 생각나고. #id:d4p008
+- 〈나〉 내 노래 실력이 슬픈 거겠지. #id:d4p009
+	set {reality_anchor} += 2
+	〈앨리〉 ㅋㅋ 그건 맞음. 근데 진짜 좋은 곡이던데. #id:d4p010
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 어제 0번 연회장 열쇠 골랐지. 얼굴에 쓰여 있다. #id:d4p011
+char_manager (sigh): 그 녀석 나쁜 놈은 아니야. 근데 하나만 기억해. 그 녀석은 좋아하는 걸 '완성'하려고 들어. #id:d4p012
+char_manager (lazy): 완성된 건 더 안 변하거든. 움직이지도 않고. #id:d4p013
+- 그 사람도 끝내고 싶어서 그러는 걸 거예요. #id:d4p014
+	set {affection_arthur} += 2
+	char_manager (sigh): …너도 참. 남의 편 들어 주는 버릇은 고쳐라. #id:d4p015
+- 기억할게요. 저는 움직이는 쪽으로 남을게요. #id:d4p016
+	set {reality_anchor} += 4
+	char_manager (grin): 그래. 그 말 믿는다. #id:d4p017
+- 저 원래 잘 안 움직여요. 주말엔 특히요. #id:d4p018
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	char_manager (lazy): …농담할 기운이 있으면 됐다. #id:d4p019
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 네 번째 자정. 로비가 뒤집히기도 전에, 발은 이미 지하로 향하고 있었다. #id:d4p020
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_opera_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("phantom", 2.0)
+do GameState.advance_time(20)
+0번 연회장의 객석에 촛불이 하나도 남김없이 켜져 있었다. 무대 위에는 의자 대신 오르간 의자가 하나, 두 사람이 앉을 수 있을 만큼 길게. #id:d4p021
+join char_arthur (grace) center [animation="fade in up" length="0.6"]
+char_arthur (grace): 오셨군요. 오늘은 청소가 아니라 리허설입니다. 지배인께는 제가 말해 두었습니다. #id:d4p022
+char_arthur (muse): 마지막 마디의 독창자가 필요합니다. 숨 쉬는 법부터 가르쳐 드리지요. 이리 와 앉으십시오. #id:d4p023
+- 옆에 앉을게요. 가르쳐 주세요. #id:d4p024
+	set {affection_arthur} += 6
+	set {encroachment} += 2
+	do GameState.advance_time(15)
+	오르간 의자는 생각보다 좁았다. 그의 소매에서 오래된 송진과 잉크 냄새가 났다. #id:d4p025
+	char_arthur (tender): 어깨에 힘을 빼십시오. 소리는 목이 아니라, 여기서 시작됩니다. #id:d4p026
+	장갑 낀 손끝이 내 명치 바로 위에 닿을 듯 말 듯 멈췄다. #id:d4p027
+- 노래는 자신 없어요. 반주 넘기는 건 도울게요. #id:d4p028
+	set {reality_anchor} += 4
+	set {affection_arthur} += 2
+	do GameState.advance_time(10)
+	char_arthur (surprised): 악보를 넘겨 주신다고요. #id:d4p029
+	char_arthur (grace): …그것도 무대에 서는 방법이지요. 연주자의 숨을 읽어야 하니까요. #id:d4p030
+- 레슨비는 받으시는 거죠? 박수로요. #id:d4p031
+	set {affection_arthur} += 4
+	do GameState.advance_time(10)
+	char_arthur (muse): 그럼 저는 오늘 밤 큰 부자가 되겠군요. #id:d4p032
+do GameState.advance_time(45)
+그가 건반을 눌렀다. 끝나지 않는 그 소절. 이번엔 오르간 혼자가 아니었다. 내 서툰 목소리가 그 위에 얹혔다. #id:d4p033
+마지막 음 직전. 그가 손을 멈췄다. 나도 따라 멈췄다. 홀 전체가 숨을 참았다. #id:d4p034
+char_arthur (melancholy): …보셨습니까. 저는 여기서 늘 멈춥니다. 손이 가지 않습니다. #id:d4p035
+char_arthur (tender): 그래도 오늘은, 멈춘 자리에 누군가 같이 있군요. 이상합니다. 멈추는 게 처음으로 무섭지 않습니다. #id:d4p036
+악보대 위에 봉투가 하나 놓여 있었다. 오너의 필체였다. #id:d4p037
+char_owner: [i]이번 시즌에는 드디어 완성하실 수 있겠군요, 선생님. 뮤즈께서 머물러 주신다면.[/i] #id:d4p038
+그는 봉투를 읽고, 아주 조심스럽게, 악보 사이에 끼워 넣었다. 버리지 않았다. #id:d4p039
+do GameState.advance_time(40)
+객석을 정리하다가, 맨 앞줄 한가운데 자리 앞에서 발이 멈췄다. 초연의 밤, 끝내 비어 있던 자리. 1열 A석. #id:d4p040
+벨벳 위에 동그랗게 말라붙은 얼룩이 있었다. 장미 꽃잎 한 장이 거기 붙어 검게 변해 있었다. #id:d4p041
+char_arthur (cold_anger): 그 자리는 앉는 곳이 아닙니다. 닦는 곳도 아니고요. #id:d4p042
+작업 지시서에는 오너의 글씨로 적혀 있었다. 1열 A석의 얼룩. #id:d4p043
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.violet}), 0.7, 1.0)
+걸레가 닿는 순간, 초연의 밤 커튼콜. 텅 빈 1열 A석 위에 그가 장미 한 송이를 올려놓았다. 이 곡을 제일 먼저 들려주고 싶었던 사람의 자리였다. #id:d4p044
+그 밤부터였다. 곡을 끝내지 못한 밤마다, 거울 속 그의 얼굴에서 선이 하나씩 지워졌다. 눈썹. 입꼬리. 코의 그림자. #id:d4p045
+그는 가면을 썼다. 지워진 얼굴을 다시 그릴 수는 없었다. 끝나지 않은 곡처럼. #id:d4p046
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("phantom", 1.5)
+char_arthur (despair): …보셨군요. 이 가면 아래에는, 그리다 만 얼굴이 있습니다. 제가 끝내지 못한 것은 곡만이 아닙니다. #id:d4p047
+얼룩을 어떻게 할까. #id:d4p048
+- 지운다. #id:d4p049
+	set {night4.stain} = 1
+	set {affection_arthur} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	꽃잎이 걸레에 묻어 바스러졌다. 1열 A석은 처음 놓였던 날처럼 붉었다. #id:d4p050
+	char_arthur (muse): 비었군요. 이제 그 자리에 앉을 사람은, 한 사람뿐입니다. #id:d4p051
+	그는 나를 1열 A석에 앉혔다. 조심스럽게, 마치 무대 소품의 위치를 맞추듯이. #id:d4p052
+- 돌려준다. 그 사람의 자리는 그 사람 거니까. #id:d4p053
+	set {night4.stain} = 2
+	set {true_flags.phantom} += 1
+	set {affection_arthur} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 거두고, 말라붙은 꽃잎 옆에 새 장미 한 송이를 놓았다. 로비 꽃병에서 빌려 온 것이었다. #id:d4p054
+	char_arthur (surprised): …새 꽃을, 그 자리에. #id:d4p055
+	char_arthur (tender): 비워 두지도, 지우지도 않고. 기다리는 쪽에 꽃을 놓아 주는군요. 당신은. #id:d4p056
+if {affection_arthur} >= 30:
+	char_arthur (tender): …나의 뮤즈. #id:d4p057
+	이번엔 확실히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 그 순간, 가면 너머의 목소리가 들렸다. 그의 입은 움직이지 않았다. #id:d4p059
+	char_arthur: [i]끝내지 않으면, 그녀도 끝나지 않는다.[/i] #id:d4p060
+	char_arthur: [i]마지막 마디에 그녀를 앉혀 두면. 1열 A석처럼, 영원히, 같은 각도로.[/i] #id:d4p061
+	char_arthur: [i]…아니. 그건 악보가 아니라 관이다. 그런데 왜, 이렇게 아름다운가.[/i] #id:d4p062
+	do Sound.bgm("phantom", 1.5)
+	그가 나를 보고 있었다. 평소와 똑같이 정중한 눈으로. 방금 그 목소리가 꿈이었던 것처럼. #id:d4p063
+do GameState.advance_time(40)
+char_arthur (grace): 부탁이 하나 더 있습니다. 스케치를 끝내려면, 얼굴의 선을 알아야 합니다. #id:d4p064
+그가 오른손 장갑을 벗었다. 장갑 아래의 손끝은, 연필 선처럼 가늘고 희미했다. #id:d4p065
+char_arthur (tender): 만져 봐도 되겠습니까. 눈으로만은, 자꾸 틀리게 그려서요. #id:d4p066
+- 괜찮아요. 천천히요. #id:d4p067
+	set {affection_arthur} += 5
+	set {encroachment} += 3
+	do GameState.advance_time(10)
+	차가운 손끝이 이마에서 콧날을 따라 내려왔다. 악보 위의 음표를 하나씩 짚듯이. #id:d4p068
+	char_arthur (muse): …외웠습니다. 이제 눈을 감아도 그릴 수 있습니다. 당신이 없어도. #id:d4p069
+	마지막 한마디가, 위로인지 예고인지 알 수 없었다. #id:d4p070
+- 그림은 보면서 그리세요. 저는 여기 있으니까요. #id:d4p071
+	set {reality_anchor} += 4
+	set {affection_arthur} += 2
+	do GameState.advance_time(5)
+	char_arthur (surprised): …여기 있으니까. #id:d4p072
+	char_arthur (grace): 그렇군요. 외워 둘 필요가 없도록, 계속 와 주신다는 뜻으로 듣겠습니다. #id:d4p073
+	그는 장갑을 다시 꼈다. 손끝이 아주 조금, 떨리고 있었다. #id:d4p074
+- 모델료는 시간당이에요. 만지는 건 할증이고요. #id:d4p075
+	set {affection_arthur} += 3
+	do GameState.advance_time(5)
+	char_arthur (surprised): 할증…. #id:d4p076
+	그는 진지하게 고민하더니, 장갑 낀 손으로 내 손등을 한 번만 두드렸다. 계약금이라고 했다. #id:d4p077
+do GameState.advance_time(35)
+char_arthur (melancholy): 아가씨, 하나만 여쭈어도 되겠습니까. #id:d4p078
+char_arthur (melancholy): 6시 종이 울리면, 당신은 바깥으로 돌아갑니다. 바깥에는 무엇이 있습니까. 이 홀보다 나은 것이. #id:d4p079
+- 갚아야 할 대출이요. 그리고 같이 아침 먹기로 한 친구도요. #id:d4p080
+	set {reality_anchor} += 4
+	char_arthur (grace): 대출과 아침 식사. …오페라에는 한 번도 나오지 않는 것들이군요. #id:d4p081
+	char_arthur (tender): 그래서 당신의 목소리가 다른가 봅니다. 살아 있는 사람의 소리라서. #id:d4p082
+- 잘 모르겠어요. 여기가 더 편할 때도 있어요. #id:d4p083
+	set {affection_arthur} += 4
+	set {encroachment} += 3
+	char_arthur (muse): …그렇다면, 언제든. 이 홀은 당신에게 문을 닫는 법을 모릅니다. #id:d4p084
+	그 말이 이상하게 달았다. 설탕을 너무 많이 넣은 홍차처럼. #id:d4p085
+- 형광등이요. 편의점 형광등. 엄청 밝아요. #id:d4p086
+	set {affection_arthur} += 3
+	set {reality_anchor} += 2
+	char_arthur (surprised): 형광등…. 촛불보다 밝습니까. #id:d4p087
+	char_arthur (grace): 언젠가 그 빛 아래서 당신의 노래를 들어 보고 싶군요. 그런 날이 온다면. #id:d4p088
+leave char_arthur [animation="fade out down" length="0.6"]
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("knight", 1.5)
+do GameState.advance_time(15)
+계단을 오르는데, 등 뒤에서 오르간이 그 소절을 다시 연주하기 시작했다. 이번엔 마지막 음 직전에서 멈추지 않고, 같은 자리를 계속 맴돌았다. #id:d4p089
+뒤를 돌아보지 말 것. 첫날 그가 한 말이 떠올랐다. #id:d4p090
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 오르간 소리가 발목을 잡아당기는 것 같았다. #id:d4h030
+- 귀를 막고 로비로 달린다. #id:d4h031
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …돌아가서, 마지막 음을 같이 불러 준다. #id:d4h032
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): 왔냐. 목이 쉬었네. 노래했구나. #id:d4e001
+char_manager (serious): 그 녀석이 널 그리기 시작했으면, 하나만 지켜. 그림이 완성되기 전에 반드시 바깥으로 나와. #id:d4e002
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 오르간 소리가 종소리 속으로 녹아 사라졌다. #id:d4e003
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night4.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+첫 번째 종. 계단 아래에서 오르간이 따라 올라왔다. #id:d4e010
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 노래 그만하고 손 내밀어, 꼬맹이! #id:d4e011
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 손목을 낚아채는 순간, 마지막 음이 등 뒤에서 끊겼다. #id:d4e012
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …노래에 붙잡히면 안 된다. 그건 그 녀석 곡이지, 네 곡이 아니야. #id:d4e013
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(6)
+여섯 번째 종을, 1열 A석에서 들었다. #id:d4e020
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+무대 위에서 그가 마지막 마디를 썼다. 펜이 멈추지 않았다. 나는 박수를 치려 했는데, 손이 움직이지 않았다. #id:d4e021
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 0번 연회장 로비에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
+〈앨리〉 완성되면 들려준다며. 〈앨리〉 …야. #id:d4e023
+— BAD END · 내일을 잃다 #id:d4e024
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+do Sound.amb("")
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 비친 내 얼굴을, 오래 들여다봤다. 눈썹, 입꼬리, 콧날. 하나도 지워지지 않았다. #id:d4m001
+if {night4.stain} == 2:
+	로비 꽃병의 장미가 한 송이 모자랐다. 사장님이 보고도 모른 척해 줬다. #id:d4m002
+else:
+	손끝에 검은 꽃잎 가루가 조금 남아 있었다. 씻어도 잘 지워지지 않았다. #id:d4m003
+〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시. #id:d4m004
+편의점 앞 벤치에서, 앨리가 참치마요를 두 개 내밀었다. 하고 싶은 것 하나를, 오늘 처음으로 했다. #id:d4m005
+나도 모르게 그 소절을 흥얼거렸다. 이번에는 마지막 음 직전에서, 앨리가 웃었다. #id:d4m006
+— 넷째 밤, 끝. 다음 밤에 계속. #id:d4m007

@@ -121,6 +121,18 @@ else:
 	회중시계가 달린 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼. #id:d3o029
 	@en Only the pocket-watch key was warm, as if someone had been holding it until a moment ago.
 	@ja 懐中時計のついた鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
+if {debug_route} == 1:
+	set {route} = 1
+	jump route_rabbit
+elif {debug_route} == 2:
+	set {route} = 2
+	jump route_jester
+elif {debug_route} == 3:
+	set {route} = 3
+	jump route_knight
+elif {debug_route} == 4:
+	set {route} = 4
+	jump route_phantom
 오늘 밤, 한 사람의 방만. 나는 열쇠 하나를 집었다. #id:d3o030
 @en Tonight, one person's room only. I picked up a key.
 @ja 今夜は、ひとりの部屋だけ。私は鍵をひとつ手に取った。
@@ -885,3 +897,6 @@ else:
 — 셋째 밤, 끝. 다음 밤에 계속. #id:d3m008
 @en — The third night, end. To be continued.
 @ja ——三日目の夜、了。次の夜へ続く。
+# routes whose fourth night is written continue here (the others end for now)
+if {route} == 4:
+	jump day4_phantom/

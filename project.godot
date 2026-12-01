@@ -46,7 +46,8 @@ directories/dch_directory={
 directories/dtl_directory={
 "day1": "res://dialogic/timelines/day1.dtl",
 "day2": "res://dialogic/timelines/day2.dtl",
-"day3": "res://dialogic/timelines/day3.dtl"
+"day3": "res://dialogic/timelines/day3.dtl",
+"day4_phantom": "res://dialogic/timelines/day4_phantom.dtl"
 }
 variables={
 "affection_arthur": 0,
@@ -56,6 +57,7 @@ variables={
 "audio_amb": "",
 "audio_bgm": "",
 "current_minute": 0,
+"debug_route": 0,
 "encroachment": 0,
 "fx": {
 "black": "08030d",
@@ -74,6 +76,10 @@ variables={
 "rescued": 0,
 "tower": 0,
 "visits": 0
+},
+"night4": {
+"rescued": 0,
+"stain": 0
 },
 "night3": {
 "rescued": 0,

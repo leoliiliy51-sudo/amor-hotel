@@ -621,3 +621,115 @@ Text/d3m005/text,내일 같은 시간에 누군가를 만나는 것. 그리고 �
 Text/d3m006/text,〈나〉 숙제 했어. 하고 싶은 거 하나 생겼어.,〈Me〉 did the homework. there's one thing I want now.,〈私〉 宿題やった。したいことひとつできた。
 Text/d3m007/text,〈앨리〉 오!!! 뭔데? 〈나〉 비밀.,〈Ally〉 ooh!!! what is it? 〈Me〉 secret.,〈アリー〉 おお！！！なに？ 〈私〉 ひみつ。
 Text/d3m008/text,"— 셋째 밤, 끝. 다음 밤에 계속.","— The third night, end. To be continued.",——三日目の夜、了。次の夜へ続く。
+Text/d4p001/text,"오후 네 시. 설거지를 하다가 손이 멈췄다. 내가 흥얼거리고 있던 건, 끝나지 않는 그 소절이었다.",Four in the afternoon. My hands stopped in the dishwater. What I'd been humming was that phrase—the one that never ends.,午後四時。皿洗いの手が止まった。私が口ずさんでいたのは、あの終わらない小節だった。
+Text/d4p002/text,"마지막 음 직전에서 숨이 막혔다. 다음 음이 뭔지 알 것 같은데, 입이 거기서 멈췄다.","My breath caught just before the last note. I felt I knew what came next, but my mouth stopped there.",最後の音の直前で息が詰まった。次の音が何かわかる気がするのに、口がそこで止まった。
+Text/d4p003/text,〈은행〉 상환일이 이틀 남았습니다.,〈Bank〉 Your repayment is due in two days.,〈銀行〉 ご返済日まであと二日です。
+Text/d4p004/text,〈앨리〉 야 아까 전화할 때 뒤에서 무슨 노래 불렀어? 엄청 슬픈 거. 끝이 이상하게 끊기던데.,〈Ally〉 hey what were you singing in the background when I called? super sad. it cut off weirdly at the end.,〈アリー〉 ねえ、さっき電話のとき後ろで何歌ってた？すっごく悲しいやつ。最後が変に途切れてたけど。
+Choice/d4p005/text,〈나〉 일하는 곳에서 들은 곡이야. 아직 미완성이래.,〈Me〉 a piece I heard at work. they say it's unfinished.,〈私〉 職場で聴いた曲。まだ未完成なんだって。
+Text/d4p006/text,〈앨리〉 오 호텔에 작곡가도 있어? 완성되면 들려줘.,〈Ally〉 ooh the hotel has a composer? play it for me when it's finished.,〈アリー〉 え、ホテルに作曲家もいるの？完成したら聴かせて。
+Choice/d4p007/text,〈나〉 몰라. 그냥 귀에 붙었어.,〈Me〉 dunno. it just got stuck in my head.,〈私〉 知らない。耳に残っちゃっただけ。
+Text/d4p008/text,〈앨리〉 그런 노래가 제일 무섭더라. 계속 생각나고.,〈Ally〉 those are the scariest kind. you can't stop thinking about them.,〈アリー〉 そういう歌が一番怖いんだよね。ずっと頭から離れなくて。
+Choice/d4p009/text,〈나〉 내 노래 실력이 슬픈 거겠지.,〈Me〉 it's probably my singing that's sad.,〈私〉 悲しいのは私の歌唱力でしょ。
+Text/d4p010/text,〈앨리〉 ㅋㅋ 그건 맞음. 근데 진짜 좋은 곡이던데.,〈Ally〉 lol true. but it was honestly a good song.,〈アリー〉 wwそれはそう。でもほんとにいい曲だったよ。
+Text/d4p011/text,어제 0번 연회장 열쇠 골랐지. 얼굴에 쓰여 있다.,You picked the Banquet Hall Zero key yesterday. It's written all over your face.,昨日、第零宴会場の鍵を選んだだろ。顔に書いてある。
+Text/d4p012/text,그 녀석 나쁜 놈은 아니야. 근데 하나만 기억해. 그 녀석은 좋아하는 걸 '완성'하려고 들어.,"He's not a bad guy. But remember one thing. When he loves something, he tries to ""finish"" it.",あいつは悪いやつじゃない。でもひとつだけ覚えときな。あいつは好きなものを「完成」させようとするんだ。
+Text/d4p013/text,완성된 건 더 안 변하거든. 움직이지도 않고.,"Finished things don't change anymore. They don't move, either.",完成したものは、もう変わらないからな。動きもしない。
+Choice/d4p014/text,그 사람도 끝내고 싶어서 그러는 걸 거예요.,"He probably wants to finish it, too.",あの人も、終わらせたいからそうなんだと思います。
+Text/d4p015/text,…너도 참. 남의 편 들어 주는 버릇은 고쳐라.,…You really. Break that habit of taking other people's side.,……お前ってやつは。人の肩を持つ癖は直しな。
+Choice/d4p016/text,기억할게요. 저는 움직이는 쪽으로 남을게요.,I'll remember. I'll stay the kind that moves.,覚えておきます。私は動くほうでいます。
+Text/d4p017/text,그래. 그 말 믿는다.,Good. I'm holding you to that.,よし。その言葉、信じるぞ。
+Choice/d4p018/text,저 원래 잘 안 움직여요. 주말엔 특히요.,I don't move much anyway. Especially on weekends.,私、もともとあまり動かないんです。特に週末は。
+Text/d4p019/text,…농담할 기운이 있으면 됐다.,"…If you've got the energy for jokes, you'll be fine.",……冗談を言う元気があるなら、まあいい。
+Text/d4p020/text,"댕——. 네 번째 자정. 로비가 뒤집히기도 전에, 발은 이미 지하로 향하고 있었다.","Dong——. The fourth midnight. Before the lobby had even turned inside out, my feet were already heading underground.",ゴーン——。四度目の零時。ロビーが裏返るより先に、足はもう地下へ向かっていた。
+Text/d4p021/text,"0번 연회장의 객석에 촛불이 하나도 남김없이 켜져 있었다. 무대 위에는 의자 대신 오르간 의자가 하나, 두 사람이 앉을 수 있을 만큼 길게.","Every candle in Banquet Hall Zero's seats was lit. On stage, instead of a chair, there was one organ bench—long enough for two.",第零宴会場の客席に、蝋燭が一本残らず灯されていた。舞台の上には椅子の代わりにオルガンの長椅子がひとつ。ふたり座れるほどの長さで。
+Text/d4p022/text,오셨군요. 오늘은 청소가 아니라 리허설입니다. 지배인께는 제가 말해 두었습니다.,You've come. Tonight is not for cleaning but for rehearsal. I've already told the manager.,いらっしゃいましたね。今夜は掃除ではなく、リハーサルです。支配人には私から伝えてあります。
+Text/d4p023/text,마지막 마디의 독창자가 필요합니다. 숨 쉬는 법부터 가르쳐 드리지요. 이리 와 앉으십시오.,"I need a soloist for the final bar. I'll teach you how to breathe first. Come, sit here.",最後の小節の独唱者が必要なのです。息の仕方からお教えしましょう。こちらへお掛けください。
+Choice/d4p024/text,옆에 앉을게요. 가르쳐 주세요.,I'll sit beside you. Teach me.,隣に座ります。教えてください。
+Text/d4p025/text,오르간 의자는 생각보다 좁았다. 그의 소매에서 오래된 송진과 잉크 냄새가 났다.,The organ bench was narrower than I'd thought. His sleeve smelled of old rosin and ink.,オルガンの長椅子は思ったより狭かった。彼の袖から、古い松脂とインクの匂いがした。
+Text/d4p026/text,"어깨에 힘을 빼십시오. 소리는 목이 아니라, 여기서 시작됩니다.",Relax your shoulders. The sound doesn't start in the throat. It starts here.,肩の力を抜いてください。音は喉からではなく、ここから始まるのです。
+Text/d4p027/text,장갑 낀 손끝이 내 명치 바로 위에 닿을 듯 말 듯 멈췄다.,His gloved fingertips stopped just short of the spot below my ribs.,手袋をはめた指先が、私のみぞおちの少し上で、触れるか触れないかのところで止まった。
+Choice/d4p028/text,노래는 자신 없어요. 반주 넘기는 건 도울게요.,I'm not confident singing. I'll help turn the pages instead.,歌は自信がありません。譜めくりなら手伝います。
+Text/d4p029/text,악보를 넘겨 주신다고요.,You'll turn the pages for me.,譜めくりをしてくださると。
+Text/d4p030/text,…그것도 무대에 서는 방법이지요. 연주자의 숨을 읽어야 하니까요.,"…That, too, is a way to be on stage. You have to read the player's breath.",……それもまた、舞台に立つ方法ですね。奏者の息を読まねばなりませんから。
+Choice/d4p031/text,레슨비는 받으시는 거죠? 박수로요.,"You'll charge for lessons, right? In applause.",レッスン料は取るんですよね？拍手で。
+Text/d4p032/text,그럼 저는 오늘 밤 큰 부자가 되겠군요.,Then tonight I'll become a very rich man.,では今夜、私は大金持ちになりますね。
+Text/d4p033/text,그가 건반을 눌렀다. 끝나지 않는 그 소절. 이번엔 오르간 혼자가 아니었다. 내 서툰 목소리가 그 위에 얹혔다.,He pressed the keys. That endless phrase. This time the organ wasn't alone. My clumsy voice rode on top of it.,彼が鍵盤を押した。あの終わらない小節。今度はオルガンだけではなかった。私のぎこちない声が、その上に乗った。
+Text/d4p034/text,마지막 음 직전. 그가 손을 멈췄다. 나도 따라 멈췄다. 홀 전체가 숨을 참았다.,"Just before the last note, he stopped his hands. I stopped too. The whole hall held its breath.",最後の音の直前。彼が手を止めた。私もつられて止まった。ホール全体が息を詰めた。
+Text/d4p035/text,…보셨습니까. 저는 여기서 늘 멈춥니다. 손이 가지 않습니다.,…You see. I always stop here. My hands won't go on.,……おわかりですか。私はいつもここで止まるのです。手が進まない。
+Text/d4p036/text,"그래도 오늘은, 멈춘 자리에 누군가 같이 있군요. 이상합니다. 멈추는 게 처음으로 무섭지 않습니다.","Still, tonight someone is here with me where it stops. Strange. For the first time, stopping doesn't frighten me.",それでも今夜は、止まった場所に誰かが一緒にいる。不思議です。止まることが、初めて怖くない。
+Text/d4p037/text,악보대 위에 봉투가 하나 놓여 있었다. 오너의 필체였다.,An envelope lay on the music stand. The owner's handwriting.,譜面台の上に封筒がひとつ置かれていた。オーナーの筆跡だった。
+Text/d4p038/text,"[i]이번 시즌에는 드디어 완성하실 수 있겠군요, 선생님. 뮤즈께서 머물러 주신다면.[/i]","[i]This season, at last, you may finish it, maestro. If your muse will only stay.[/i]",[i]今季こそ、ついに完成なさるかもしれませんね、先生。ミューズが留まってくださるのなら。[/i]
+Text/d4p039/text,"그는 봉투를 읽고, 아주 조심스럽게, 악보 사이에 끼워 넣었다. 버리지 않았다.","He read it, and very carefully slipped it between the pages of the score. He didn't throw it away.",彼はそれを読み、とても丁寧に、楽譜の間に挟んだ。捨てはしなかった。
+Text/d4p040/text,"객석을 정리하다가, 맨 앞줄 한가운데 자리 앞에서 발이 멈췄다. 초연의 밤, 끝내 비어 있던 자리. 1열 A석.","Tidying the seats, I stopped before the center seat of the front row. The seat that stayed empty on opening night. Row 1, Seat A.",客席を片付けていて、最前列の真ん中の席の前で足が止まった。初演の夜、ついに空いたままだった席。一列A席。
+Text/d4p041/text,벨벳 위에 동그랗게 말라붙은 얼룩이 있었다. 장미 꽃잎 한 장이 거기 붙어 검게 변해 있었다.,"On the velvet was a round, dried stain. A single rose petal had stuck there and turned black.",ビロードの上に、丸く乾いた染みがあった。薔薇の花びらが一枚そこに貼りついて、黒く変わっていた。
+Text/d4p042/text,그 자리는 앉는 곳이 아닙니다. 닦는 곳도 아니고요.,That seat is not for sitting. Nor for cleaning.,その席は座る場所ではありません。拭く場所でもない。
+Text/d4p043/text,작업 지시서에는 오너의 글씨로 적혀 있었다. 1열 A석의 얼룩.,"On the work order, in the owner's hand: the stain on Row 1, Seat A.",作業指示書には、オーナーの字でこう書かれていた。一列A席の染み。
+Text/d4p044/text,"걸레가 닿는 순간, 초연의 밤 커튼콜. 텅 빈 1열 A석 위에 그가 장미 한 송이를 올려놓았다. 이 곡을 제일 먼저 들려주고 싶었던 사람의 자리였다.","The moment the cloth touched it: the curtain call on opening night. On the empty Seat A, he laid a single rose. It was the seat of the person he'd most wanted to hear this piece first.",雑巾が触れた瞬間、初演の夜のカーテンコール。空いたままの一列A席に、彼は薔薇を一輪置いた。この曲を一番に聴かせたかった人の席だった。
+Text/d4p045/text,"그 밤부터였다. 곡을 끝내지 못한 밤마다, 거울 속 그의 얼굴에서 선이 하나씩 지워졌다. 눈썹. 입꼬리. 코의 그림자.","It began that night. Every night he couldn't finish the piece, a line vanished from his face in the mirror. An eyebrow. The corner of his mouth. The shadow of his nose.",あの夜からだった。曲を終えられなかった夜ごとに、鏡の中の彼の顔から線がひとつずつ消えていった。眉。口角。鼻の影。
+Text/d4p046/text,그는 가면을 썼다. 지워진 얼굴을 다시 그릴 수는 없었다. 끝나지 않은 곡처럼.,He put on a mask. He couldn't draw the erased face back. Like the piece that never ended.,彼は仮面をつけた。消えた顔を描き直すことはできなかった。終わらない曲のように。
+Text/d4p047/text,"…보셨군요. 이 가면 아래에는, 그리다 만 얼굴이 있습니다. 제가 끝내지 못한 것은 곡만이 아닙니다.",…So you've seen. Beneath this mask is a face left half-drawn. The piece isn't the only thing I couldn't finish.,……ご覧になったのですね。この仮面の下には、描きかけの顔があります。私が終えられなかったのは、曲だけではないのです。
+Text/d4p048/text,얼룩을 어떻게 할까.,What to do with the stain?,染みをどうしよう。
+Choice/d4p049/text,지운다.,Wipe it away.,消す。
+Text/d4p050/text,꽃잎이 걸레에 묻어 바스러졌다. 1열 A석은 처음 놓였던 날처럼 붉었다.,The petal crumbled onto the cloth. Seat A was as red as the day it was installed.,花びらが雑巾について崩れた。一列A席は、置かれた日のように赤かった。
+Text/d4p051/text,"비었군요. 이제 그 자리에 앉을 사람은, 한 사람뿐입니다.",It's empty now. There's only one person who'll sit there.,空きましたね。これでその席に座る人は、ひとりだけです。
+Text/d4p052/text,"그는 나를 1열 A석에 앉혔다. 조심스럽게, 마치 무대 소품의 위치를 맞추듯이.","He seated me in Seat A. Carefully, as if setting a stage prop in its place.",彼は私を一列A席に座らせた。そっと、まるで舞台の小道具の位置を合わせるように。
+Choice/d4p053/text,돌려준다. 그 사람의 자리는 그 사람 거니까.,Give it back. That person's seat belongs to that person.,返す。あの人の席は、あの人のものだから。
+Text/d4p054/text,"걸레를 거두고, 말라붙은 꽃잎 옆에 새 장미 한 송이를 놓았다. 로비 꽃병에서 빌려 온 것이었다.",I drew back the cloth and set a fresh rose beside the dried petal. I'd borrowed it from the lobby vase.,雑巾を引っ込め、乾いた花びらの横に新しい薔薇を一輪置いた。ロビーの花瓶から拝借したものだった。
+Text/d4p055/text,"…새 꽃을, 그 자리에.",…A new flower. On that seat.,……新しい花を、その席に。
+Text/d4p056/text,"비워 두지도, 지우지도 않고. 기다리는 쪽에 꽃을 놓아 주는군요. 당신은.",Neither leaving it empty nor erasing it. You lay a flower for the one who waits. That's you.,空けたままにも、消しもせずに。待つ側に花を置いてくれるのですね。あなたは。
+Text/d4p057/text,…나의 뮤즈.,…My muse.,……私のミューズ。
+Text/d4p058/text,"이번엔 확실히 들었다. 다정하게, 그리고 열쇠를 잠그듯이.","This time I heard it clearly. Tenderly, and like a key turning in a lock.",今度ははっきり聞こえた。優しく、そして鍵をかけるように。
+Text/d4p059/text,"— 그 순간, 가면 너머의 목소리가 들렸다. 그의 입은 움직이지 않았다.","— In that moment, I heard a voice from behind the mask. His mouth didn't move.",——その瞬間、仮面の向こうの声が聞こえた。彼の口は動いていなかった。
+Text/d4p060/text,"[i]끝내지 않으면, 그녀도 끝나지 않는다.[/i]","[i]If I never finish, she never ends.[/i]",[i]終わらせなければ、彼女も終わらない。[/i]
+Text/d4p061/text,"[i]마지막 마디에 그녀를 앉혀 두면. 1열 A석처럼, 영원히, 같은 각도로.[/i]","[i]If I seat her in the final bar. Like Seat A—forever, at the same angle.[/i]",[i]最後の小節に彼女を座らせておけば。一列A席のように、永遠に、同じ角度で。[/i]
+Text/d4p062/text,"[i]…아니. 그건 악보가 아니라 관이다. 그런데 왜, 이렇게 아름다운가.[/i]",[i]…No. That's not a score. That's a coffin. Then why is it so beautiful?[/i],[i]……いや。それは楽譜ではなく棺だ。なのになぜ、こんなにも美しい。[/i]
+Text/d4p063/text,그가 나를 보고 있었다. 평소와 똑같이 정중한 눈으로. 방금 그 목소리가 꿈이었던 것처럼.,He was looking at me. With the same courteous eyes as always. As if that voice had been a dream.,彼が私を見ていた。いつもと同じ、礼儀正しい目で。今の声が夢だったかのように。
+Text/d4p064/text,"부탁이 하나 더 있습니다. 스케치를 끝내려면, 얼굴의 선을 알아야 합니다.","I have one more request. To finish the sketch, I need to know the lines of your face.",もうひとつお願いがあります。スケッチを仕上げるには、顔の線を知らねばなりません。
+Text/d4p065/text,"그가 오른손 장갑을 벗었다. 장갑 아래의 손끝은, 연필 선처럼 가늘고 희미했다.","He took off his right glove. The fingertips beneath were thin and faint, like pencil lines.",彼は右手の手袋を外した。手袋の下の指先は、鉛筆の線のように細く、かすかだった。
+Text/d4p066/text,"만져 봐도 되겠습니까. 눈으로만은, 자꾸 틀리게 그려서요.","May I touch? With only my eyes, I keep drawing it wrong.",触れてもよろしいですか。目だけでは、どうしても描き違えてしまうので。
+Choice/d4p067/text,괜찮아요. 천천히요.,It's all right. Slowly.,いいですよ。ゆっくり。
+Text/d4p068/text,차가운 손끝이 이마에서 콧날을 따라 내려왔다. 악보 위의 음표를 하나씩 짚듯이.,"Cold fingertips traced down from my forehead along the bridge of my nose. As if touching notes on a staff, one by one.",冷たい指先が、額から鼻筋に沿って下りてきた。楽譜の音符をひとつずつ辿るように。
+Text/d4p069/text,…외웠습니다. 이제 눈을 감아도 그릴 수 있습니다. 당신이 없어도.,…I've learned it. Now I can draw it with my eyes closed. Even without you.,……覚えました。これで目を閉じても描けます。あなたがいなくても。
+Text/d4p070/text,"마지막 한마디가, 위로인지 예고인지 알 수 없었다.",I couldn't tell whether that last line was a comfort or a warning.,最後のひと言が、慰めなのか予告なのか、わからなかった。
+Choice/d4p071/text,그림은 보면서 그리세요. 저는 여기 있으니까요.,Draw while you look. I'm right here.,絵は見ながら描いてください。私はここにいますから。
+Text/d4p072/text,…여기 있으니까.,…Because you're right here.,……ここにいるから。
+Text/d4p073/text,"그렇군요. 외워 둘 필요가 없도록, 계속 와 주신다는 뜻으로 듣겠습니다.","I see. I'll take that to mean you'll keep coming, so I needn't memorize you.",なるほど。覚えておく必要がないよう、来続けてくださるという意味だと受け取りましょう。
+Text/d4p074/text,"그는 장갑을 다시 꼈다. 손끝이 아주 조금, 떨리고 있었다.","He put the glove back on. His fingertips were trembling, just a little.",彼は手袋をはめ直した。指先が、ほんの少し震えていた。
+Choice/d4p075/text,모델료는 시간당이에요. 만지는 건 할증이고요.,Modeling is paid by the hour. Touching costs extra.,モデル料は時間単位です。触るのは割増で。
+Text/d4p076/text,할증….,Extra….,割増……。
+Text/d4p077/text,"그는 진지하게 고민하더니, 장갑 낀 손으로 내 손등을 한 번만 두드렸다. 계약금이라고 했다.","He considered it seriously, then tapped the back of my hand once with his gloved hand. A down payment, he said.",彼は真剣に考えたあと、手袋をした手で私の手の甲を一度だけ叩いた。手付金だそうだ。
+Text/d4p078/text,"아가씨, 하나만 여쭈어도 되겠습니까.","My lady, may I ask you one thing?",お嬢さん、ひとつだけお尋ねしても。
+Text/d4p079/text,"6시 종이 울리면, 당신은 바깥으로 돌아갑니다. 바깥에는 무엇이 있습니까. 이 홀보다 나은 것이.","When the six o'clock bell rings, you go back outside. What is out there? Something better than this hall?",六時の鐘が鳴れば、あなたは外へ帰る。外には何があるのです。このホールより良いものが。
+Choice/d4p080/text,갚아야 할 대출이요. 그리고 같이 아침 먹기로 한 친구도요.,A loan to pay off. And a friend I promised to have breakfast with.,返すべきローンです。それと、一緒に朝ごはんを食べる約束をした友達も。
+Text/d4p081/text,대출과 아침 식사. …오페라에는 한 번도 나오지 않는 것들이군요.,A loan and breakfast. …Things that never once appear in an opera.,ローンと朝ごはん。……オペラには一度も出てこないものですね。
+Text/d4p082/text,그래서 당신의 목소리가 다른가 봅니다. 살아 있는 사람의 소리라서.,Perhaps that's why your voice is different. It's the sound of someone alive.,だからあなたの声は違うのでしょう。生きている人の音だから。
+Choice/d4p083/text,잘 모르겠어요. 여기가 더 편할 때도 있어요.,I'm not sure. Sometimes it's easier here.,よくわかりません。ここのほうが楽なときもあります。
+Text/d4p084/text,"…그렇다면, 언제든. 이 홀은 당신에게 문을 닫는 법을 모릅니다.","…Then, anytime. This hall doesn't know how to close its doors to you.",……ならば、いつでも。このホールは、あなたに扉を閉ざす術を知りません。
+Text/d4p085/text,그 말이 이상하게 달았다. 설탕을 너무 많이 넣은 홍차처럼.,The words were strangely sweet. Like tea with too much sugar.,その言葉は妙に甘かった。砂糖を入れすぎた紅茶のように。
+Choice/d4p086/text,형광등이요. 편의점 형광등. 엄청 밝아요.,Fluorescent lights. Convenience-store fluorescent lights. Very bright.,蛍光灯です。コンビニの蛍光灯。すごく明るいんです。
+Text/d4p087/text,형광등…. 촛불보다 밝습니까.,Fluorescent lights…. Brighter than candles?,蛍光灯……。蝋燭より明るいのですか。
+Text/d4p088/text,언젠가 그 빛 아래서 당신의 노래를 들어 보고 싶군요. 그런 날이 온다면.,Someday I'd like to hear you sing under that light. If such a day ever comes.,いつかその光の下で、あなたの歌を聴いてみたいものです。そんな日が来るのなら。
+Text/d4p089/text,"계단을 오르는데, 등 뒤에서 오르간이 그 소절을 다시 연주하기 시작했다. 이번엔 마지막 음 직전에서 멈추지 않고, 같은 자리를 계속 맴돌았다.","As I climbed the stairs, the organ behind me began that phrase again. This time it didn't stop before the last note—it kept circling the same spot.",階段を上っていると、背後でオルガンがあの小節をまた弾き始めた。今度は最後の音の直前で止まらず、同じところをぐるぐると回り続けていた。
+Text/d4p090/text,뒤를 돌아보지 말 것. 첫날 그가 한 말이 떠올랐다.,Don't look back. I remembered what he'd told me the first night.,振り返らないこと。初日に彼が言った言葉を思い出した。
+Text/d4h030/text,다섯 시 반이 넘었다. 오르간 소리가 발목을 잡아당기는 것 같았다.,It was past five-thirty. The organ's sound seemed to tug at my ankles.,五時半を過ぎていた。オルガンの音が足首を引っ張っているようだった。
+Choice/d4h031/text,귀를 막고 로비로 달린다.,Cover my ears and run for the lobby.,耳を塞いでロビーへ走る。
+Choice/d4h032/text,"…돌아가서, 마지막 음을 같이 불러 준다.","…Go back, and sing the last note with him.",……戻って、最後の音を一緒に歌ってあげる。
+Text/d4e001/text,왔냐. 목이 쉬었네. 노래했구나.,"You're back. Your voice is hoarse. You sang, didn't you.",戻ったか。声がかすれてるな。歌ったんだろ。
+Text/d4e002/text,"그 녀석이 널 그리기 시작했으면, 하나만 지켜. 그림이 완성되기 전에 반드시 바깥으로 나와.","If he's started drawing you, keep one rule. Always come back outside before the picture is finished.",あいつがお前を描き始めたなら、ひとつだけ守れ。絵が完成する前に、必ず外に出てこい。
+Text/d4e003/text,여섯 번째 종. 오르간 소리가 종소리 속으로 녹아 사라졌다.,The sixth bell. The organ's sound melted away into the ringing.,六つ目の鐘。オルガンの音が、鐘の音の中に溶けて消えた。
+Text/d4e010/text,첫 번째 종. 계단 아래에서 오르간이 따라 올라왔다.,"The first bell. From below the stairs, the organ came climbing after me.",一つ目の鐘。階段の下から、オルガンが追いかけてきた。
+Text/d4e011/text,"노래 그만하고 손 내밀어, 꼬맹이!","Stop singing and give me your hand, kiddo!",歌はやめて手を出せ、チビ！
+Text/d4e012/text,"발톱이 손목을 낚아채는 순간, 마지막 음이 등 뒤에서 끊겼다.","The moment the talons caught my wrist, the last note broke off behind me.",鉤爪が手首をつかんだ瞬間、最後の音が背後で途切れた。
+Text/d4e013/text,"…노래에 붙잡히면 안 된다. 그건 그 녀석 곡이지, 네 곡이 아니야.","…Don't let a song hold onto you. It's his piece, not yours.",……歌に捕まっちゃだめだ。あれはあいつの曲で、お前の曲じゃない。
+Text/d4e020/text,"여섯 번째 종을, 1열 A석에서 들었다.","I heard the sixth bell from Row 1, Seat A.",六つ目の鐘を、一列A席で聞いた。
+Text/d4e021/text,"무대 위에서 그가 마지막 마디를 썼다. 펜이 멈추지 않았다. 나는 박수를 치려 했는데, 손이 움직이지 않았다.","On stage, he wrote the final bar. His pen didn't stop. I tried to applaud, but my hands wouldn't move.",舞台の上で、彼が最後の小節を書いた。ペンは止まらなかった。私は拍手をしようとしたのに、手が動かなかった。
+Text/d4e022/text,아침. 0번 연회장 로비에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」.,"Morning. A new painting hung in the lobby of Banquet Hall Zero. A woman seated in Row 1, Seat A. Its title: ""Finished.""",朝。第零宴会場のロビーに、新しい絵が掛けられた。一列A席に座る女。題名は「完成」。
+Text/d4e023/text,〈앨리〉 완성되면 들려준다며. 〈앨리〉 …야.,〈Ally〉 you said you'd play it for me when it's finished. 〈Ally〉 …hey.,〈アリー〉 完成したら聴かせてくれるって言ったじゃん。〈アリー〉 ……ねえ。
+Text/d4e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
+Text/d4m001/text,"첫차 창문에 비친 내 얼굴을, 오래 들여다봤다. 눈썹, 입꼬리, 콧날. 하나도 지워지지 않았다.","I studied my face in the first train's window for a long time. Eyebrows, the corners of my mouth, the bridge of my nose. Not one line had been erased.",始発の窓に映る自分の顔を、長いこと見つめた。眉、口角、鼻筋。ひとつも消えていなかった。
+Text/d4m002/text,로비 꽃병의 장미가 한 송이 모자랐다. 사장님이 보고도 모른 척해 줬다.,The lobby vase was one rose short. The boss saw and pretended not to.,ロビーの花瓶の薔薇が一輪足りなかった。社長は気づいていながら、見て見ぬふりをしてくれた。
+Text/d4m003/text,손끝에 검은 꽃잎 가루가 조금 남아 있었다. 씻어도 잘 지워지지 않았다.,A little black petal dust remained on my fingertips. It didn't wash off easily.,指先に黒い花びらの粉が少し残っていた。洗ってもなかなか落ちなかった。
+Text/d4m004/text,〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시.,〈Ally〉 we're still on for breakfast today right? 〈Me〉 yeah. 7.,〈アリー〉 今日の朝ごはん、行くんだよね？ 〈私〉 うん。七時。
+Text/d4m005/text,"편의점 앞 벤치에서, 앨리가 참치마요를 두 개 내밀었다. 하고 싶은 것 하나를, 오늘 처음으로 했다.","On the bench outside the store, Ally held out two tuna-mayo rice balls. Today, for the first time, I did one thing I wanted to do.",コンビニ前のベンチで、アリーがツナマヨをふたつ差し出した。したいことをひとつ、今日初めてやった。
+Text/d4m006/text,"나도 모르게 그 소절을 흥얼거렸다. 이번에는 마지막 음 직전에서, 앨리가 웃었다.","Without thinking, I hummed that phrase. This time, just before the last note, Ally laughed.",知らず知らず、あの小節を口ずさんでいた。今度は最後の音の直前で、アリーが笑った。
+Text/d4m007/text,"— 넷째 밤, 끝. 다음 밤에 계속.","— The fourth night, end. To be continued.",——四日目の夜、了。次の夜へ続く。

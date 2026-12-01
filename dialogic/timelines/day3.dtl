@@ -63,6 +63,18 @@ elif GameState.leading_route() == "char_arthur":
 	오선지가 감긴 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼. #id:d3o028
 else:
 	회중시계가 달린 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼. #id:d3o029
+if {debug_route} == 1:
+	set {route} = 1
+	jump route_rabbit
+elif {debug_route} == 2:
+	set {route} = 2
+	jump route_jester
+elif {debug_route} == 3:
+	set {route} = 3
+	jump route_knight
+elif {debug_route} == 4:
+	set {route} = 4
+	jump route_phantom
 오늘 밤, 한 사람의 방만. 나는 열쇠 하나를 집었다. #id:d3o030
 - 금빛 회중시계 열쇠 · 로열 스위트룸 #id:d3o031
 	set {route} = 1
@@ -481,3 +493,6 @@ else:
 〈나〉 숙제 했어. 하고 싶은 거 하나 생겼어. #id:d3m006
 〈앨리〉 오!!! 뭔데? 〈나〉 비밀. #id:d3m007
 — 셋째 밤, 끝. 다음 밤에 계속. #id:d3m008
+# routes whose fourth night is written continue here (the others end for now)
+if {route} == 4:
+	jump day4_phantom/

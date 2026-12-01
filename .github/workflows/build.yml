@@ -56,10 +56,12 @@ jobs:
         run: |
           set -e
           # choice index 0..3 = route card 1..4 on night 3 (rabbit, jester, knight, phantom); ko runs all four
-          CHOICES="0 1"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 3"
-          for C in $CHOICES; do
-            echo "::group::locale=${{ matrix.locale }} choice=$C"
-            timeout 900 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C | tee run.log
+          # "C" or "C:R": choice index, plus a forced night-3 route R for the written day-4 routes
+          CHOICES="0 1 0:4"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 3 0:4 1:4 2:4"
+          for CR in $CHOICES; do
+            C="${CR%%:*}"; R=""; [ "$CR" != "$C" ] && R="--route=${CR##*:}"
+            echo "::group::locale=${{ matrix.locale }} choice=$C $R"
+            timeout 900 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C $R | tee run.log
             grep -q "\[autoplay\] END" run.log
             grep -q "\[fontcheck\] enabled" run.log   # the tofu guard must actually be running
             # (`! grep` would not trip `set -e`, so fail explicitly)

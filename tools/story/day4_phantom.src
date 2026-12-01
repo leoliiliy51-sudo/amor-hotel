@@ -1,0 +1,490 @@
+# Day 4 — Phantom route. Generated from tools/story/day4_phantom.src.
+# Public schedule (day 3–4): the lead's past through stains. No mother / 19-years-ago yet (day 5).
+# Day 4–5: if encroachment >= 30, the lead's inner monologue (yandere seed) appears. No madness expressions before day 6.
+# Phantom: wound = finishing means ending; wants a muse to rehearse forever; obsession = preserving her as a work.
+# Address: "아가씨" -> "나의 뮤즈" (affection >= 30, an obsession signal). His real-name / speech-break moments are saved for later days.
+do GameState.start_night()
+set {night4.stain} = 0
+set {night4.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 네 시. 설거지를 하다가 손이 멈췄다. 내가 흥얼거리고 있던 건, 끝나지 않는 그 소절이었다. #id:d4p001
+@en Four in the afternoon. My hands stopped in the dishwater. What I'd been humming was that phrase—the one that never ends.
+@ja 午後四時。皿洗いの手が止まった。私が口ずさんでいたのは、あの終わらない小節だった。
+마지막 음 직전에서 숨이 막혔다. 다음 음이 뭔지 알 것 같은데, 입이 거기서 멈췄다. #id:d4p002
+@en My breath caught just before the last note. I felt I knew what came next, but my mouth stopped there.
+@ja 最後の音の直前で息が詰まった。次の音が何かわかる気がするのに、口がそこで止まった。
+do Sound.sfx("phone_buzz")
+〈은행〉 상환일이 이틀 남았습니다. #id:d4p003
+@en 〈Bank〉 Your repayment is due in two days.
+@ja 〈銀行〉 ご返済日まであと二日です。
+〈앨리〉 야 아까 전화할 때 뒤에서 무슨 노래 불렀어? 엄청 슬픈 거. 끝이 이상하게 끊기던데. #id:d4p004
+@en 〈Ally〉 hey what were you singing in the background when I called? super sad. it cut off weirdly at the end.
+@ja 〈アリー〉 ねえ、さっき電話のとき後ろで何歌ってた？すっごく悲しいやつ。最後が変に途切れてたけど。
+- 〈나〉 일하는 곳에서 들은 곡이야. 아직 미완성이래. #id:d4p005
+@en 〈Me〉 a piece I heard at work. they say it's unfinished.
+@ja 〈私〉 職場で聴いた曲。まだ未完成なんだって。
+	set {affection_arthur} += 2
+	set {reality_anchor} += 2
+	〈앨리〉 오 호텔에 작곡가도 있어? 완성되면 들려줘. #id:d4p006
+	@en 〈Ally〉 ooh the hotel has a composer? play it for me when it's finished.
+	@ja 〈アリー〉 え、ホテルに作曲家もいるの？完成したら聴かせて。
+- 〈나〉 몰라. 그냥 귀에 붙었어. #id:d4p007
+@en 〈Me〉 dunno. it just got stuck in my head.
+@ja 〈私〉 知らない。耳に残っちゃっただけ。
+	set {reality_anchor} += 3
+	〈앨리〉 그런 노래가 제일 무섭더라. 계속 생각나고. #id:d4p008
+	@en 〈Ally〉 those are the scariest kind. you can't stop thinking about them.
+	@ja 〈アリー〉 そういう歌が一番怖いんだよね。ずっと頭から離れなくて。
+- 〈나〉 내 노래 실력이 슬픈 거겠지. #id:d4p009
+@en 〈Me〉 it's probably my singing that's sad.
+@ja 〈私〉 悲しいのは私の歌唱力でしょ。
+	set {reality_anchor} += 2
+	〈앨리〉 ㅋㅋ 그건 맞음. 근데 진짜 좋은 곡이던데. #id:d4p010
+	@en 〈Ally〉 lol true. but it was honestly a good song.
+	@ja 〈アリー〉 wwそれはそう。でもほんとにいい曲だったよ。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 어제 0번 연회장 열쇠 골랐지. 얼굴에 쓰여 있다. #id:d4p011
+@en You picked the Banquet Hall Zero key yesterday. It's written all over your face.
+@ja 昨日、第零宴会場の鍵を選んだだろ。顔に書いてある。
+char_manager (sigh): 그 녀석 나쁜 놈은 아니야. 근데 하나만 기억해. 그 녀석은 좋아하는 걸 '완성'하려고 들어. #id:d4p012
+@en He's not a bad guy. But remember one thing. When he loves something, he tries to "finish" it.
+@ja あいつは悪いやつじゃない。でもひとつだけ覚えときな。あいつは好きなものを「完成」させようとするんだ。
+char_manager (lazy): 완성된 건 더 안 변하거든. 움직이지도 않고. #id:d4p013
+@en Finished things don't change anymore. They don't move, either.
+@ja 完成したものは、もう変わらないからな。動きもしない。
+- 그 사람도 끝내고 싶어서 그러는 걸 거예요. #id:d4p014
+@en He probably wants to finish it, too.
+@ja あの人も、終わらせたいからそうなんだと思います。
+	set {affection_arthur} += 2
+	char_manager (sigh): …너도 참. 남의 편 들어 주는 버릇은 고쳐라. #id:d4p015
+	@en …You really. Break that habit of taking other people's side.
+	@ja ……お前ってやつは。人の肩を持つ癖は直しな。
+- 기억할게요. 저는 움직이는 쪽으로 남을게요. #id:d4p016
+@en I'll remember. I'll stay the kind that moves.
+@ja 覚えておきます。私は動くほうでいます。
+	set {reality_anchor} += 4
+	char_manager (grin): 그래. 그 말 믿는다. #id:d4p017
+	@en Good. I'm holding you to that.
+	@ja よし。その言葉、信じるぞ。
+- 저 원래 잘 안 움직여요. 주말엔 특히요. #id:d4p018
+@en I don't move much anyway. Especially on weekends.
+@ja 私、もともとあまり動かないんです。特に週末は。
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	char_manager (lazy): …농담할 기운이 있으면 됐다. #id:d4p019
+	@en …If you've got the energy for jokes, you'll be fine.
+	@ja ……冗談を言う元気があるなら、まあいい。
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 네 번째 자정. 로비가 뒤집히기도 전에, 발은 이미 지하로 향하고 있었다. #id:d4p020
+@en Dong——. The fourth midnight. Before the lobby had even turned inside out, my feet were already heading underground.
+@ja ゴーン——。四度目の零時。ロビーが裏返るより先に、足はもう地下へ向かっていた。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_opera_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("phantom", 2.0)
+do GameState.advance_time(20)
+0번 연회장의 객석에 촛불이 하나도 남김없이 켜져 있었다. 무대 위에는 의자 대신 오르간 의자가 하나, 두 사람이 앉을 수 있을 만큼 길게. #id:d4p021
+@en Every candle in Banquet Hall Zero's seats was lit. On stage, instead of a chair, there was one organ bench—long enough for two.
+@ja 第零宴会場の客席に、蝋燭が一本残らず灯されていた。舞台の上には椅子の代わりにオルガンの長椅子がひとつ。ふたり座れるほどの長さで。
+join char_arthur (grace) center [animation="fade in up" length="0.6"]
+char_arthur (grace): 오셨군요. 오늘은 청소가 아니라 리허설입니다. 지배인께는 제가 말해 두었습니다. #id:d4p022
+@en You've come. Tonight is not for cleaning but for rehearsal. I've already told the manager.
+@ja いらっしゃいましたね。今夜は掃除ではなく、リハーサルです。支配人には私から伝えてあります。
+char_arthur (muse): 마지막 마디의 독창자가 필요합니다. 숨 쉬는 법부터 가르쳐 드리지요. 이리 와 앉으십시오. #id:d4p023
+@en I need a soloist for the final bar. I'll teach you how to breathe first. Come, sit here.
+@ja 最後の小節の独唱者が必要なのです。息の仕方からお教えしましょう。こちらへお掛けください。
+- 옆에 앉을게요. 가르쳐 주세요. #id:d4p024
+@en I'll sit beside you. Teach me.
+@ja 隣に座ります。教えてください。
+	set {affection_arthur} += 6
+	set {encroachment} += 2
+	do GameState.advance_time(15)
+	오르간 의자는 생각보다 좁았다. 그의 소매에서 오래된 송진과 잉크 냄새가 났다. #id:d4p025
+	@en The organ bench was narrower than I'd thought. His sleeve smelled of old rosin and ink.
+	@ja オルガンの長椅子は思ったより狭かった。彼の袖から、古い松脂とインクの匂いがした。
+	char_arthur (tender): 어깨에 힘을 빼십시오. 소리는 목이 아니라, 여기서 시작됩니다. #id:d4p026
+	@en Relax your shoulders. The sound doesn't start in the throat. It starts here.
+	@ja 肩の力を抜いてください。音は喉からではなく、ここから始まるのです。
+	장갑 낀 손끝이 내 명치 바로 위에 닿을 듯 말 듯 멈췄다. #id:d4p027
+	@en His gloved fingertips stopped just short of the spot below my ribs.
+	@ja 手袋をはめた指先が、私のみぞおちの少し上で、触れるか触れないかのところで止まった。
+- 노래는 자신 없어요. 반주 넘기는 건 도울게요. #id:d4p028
+@en I'm not confident singing. I'll help turn the pages instead.
+@ja 歌は自信がありません。譜めくりなら手伝います。
+	set {reality_anchor} += 4
+	set {affection_arthur} += 2
+	do GameState.advance_time(10)
+	char_arthur (surprised): 악보를 넘겨 주신다고요. #id:d4p029
+	@en You'll turn the pages for me.
+	@ja 譜めくりをしてくださると。
+	char_arthur (grace): …그것도 무대에 서는 방법이지요. 연주자의 숨을 읽어야 하니까요. #id:d4p030
+	@en …That, too, is a way to be on stage. You have to read the player's breath.
+	@ja ……それもまた、舞台に立つ方法ですね。奏者の息を読まねばなりませんから。
+- 레슨비는 받으시는 거죠? 박수로요. #id:d4p031
+@en You'll charge for lessons, right? In applause.
+@ja レッスン料は取るんですよね？拍手で。
+	set {affection_arthur} += 4
+	do GameState.advance_time(10)
+	char_arthur (muse): 그럼 저는 오늘 밤 큰 부자가 되겠군요. #id:d4p032
+	@en Then tonight I'll become a very rich man.
+	@ja では今夜、私は大金持ちになりますね。
+do GameState.advance_time(45)
+그가 건반을 눌렀다. 끝나지 않는 그 소절. 이번엔 오르간 혼자가 아니었다. 내 서툰 목소리가 그 위에 얹혔다. #id:d4p033
+@en He pressed the keys. That endless phrase. This time the organ wasn't alone. My clumsy voice rode on top of it.
+@ja 彼が鍵盤を押した。あの終わらない小節。今度はオルガンだけではなかった。私のぎこちない声が、その上に乗った。
+마지막 음 직전. 그가 손을 멈췄다. 나도 따라 멈췄다. 홀 전체가 숨을 참았다. #id:d4p034
+@en Just before the last note, he stopped his hands. I stopped too. The whole hall held its breath.
+@ja 最後の音の直前。彼が手を止めた。私もつられて止まった。ホール全体が息を詰めた。
+char_arthur (melancholy): …보셨습니까. 저는 여기서 늘 멈춥니다. 손이 가지 않습니다. #id:d4p035
+@en …You see. I always stop here. My hands won't go on.
+@ja ……おわかりですか。私はいつもここで止まるのです。手が進まない。
+char_arthur (tender): 그래도 오늘은, 멈춘 자리에 누군가 같이 있군요. 이상합니다. 멈추는 게 처음으로 무섭지 않습니다. #id:d4p036
+@en Still, tonight someone is here with me where it stops. Strange. For the first time, stopping doesn't frighten me.
+@ja それでも今夜は、止まった場所に誰かが一緒にいる。不思議です。止まることが、初めて怖くない。
+악보대 위에 봉투가 하나 놓여 있었다. 오너의 필체였다. #id:d4p037
+@en An envelope lay on the music stand. The owner's handwriting.
+@ja 譜面台の上に封筒がひとつ置かれていた。オーナーの筆跡だった。
+char_owner: [i]이번 시즌에는 드디어 완성하실 수 있겠군요, 선생님. 뮤즈께서 머물러 주신다면.[/i] #id:d4p038
+@en [i]This season, at last, you may finish it, maestro. If your muse will only stay.[/i]
+@ja [i]今季こそ、ついに完成なさるかもしれませんね、先生。ミューズが留まってくださるのなら。[/i]
+그는 봉투를 읽고, 아주 조심스럽게, 악보 사이에 끼워 넣었다. 버리지 않았다. #id:d4p039
+@en He read it, and very carefully slipped it between the pages of the score. He didn't throw it away.
+@ja 彼はそれを読み、とても丁寧に、楽譜の間に挟んだ。捨てはしなかった。
+do GameState.advance_time(40)
+객석을 정리하다가, 맨 앞줄 한가운데 자리 앞에서 발이 멈췄다. 초연의 밤, 끝내 비어 있던 자리. 1열 A석. #id:d4p040
+@en Tidying the seats, I stopped before the center seat of the front row. The seat that stayed empty on opening night. Row 1, Seat A.
+@ja 客席を片付けていて、最前列の真ん中の席の前で足が止まった。初演の夜、ついに空いたままだった席。一列A席。
+벨벳 위에 동그랗게 말라붙은 얼룩이 있었다. 장미 꽃잎 한 장이 거기 붙어 검게 변해 있었다. #id:d4p041
+@en On the velvet was a round, dried stain. A single rose petal had stuck there and turned black.
+@ja ビロードの上に、丸く乾いた染みがあった。薔薇の花びらが一枚そこに貼りついて、黒く変わっていた。
+char_arthur (cold_anger): 그 자리는 앉는 곳이 아닙니다. 닦는 곳도 아니고요. #id:d4p042
+@en That seat is not for sitting. Nor for cleaning.
+@ja その席は座る場所ではありません。拭く場所でもない。
+작업 지시서에는 오너의 글씨로 적혀 있었다. 1열 A석의 얼룩. #id:d4p043
+@en On the work order, in the owner's hand: the stain on Row 1, Seat A.
+@ja 作業指示書には、オーナーの字でこう書かれていた。一列A席の染み。
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.violet}), 0.7, 1.0)
+걸레가 닿는 순간, 초연의 밤 커튼콜. 텅 빈 1열 A석 위에 그가 장미 한 송이를 올려놓았다. 이 곡을 제일 먼저 들려주고 싶었던 사람의 자리였다. #id:d4p044
+@en The moment the cloth touched it: the curtain call on opening night. On the empty Seat A, he laid a single rose. It was the seat of the person he'd most wanted to hear this piece first.
+@ja 雑巾が触れた瞬間、初演の夜のカーテンコール。空いたままの一列A席に、彼は薔薇を一輪置いた。この曲を一番に聴かせたかった人の席だった。
+그 밤부터였다. 곡을 끝내지 못한 밤마다, 거울 속 그의 얼굴에서 선이 하나씩 지워졌다. 눈썹. 입꼬리. 코의 그림자. #id:d4p045
+@en It began that night. Every night he couldn't finish the piece, a line vanished from his face in the mirror. An eyebrow. The corner of his mouth. The shadow of his nose.
+@ja あの夜からだった。曲を終えられなかった夜ごとに、鏡の中の彼の顔から線がひとつずつ消えていった。眉。口角。鼻の影。
+그는 가면을 썼다. 지워진 얼굴을 다시 그릴 수는 없었다. 끝나지 않은 곡처럼. #id:d4p046
+@en He put on a mask. He couldn't draw the erased face back. Like the piece that never ended.
+@ja 彼は仮面をつけた。消えた顔を描き直すことはできなかった。終わらない曲のように。
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("phantom", 1.5)
+char_arthur (despair): …보셨군요. 이 가면 아래에는, 그리다 만 얼굴이 있습니다. 제가 끝내지 못한 것은 곡만이 아닙니다. #id:d4p047
+@en …So you've seen. Beneath this mask is a face left half-drawn. The piece isn't the only thing I couldn't finish.
+@ja ……ご覧になったのですね。この仮面の下には、描きかけの顔があります。私が終えられなかったのは、曲だけではないのです。
+얼룩을 어떻게 할까. #id:d4p048
+@en What to do with the stain?
+@ja 染みをどうしよう。
+- 지운다. #id:d4p049
+@en Wipe it away.
+@ja 消す。
+	set {night4.stain} = 1
+	set {affection_arthur} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	꽃잎이 걸레에 묻어 바스러졌다. 1열 A석은 처음 놓였던 날처럼 붉었다. #id:d4p050
+	@en The petal crumbled onto the cloth. Seat A was as red as the day it was installed.
+	@ja 花びらが雑巾について崩れた。一列A席は、置かれた日のように赤かった。
+	char_arthur (muse): 비었군요. 이제 그 자리에 앉을 사람은, 한 사람뿐입니다. #id:d4p051
+	@en It's empty now. There's only one person who'll sit there.
+	@ja 空きましたね。これでその席に座る人は、ひとりだけです。
+	그는 나를 1열 A석에 앉혔다. 조심스럽게, 마치 무대 소품의 위치를 맞추듯이. #id:d4p052
+	@en He seated me in Seat A. Carefully, as if setting a stage prop in its place.
+	@ja 彼は私を一列A席に座らせた。そっと、まるで舞台の小道具の位置を合わせるように。
+- 돌려준다. 그 사람의 자리는 그 사람 거니까. #id:d4p053
+@en Give it back. That person's seat belongs to that person.
+@ja 返す。あの人の席は、あの人のものだから。
+	set {night4.stain} = 2
+	set {true_flags.phantom} += 1
+	set {affection_arthur} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 거두고, 말라붙은 꽃잎 옆에 새 장미 한 송이를 놓았다. 로비 꽃병에서 빌려 온 것이었다. #id:d4p054
+	@en I drew back the cloth and set a fresh rose beside the dried petal. I'd borrowed it from the lobby vase.
+	@ja 雑巾を引っ込め、乾いた花びらの横に新しい薔薇を一輪置いた。ロビーの花瓶から拝借したものだった。
+	char_arthur (surprised): …새 꽃을, 그 자리에. #id:d4p055
+	@en …A new flower. On that seat.
+	@ja ……新しい花を、その席に。
+	char_arthur (tender): 비워 두지도, 지우지도 않고. 기다리는 쪽에 꽃을 놓아 주는군요. 당신은. #id:d4p056
+	@en Neither leaving it empty nor erasing it. You lay a flower for the one who waits. That's you.
+	@ja 空けたままにも、消しもせずに。待つ側に花を置いてくれるのですね。あなたは。
+if {affection_arthur} >= 30:
+	char_arthur (tender): …나의 뮤즈. #id:d4p057
+	@en …My muse.
+	@ja ……私のミューズ。
+	이번엔 확실히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
+	@en This time I heard it clearly. Tenderly, and like a key turning in a lock.
+	@ja 今度ははっきり聞こえた。優しく、そして鍵をかけるように。
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 그 순간, 가면 너머의 목소리가 들렸다. 그의 입은 움직이지 않았다. #id:d4p059
+	@en — In that moment, I heard a voice from behind the mask. His mouth didn't move.
+	@ja ——その瞬間、仮面の向こうの声が聞こえた。彼の口は動いていなかった。
+	char_arthur: [i]끝내지 않으면, 그녀도 끝나지 않는다.[/i] #id:d4p060
+	@en [i]If I never finish, she never ends.[/i]
+	@ja [i]終わらせなければ、彼女も終わらない。[/i]
+	char_arthur: [i]마지막 마디에 그녀를 앉혀 두면. 1열 A석처럼, 영원히, 같은 각도로.[/i] #id:d4p061
+	@en [i]If I seat her in the final bar. Like Seat A—forever, at the same angle.[/i]
+	@ja [i]最後の小節に彼女を座らせておけば。一列A席のように、永遠に、同じ角度で。[/i]
+	char_arthur: [i]…아니. 그건 악보가 아니라 관이다. 그런데 왜, 이렇게 아름다운가.[/i] #id:d4p062
+	@en [i]…No. That's not a score. That's a coffin. Then why is it so beautiful?[/i]
+	@ja [i]……いや。それは楽譜ではなく棺だ。なのになぜ、こんなにも美しい。[/i]
+	do Sound.bgm("phantom", 1.5)
+	그가 나를 보고 있었다. 평소와 똑같이 정중한 눈으로. 방금 그 목소리가 꿈이었던 것처럼. #id:d4p063
+	@en He was looking at me. With the same courteous eyes as always. As if that voice had been a dream.
+	@ja 彼が私を見ていた。いつもと同じ、礼儀正しい目で。今の声が夢だったかのように。
+do GameState.advance_time(40)
+char_arthur (grace): 부탁이 하나 더 있습니다. 스케치를 끝내려면, 얼굴의 선을 알아야 합니다. #id:d4p064
+@en I have one more request. To finish the sketch, I need to know the lines of your face.
+@ja もうひとつお願いがあります。スケッチを仕上げるには、顔の線を知らねばなりません。
+그가 오른손 장갑을 벗었다. 장갑 아래의 손끝은, 연필 선처럼 가늘고 희미했다. #id:d4p065
+@en He took off his right glove. The fingertips beneath were thin and faint, like pencil lines.
+@ja 彼は右手の手袋を外した。手袋の下の指先は、鉛筆の線のように細く、かすかだった。
+char_arthur (tender): 만져 봐도 되겠습니까. 눈으로만은, 자꾸 틀리게 그려서요. #id:d4p066
+@en May I touch? With only my eyes, I keep drawing it wrong.
+@ja 触れてもよろしいですか。目だけでは、どうしても描き違えてしまうので。
+- 괜찮아요. 천천히요. #id:d4p067
+@en It's all right. Slowly.
+@ja いいですよ。ゆっくり。
+	set {affection_arthur} += 5
+	set {encroachment} += 3
+	do GameState.advance_time(10)
+	차가운 손끝이 이마에서 콧날을 따라 내려왔다. 악보 위의 음표를 하나씩 짚듯이. #id:d4p068
+	@en Cold fingertips traced down from my forehead along the bridge of my nose. As if touching notes on a staff, one by one.
+	@ja 冷たい指先が、額から鼻筋に沿って下りてきた。楽譜の音符をひとつずつ辿るように。
+	char_arthur (muse): …외웠습니다. 이제 눈을 감아도 그릴 수 있습니다. 당신이 없어도. #id:d4p069
+	@en …I've learned it. Now I can draw it with my eyes closed. Even without you.
+	@ja ……覚えました。これで目を閉じても描けます。あなたがいなくても。
+	마지막 한마디가, 위로인지 예고인지 알 수 없었다. #id:d4p070
+	@en I couldn't tell whether that last line was a comfort or a warning.
+	@ja 最後のひと言が、慰めなのか予告なのか、わからなかった。
+- 그림은 보면서 그리세요. 저는 여기 있으니까요. #id:d4p071
+@en Draw while you look. I'm right here.
+@ja 絵は見ながら描いてください。私はここにいますから。
+	set {reality_anchor} += 4
+	set {affection_arthur} += 2
+	do GameState.advance_time(5)
+	char_arthur (surprised): …여기 있으니까. #id:d4p072
+	@en …Because you're right here.
+	@ja ……ここにいるから。
+	char_arthur (grace): 그렇군요. 외워 둘 필요가 없도록, 계속 와 주신다는 뜻으로 듣겠습니다. #id:d4p073
+	@en I see. I'll take that to mean you'll keep coming, so I needn't memorize you.
+	@ja なるほど。覚えておく必要がないよう、来続けてくださるという意味だと受け取りましょう。
+	그는 장갑을 다시 꼈다. 손끝이 아주 조금, 떨리고 있었다. #id:d4p074
+	@en He put the glove back on. His fingertips were trembling, just a little.
+	@ja 彼は手袋をはめ直した。指先が、ほんの少し震えていた。
+- 모델료는 시간당이에요. 만지는 건 할증이고요. #id:d4p075
+@en Modeling is paid by the hour. Touching costs extra.
+@ja モデル料は時間単位です。触るのは割増で。
+	set {affection_arthur} += 3
+	do GameState.advance_time(5)
+	char_arthur (surprised): 할증…. #id:d4p076
+	@en Extra….
+	@ja 割増……。
+	그는 진지하게 고민하더니, 장갑 낀 손으로 내 손등을 한 번만 두드렸다. 계약금이라고 했다. #id:d4p077
+	@en He considered it seriously, then tapped the back of my hand once with his gloved hand. A down payment, he said.
+	@ja 彼は真剣に考えたあと、手袋をした手で私の手の甲を一度だけ叩いた。手付金だそうだ。
+do GameState.advance_time(35)
+char_arthur (melancholy): 아가씨, 하나만 여쭈어도 되겠습니까. #id:d4p078
+@en My lady, may I ask you one thing?
+@ja お嬢さん、ひとつだけお尋ねしても。
+char_arthur (melancholy): 6시 종이 울리면, 당신은 바깥으로 돌아갑니다. 바깥에는 무엇이 있습니까. 이 홀보다 나은 것이. #id:d4p079
+@en When the six o'clock bell rings, you go back outside. What is out there? Something better than this hall?
+@ja 六時の鐘が鳴れば、あなたは外へ帰る。外には何があるのです。このホールより良いものが。
+- 갚아야 할 대출이요. 그리고 같이 아침 먹기로 한 친구도요. #id:d4p080
+@en A loan to pay off. And a friend I promised to have breakfast with.
+@ja 返すべきローンです。それと、一緒に朝ごはんを食べる約束をした友達も。
+	set {reality_anchor} += 4
+	char_arthur (grace): 대출과 아침 식사. …오페라에는 한 번도 나오지 않는 것들이군요. #id:d4p081
+	@en A loan and breakfast. …Things that never once appear in an opera.
+	@ja ローンと朝ごはん。……オペラには一度も出てこないものですね。
+	char_arthur (tender): 그래서 당신의 목소리가 다른가 봅니다. 살아 있는 사람의 소리라서. #id:d4p082
+	@en Perhaps that's why your voice is different. It's the sound of someone alive.
+	@ja だからあなたの声は違うのでしょう。生きている人の音だから。
+- 잘 모르겠어요. 여기가 더 편할 때도 있어요. #id:d4p083
+@en I'm not sure. Sometimes it's easier here.
+@ja よくわかりません。ここのほうが楽なときもあります。
+	set {affection_arthur} += 4
+	set {encroachment} += 3
+	char_arthur (muse): …그렇다면, 언제든. 이 홀은 당신에게 문을 닫는 법을 모릅니다. #id:d4p084
+	@en …Then, anytime. This hall doesn't know how to close its doors to you.
+	@ja ……ならば、いつでも。このホールは、あなたに扉を閉ざす術を知りません。
+	그 말이 이상하게 달았다. 설탕을 너무 많이 넣은 홍차처럼. #id:d4p085
+	@en The words were strangely sweet. Like tea with too much sugar.
+	@ja その言葉は妙に甘かった。砂糖を入れすぎた紅茶のように。
+- 형광등이요. 편의점 형광등. 엄청 밝아요. #id:d4p086
+@en Fluorescent lights. Convenience-store fluorescent lights. Very bright.
+@ja 蛍光灯です。コンビニの蛍光灯。すごく明るいんです。
+	set {affection_arthur} += 3
+	set {reality_anchor} += 2
+	char_arthur (surprised): 형광등…. 촛불보다 밝습니까. #id:d4p087
+	@en Fluorescent lights…. Brighter than candles?
+	@ja 蛍光灯……。蝋燭より明るいのですか。
+	char_arthur (grace): 언젠가 그 빛 아래서 당신의 노래를 들어 보고 싶군요. 그런 날이 온다면. #id:d4p088
+	@en Someday I'd like to hear you sing under that light. If such a day ever comes.
+	@ja いつかその光の下で、あなたの歌を聴いてみたいものです。そんな日が来るのなら。
+leave char_arthur [animation="fade out down" length="0.6"]
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("knight", 1.5)
+do GameState.advance_time(15)
+계단을 오르는데, 등 뒤에서 오르간이 그 소절을 다시 연주하기 시작했다. 이번엔 마지막 음 직전에서 멈추지 않고, 같은 자리를 계속 맴돌았다. #id:d4p089
+@en As I climbed the stairs, the organ behind me began that phrase again. This time it didn't stop before the last note—it kept circling the same spot.
+@ja 階段を上っていると、背後でオルガンがあの小節をまた弾き始めた。今度は最後の音の直前で止まらず、同じところをぐるぐると回り続けていた。
+뒤를 돌아보지 말 것. 첫날 그가 한 말이 떠올랐다. #id:d4p090
+@en Don't look back. I remembered what he'd told me the first night.
+@ja 振り返らないこと。初日に彼が言った言葉を思い出した。
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 오르간 소리가 발목을 잡아당기는 것 같았다. #id:d4h030
+@en It was past five-thirty. The organ's sound seemed to tug at my ankles.
+@ja 五時半を過ぎていた。オルガンの音が足首を引っ張っているようだった。
+- 귀를 막고 로비로 달린다. #id:d4h031
+@en Cover my ears and run for the lobby.
+@ja 耳を塞いでロビーへ走る。
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …돌아가서, 마지막 음을 같이 불러 준다. #id:d4h032
+@en …Go back, and sing the last note with him.
+@ja ……戻って、最後の音を一緒に歌ってあげる。
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): 왔냐. 목이 쉬었네. 노래했구나. #id:d4e001
+@en You're back. Your voice is hoarse. You sang, didn't you.
+@ja 戻ったか。声がかすれてるな。歌ったんだろ。
+char_manager (serious): 그 녀석이 널 그리기 시작했으면, 하나만 지켜. 그림이 완성되기 전에 반드시 바깥으로 나와. #id:d4e002
+@en If he's started drawing you, keep one rule. Always come back outside before the picture is finished.
+@ja あいつがお前を描き始めたなら、ひとつだけ守れ。絵が完成する前に、必ず外に出てこい。
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 오르간 소리가 종소리 속으로 녹아 사라졌다. #id:d4e003
+@en The sixth bell. The organ's sound melted away into the ringing.
+@ja 六つ目の鐘。オルガンの音が、鐘の音の中に溶けて消えた。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night4.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+첫 번째 종. 계단 아래에서 오르간이 따라 올라왔다. #id:d4e010
+@en The first bell. From below the stairs, the organ came climbing after me.
+@ja 一つ目の鐘。階段の下から、オルガンが追いかけてきた。
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 노래 그만하고 손 내밀어, 꼬맹이! #id:d4e011
+@en Stop singing and give me your hand, kiddo!
+@ja 歌はやめて手を出せ、チビ！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 손목을 낚아채는 순간, 마지막 음이 등 뒤에서 끊겼다. #id:d4e012
+@en The moment the talons caught my wrist, the last note broke off behind me.
+@ja 鉤爪が手首をつかんだ瞬間、最後の音が背後で途切れた。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …노래에 붙잡히면 안 된다. 그건 그 녀석 곡이지, 네 곡이 아니야. #id:d4e013
+@en …Don't let a song hold onto you. It's his piece, not yours.
+@ja ……歌に捕まっちゃだめだ。あれはあいつの曲で、お前の曲じゃない。
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(6)
+여섯 번째 종을, 1열 A석에서 들었다. #id:d4e020
+@en I heard the sixth bell from Row 1, Seat A.
+@ja 六つ目の鐘を、一列A席で聞いた。
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+무대 위에서 그가 마지막 마디를 썼다. 펜이 멈추지 않았다. 나는 박수를 치려 했는데, 손이 움직이지 않았다. #id:d4e021
+@en On stage, he wrote the final bar. His pen didn't stop. I tried to applaud, but my hands wouldn't move.
+@ja 舞台の上で、彼が最後の小節を書いた。ペンは止まらなかった。私は拍手をしようとしたのに、手が動かなかった。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 0번 연회장 로비에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
+@en Morning. A new painting hung in the lobby of Banquet Hall Zero. A woman seated in Row 1, Seat A. Its title: "Finished."
+@ja 朝。第零宴会場のロビーに、新しい絵が掛けられた。一列A席に座る女。題名は「完成」。
+〈앨리〉 완성되면 들려준다며. 〈앨리〉 …야. #id:d4e023
+@en 〈Ally〉 you said you'd play it for me when it's finished. 〈Ally〉 …hey.
+@ja 〈アリー〉 完成したら聴かせてくれるって言ったじゃん。〈アリー〉 ……ねえ。
+— BAD END · 내일을 잃다 #id:d4e024
+@en — BAD END · Tomorrow, Lost
+@ja ——BAD END・明日を失う
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+do Sound.amb("")
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 비친 내 얼굴을, 오래 들여다봤다. 눈썹, 입꼬리, 콧날. 하나도 지워지지 않았다. #id:d4m001
+@en I studied my face in the first train's window for a long time. Eyebrows, the corners of my mouth, the bridge of my nose. Not one line had been erased.
+@ja 始発の窓に映る自分の顔を、長いこと見つめた。眉、口角、鼻筋。ひとつも消えていなかった。
+if {night4.stain} == 2:
+	로비 꽃병의 장미가 한 송이 모자랐다. 사장님이 보고도 모른 척해 줬다. #id:d4m002
+	@en The lobby vase was one rose short. The boss saw and pretended not to.
+	@ja ロビーの花瓶の薔薇が一輪足りなかった。社長は気づいていながら、見て見ぬふりをしてくれた。
+else:
+	손끝에 검은 꽃잎 가루가 조금 남아 있었다. 씻어도 잘 지워지지 않았다. #id:d4m003
+	@en A little black petal dust remained on my fingertips. It didn't wash off easily.
+	@ja 指先に黒い花びらの粉が少し残っていた。洗ってもなかなか落ちなかった。
+〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시. #id:d4m004
+@en 〈Ally〉 we're still on for breakfast today right? 〈Me〉 yeah. 7.
+@ja 〈アリー〉 今日の朝ごはん、行くんだよね？ 〈私〉 うん。七時。
+편의점 앞 벤치에서, 앨리가 참치마요를 두 개 내밀었다. 하고 싶은 것 하나를, 오늘 처음으로 했다. #id:d4m005
+@en On the bench outside the store, Ally held out two tuna-mayo rice balls. Today, for the first time, I did one thing I wanted to do.
+@ja コンビニ前のベンチで、アリーがツナマヨをふたつ差し出した。したいことをひとつ、今日初めてやった。
+나도 모르게 그 소절을 흥얼거렸다. 이번에는 마지막 음 직전에서, 앨리가 웃었다. #id:d4m006
+@en Without thinking, I hummed that phrase. This time, just before the last note, Ally laughed.
+@ja 知らず知らず、あの小節を口ずさんでいた。今度は最後の音の直前で、アリーが笑った。
+— 넷째 밤, 끝. 다음 밤에 계속. #id:d4m007
+@en — The fourth night, end. To be continued.
+@ja ——四日目の夜、了。次の夜へ続く。
