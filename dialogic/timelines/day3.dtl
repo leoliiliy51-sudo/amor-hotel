@@ -19,10 +19,10 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 …끝나면 너랑 아침 먹고 싶어. 편의점 말고. #id:d3o006
 	set {reality_anchor} += 4
 	〈앨리〉 헐. 예약함. 취소 불가. #id:d3o007
-- 〈나〉 월세 내야지. #id:d3o008
+- 〈나〉 집세 내야지. #id:d3o008
 	set {reality_anchor} += 1
 	〈앨리〉 …그건 해야 하는 거고. 하고 싶은 거 말이야. 숙제다. #id:d3o009
-- 〈나〉 명란 말고 참치마요 먹는 거. #id:d3o010
+- 〈나〉 오이 말고 햄치즈 먹는 거. #id:d3o010
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋㅋ 소원이 소박하네. 접수. #id:d3o011
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
@@ -37,9 +37,9 @@ char_manager (serious): 그만둬도 돼, 꼬맹이. 시급은 일주일 치 다
 - 일주일 계약이에요. 끝까지 할게요. #id:d3o017
 	set {reality_anchor} += 4
 	char_manager (grin): 고집하고는. 좋아, 끝까지 내가 지켜본다. #id:d3o018
-- 그만두면 다시 명란 먹어야 돼서요. #id:d3o019
+- 그만두면 다시 오이 샌드위치 먹어야 돼서요. #id:d3o019
 	set {reality_anchor} += 1
-	char_manager (surprised): …명란이 그렇게 싫냐. #id:d3o020
+	char_manager (surprised): …오이가 그렇게 싫냐. #id:d3o020
 leave char_manager [animation="fade out down" length="0.5"]
 do ScreenFX.bell(3)
 댕——. 세 번째 자정. 뒤집히는 공기에도 이제 조금 익숙해졌다. 그게 조금 무서웠다. #id:d3o021
@@ -409,5 +409,7 @@ else:
 〈앨리〉 오!!! 뭔데? 〈나〉 비밀. #id:d3m007
 — 셋째 밤, 끝. 다음 밤에 계속. #id:d3m008
 # routes whose fourth night is written continue here (the others end for now)
+if {route} == 1:
+	jump day4_rabbit/
 if {route} == 3:
 	jump day4_phantom/

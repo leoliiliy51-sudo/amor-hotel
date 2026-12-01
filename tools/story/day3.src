@@ -33,16 +33,16 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 헐. 예약함. 취소 불가. #id:d3o007
 	@en 〈Ally〉 omg. booked. no cancellations.
 	@ja 〈アリー〉 え、予約した。キャンセル不可。
-- 〈나〉 월세 내야지. #id:d3o008
+- 〈나〉 집세 내야지. #id:d3o008
 @en 〈Me〉 pay rent.
 @ja 〈私〉 家賃払う。
 	set {reality_anchor} += 1
 	〈앨리〉 …그건 해야 하는 거고. 하고 싶은 거 말이야. 숙제다. #id:d3o009
 	@en 〈Ally〉 …that's something you HAVE to do. I asked what you WANT. homework.
 	@ja 〈アリー〉 ……それはやらなきゃいけないことでしょ。したいことを聞いてんの。宿題ね。
-- 〈나〉 명란 말고 참치마요 먹는 거. #id:d3o010
-@en 〈Me〉 eating tuna mayo instead of cod roe.
-@ja 〈私〉 明太子じゃなくてツナマヨ食べること。
+- 〈나〉 오이 말고 햄치즈 먹는 거. #id:d3o010
+@en 〈Me〉 eating ham and cheese instead of cucumber.
+@ja 〈私〉 きゅうりじゃなくてハムチーズ食べること。
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋㅋ 소원이 소박하네. 접수. #id:d3o011
 	@en 〈Ally〉 lmao modest dream. noted.
@@ -73,13 +73,13 @@ char_manager (serious): 그만둬도 돼, 꼬맹이. 시급은 일주일 치 다
 	char_manager (grin): 고집하고는. 좋아, 끝까지 내가 지켜본다. #id:d3o018
 	@en Stubborn. Fine, I'll be watching till the end.
 	@ja 頑固だねえ。いいさ、最後まで俺が見てる。
-- 그만두면 다시 명란 먹어야 돼서요. #id:d3o019
-@en If I quit I'll be back to eating cod roe.
-@ja 辞めたらまた明太子を食べることになるので。
+- 그만두면 다시 오이 샌드위치 먹어야 돼서요. #id:d3o019
+@en If I quit I'll be back to eating cucumber sandwiches.
+@ja 辞めたらまたきゅうりサンドを食べることになるので。
 	set {reality_anchor} += 1
-	char_manager (surprised): …명란이 그렇게 싫냐. #id:d3o020
-	@en …You hate cod roe that much?
-	@ja ……そんなに明太子が嫌いか。
+	char_manager (surprised): …오이가 그렇게 싫냐. #id:d3o020
+	@en …You hate cucumber that much?
+	@ja ……そんなにきゅうりが嫌いか。
 leave char_manager [animation="fade out down" length="0.5"]
 do ScreenFX.bell(3)
 댕——. 세 번째 자정. 뒤집히는 공기에도 이제 조금 익숙해졌다. 그게 조금 무서웠다. #id:d3o021
@@ -735,5 +735,7 @@ else:
 @en — The third night, end. To be continued.
 @ja ——三日目の夜、了。次の夜へ続く。
 # routes whose fourth night is written continue here (the others end for now)
+if {route} == 1:
+	jump day4_rabbit/
 if {route} == 3:
 	jump day4_phantom/

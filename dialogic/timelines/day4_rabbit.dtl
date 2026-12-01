@@ -1,0 +1,276 @@
+# Day 4 — White Rabbit route. Generated from tools/story/day4_rabbit.src.
+# Public schedule (day 3–4): the lead's past through stains. No mother / 19-years-ago yet (day 5).
+# Day 4–5: if encroachment >= 30, the lead's inner monologue (yandere seed) appears. No madness expressions before day 6.
+# Rabbit: wound = a promise of "tomorrow, same time" that never came back; fears the word "again";
+# wants today to never end; obsession = holding the six o'clock bell so her morning never arrives.
+# Address: "스위티" -> "허니" (affection >= 30). His real-name moments are saved for later days.
+do GameState.start_night()
+set {night4.stain} = 0
+set {night4.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 세 시. 알람이 울리기 전에 눈이 떠졌다. 손목시계를 보니 휴대폰보다 1분 늦어 있었다. 어제 분명히 맞춰 놓았는데. #id:d4r001
+초침에 귀를 대 보았다. 째깍, 째깍. 그 방의 시계들과 똑같은 박자였다. #id:d4r002
+do Sound.sfx("phone_buzz")
+〈은행〉 상환일이 이틀 남았습니다. #id:d4r003
+〈앨리〉 야 너 요즘 시계 엄청 봄. 누구 기다려? #id:d4r004
+- 〈나〉 일하는 곳에 시간 엄청 따지는 손님이 있어. #id:d4r005
+	set {affection_rabbit} += 2
+	set {reality_anchor} += 2
+	〈앨리〉 ㅋㅋ 그 손님 너랑 잘 맞겠네. 너도 1분 늦는 거 질색하잖아. #id:d4r006
+- 〈나〉 아무도 안 기다려. 출근 시간 보는 거야. #id:d4r007
+	set {reality_anchor} += 3
+	〈앨리〉 그래? 근데 표정은 누구 기다리는 사람 표정이던데. #id:d4r008
+- 〈나〉 아침 7시. 너랑 아침 먹는 시간 기다리지. #id:d4r009
+	set {reality_anchor} += 4
+	〈앨리〉 …갑자기 왜 감동 주냐. 늦으면 죽는다. #id:d4r010
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 어제 스위트룸 열쇠 골랐지. 손목에 홍차 냄새가 난다. #id:d4r011
+char_manager (sigh): 그 토끼 녀석, 나쁜 놈은 아니야. 근데 하나만 기억해. 그 녀석은 '내일'을 안 믿어. 대신 '오늘'을 늘리려고 들지. #id:d4r012
+char_manager (lazy): 6시 종은 그 녀석이 쳐. 종이 늦으면, 네 아침도 늦어진다. #id:d4r013
+- 1분 정도는 괜찮지 않을까요. 늘 그랬다던데요. #id:d4r014
+	set {affection_rabbit} += 2
+	char_manager (sigh): …그 1분이 백 년 쌓인 거다, 꼬맹이. #id:d4r015
+- 알겠어요. 제 시계는 제가 볼게요. #id:d4r016
+	set {reality_anchor} += 4
+	char_manager (grin): 그래. 그 말 믿는다. #id:d4r017
+- 종이 늦으면 지각비는 토끼 씨한테 청구할게요. #id:d4r018
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	char_manager (lazy): …그 녀석, 각설탕으로 갚으려 들 거다. #id:d4r019
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 네 번째 자정. 엘리베이터가 버튼을 누르기도 전에 열렸다. 이번엔 최상층보다 더 위로 올라갔다. #id:d4r020
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do Sound.amb("ticking")
+do GameState.advance_time(20)
+시계탑의 기관실. 거대한 톱니바퀴들이 천천히 맞물려 돌았다. 한가운데, 종 바로 아래에 찻상이 차려져 있었다. 의자는 두 개. #id:d4r021
+join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
+char_rabbit (sweet): 어서 와요, 스위티. 오늘은 청소가 아니라 태엽 감기예요. 지배인께는 제가 말해 뒀어요. #id:d4r022
+char_rabbit (teasing): 이 탑이 호텔의 모든 시간을 쥐고 있어요. 그리고 저는, 이 탑의 열쇠를 쥐고 있고요. 특별히 보여 드리는 거예요. #id:d4r023
+if {night3.stain} == 2:
+	찻상 위에 작은 액자가 하나 놓여 있었다. 어제 내가 남겨 둔 손바닥 자국을, 그가 유리째 떼어 와 액자에 넣은 것이었다. #id:d4r024
+else:
+	찻상 위의 찻잔 하나에만 금테가 둘러져 있었다. 어제 닦아 낸 큰 시계의 유리처럼 반짝였다. #id:d4r025
+- 감는 법 가르쳐 주세요. 같이 할게요. #id:d4r026
+	set {affection_rabbit} += 6
+	set {encroachment} += 2
+	do GameState.advance_time(15)
+	그는 내 뒤에 서서, 내 손 위에 자기 손을 겹쳐 태엽 손잡이를 쥐었다. 장갑 너머로 맥박이 느껴졌다. 초침보다 조금 빨랐다. #id:d4r027
+	char_rabbit (blush): 한 바퀴에 하루예요. …천천히 돌려요. 빨리 돌리면 내일이 빨리 오니까요. #id:d4r028
+- 기계는 잘 몰라요. 톱니에 낀 먼지부터 털게요. #id:d4r029
+	set {reality_anchor} += 4
+	set {affection_rabbit} += 2
+	do GameState.advance_time(10)
+	char_rabbit (pout): 스위티는 정말 일밖에 모르네요. #id:d4r030
+	char_rabbit (sweet): …그래도 좋아요. 먼지가 빠지면 시계가 정확해지거든요. 정확한 건, 조금 무섭지만요. #id:d4r031
+- 시간을 쥐고 계시면, 제 퇴근 시간도 앞당겨 주실 수 있어요? #id:d4r032
+	set {affection_rabbit} += 4
+	do GameState.advance_time(10)
+	char_rabbit (teasing): 앞당기는 건 안 돼요. 늦추는 거라면, 얼마든지. #id:d4r033
+do GameState.advance_time(40)
+태엽을 다 감고 나자 그가 찻잔에 홍차를 따랐다. 각설탕은 세 개. 묻지 않아도 아는 사람처럼. #id:d4r034
+찻잔 받침 밑에 봉투가 하나 끼워져 있었다. 오너의 필체였다. #id:d4r035
+char_owner: [i]이번 시즌에는 종을 조금 늦게 치셔도 괜찮습니다, 토끼 님. 손님께서 머물러 주신다면.[/i] #id:d4r036
+그는 봉투를 읽고, 조끼 안주머니에 회중시계와 나란히 넣었다. 버리지 않았다. #id:d4r037
+do GameState.advance_time(40)
+기관실 창문은 하나뿐이었다. 정문이 똑바로 내려다보이는 둥근 창. 창틀의 먼지를 닦다가 손이 멈췄다. #id:d4r038
+창틀 끝에 갈색 동그라미가 말라붙어 있었다. 찻잔 받침 크기의 자국. 그 안쪽만 먼지가 하나도 없었다. 매일 누가 그 자리에 무언가를 놓았다 치운 것처럼. #id:d4r039
+char_rabbit (cold): 그건 닦지 마세요. 그 자리는 비워 두는 곳이에요. #id:d4r040
+작업 지시서에는 오너의 글씨로 적혀 있었다. 시계탑 창틀의 얼룩. #id:d4r041
+do Sound.bgm("", 1.5)
+do Sound.amb("")
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 새벽 다섯 시 오십구 분. 흰 원피스의 아이가 떠난 다음 날 아침이었다. #id:d4r042
+그는 이 창가에 찻잔 두 개를 놓고 정문을 내려다보고 있었다. 하나는 자기 것, 하나는 '내일, 같은 시간에' 올 사람의 것. #id:d4r043
+여섯 시. 종을 쳐야 했다. 그런데 정문은 아직 비어 있었다. 그는 종 줄을 쥔 채, 1분을 기다렸다. 호텔이 생긴 뒤 처음으로 종이 늦게 울렸다. #id:d4r044
+다음 날도, 그다음 날도. 두 번째 찻잔은 식었고, 그는 그것을 마시지도 버리지도 못했다. 늦은 1분만큼씩, 탑은 바깥의 시간에서 멀어졌다. #id:d4r045
+어느 해 아침, 지팡이를 짚은 노부인이 정문 앞을 천천히 지나갔다. 그녀는 고개를 들지 않았다. 그날도 종은 1분 늦게 울렸다. #id:d4r046
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("rabbit", 1.5)
+do Sound.amb("ticking")
+char_rabbit (worried): …보셨어요? 그래서 제 종은 늘 1분 늦어요. 그 1분 안에 누가 뛰어 들어올지도 모르잖아요. #id:d4r047
+char_rabbit (worried): 백 년 동안 아무도 안 들어왔지만요. #id:d4r048
+얼룩을 어떻게 할까. #id:d4r049
+- 지운다. #id:d4r050
+	set {night4.stain} = 1
+	set {affection_rabbit} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	갈색 동그라미가 걸레에 묻어 사라졌다. 창틀은 다른 곳과 똑같은 색이 되었다. 비워 둘 자리 같은 건, 처음부터 없었던 것처럼. #id:d4r051
+	char_rabbit (surprised): …이제 창밖을 안 봐도 되겠네요. #id:d4r052
+	char_rabbit (sweet): 기다릴 사람이 바깥에 없으니까요. 스위티는, 여기 있으니까요. #id:d4r053
+	그는 두 번째 찻잔을 창가가 아니라, 내 앞에 놓았다. #id:d4r054
+- 돌려준다. 그 아이를 기다린 시간도 토끼 씨 거니까. #id:d4r055
+	set {night4.stain} = 2
+	set {true_flags.rabbit} += 1
+	set {affection_rabbit} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 거두고, 앞치마 주머니에서 볼펜을 꺼냈다. 그의 엽서 더미에서 빈 엽서 한 장을 빌려, 한 줄만 적어 동그라미 옆에 세워 두었다. ‘내일 봐요.’ #id:d4r056
+	char_rabbit (surprised): …‘또 올게요’가 아니라. #id:d4r057
+	char_rabbit (blush): 기다리는 자리를 지우지도 않고, 대신 앉지도 않고. 그 옆에 약속을 하나 더 두는군요. 지킬 수 있는 약속을. #id:d4r058
+if {affection_rabbit} >= 30:
+	char_rabbit (blush): …허니. #id:d4r059
+	이번엔 확실히 들었다. 다정하게, 그리고 태엽을 감듯이 천천히. #id:d4r060
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 그 순간, 초침 소리 사이로 목소리가 들렸다. 그의 입은 웃는 모양 그대로 움직이지 않았다. #id:d4r061
+	char_rabbit: [i]종을 치지 않으면, 아침은 오지 않는다.[/i] #id:d4r062
+	char_rabbit: [i]그녀의 시계를 1분씩 늦추면. 하루에 1분, 백 년이면— 그녀도 이 탑의 시간이 된다.[/i] #id:d4r063
+	char_rabbit: [i]…아니. 그건 기다리는 게 아니라 붙잡는 거다. 그런데 왜, 이렇게 따뜻한가.[/i] #id:d4r064
+	do Sound.bgm("rabbit", 1.5)
+	그가 찻잔을 내밀고 있었다. 평소와 똑같이 상냥한 얼굴로. 방금 그 목소리가 초침 소리였던 것처럼. #id:d4r065
+do GameState.advance_time(40)
+do Sound.sfx("watch_tick")
+char_rabbit (sweet): 부탁이 하나 있어요. 스위티 손목시계, 오늘은 제가 태엽을 감아 드려도 돼요? #id:d4r066
+char_rabbit (teasing): 이 탑에서 감은 태엽은 절대 멈추지 않거든요. 스위티가 어디에 있어도요. #id:d4r067
+- 감아 주세요. 천천히요. #id:d4r068
+	set {affection_rabbit} += 5
+	set {encroachment} += 3
+	do GameState.advance_time(10)
+	그가 내 손목을 받쳐 들고, 용두를 아주 천천히 돌렸다. 한 바퀴, 두 바퀴. 내 맥박이 그 박자에 맞춰지는 것 같았다. #id:d4r069
+	char_rabbit (blush): 이제 스위티 시계는 제 시계랑 같은 태엽으로 가요. 떨어져 있어도, 같은 시간에. #id:d4r070
+	손목 안쪽에서 초침이 째깍거렸다. 오늘 오후보다, 조금 더 늦게. #id:d4r071
+- 이건 제가 감을게요. 제 시간은 제가 셀게요. #id:d4r072
+	set {reality_anchor} += 4
+	set {affection_rabbit} += 2
+	do GameState.advance_time(5)
+	char_rabbit (cold): …그래요. #id:d4r073
+	char_rabbit (sweet): 그럼 하나만요. 스위티가 감는 걸, 옆에서 보기만 할게요. 그 정도는 괜찮죠? #id:d4r074
+	그는 정말로 보기만 했다. 장갑 낀 손을 무릎 위에 꼭 쥔 채로. #id:d4r075
+- 태엽 감는 값은 얼마예요? 각설탕 세 개면 돼요? #id:d4r076
+	set {affection_rabbit} += 3
+	do GameState.advance_time(5)
+	char_rabbit (surprised): 값을…. #id:d4r077
+	그는 진지하게 고민하더니, 각설탕 하나를 내 손바닥에 올려놓았다. 거스름돈이라고 했다. #id:d4r078
+do GameState.advance_time(35)
+char_rabbit (worried): 스위티, 하나만 물어봐도 돼요? #id:d4r079
+char_rabbit (worried): 6시 종이 울리면, 스위티는 바깥으로 가요. 바깥의 '내일'에는 뭐가 있어요? 이 탑보다 따뜻한 게 있어요? #id:d4r080
+- 갚아야 할 대출이요. 그리고 7시에 아침 먹기로 한 친구도요. #id:d4r081
+	set {reality_anchor} += 4
+	char_rabbit (surprised): 7시. …정확한 시간이 정해진 약속이네요. #id:d4r082
+	char_rabbit (sweet): 그런 약속은 꼭 지켜야 해요. 기다리는 쪽은, 1분도 길거든요. #id:d4r083
+- 잘 모르겠어요. 여기가 더 편할 때도 있어요. #id:d4r084
+	set {affection_rabbit} += 4
+	set {encroachment} += 3
+	char_rabbit (blush): …그럼, 오늘은 조금만 더 있어요. 종은 제가 칠 테니까. 언제 칠지도, 제가 정할 테니까. #id:d4r085
+	그 말이 이상하게 달았다. 각설탕을 세 개나 넣은 홍차처럼. #id:d4r086
+- 편의점 샌드위치요. 오이 빼고, 햄치즈로. #id:d4r087
+	set {affection_rabbit} += 3
+	set {reality_anchor} += 2
+	char_rabbit (surprised): 샌드위치…. 제 마카롱보다 맛있어요? #id:d4r088
+	char_rabbit (pout): 언젠가 비교해 보고 싶네요. 바깥의 아침 식사랑. 그런 날이 온다면요. #id:d4r089
+leave char_rabbit [animation="fade out down" length="0.5"]
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("stairs", 1.5)
+do Sound.amb("")
+do GameState.advance_time(15)
+계단을 내려가는데, 머리 위에서 톱니바퀴 소리가 따라왔다. 째깍, 째깍. 손목시계와 탑의 시계가 한 박자로 울렸다. #id:d4r090
+시계를 믿지 말 것. 종소리를 셀 것. 어디선가 사장님 목소리가 들리는 것 같았다. #id:d4r091
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 그런데 손목시계는 아직 다섯 시 이십구 분이었다. 어느 쪽을 믿어야 할까. #id:d4rh030
+- 시계를 보지 않고 로비로 달린다. #id:d4rh031
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …손목시계를 믿는다. 아직 1분 남았다. #id:d4rh032
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): 왔냐. 손목 이리 줘 봐. …또 1분 늦었네. #id:d4re001
+char_manager (serious): 그 녀석이 네 시계를 만지기 시작했으면, 하나만 지켜. 시계가 아니라 종소리를 세. 여섯 번 울리면 무조건 나와. #id:d4re002
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 정확히 1분 늦게, 그러나 분명히 울렸다. #id:d4re003
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night4.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(5)
+다섯 번째 종에서, 소리가 멈췄다. 여섯 번째가 오지 않았다. 1분이, 2분이 되었다. #id:d4re010
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 종 기다리지 말고 손 내밀어, 꼬맹이! #id:d4re011
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 손목을 낚아채는 순간, 머리 위에서 여섯 번째 종이 뒤늦게 울렸다. #id:d4re012
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …그 녀석 시계에 맞춰 살면 안 된다. 그건 그 녀석 시간이지, 네 시간이 아니야. #id:d4re013
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.amb("ticking")
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(5)
+다섯 번째 종을, 시계탑의 찻상 앞에서 들었다. 여섯 번째 종은 울리지 않았다. #id:d4re020
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+그가 내 찻잔에 각설탕을 넣었다. 하나, 둘, 셋. 손목시계의 초침이 다섯 시 오십구 분에서 멈췄다. 영원히 1분 전. #id:d4re021
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+do Sound.amb("")
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 직원용 복도에 새 초상화가 걸렸다. 찻상 앞에 앉은 여자. 손목시계는 5시 59분. 제목은 「내일, 같은 시간에」. #id:d4re022
+〈앨리〉 7시 맞지? 〈앨리〉 …야. 어디야. #id:d4re023
+— BAD END · 내일을 잃다 #id:d4re024
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+do Sound.amb("")
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차에서 손목시계를 휴대폰 시계에 맞췄다. 용두를 누르는데, 손끝에 각설탕 가루가 묻어 있었다. #id:d4rm001
+if {night4.stain} == 2:
+	주머니에 빈 엽서가 한 장 더 들어 있었다. 뒷면에 단정한 글씨로 적혀 있었다. ‘내일, 같은 시간에. 이번엔 제가 기다릴게요.’ #id:d4rm002
+else:
+	주머니에 금테 두른 찻잔 받침이 들어 있었다. 언제 넣었는지 기억나지 않았다. 돌려주려면, 오늘 밤 또 가야 했다. #id:d4rm003
+〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시. 1분도 안 늦어. #id:d4rm004
+6시 59분, 편의점 앞 벤치. 앨리가 햄치즈 샌드위치를 두 개 내밀며 시계를 봤다. ‘와, 진짜 1분 일찍 왔네.’ 하고 싶은 것 하나를, 오늘 처음으로 했다. #id:d4rm005
+기다리는 쪽에게 1분은 길다고 했다. 그래서 1분 일찍 왔다. 그 말을 해 준 사람은, 오늘 밤에도 탑 위에서 정문을 내려다보고 있을 것이다. #id:d4rm006
+— 넷째 밤, 끝. 다음 밤에 계속. #id:d4rm007

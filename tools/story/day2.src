@@ -16,13 +16,13 @@ do Sound.bgm("reality", 2.0)
 오후 두 시. 반지하 원룸의 창으로 남의 발목들이 지나갔다. #id:d2o001
 @en Two in the afternoon. Strangers' ankles passed by the window of my semi-basement studio.
 @ja 午後二時。半地下のワンルームの窓を、他人の足首が通り過ぎていく。
-어제 받은 시급으로 월세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
+어제 받은 시급으로 집세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
 @en I sent half the rent with last night's wages. The number left in my account was still small. Bigger than yesterday, though.
 @ja 昨日もらった時給で家賃の半分を送った。口座に残った数字は相変わらず小さい。それでも昨日よりは大きかった。
 do Sound.sfx("phone_buzz")
-〈앨리〉 오늘도 출근? 너 어제 편의점에서 명란 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
-@en 〈Ally〉 working again tonight? first time I've seen you make a face, when you ate the cod roe yesterday lol
-@ja 〈アリー〉 今日も出勤？昨日明太子食べてたときの顔、初めて見たわw
+〈앨리〉 오늘도 출근? 너 어제 편의점에서 오이 샌드위치 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
+@en 〈Ally〉 working again tonight? first time I've seen you make a face, when you ate the cucumber sandwich yesterday lol
+@ja 〈アリー〉 今日も出勤？昨日きゅうりサンド食べてたときの顔、初めて見たわw
 〈앨리〉 근데 진짜 괜찮은 데 맞지? 이상하면 그만둬. 돈은 또 벌면 되잖아. #id:d2o004
 @en 〈Ally〉 but it's really an ok place right? if it's weird just quit. you can always make money again.
 @ja 〈アリー〉 でもほんとに大丈夫なとこなんだよね？変だったら辞めなよ。お金はまた稼げばいいじゃん。

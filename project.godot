@@ -46,7 +46,8 @@ directories/dtl_directory={
 "day1": "res://dialogic/timelines/day1.dtl",
 "day2": "res://dialogic/timelines/day2.dtl",
 "day3": "res://dialogic/timelines/day3.dtl",
-"day4_phantom": "res://dialogic/timelines/day4_phantom.dtl"
+"day4_phantom": "res://dialogic/timelines/day4_phantom.dtl",
+"day4_rabbit": "res://dialogic/timelines/day4_rabbit.dtl"
 }
 variables={
 "affection_arthur": 0,

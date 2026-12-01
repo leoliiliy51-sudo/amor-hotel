@@ -25,7 +25,7 @@ do Sound.sfx("phone_buzz")
 대출 명의자는 나. 돈을 빌린 사람은 아버지. 아버지가 지금 어디 있는지는 은행도 나도 모른다. #id:d1o004
 @en The loan is in my name. The one who borrowed was my father. Where he is now, neither the bank nor I know.
 @ja 名義人は私。借りたのは父。父が今どこにいるのかは、銀行も私も知らない。
-〈집주인〉 월세 이번 주까지예요~ #id:d1o005
+〈집주인〉 집세 이번 주까지예요~ #id:d1o005
 @en 〈Landlord〉 Rent's due by the end of the week~
 @ja 〈大家〉 家賃、今週中にお願いしますね〜
 do Sound.sfx("phone_buzz")
@@ -39,9 +39,9 @@ do Sound.sfx("phone_buzz")
 @en 〈Me〉 thanks. I'll stop by on the first train after.
 @ja 〈私〉 ありがと。終わったら始発で寄る。
 	set {reality_anchor} += 3
-	〈앨리〉 오 웬일? 삼각김밥 폐기 챙겨 둔다. #id:d1o009
-	@en 〈Ally〉 whoa who are you. I'll save you an expired rice ball.
-	@ja 〈アリー〉 え、珍しい。廃棄のおにぎり取っとくわ。
+	〈앨리〉 오 웬일? 폐기 샌드위치 챙겨 둔다. #id:d1o009
+	@en 〈Ally〉 whoa who are you. I'll save you an expired sandwich.
+	@ja 〈アリー〉 え、珍しい。廃棄のサンドイッチ取っとくわ。
 - 〈나〉 사기면 그만두면 돼. 시급이 두 배야. #id:d1o010
 @en 〈Me〉 if it's a scam I'll quit. it's double pay.
 @ja 〈私〉 詐欺なら辞めればいい。時給二倍だし。
@@ -494,12 +494,12 @@ char_jester (grin): 그러니까 아가씨는 집에 가지 마. …농담! 아�
 	char_jester (sulk): 알아, 알아. 다들 그 규칙 좋아하더라. #id:d1j023
 	@en I know, I know. Everyone loves that rule.
 	@ja 知ってる知ってる。みんなそのルール大好きだもんね。
-- 집에 가야 월세를 내죠. 광대 씨가 내 줄 거예요? #id:d1j024
+- 집에 가야 집세를 내죠. 광대 씨가 내 줄 거예요? #id:d1j024
 @en I have to go home to pay rent. Are you going to pay it for me?
 @ja 帰らないと家賃が払えないんで。道化さんが払ってくれます？
 	set {affection_jester} += 3
 	set {reality_anchor} += 1
-	char_jester (laugh): 월세! 아가씨 진짜 웃기다. 본인은 하나도 안 웃으면서! #id:d1j025
+	char_jester (laugh): 집세! 아가씨 진짜 웃기다. 본인은 하나도 안 웃으면서! #id:d1j025
 	@en Rent! You're hilarious, miss. And you don't even crack a smile!
 	@ja 家賃！お嬢さんほんと面白い。本人はちっとも笑わないくせに！
 char_jester (grin): 자, 선물. 행운의 카드야. 길을 잃으면 던져. 내가 데리러 갈게. #id:d1j026
@@ -822,9 +822,9 @@ do Sound.sfx("store_chime")
 〈나〉 …손님들이 좀 특이해. 시급은 진짜 두 배고. #id:d1m005
 @en 〈Me〉 …the guests are a bit unusual. the pay really is double.
 @ja 〈私〉 ……お客さんがちょっと変わってる。時給は本当に二倍。
-앨리는 폐기 삼각김밥 두 개를 내밀었다. 하나는 참치마요, 하나는 내가 싫어하는 명란. 나는 둘 다 받았다. #id:d1m006
-@en Ally held out two expired rice balls. One tuna mayo, one the cod roe I hate. I took both.
-@ja アリーは廃棄のおにぎりをふたつ差し出した。ツナマヨと、私の嫌いな明太子。私はふたつとも受け取った。
+앨리는 폐기 샌드위치 두 개를 내밀었다. 하나는 햄치즈, 하나는 내가 싫어하는 오이. 나는 둘 다 받았다. #id:d1m006
+@en Ally held out two expired sandwiches. One ham and cheese, one the cucumber I hate. I took both.
+@ja アリーは廃棄のサンドイッチをふたつ差し出した。ハムチーズと、私の嫌いなきゅうり。私はふたつとも受け取った。
 leave --All-- [animation="fade out" length="0.4"]
 if GameState.leading_route() == "char_jester":
 	앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’ #id:d1m010

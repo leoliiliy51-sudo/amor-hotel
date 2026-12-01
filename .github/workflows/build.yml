@@ -57,7 +57,7 @@ jobs:
           set -e
           # choice index 0..2 = route card 1..3 on night 3 (rabbit, jester, phantom); ko runs all three
           # "C" or "C:R": choice index, plus a forced night-3 route R for the written day-4 routes
-          CHOICES="0 1 0:3"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 0:3 1:3 2:3"
+          CHOICES="0 1 0:3 1:1"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 0:3 1:3 2:3 0:1 1:1 2:1"
           for CR in $CHOICES; do
             C="${CR%%:*}"; R=""; [ "$CR" != "$C" ] && R="--route=${CR##*:}"
             echo "::group::locale=${{ matrix.locale }} choice=$C $R"
