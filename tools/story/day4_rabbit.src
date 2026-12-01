@@ -97,7 +97,7 @@ do GameState.advance_time(20)
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 어서 와요, 스위티. 오늘은 청소가 아니라 태엽 감기예요. 지배인께는 제가 말해 뒀어요. #id:d4r022
 @en Welcome, Sweetie. Tonight isn't cleaning, it's winding. I've already told the manager.
-@ja いらっしゃい、スイーティー。今夜はお掃除じゃなくて、ゼンマイ巻きです。支配人には僕から言っておきました。
+@ja いらっしゃい、スウィーティ。今夜はお掃除じゃなくて、ゼンマイ巻きです。支配人には僕から言っておきました。
 char_rabbit (teasing): 이 탑이 호텔의 모든 시간을 쥐고 있어요. 그리고 저는, 이 탑의 열쇠를 쥐고 있고요. 특별히 보여 드리는 거예요. #id:d4r023
 @en This tower holds all of the hotel's time. And I hold this tower's key. I'm showing you as a special favor.
 @ja この塔がホテルのすべての時間を握っているんです。そして僕は、この塔の鍵を握っている。特別にお見せするんですよ。
@@ -129,7 +129,7 @@ else:
 	do GameState.advance_time(10)
 	char_rabbit (pout): 스위티는 정말 일밖에 모르네요. #id:d4r030
 	@en You really don't know anything but work, do you, Sweetie.
-	@ja スイーティーは本当にお仕事のことしか知らないんですね。
+	@ja スウィーティは本当にお仕事のことしか知らないんですね。
 	char_rabbit (sweet): …그래도 좋아요. 먼지가 빠지면 시계가 정확해지거든요. 정확한 건, 조금 무섭지만요. #id:d4r031
 	@en …That's fine, though. Clocks keep better time once the dust is out. Even if keeping time is a little scary.
 	@ja ……でも、いいですよ。埃が取れると時計は正確になるから。正確なのは、ちょっと怖いけど。
@@ -212,7 +212,7 @@ char_rabbit (worried): 백 년 동안 아무도 안 들어왔지만요. #id:d4r0
 	@ja ……もう、窓の外を見なくていいんですね。
 	char_rabbit (sweet): 기다릴 사람이 바깥에 없으니까요. 스위티는, 여기 있으니까요. #id:d4r053
 	@en There's no one left outside to wait for. Because you're here, Sweetie.
-	@ja 待つ人は、もう外にはいないから。スイーティーは、ここにいるから。
+	@ja 待つ人は、もう外にはいないから。スウィーティは、ここにいるから。
 	그는 두 번째 찻잔을 창가가 아니라, 내 앞에 놓았다. #id:d4r054
 	@en He set the second cup not at the window, but in front of me.
 	@ja 彼はふたつ目のカップを、窓辺ではなく、私の前に置いた。
@@ -263,10 +263,10 @@ do GameState.advance_time(40)
 do Sound.sfx("watch_tick")
 char_rabbit (sweet): 부탁이 하나 있어요. 스위티 손목시계, 오늘은 제가 태엽을 감아 드려도 돼요? #id:d4r066
 @en I have a favor to ask. May I wind your wristwatch for you tonight, Sweetie?
-@ja お願いがひとつあります。スイーティーの腕時計、今夜は僕にゼンマイを巻かせてもらえますか。
+@ja お願いがひとつあります。スウィーティの腕時計、今夜は僕にゼンマイを巻かせてもらえますか。
 char_rabbit (teasing): 이 탑에서 감은 태엽은 절대 멈추지 않거든요. 스위티가 어디에 있어도요. #id:d4r067
 @en A spring wound in this tower never stops. No matter where you are.
-@ja この塔で巻いたゼンマイは、絶対に止まらないんです。スイーティーがどこにいても。
+@ja この塔で巻いたゼンマイは、絶対に止まらないんです。スウィーティがどこにいても。
 - 감아 주세요. 천천히요. #id:d4r068
 @en Wind it. Slowly.
 @ja 巻いてください。ゆっくり。
@@ -278,7 +278,7 @@ char_rabbit (teasing): 이 탑에서 감은 태엽은 절대 멈추지 않거든
 	@ja 彼は私の手首を支え、竜頭をとてもゆっくり回した。一回、二回。私の脈がその拍子に揃っていく気がした。
 	char_rabbit (blush): 이제 스위티 시계는 제 시계랑 같은 태엽으로 가요. 떨어져 있어도, 같은 시간에. #id:d4r070
 	@en Now your watch runs on the same spring as mine. Even apart, we'll keep the same time.
-	@ja これでスイーティーの時計は、僕の時計と同じゼンマイで動きます。離れていても、同じ時間に。
+	@ja これでスウィーティの時計は、僕の時計と同じゼンマイで動きます。離れていても、同じ時間に。
 	손목 안쪽에서 초침이 째깍거렸다. 오늘 오후보다, 조금 더 늦게. #id:d4r071
 	@en The second hand ticked against the inside of my wrist. A little slower than it had this afternoon.
 	@ja 手首の内側で秒針が刻んでいた。今日の午後より、少しだけ遅く。
@@ -293,7 +293,7 @@ char_rabbit (teasing): 이 탑에서 감은 태엽은 절대 멈추지 않거든
 	@ja ……そうですか。
 	char_rabbit (sweet): 그럼 하나만요. 스위티가 감는 걸, 옆에서 보기만 할게요. 그 정도는 괜찮죠? #id:d4r074
 	@en Then just this. Let me only watch you wind it. That much is all right, isn't it?
-	@ja じゃあ、ひとつだけ。スイーティーが巻くのを、隣で見ているだけにします。それくらいはいいでしょう？
+	@ja じゃあ、ひとつだけ。スウィーティが巻くのを、隣で見ているだけにします。それくらいはいいでしょう？
 	그는 정말로 보기만 했다. 장갑 낀 손을 무릎 위에 꼭 쥔 채로. #id:d4r075
 	@en And he really did only watch, his gloved hands clenched tight on his knees.
 	@ja 彼は本当に見ているだけだった。手袋をはめた手を、膝の上でぎゅっと握ったまま。
@@ -311,10 +311,10 @@ char_rabbit (teasing): 이 탑에서 감은 태엽은 절대 멈추지 않거든
 do GameState.advance_time(35)
 char_rabbit (worried): 스위티, 하나만 물어봐도 돼요? #id:d4r079
 @en Sweetie, may I ask you just one thing?
-@ja スイーティー、ひとつだけ聞いてもいいですか。
+@ja スウィーティ、ひとつだけ聞いてもいいですか。
 char_rabbit (worried): 6시 종이 울리면, 스위티는 바깥으로 가요. 바깥의 '내일'에는 뭐가 있어요? 이 탑보다 따뜻한 게 있어요? #id:d4r080
 @en When the six o'clock bell rings, you go outside. What's in that "tomorrow" out there? Is there anything warmer than this tower?
-@ja 六時の鐘が鳴ったら、スイーティーは外へ行く。外の「明日」には何があるんですか。この塔より温かいものが、ありますか。
+@ja 六時の鐘が鳴ったら、スウィーティは外へ行く。外の「明日」には何があるんですか。この塔より温かいものが、ありますか。
 - 갚아야 할 대출이요. 그리고 7시에 아침 먹기로 한 친구도요. #id:d4r081
 @en A loan to pay off. And a friend I'm having breakfast with at seven.
 @ja 返さなきゃいけないローン。それと、七時に朝ごはんを食べる約束の友達も。

@@ -160,6 +160,15 @@ char_rabbit (blush): 오늘 밤 내내 스위티가 이 방에 있다니. 시계
 정말로 초침 소리가 한 박자씩 느려져 있었다. #id:d3r003
 @en The ticking really had slowed by a beat.
 @ja 本当に、秒針の音が一拍ずつ遅くなっていた。
+char_rabbit (blush): 첫날, 저보다 1분 일찍 왔잖아요. 저를 기다리게 하지 않은 사람은 스위티가 처음이었어요. #id:d3r101
+@en On the first night, you arrived a minute before me. You're the first person who never made me wait.
+@ja 初日、僕より一分早く来たでしょう。僕を待たせなかった人は、スウィーティが初めてでした。
+char_rabbit (sweet): 그리고 엽서를 버리지 않았어요. 아직 안 지켜졌을 뿐이라고 했죠. 백 년 동안, 그렇게 말해 준 사람은 없었어요. #id:d3r102
+@en And you didn't throw the postcards away. You said they just hadn't been kept yet. In a hundred years, no one ever said that.
+@ja それに、葉書を捨てなかった。まだ守られてないだけだって言った。百年のあいだ、そう言ってくれた人はいなかった。
+char_rabbit (blush): 회중시계 뚜껑 안쪽에, 그날 시각이 아직 있어요. …그래서예요. #id:d3r103
+@en The time from that night is still inside my watch lid. …That's why.
+@ja 懐中時計の蓋の内側に、あの夜の時刻がまだあるんです。……だからです。
 - 고른 건 저예요. 오늘 밤은 제대로 일할게요. #id:d3r004
 @en I'm the one who chose. Tonight I'll do the job properly.
 @ja 選んだのは私です。今夜はちゃんと仕事をします。
@@ -300,6 +309,15 @@ join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 왔다, 왔다! 내 열쇠 골랐지? 오늘 밤 카니발 홀은 아가씨 전용이야! #id:d3j001
 @en You came, you came! You picked my key, right? Tonight the Carnival Hall is all yours!
 @ja 来た来た！ボクの鍵選んだでしょ？今夜のカーニバルホールはお嬢さん専用だよ！
+char_jester (gentle): 첫날 기억나? 막 다 내려갔는데, 아가씨 혼자 서 있었잖아. 웃지도 않고, 박수도 안 치고. #id:d3j101
+@en Remember the first night? The curtain was all the way down and you were standing there alone. Not laughing, not clapping.
+@ja 初日のこと覚えてる？幕が全部下りたのに、お嬢さんひとりで立ってたでしょ。笑いもしないで、拍手もしないで。
+char_jester (blank): 다들 웃고 나서 가 버렸거든. 근데 아가씨는 반대였어. 안 웃고, 안 갔어. #id:d3j102
+@en Everyone else laughed and then left. You did the opposite. You didn't laugh, and you didn't leave.
+@ja みんな笑って、それから帰っちゃったんだ。でもお嬢さんは逆だった。笑わないで、帰らなかった。
+char_jester (gentle): 그날 처음으로, 공연이 끝나는 게 안 무서웠어. …그래서야. 농담 아니야. #id:d3j103
+@en That night, for the first time, the show ending didn't scare me. …That's why. Not a joke.
+@ja あの日初めて、公演が終わるのが怖くなかった。……だからだよ。冗談じゃない。
 char_jester (grin): 객석은 하나, 공연은 무제한. 대신 아가씨는 끝까지 앉아 있어야 돼. 중간에 나가면 안 돼, 알았지? #id:d3j002
 @en One seat, unlimited shows. In exchange, you have to stay seated till the end. No walking out halfway, got it?
 @ja 客席はひとつ、公演は無制限。そのかわりお嬢さんは最後まで座ってなきゃだめ。途中で出ていくのはなし、わかった？
@@ -437,6 +455,15 @@ join char_arthur (grace) center [animation="fade in up" length="0.6"]
 char_arthur (grace): 오선지의 열쇠를 고르셨군요. 오늘 밤 이 홀은 당신 한 분을 위한 무대입니다, 아가씨. #id:d3a001
 @en You chose the staff-paper key. Tonight this hall is a stage for you alone, my lady.
 @ja 五線紙の鍵をお選びになったのですね。今夜このホールは、あなたおひとりのための舞台です、お嬢さん。
+char_arthur (tender): 처음 오신 밤, 멈춘 자리가 좋다고 하셨지요. 그날 비어 있던 마지막 장에 쉼표를 하나 그렸습니다. #id:d3a101
+@en On your first night, you said the place where it stops was good. That night I drew a single rest on the empty last page.
+@ja 初めていらした夜、止まった場所がいいとおっしゃいましたね。あの日、空白だった最後のページに休符をひとつ書きました。
+char_arthur (melancholy): 끝이 아니라, 잠시 쉰다는 표시. 그 곡에 처음 생긴 다음입니다. #id:d3a102
+@en Not an ending, but a mark for a pause. The first "next" that piece has ever had.
+@ja 終わりではなく、少し休むという印。あの曲に初めてできた「続き」です。
+char_arthur (tender): …그래서입니다, 아가씨. #id:d3a103
+@en …That is why, miss.
+@ja ……だからです、お嬢さん。
 char_arthur (muse): 분필 표시는 그대로 두었습니다. 어제와 같은 자리에 서 주시겠습니까? #id:d3a002
 @en I left the chalk mark as it was. Would you stand in the same place as yesterday?
 @ja チョークの印はそのままにしてあります。昨日と同じ場所に立っていただけますか？

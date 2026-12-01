@@ -402,6 +402,24 @@ char_rabbit (sweet): 손님들이 두고 간 약속이에요. 다들 또 온다�
 엽서는 누렇게 바래 있었다. 아주 오래, 아무도 오지 않은 약속들이었다. #id:d1r019
 @en The postcards had yellowed. Promises no one had kept for a very long time.
 @ja 葉書は黄ばんでいた。とても長いあいだ、誰も果たしに来なかった約束たち。
+엽서 한 장이 바닥에 떨어져 있었다. 주워서 먼지를 털고, 날짜를 확인해 제자리에 꽂았다. 하는 김에 삐뚤어진 엽서들도 날짜순으로 맞춰 놓았다. 가장 오래 기다린 것부터. #id:d1r101
+@en A postcard had fallen to the floor. I picked it up, brushed off the dust, checked the date, and tucked it back in place. While I was at it, I straightened the crooked ones into date order. The ones that had waited longest first.
+@ja 葉書が一枚、床に落ちていた。拾って埃を払い、日付を確かめて元の場所に差した。ついでに曲がっていた葉書も日付順に揃えた。いちばん長く待っているものから。
+char_rabbit (surprised): …버리지 않네요. #id:d1r102
+@en …You're not throwing it away.
+@ja ……捨てないんですね。
+char_rabbit (worried): 다들 치우라고 했어요. 지난 약속은 쓰레기라고. #id:d1r103
+@en Everyone told me to clear them out. That old promises are just rubbish.
+@ja みんな片付けろって言いました。過ぎた約束はゴミだって。
+‘약속이잖아요. 아직 안 지켜졌을 뿐이지.’ 나는 그렇게만 말하고 다음 엽서의 먼지를 털었다. #id:d1r104
+@en "They're promises. They just haven't been kept yet." That was all I said, and I moved on to dust the next card.
+@ja 「約束じゃないですか。まだ守られてないだけで」私はそれだけ言って、次の葉書の埃を払った。
+그는 한참 아무 말도 하지 않았다. 그러다 회중시계를 꺼내, 뚜껑 안쪽에 지금 시각을 조그맣게 새겼다. #id:d1r105
+@en He said nothing for a long while. Then he took out his pocket watch and scratched the current time, very small, inside the lid.
+@ja 彼はしばらく何も言わなかった。それから懐中時計を取り出し、蓋の内側に今の時刻を小さく刻んだ。
+char_rabbit (blush): 오늘 시각, 적어 둘게요. …잊어버리지 않게요. #id:d1r106
+@en I'm writing down tonight's time. …So I won't forget it.
+@ja 今夜の時刻、記しておきますね。……忘れないように。
 do Sound.sfx("watch_tick")
 char_rabbit (teasing): 그런데 스위티. 그 손목시계, 1분 빠르네요. 제 거랑 맞춰 드릴까요? #id:d1r020
 @en By the way, Sweetie. Your wristwatch is a minute fast. Shall I set it to mine?
@@ -514,6 +532,26 @@ char_jester (grin): 그러니까 아가씨는 집에 가지 마. …농담! 아�
 농담치고는, 그 순간 그의 눈은 웃고 있지 않았다. #id:d1j018
 @en For a joke, his eyes weren't smiling in that moment.
 @ja 冗談にしては、その瞬間、彼の目は笑っていなかった。
+do Sound.bgm("", 1.2)
+손풍금이 멈췄다. 그는 텅 빈 객석을 향해 혼자 깊이 인사했다. 박수는 없었다. 고개를 든 그와 눈이 마주쳤다. #id:d1j101
+@en The barrel organ stopped. He bowed deeply to the empty seats, alone. No applause. When he raised his head, our eyes met.
+@ja 手回しオルガンが止まった。彼は空っぽの客席に向かって、ひとりで深くお辞儀をした。拍手はなかった。顔を上げた彼と、目が合った。
+나는 아직 거기 있었다. 걸레를 든 채로. 웃지도, 박수 치지도 않고. 그냥 끝까지. #id:d1j102
+@en I was still there. Mop in hand. Not laughing, not clapping. Just there, to the end.
+@ja 私はまだそこにいた。モップを持ったまま。笑いもせず、拍手もせず。ただ最後まで。
+char_jester (blank): …아직 있네? 공연 끝났는데? #id:d1j103
+@en …You're still here? The show's over.
+@ja ……まだいるの？公演、終わったのに。
+‘끝난 것까지 봐야 끝까지 본 거죠.’ 나는 무대 끝에 떨어진 색종이를 쓸어 담았다. #id:d1j104
+@en "You haven't seen it to the end until you've seen it end." I swept up the confetti at the edge of the stage.
+@ja 「終わるところまで見て、最後まで見たってことでしょう」私は舞台の端に落ちた紙吹雪を掃き集めた。
+그는 대답 대신, 인사하던 자세 그대로 한참을 서 있었다. 막이 내려간 무대에서 처음으로, 내려갈 줄 모르는 사람처럼. #id:d1j105
+@en Instead of answering, he stayed frozen in his bow for a long time. Like someone who, for the first time on a stage after the curtain, didn't know how to leave it.
+@ja 彼は答える代わりに、お辞儀の姿勢のまましばらく立ち尽くしていた。幕の下りた舞台で初めて、降り方を知らない人のように。
+char_jester (gentle): …막 내려간 다음까지 남아 있는 관객은, 처음 봐. #id:d1j106
+@en …I've never seen an audience stay after the curtain came down.
+@ja ……幕が下りたあとまで残ってる客なんて、初めて見た。
+do Sound.bgm("jester", 1.2)
 - 내일도 올게요. 박수는 못 쳐도. #id:d1j019
 @en I'll come tomorrow too. Even if I can't clap.
 @ja 明日も来ます。拍手はできなくても。
@@ -614,6 +652,21 @@ do GameState.advance_time(20)
 char_arthur (melancholy): 끝내지 않는 겁니다. 곡은 끝나는 순간 끝나니까요. #id:d1a015
 @en I don't finish it on purpose. A piece ends the moment it's finished.
 @ja 終わらせないのです。曲は、終わった瞬間に終わってしまうので。
+오르간이 또 마지막 음 앞에서 멈췄다. 홀 전체가 숨을 참은 채, 오지 않는 음을 기다렸다. #id:d1a101
+@en The organ stopped again just before the final note. The whole hall held its breath, waiting for a note that wouldn't come.
+@ja オルガンがまた最後の音の手前で止まった。ホール全体が息を詰めて、来ない音を待っていた。
+‘…여기서 멈추는 것도 좋네요. 다음 음이 궁금한 채로 남으니까.’ 걸레를 쥔 채, 생각한 그대로 말해 버렸다. #id:d1a102
+@en "…Stopping here is nice, too. It leaves you wondering what the next note would be." Mop in hand, I said exactly what I was thinking.
+@ja 「……ここで止まるのも、いいですね。次の音が気になったまま残るから」モップを握ったまま、思ったことをそのまま口にしてしまった。
+char_arthur (surprised): ……. #id:d1a103
+@en ……
+@ja ……
+char_arthur (tender): 다들 끝을 재촉했습니다. 마지막 음은 언제 나오느냐고. 멈춘 자리를 좋다고 해 주신 분은, 아가씨가 처음입니다. #id:d1a104
+@en Everyone has hurried me toward the end. When will the last note come, they ask. You are the first to say the place where it stops is good.
+@ja 皆、終わりを急かしました。最後の音はいつ来るのかと。止まった場所をいいと言ってくださったのは、お嬢さんが初めてです。
+그는 비어 있던 마지막 장을 펼쳐, 첫 마디에 작은 기호 하나를 그려 넣었다. 음표가 아니라 쉼표였다. #id:d1a105
+@en He opened the empty last page and drew a single small mark in the first bar. Not a note. A rest.
+@ja 彼は空白だった最後のページを開き、最初の小節に小さな記号をひとつ書き入れた。音符ではなく、休符だった。
 char_arthur (muse): 다만, 마지막 마디만은 사람의 목소리로 채우고 싶었습니다. 단 한 음이라도. #id:d1a016
 @en Still, I wanted the final bar filled by a human voice. Even a single note.
 @ja ただ、最後の小節だけは人の声で満たしたかった。たった一音でも。
