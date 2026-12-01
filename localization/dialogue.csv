@@ -36,6 +36,17 @@ Text/d1o029/text,깎이는 게 시급이면 다행이게.,You'd be lucky if it w
 Text/d1o030/text,"마스터키, 카트. 그리고 이거. 오너님 수칙서다. 꼭 읽어.","Master key, cart. And this. The owner's rulebook. Read it.",マスターキー、カート。それとこれ。オーナーの規則書だ。必ず読みな。
 Text/d1o031/text,"아, 그리고. 위층 녀석들 말은 반만 믿어. 아니, 반의반만.","Oh, and. Only believe half of what the folks upstairs tell you. No, a quarter.",ああ、それと。上の連中の言うことは半分だけ信じな。いや、四分の一だ。
 Text/d1o032/text,"댕——. 로비의 괘종시계가 자정을 치자, 공기가 뒤집히듯 일렁였다.","Dong——. As the lobby's grandfather clock struck midnight, the air rippled as if turned inside out.",ゴーン——。ロビーの柱時計が零時を打つと、空気が裏返るように揺らいだ。
+Text/d1o101/text,"눈을 깜빡였다. 방금까지 형광등이 지직거리던 낡은 로비가, 어디에도 없었다.",I blinked. The shabby lobby with its buzzing fluorescent lights was gone—just gone.,まばたきをした。さっきまで蛍光灯がジジッと鳴っていた古びたロビーが、どこにもなかった。
+Text/d1o102/text,"벽지는 붉은 벨벳으로, 형광등은 촛불이 일렁이는 샹들리에로 바뀌어 있었다. 바닥이 천천히 숨을 쉬듯 오르내렸다.","The wallpaper had become red velvet, the fluorescent tubes a chandelier of flickering candles. The floor rose and fell slowly, as if breathing.",壁紙は赤いベルベットに、蛍光灯は蝋燭の揺らめくシャンデリアに変わっていた。床が、息をするようにゆっくりと上下していた。
+Text/d1o103/text,…잠깐. 잠깐만. 카트 손잡이를 쥔 손에 땀이 뱄다. 심장이 귀 바로 옆에서 뛰는 것 같았다.,…Wait. Just wait. My palms went slick on the cart handle. My heart felt like it was pounding right beside my ear.,……待って。ちょっと待って。カートの取っ手を握る手に汗がにじんだ。心臓がすぐ耳元で鳴っているみたいだった。
+Text/d1o104/text,"뒤를 돌아봤다. 회전문 너머에 있어야 할 거리도, 가로등도, 편의점 간판도 없었다. 끝없이 이어진 장미 덤불뿐이었다.","I turned around. Beyond the revolving door there was no street, no streetlight, no convenience-store sign. Only rose hedges, stretching on forever.",振り返った。回転扉の向こうにあるはずの通りも、街灯も、コンビニの看板もなかった。どこまでも続く薔薇の茂みだけだった。
+Text/d1o105/text,휴대폰을 꺼냈다. 신호 없음. 시계는 00:00에서 움직이지 않았다.,I pulled out my phone. No signal. The clock was stuck at 00:00.,スマホを取り出した。圏外。時計は00:00から動かなかった。
+Choice/d1o106/text,볼을 꼬집어 본다.,Pinch my cheek.,頬をつねってみる。
+Text/d1o107/text,아팠다. 아주 정직하게 아팠다. 꿈이라면 좀 덜 아파도 됐을 텐데.,"It hurt. It hurt very honestly. If this were a dream, it could have hurt a little less.",痛かった。ものすごく正直に痛かった。夢なら、もう少し手加減してくれてもいいのに。
+Choice/d1o108/text,몰래카메라를 찾는다.,Look for a hidden camera.,ドッキリのカメラを探す。
+Text/d1o109/text,"샹들리에 뒤, 화분 사이, 소파 밑. 카메라는 없었다. 대신 소파 밑에서 회중시계 하나가 째깍거리고 있었다.","Behind the chandelier, between the potted plants, under the sofa. No camera. Instead, a pocket watch was ticking under the sofa.",シャンデリアの裏、植木鉢のあいだ、ソファの下。カメラはなかった。代わりに、ソファの下で懐中時計がひとつチクタク鳴っていた。
+Choice/d1o110/text,사장님을 부른다.,Call for the manager.,支配人を呼ぶ。
+Text/d1o111/text,"사장님? 사장님! 목소리가 높은 천장에 부딪혀 몇 번이나 되돌아왔다. 대답은 없었다. 위층 녀석들 말은 반만 믿으라더니, 이런 얘기는 한마디도 없었잖아.",Boss? Boss! My voice struck the high ceiling and echoed back again and again. No answer. He told me to only believe half of what the folks upstairs said—he never said a word about this.,支配人？支配人！声が高い天井にぶつかって、何度も跳ね返ってきた。返事はない。上の連中の話は半分だけ信じろって言ったくせに、こんな話はひとことも聞いてない。
 Text/d1o033/text,"어머, 늦었다— 1분이나.","Oh dear, I'm late— a whole minute.",あら、遅刻です——一分も。
 Text/d1o034/text,"실례했어요. 저는 늘 이래요. 반가워요, 새 청소부님. 스위티라고 불러도 될까요?","Do forgive me. I'm always like this. Welcome, new cleaner. May I call you Sweetie?",失礼しました。いつもこうなんです。ようこそ、新しいお掃除係さん。スウィーティと呼んでも？
 Text/d1o035/text,여기 오는 분들은 다 스위티예요. 기억하기 쉽거든요.,Everyone who comes here is Sweetie. It's easy to remember.,ここに来る方は、みんなスウィーティなんです。覚えやすいでしょう？
@@ -177,6 +188,13 @@ Text/d1e002/text,로비의 괘종시계는 아직 한참 남은 시간을 가리
 Text/d1e003/text,카트 바퀴 소리가 로비에 길게 울렸다. 괘종시계 아래 소파에 누군가 다리를 꼬고 앉아 있었다.,"The cart's wheels rattled through the lobby. Someone sat on the sofa beneath the grandfather clock, legs crossed.",カートの車輪の音がロビーに長く響いた。柱時計の下のソファに、誰かが脚を組んで座っていた。
 Text/d1e004/text,"어이구, 우리 알바생. 무사히 돌아왔네.","Well, look at that. My part-timer made it back in one piece.",おやおや、うちのバイトちゃん。無事に戻ってきたね。
 Text/d1e005/text,등 뒤로 펼쳐진 거대한 검은 날개가 샹들리에 빛을 통째로 가리고 있었다.,"Vast black wings spread behind him, blotting out the chandelier's light entirely.",背後に広げられた巨大な黒い翼が、シャンデリアの光をまるごと遮っていた。
+Text/d1e101/text,비명이 목구멍까지 차올랐다가 걸렸다. 카트 손잡이를 놓쳤다. 바퀴가 혼자 굴러가 소파 다리에 쿵 부딪혔다.,A scream rose to my throat and caught there. I let go of the cart. It rolled off on its own and bumped into a sofa leg.,悲鳴が喉までせり上がって、引っかかった。カートの取っ手を離してしまった。車輪がひとりでに転がって、ソファの脚にゴツンとぶつかった。
+Text/d1e102/text,뒷걸음질 치다 다리가 꼬여 그대로 주저앉았다. 깃털 하나가 천천히 내려와 내 무릎 위에 앉았다. 진짜였다. 따뜻하기까지 했다.,"Backing away, my legs tangled and I sat down hard. A single feather drifted down and settled on my knee. It was real. It was even warm.",後ずさりした拍子に足がもつれて、そのまま尻もちをついた。羽根が一枚ゆっくり舞い降りて、私の膝に止まった。本物だった。温かくさえあった。
+Choice/d1e103/text,"사, 사장님…? 그거… 날개예요? 진짜로?",B-boss…? Are those… wings? For real?,し、支配人……？それ……翼ですか？本物の？
+Choice/d1e104/text,…저 오늘부로 퇴사해도 돼요?,"…Can I quit, effective today?",……今日付けで辞めてもいいですか。
+Text/d1e105/text,사직서는 6시 지나고 접수한다. 깃털로 서명할 거 아니면.,Resignations are accepted after six. Unless you plan to sign with a feather.,辞表は六時過ぎに受け付ける。羽根ペンで署名するってんなら別だがね。
+Choice/d1e106/text,(말없이 깃털을 집어 든다.),(Silently pick up the feather.),（黙って羽根を拾い上げる。）
+Text/d1e107/text,…그걸 줍냐. 보통은 도망부터 치던데.,…You pick it up? Most people run first.,……それを拾うのか。普通はまず逃げるもんだが。
 Text/d1e006/text,놀랐어? 밤에는 좀 이래. 둥지 지키는 새는 덩치가 커야 하거든.,Surprised? I get like this at night. A bird guarding its nest has to be big.,驚いた？夜はちょっとこうなるんだ。巣を守る鳥は図体がでかくないとね。
 Text/d1e007/text,"…아슬아슬했다, 꼬맹이. 다음엔 내 심장 좀 떨어지게 하지 마.","…That was close, kiddo. Next time, don't give me a heart attack.",……ぎりぎりだったぞ、チビ。次は肝を冷やさせないでくれ。
 Text/d1e008/text,"여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다.","As the sixth bell rang, Wonderland drained away like an ebbing tide.",六つ目の鐘が鳴ると、ワンダーランドが引き潮のように去っていった。
@@ -186,6 +204,11 @@ Text/d1e011/text,복도가 엿가락처럼 늘어났다. 달려도 달려도 출
 Text/d1e012/text,"그때, 검은 깃털이 폭풍처럼 쏟아졌다.",Then black feathers came down like a storm.,そのとき、黒い羽根が嵐のように降り注いだ。
 Text/d1e013/text,꼬맹이! 규칙 하나를 못 지키냐!,Kiddo! You can't keep one single rule?!,チビ！ルールひとつ守れないのか！
 Text/d1e014/text,"거대한 날개가 몸을 통째로 감쌌다. 바람 소리, 깃털 냄새, 그리고 아주 따뜻한 무언가.","Enormous wings wrapped around me completely. The sound of wind, the smell of feathers, and something very warm.",巨大な翼が身体をまるごと包んだ。風の音、羽根の匂い、そしてとても温かい何か。
+Text/d1e108/text,"다리에 힘이 풀려 바닥에 주저앉았다. 방금 나를 감쌌던 건 분명히 날개였다. 사람 등에서 돋아난, 검고 거대한 날개.","My legs gave out and I sank to the floor. What had just wrapped around me was definitely wings. Huge black wings, growing from a man's back.",足の力が抜けて、床にへたり込んだ。さっき私を包んだのは、確かに翼だった。人の背中から生えた、黒くて巨大な翼。
+Choice/d1e109/text,"사장님… 방금 그거, 날개였죠? 제가 헛것 본 거 아니죠?","Boss… that was wings just now, right? I wasn't seeing things?",支配人……今の、翼でしたよね？私、幻覚見てないですよね？
+Text/d1e110/text,"헛것이었으면 좋았겠지. 너도, 나도.",Would've been nice if you were. For both of us.,幻覚だったらよかったんだがな。お前にとっても、俺にとっても。
+Choice/d1e111/text,(떨리는 손으로 그의 코트 자락을 붙잡는다.),(Grab the hem of his coat with shaking hands.),（震える手で彼のコートの裾をつかむ。）
+Text/d1e112/text,…놀랐으면 소리를 질러. 붙잡지 말고.,"…If you're scared, scream. Don't hang on.",……驚いたなら叫べ。しがみつくな。
 Text/d1e015/text,…다친 데는 없지? 됐어. 그럼 됐다.,…You're not hurt? Good. Then that's all that matters.,……怪我はないな？よし。ならいい。
 Text/d1e016/text,문턱까지 와 준 덕에 낚아챈 거야. 한 발짝만 모자랐어도 못 꺼냈다.,"I could only snatch you because you made it to the threshold. One step short, and I couldn't have pulled you out.",敷居まで来てくれたから掴めたんだ。あと一歩足りなかったら、引っ張り出せなかった。
 Text/d1e020/text,"여섯 번째 종소리를, 로비가 아닌 곳에서 들었다.",I heard the sixth bell somewhere other than the lobby.,六つ目の鐘の音を、ロビーではない場所で聞いた。

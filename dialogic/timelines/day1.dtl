@@ -65,6 +65,22 @@ do ScreenFX.midnight_begin()
 do GameState.enter_wonderland()
 do ScreenFX.midnight_reveal()
 [wait time="0.6"]
+눈을 깜빡였다. 방금까지 형광등이 지직거리던 낡은 로비가, 어디에도 없었다. #id:d1o101
+벽지는 붉은 벨벳으로, 형광등은 촛불이 일렁이는 샹들리에로 바뀌어 있었다. 바닥이 천천히 숨을 쉬듯 오르내렸다. #id:d1o102
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(4.0, 0.4)
+…잠깐. 잠깐만. 카트 손잡이를 쥔 손에 땀이 뱄다. 심장이 귀 바로 옆에서 뛰는 것 같았다. #id:d1o103
+뒤를 돌아봤다. 회전문 너머에 있어야 할 거리도, 가로등도, 편의점 간판도 없었다. 끝없이 이어진 장미 덤불뿐이었다. #id:d1o104
+휴대폰을 꺼냈다. 신호 없음. 시계는 00:00에서 움직이지 않았다. #id:d1o105
+- 볼을 꼬집어 본다. #id:d1o106
+	set {reality_anchor} += 1
+	아팠다. 아주 정직하게 아팠다. 꿈이라면 좀 덜 아파도 됐을 텐데. #id:d1o107
+- 몰래카메라를 찾는다. #id:d1o108
+	set {encroachment} += 1
+	샹들리에 뒤, 화분 사이, 소파 밑. 카메라는 없었다. 대신 소파 밑에서 회중시계 하나가 째깍거리고 있었다. #id:d1o109
+- 사장님을 부른다. #id:d1o110
+	set {reality_anchor} += 1
+	사장님? 사장님! 목소리가 높은 천장에 부딪혀 몇 번이나 되돌아왔다. 대답은 없었다. 위층 녀석들 말은 반만 믿으라더니, 이런 얘기는 한마디도 없었잖아. #id:d1o111
 join char_rabbit (surprised) center [animation="fade in up" length="0.8"]
 do Sound.bgm("wonderland", 2.0)
 char_rabbit (surprised): 어머, 늦었다— 1분이나. #id:d1o033
@@ -367,6 +383,18 @@ do Sound.sfx("wings")
 do Sound.bgm("lobby_night")
 char_manager (harpy_wings): 어이구, 우리 알바생. 무사히 돌아왔네. #id:d1e004
 등 뒤로 펼쳐진 거대한 검은 날개가 샹들리에 빛을 통째로 가리고 있었다. #id:d1e005
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(8.0, 0.4)
+비명이 목구멍까지 차올랐다가 걸렸다. 카트 손잡이를 놓쳤다. 바퀴가 혼자 굴러가 소파 다리에 쿵 부딪혔다. #id:d1e101
+뒷걸음질 치다 다리가 꼬여 그대로 주저앉았다. 깃털 하나가 천천히 내려와 내 무릎 위에 앉았다. 진짜였다. 따뜻하기까지 했다. #id:d1e102
+- 사, 사장님…? 그거… 날개예요? 진짜로? #id:d1e103
+	set {reality_anchor} += 1
+- …저 오늘부로 퇴사해도 돼요? #id:d1e104
+	set {reality_anchor} += 1
+	char_manager (lazy): 사직서는 6시 지나고 접수한다. 깃털로 서명할 거 아니면. #id:d1e105
+- (말없이 깃털을 집어 든다.) #id:d1e106
+	set {encroachment} += 1
+	char_manager (surprised): …그걸 줍냐. 보통은 도망부터 치던데. #id:d1e107
 char_manager (grin): 놀랐어? 밤에는 좀 이래. 둥지 지키는 새는 덩치가 커야 하거든. #id:d1e006
 if {current_minute} >= 330:
 	char_manager (sigh): …아슬아슬했다, 꼬맹이. 다음엔 내 심장 좀 떨어지게 하지 마. #id:d1e007
@@ -402,6 +430,13 @@ do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
+다리에 힘이 풀려 바닥에 주저앉았다. 방금 나를 감쌌던 건 분명히 날개였다. 사람 등에서 돋아난, 검고 거대한 날개. #id:d1e108
+- 사장님… 방금 그거, 날개였죠? 제가 헛것 본 거 아니죠? #id:d1e109
+	set {reality_anchor} += 1
+	char_manager (sigh): 헛것이었으면 좋았겠지. 너도, 나도. #id:d1e110
+- (떨리는 손으로 그의 코트 자락을 붙잡는다.) #id:d1e111
+	set {encroachment} += 1
+	char_manager (surprised): …놀랐으면 소리를 질러. 붙잡지 말고. #id:d1e112
 char_manager (worried): …다친 데는 없지? 됐어. 그럼 됐다. #id:d1e015
 char_manager (sigh): 문턱까지 와 준 덕에 낚아챈 거야. 한 발짝만 모자랐어도 못 꺼냈다. #id:d1e016
 jump morning

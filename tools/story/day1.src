@@ -129,6 +129,44 @@ do ScreenFX.midnight_begin()
 do GameState.enter_wonderland()
 do ScreenFX.midnight_reveal()
 [wait time="0.6"]
+눈을 깜빡였다. 방금까지 형광등이 지직거리던 낡은 로비가, 어디에도 없었다. #id:d1o101
+@en I blinked. The shabby lobby with its buzzing fluorescent lights was gone—just gone.
+@ja まばたきをした。さっきまで蛍光灯がジジッと鳴っていた古びたロビーが、どこにもなかった。
+벽지는 붉은 벨벳으로, 형광등은 촛불이 일렁이는 샹들리에로 바뀌어 있었다. 바닥이 천천히 숨을 쉬듯 오르내렸다. #id:d1o102
+@en The wallpaper had become red velvet, the fluorescent tubes a chandelier of flickering candles. The floor rose and fell slowly, as if breathing.
+@ja 壁紙は赤いベルベットに、蛍光灯は蝋燭の揺らめくシャンデリアに変わっていた。床が、息をするようにゆっくりと上下していた。
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(4.0, 0.4)
+…잠깐. 잠깐만. 카트 손잡이를 쥔 손에 땀이 뱄다. 심장이 귀 바로 옆에서 뛰는 것 같았다. #id:d1o103
+@en …Wait. Just wait. My palms went slick on the cart handle. My heart felt like it was pounding right beside my ear.
+@ja ……待って。ちょっと待って。カートの取っ手を握る手に汗がにじんだ。心臓がすぐ耳元で鳴っているみたいだった。
+뒤를 돌아봤다. 회전문 너머에 있어야 할 거리도, 가로등도, 편의점 간판도 없었다. 끝없이 이어진 장미 덤불뿐이었다. #id:d1o104
+@en I turned around. Beyond the revolving door there was no street, no streetlight, no convenience-store sign. Only rose hedges, stretching on forever.
+@ja 振り返った。回転扉の向こうにあるはずの通りも、街灯も、コンビニの看板もなかった。どこまでも続く薔薇の茂みだけだった。
+휴대폰을 꺼냈다. 신호 없음. 시계는 00:00에서 움직이지 않았다. #id:d1o105
+@en I pulled out my phone. No signal. The clock was stuck at 00:00.
+@ja スマホを取り出した。圏外。時計は00:00から動かなかった。
+- 볼을 꼬집어 본다. #id:d1o106
+@en Pinch my cheek.
+@ja 頬をつねってみる。
+	set {reality_anchor} += 1
+	아팠다. 아주 정직하게 아팠다. 꿈이라면 좀 덜 아파도 됐을 텐데. #id:d1o107
+	@en It hurt. It hurt very honestly. If this were a dream, it could have hurt a little less.
+	@ja 痛かった。ものすごく正直に痛かった。夢なら、もう少し手加減してくれてもいいのに。
+- 몰래카메라를 찾는다. #id:d1o108
+@en Look for a hidden camera.
+@ja ドッキリのカメラを探す。
+	set {encroachment} += 1
+	샹들리에 뒤, 화분 사이, 소파 밑. 카메라는 없었다. 대신 소파 밑에서 회중시계 하나가 째깍거리고 있었다. #id:d1o109
+	@en Behind the chandelier, between the potted plants, under the sofa. No camera. Instead, a pocket watch was ticking under the sofa.
+	@ja シャンデリアの裏、植木鉢のあいだ、ソファの下。カメラはなかった。代わりに、ソファの下で懐中時計がひとつチクタク鳴っていた。
+- 사장님을 부른다. #id:d1o110
+@en Call for the manager.
+@ja 支配人を呼ぶ。
+	set {reality_anchor} += 1
+	사장님? 사장님! 목소리가 높은 천장에 부딪혀 몇 번이나 되돌아왔다. 대답은 없었다. 위층 녀석들 말은 반만 믿으라더니, 이런 얘기는 한마디도 없었잖아. #id:d1o111
+	@en Boss? Boss! My voice struck the high ceiling and echoed back again and again. No answer. He told me to only believe half of what the folks upstairs said—he never said a word about this.
+	@ja 支配人？支配人！声が高い天井にぶつかって、何度も跳ね返ってきた。返事はない。上の連中の話は半分だけ信じろって言ったくせに、こんな話はひとことも聞いてない。
 join char_rabbit (surprised) center [animation="fade in up" length="0.8"]
 do Sound.bgm("wonderland", 2.0)
 char_rabbit (surprised): 어머, 늦었다— 1분이나. #id:d1o033
@@ -713,6 +751,32 @@ char_manager (harpy_wings): 어이구, 우리 알바생. 무사히 돌아왔네.
 등 뒤로 펼쳐진 거대한 검은 날개가 샹들리에 빛을 통째로 가리고 있었다. #id:d1e005
 @en Vast black wings spread behind him, blotting out the chandelier's light entirely.
 @ja 背後に広げられた巨大な黒い翼が、シャンデリアの光をまるごと遮っていた。
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(8.0, 0.4)
+비명이 목구멍까지 차올랐다가 걸렸다. 카트 손잡이를 놓쳤다. 바퀴가 혼자 굴러가 소파 다리에 쿵 부딪혔다. #id:d1e101
+@en A scream rose to my throat and caught there. I let go of the cart. It rolled off on its own and bumped into a sofa leg.
+@ja 悲鳴が喉までせり上がって、引っかかった。カートの取っ手を離してしまった。車輪がひとりでに転がって、ソファの脚にゴツンとぶつかった。
+뒷걸음질 치다 다리가 꼬여 그대로 주저앉았다. 깃털 하나가 천천히 내려와 내 무릎 위에 앉았다. 진짜였다. 따뜻하기까지 했다. #id:d1e102
+@en Backing away, my legs tangled and I sat down hard. A single feather drifted down and settled on my knee. It was real. It was even warm.
+@ja 後ずさりした拍子に足がもつれて、そのまま尻もちをついた。羽根が一枚ゆっくり舞い降りて、私の膝に止まった。本物だった。温かくさえあった。
+- 사, 사장님…? 그거… 날개예요? 진짜로? #id:d1e103
+@en B-boss…? Are those… wings? For real?
+@ja し、支配人……？それ……翼ですか？本物の？
+	set {reality_anchor} += 1
+- …저 오늘부로 퇴사해도 돼요? #id:d1e104
+@en …Can I quit, effective today?
+@ja ……今日付けで辞めてもいいですか。
+	set {reality_anchor} += 1
+	char_manager (lazy): 사직서는 6시 지나고 접수한다. 깃털로 서명할 거 아니면. #id:d1e105
+	@en Resignations are accepted after six. Unless you plan to sign with a feather.
+	@ja 辞表は六時過ぎに受け付ける。羽根ペンで署名するってんなら別だがね。
+- (말없이 깃털을 집어 든다.) #id:d1e106
+@en (Silently pick up the feather.)
+@ja （黙って羽根を拾い上げる。）
+	set {encroachment} += 1
+	char_manager (surprised): …그걸 줍냐. 보통은 도망부터 치던데. #id:d1e107
+	@en …You pick it up? Most people run first.
+	@ja ……それを拾うのか。普通はまず逃げるもんだが。
 char_manager (grin): 놀랐어? 밤에는 좀 이래. 둥지 지키는 새는 덩치가 커야 하거든. #id:d1e006
 @en Surprised? I get like this at night. A bird guarding its nest has to be big.
 @ja 驚いた？夜はちょっとこうなるんだ。巣を守る鳥は図体がでかくないとね。
@@ -766,6 +830,23 @@ do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
+다리에 힘이 풀려 바닥에 주저앉았다. 방금 나를 감쌌던 건 분명히 날개였다. 사람 등에서 돋아난, 검고 거대한 날개. #id:d1e108
+@en My legs gave out and I sank to the floor. What had just wrapped around me was definitely wings. Huge black wings, growing from a man's back.
+@ja 足の力が抜けて、床にへたり込んだ。さっき私を包んだのは、確かに翼だった。人の背中から生えた、黒くて巨大な翼。
+- 사장님… 방금 그거, 날개였죠? 제가 헛것 본 거 아니죠? #id:d1e109
+@en Boss… that was wings just now, right? I wasn't seeing things?
+@ja 支配人……今の、翼でしたよね？私、幻覚見てないですよね？
+	set {reality_anchor} += 1
+	char_manager (sigh): 헛것이었으면 좋았겠지. 너도, 나도. #id:d1e110
+	@en Would've been nice if you were. For both of us.
+	@ja 幻覚だったらよかったんだがな。お前にとっても、俺にとっても。
+- (떨리는 손으로 그의 코트 자락을 붙잡는다.) #id:d1e111
+@en (Grab the hem of his coat with shaking hands.)
+@ja （震える手で彼のコートの裾をつかむ。）
+	set {encroachment} += 1
+	char_manager (surprised): …놀랐으면 소리를 질러. 붙잡지 말고. #id:d1e112
+	@en …If you're scared, scream. Don't hang on.
+	@ja ……驚いたなら叫べ。しがみつくな。
 char_manager (worried): …다친 데는 없지? 됐어. 그럼 됐다. #id:d1e015
 @en …You're not hurt? Good. Then that's all that matters.
 @ja ……怪我はないな？よし。ならいい。
