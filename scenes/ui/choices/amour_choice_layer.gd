@@ -10,7 +10,9 @@ extends DialogicLayoutLayer
 
 const ChoiceCard := preload("res://scenes/ui/choices/amour_choice_button.gd")
 const MAX_CHOICES := 4
-const ROW_Y := 300.0
+## Card row centre: low enough that the cards clear the clock HUD and the dawn
+## warning in the top-right corner (they end around y = 255) even when a card lifts on hover.
+const ROW_Y := 405.0
 const ZOOM := 1.07
 const ZOOM_PIVOT := Vector2(960, 430)
 ## Space kept between the outer cards and the screen edges.

@@ -341,10 +341,10 @@ func _build_hud() -> void:
 	_hud_root.modulate.a = 0.0
 	layer.add_child(_hud_root)
 	_clock = NightClock.new()
-	_clock.position = Vector2(1920 - 220 - 40, -40)
+	_clock.position = Vector2(1920 - 220 - 40, -40)   # re-anchored to the right edge in _place_hud()
 	_hud_root.add_child(_clock)
 	_warning = Label.new()
-	_warning.position = Vector2(1920 - 760, 300)
+	_warning.position = Vector2(1920 - 760, 214)
 	_warning.size = Vector2(700, 40)
 	_warning.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	_warning.add_theme_color_override(&"font_color", Color(1.0, 0.55, 0.55))
@@ -357,6 +357,8 @@ func _build_hud() -> void:
 		locale.locale_changed.connect(func(_c: String) -> void: _warning.add_theme_font_override(&"font", locale.body_font))
 	_warning.modulate.a = 0.0
 	_hud_root.add_child(_warning)
+	_hud_root.resized.connect(_place_hud)
+	_place_hud.call_deferred()
 
 
 func _build_overlay() -> void:
@@ -402,3 +404,11 @@ func _build_overlay() -> void:
 	ramp.colors = PackedColorArray([Color(1.0, 0.92, 0.7, 1.0), Color(0.86, 0.6, 1.0, 0.8), Color(0.6, 0.4, 1.0, 0.0)])
 	_sparkles.color_ramp = ramp
 	layer.add_child(_sparkles)
+
+
+## Keep the clock in the top-right corner of the (possibly widened) stage and the
+## dawn warning right under it, clear of the choice cards below (choice ROW_Y).
+func _place_hud() -> void:
+	var w := _hud_root.size.x if _hud_root.size.x > 0.0 else 1920.0
+	_clock.position = Vector2(w - _clock.size.x - 40.0, -40.0)
+	_warning.position = Vector2(w - 760.0, 214.0)
