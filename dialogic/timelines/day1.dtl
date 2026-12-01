@@ -1,8 +1,8 @@
 # Day 1 — the first night. generated from story/day1.src.
 # Public schedule (day 1–2): the rulebook, that portraits exist, the ALICE nametag. Truths only hinted.
 # Choices are attitudes (warm / firm / joke) and each moves a different parameter.
-# Hub: pick a wing (each visit costs time). The return option moves to the top
-# after three visits or past 04:30, so automated runs always get home in time.
+# Hub: pick a wing (each visit costs time). Heading back to the lobby is offered once
+# all four have been met (later nights assume she knows them all), or past 04:30.
 do GameState.reset_night()
 set {night1.rabbit} = 0
 set {night1.jester} = 0
@@ -106,7 +106,7 @@ else:
 do Sound.bgm("wonderland")
 do Sound.amb("")
 다음은 어디로 카트를 밀까. #id:d1h014
-- 로비로 돌아간다 | [if {night1.visits} >= 3 or {current_minute} >= 270] [else="hide"] #id:d1h015
+- 로비로 돌아간다 | [if ({night1.rabbit} == 1 and {night1.jester} == 1 and {night1.knight} == 1 and {night1.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d1h015
 	jump return_lobby
 - 최상층 · 로열 스위트룸 | [if {night1.rabbit} == 0 and {current_minute} < 270] [else="hide"] #id:d1h016
 	jump rabbit
@@ -118,8 +118,6 @@ do Sound.amb("")
 	jump phantom
 - 중앙 시계탑으로 올라간다 | [if {night1.visits} >= 2 and {night1.tower} == 0 and {current_minute} < 270] [else="hide"] #id:d1h020
 	jump tower
-- 로비로 돌아간다 | [if {night1.visits} >= 1 and {night1.visits} < 3 and {current_minute} < 270] [else="hide"] #id:d1h021
-	jump return_lobby
 
 label hub_first
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]

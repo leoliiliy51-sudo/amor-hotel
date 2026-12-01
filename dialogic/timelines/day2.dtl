@@ -88,7 +88,7 @@ else:
 do Sound.bgm("wonderland")
 do Sound.amb("")
 다음은 어디로 갈까. #id:d2h013
-- 로비로 돌아간다 | [if {night2.visits} >= 3 or {current_minute} >= 270] [else="hide"] #id:d2h014
+- 로비로 돌아간다 | [if ({night2.rabbit} == 1 and {night2.jester} == 1 and {night2.knight} == 1 and {night2.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d2h014
 	jump return_lobby
 - 최상층 · 로열 스위트룸 | [if {night2.rabbit} == 0 and {current_minute} < 270] [else="hide"] #id:d2h015
 	jump rabbit
@@ -98,8 +98,6 @@ do Sound.amb("")
 	jump knight
 - 지하 1층 · 0번 연회장 | [if {night2.phantom} == 0 and {current_minute} < 270] [else="hide"] #id:d2h018
 	jump phantom
-- 로비로 돌아간다 | [if {night2.visits} >= 1 and {night2.visits} < 3 and {current_minute} < 270] [else="hide"] #id:d2h019
-	jump return_lobby
 
 label hub_first
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
@@ -164,7 +162,7 @@ do GameState.advance_time(20)
 do Sound.sfx("elevator")
 do Sound.bgm("rabbit")
 do Sound.amb("ticking")
-스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 내가 앉았던 자리 앞에. #id:d2r001
+스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 그가 권했던 자리 앞에. #id:d2r001
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 스위티 자리예요. 의자는 계속 데워 뒀어요. 식으면 안 되니까요. #id:d2r002
 char_rabbit (teasing): 오늘은 마카롱도 구웠어요. 한 입만, 네? #id:d2r003
@@ -198,7 +196,7 @@ char_rabbit (sweet): 그 손목시계, 제가 맡아 둘까요? 그럼 6시가 �
 - 이건 제 시계예요. 6시는 제가 셀게요. #id:d2r019
 	set {reality_anchor} += 4
 	char_rabbit (cold): …그래요. #id:d2r020
-	char_rabbit (sweet): 스위티 시계는 1분 늦게 가니까, 제가 친 종이 조금 일찍 들리겠네요. 조심해요. #id:d2r021
+	char_rabbit (sweet): 제 종은 늘 1분 늦어요. 스위티 시계로 세다 보면 헷갈릴 거예요. 조심해요. #id:d2r021
 - 맡기면 보관료 받으실 거죠? 각설탕으로요. #id:d2r022
 	set {affection_rabbit} += 3
 	char_rabbit (teasing): 들켰네요. 하루에 각설탕 세 개. 백 년이면… 계산은 스위티가 해 줘요. #id:d2r023
@@ -245,9 +243,9 @@ char_jester (grin): …이것도 농담. 그러니까 아가씨 웃는 얼굴은
 - 제 얼굴은 제 거예요. 웃든 말든 제가 정해요. #id:d2j021
 	set {reality_anchor} += 3
 	char_jester (annoyed): …쳇. 맞는 말이라 더 재미없네. #id:d2j022
-- 웃음은 유료예요. 어제 동전 두 개 아직 못 받았거든요. #id:d2j023
+- 웃음은 유료예요. 동전 두 개부터 받아요. #id:d2j023
 	set {affection_jester} += 3
-	char_jester (laugh): 아하하! 빚쟁이 아가씨! 좋아, 다음엔 금화로 갚는다! #id:d2j024
+	char_jester (laugh): 아하하! 비싼 관객이네! 좋아, 다음엔 금화로 낸다! #id:d2j024
 leave char_jester [animation="fade out up" length="0.5"]
 jump hub
 
@@ -309,7 +307,7 @@ set {night2.visits} += 1
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
 do Sound.bgm("phantom")
-0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 허밍하던 자리였다. #id:d2a001
+0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 서 있던 자리였다. #id:d2a001
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
 char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까? #id:d2a002
 - 여기 서면 돼요? #id:d2a003
@@ -327,7 +325,7 @@ char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니�
 	set {affection_arthur} += 4
 	do GameState.advance_time(5)
 	char_arthur (surprised): 출연료…. #id:d2a009
-	char_arthur (grace): 지불할 수 있는 건 박수뿐입니다. 아가씨가 가르쳐 준 대로요. #id:d2a010
+	char_arthur (grace): 지불할 수 있는 건 박수뿐입니다. 이 홀에 남은 재산이 그것뿐이라서요. #id:d2a010
 do GameState.advance_time(20)
 악보를 정리하다가 그의 가면 가장자리를 보았다. 가면 아래 뺨이 매끄러운 피부가 아니라, 연필 선처럼 보였다. 그리다 만 선. #id:d2a011
 char_arthur (melancholy): 곡을 끝내면, 저도 끝납니다. 그래서 끝내지 않습니다. #id:d2a012

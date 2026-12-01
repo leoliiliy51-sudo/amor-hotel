@@ -160,7 +160,7 @@ do Sound.amb("")
 다음은 어디로 갈까. #id:d2h013
 @en Where to next?
 @ja 次はどこへ行こう。
-- 로비로 돌아간다 | [if {night2.visits} >= 3 or {current_minute} >= 270] [else="hide"] #id:d2h014
+- 로비로 돌아간다 | [if ({night2.rabbit} == 1 and {night2.jester} == 1 and {night2.knight} == 1 and {night2.phantom} == 1) or {current_minute} >= 270] [else="hide"] #id:d2h014
 @en Head back to the lobby
 @ja ロビーへ戻る
 	jump return_lobby
@@ -180,10 +180,6 @@ do Sound.amb("")
 @en Basement · Banquet Hall Zero
 @ja 地下一階・第零宴会場
 	jump phantom
-- 로비로 돌아간다 | [if {night2.visits} >= 1 and {night2.visits} < 3 and {current_minute} < 270] [else="hide"] #id:d2h019
-@en Head back to the lobby
-@ja ロビーへ戻る
-	jump return_lobby
 
 label hub_first
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="0.8" wait="true"]
@@ -292,9 +288,9 @@ do GameState.advance_time(20)
 do Sound.sfx("elevator")
 do Sound.bgm("rabbit")
 do Sound.amb("ticking")
-스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 내가 앉았던 자리 앞에. #id:d2r001
-@en Two teacups sat on the suite's table. One in front of the seat I'd taken yesterday.
-@ja スイートのテーブルにティーカップがふたつ置かれていた。ひとつは昨日私が座った席の前に。
+스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 그가 권했던 자리 앞에. #id:d2r001
+@en Two teacups sat on the suite's table. One in front of the seat he'd offered me yesterday.
+@ja スイートのテーブルにティーカップがふたつ置かれていた。ひとつは昨日彼が勧めた席の前に。
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 스위티 자리예요. 의자는 계속 데워 뒀어요. 식으면 안 되니까요. #id:d2r002
 @en That's your seat, Sweetie. I kept the chair warm the whole time. It mustn't go cold.
@@ -366,9 +362,9 @@ char_rabbit (sweet): 그 손목시계, 제가 맡아 둘까요? 그럼 6시가 �
 	char_rabbit (cold): …그래요. #id:d2r020
 	@en …I see.
 	@ja ……そうですか。
-	char_rabbit (sweet): 스위티 시계는 1분 늦게 가니까, 제가 친 종이 조금 일찍 들리겠네요. 조심해요. #id:d2r021
-	@en Your watch runs a minute slow, so my bell will sound a little early to you. Be careful.
-	@ja スウィーティの時計は一分遅れていますから、私の鐘は少し早く聞こえるはずです。気をつけて。
+	char_rabbit (sweet): 제 종은 늘 1분 늦어요. 스위티 시계로 세다 보면 헷갈릴 거예요. 조심해요. #id:d2r021
+	@en My bell is always a minute late. Counting by your watch, you'll get confused. Be careful.
+	@ja 私の鐘はいつも一分遅れるんです。スウィーティの時計で数えていると混乱しますよ。気をつけて。
 - 맡기면 보관료 받으실 거죠? 각설탕으로요. #id:d2r022
 @en You'd charge a storage fee, right? In sugar cubes.
 @ja 預けたら保管料取るんでしょう？角砂糖で。
@@ -463,13 +459,13 @@ char_jester (grin): …이것도 농담. 그러니까 아가씨 웃는 얼굴은
 	char_jester (annoyed): …쳇. 맞는 말이라 더 재미없네. #id:d2j022
 	@en …Tch. It's even less fun because you're right.
 	@ja ……ちぇっ。正論だから余計つまんない。
-- 웃음은 유료예요. 어제 동전 두 개 아직 못 받았거든요. #id:d2j023
-@en Smiles cost extra. And I still haven't gotten yesterday's two coins.
-@ja 笑顔は有料です。昨日の小銭ふたつ、まだもらってないので。
+- 웃음은 유료예요. 동전 두 개부터 받아요. #id:d2j023
+@en Smiles cost extra. Two coins, minimum.
+@ja 笑顔は有料です。小銭ふたつからです。
 	set {affection_jester} += 3
-	char_jester (laugh): 아하하! 빚쟁이 아가씨! 좋아, 다음엔 금화로 갚는다! #id:d2j024
-	@en Ahaha! A debt collector! Fine, next time I'll pay in gold!
-	@ja あはは！取り立てお嬢さん！いいよ、次は金貨で払う！
+	char_jester (laugh): 아하하! 비싼 관객이네! 좋아, 다음엔 금화로 낸다! #id:d2j024
+	@en Ahaha! What a pricey audience! Fine, next time I'll pay in gold!
+	@ja あはは！高いお客さんだね！いいよ、次は金貨で払う！
 leave char_jester [animation="fade out up" length="0.5"]
 jump hub
 
@@ -581,9 +577,9 @@ set {night2.visits} += 1
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
 do GameState.advance_time(20)
 do Sound.bgm("phantom")
-0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 허밍하던 자리였다. #id:d2a001
-@en In the center of the Banquet Hall Zero stage was an X drawn in chalk. Right where I'd stood humming yesterday.
-@ja 第零宴会場の舞台の真ん中に、チョークで描いたバツ印があった。昨日私がハミングしていた場所だった。
+0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 서 있던 자리였다. #id:d2a001
+@en In the center of the Banquet Hall Zero stage was an X drawn in chalk. Right where I'd stood yesterday.
+@ja 第零宴会場の舞台の真ん中に、チョークで描いたバツ印があった。昨日私が立っていた場所だった。
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
 char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까? #id:d2a002
 @en Welcome, my lady. Tonight is a rehearsal. Would you stand on that mark?
@@ -617,9 +613,9 @@ char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니�
 	char_arthur (surprised): 출연료…. #id:d2a009
 	@en A performance fee….
 	@ja 出演料……。
-	char_arthur (grace): 지불할 수 있는 건 박수뿐입니다. 아가씨가 가르쳐 준 대로요. #id:d2a010
-	@en All I can pay you in is applause. Just as you taught me.
-	@ja お支払いできるのは拍手だけです。お嬢さんに教わった通りに。
+	char_arthur (grace): 지불할 수 있는 건 박수뿐입니다. 이 홀에 남은 재산이 그것뿐이라서요. #id:d2a010
+	@en All I can pay you in is applause. It's the only fortune this hall has left.
+	@ja お支払いできるのは拍手だけです。このホールに残った財産はそれだけでして。
 do GameState.advance_time(20)
 악보를 정리하다가 그의 가면 가장자리를 보았다. 가면 아래 뺨이 매끄러운 피부가 아니라, 연필 선처럼 보였다. 그리다 만 선. #id:d2a011
 @en Tidying the scores, I caught sight of the edge of his mask. The cheek beneath didn't look like smooth skin. It looked like pencil lines. Lines left unfinished.

@@ -169,15 +169,15 @@ char_rabbit (blush): 오늘 밤 내내 스위티가 이 방에 있다니. 시계
 	char_rabbit (teasing): 골랐다고 말해 주는 게, 일보다 더 좋은데요. #id:d3r005
 	@en You saying you chose me is nicer than any work.
 	@ja 選んだって言ってくれるほうが、仕事よりずっと嬉しいですよ。
-- 열쇠가 제일 따뜻했거든요. #id:d3r006
-@en Your key was the warmest.
-@ja 鍵が一番温かかったので。
+- 이 방이 제일 따뜻할 것 같았거든요. #id:d3r006
+@en I had a feeling this room would be the warmest.
+@ja この部屋が一番温かそうだったので。
 	set {affection_rabbit} += 6
 	set {encroachment} += 2
 	do GameState.advance_time(15)
-	char_rabbit (blush): 그건… 제가 밤새 쥐고 있었으니까요. 들켰네요. #id:d3r007
-	@en That's… because I held it all night. You caught me.
-	@ja それは……私がずっと握っていたからです。ばれちゃいましたね。
+	char_rabbit (blush): 그건… 스위티가 올까 봐 하루 종일 벽난로를 지폈으니까요. 들켰네요. #id:d3r007
+	@en That's… because I kept the fire going all day in case you came. You caught me.
+	@ja それは……スウィーティが来るかもしれないと、一日中暖炉を焚いていたからです。ばれちゃいましたね。
 - 오너가 정해 줬어요. 저는 시키는 대로 했을 뿐이에요. #id:d3r008
 @en The owner assigned it. I only did what I was told.
 @ja オーナーが決めたんです。私は言われた通りにしただけで。
@@ -280,9 +280,9 @@ char_rabbit (teasing): 있잖아요. 오늘 6시 종, 제가 조금만 늦게 �
 	char_rabbit (cold): …네. 늘 그래 왔듯이요. #id:d3r034
 	@en …Yes. As I always have.
 	@ja ……ええ。いつもそうしてきたように。
-- 1분은 특권이라고 했죠. 딱 1분만 봐 줄게요. #id:d3r035
-@en I said one minute was your privilege. I'll allow exactly one.
-@ja 一分は特権だって言いましたよね。一分だけなら許します。
+- 1분 정도는 봐 줄게요. 딱 1분만. #id:d3r035
+@en I'll let one minute slide. Exactly one.
+@ja 一分くらいなら見逃します。一分だけ。
 	set {affection_rabbit} += 4
 	set {encroachment} += 2
 	char_rabbit (blush): 딱 1분. 약속이에요. 그 1분은 스위티만 위해 쓸게요. #id:d3r036
@@ -300,9 +300,9 @@ join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 왔다, 왔다! 내 열쇠 골랐지? 오늘 밤 카니발 홀은 아가씨 전용이야! #id:d3j001
 @en You came, you came! You picked my key, right? Tonight the Carnival Hall is all yours!
 @ja 来た来た！ボクの鍵選んだでしょ？今夜のカーニバルホールはお嬢さん専用だよ！
-char_jester (grin): 객석은 하나, 공연은 무제한. 대신 아가씨는 끝까지 앉아 있어야 돼. 약속했잖아, 끝까지 본다고. #id:d3j002
-@en One seat, unlimited shows. In exchange, you have to stay seated till the end. You promised, remember? To watch till the end.
-@ja 客席はひとつ、公演は無制限。そのかわりお嬢さんは最後まで座ってなきゃだめ。約束したでしょ、最後まで見るって。
+char_jester (grin): 객석은 하나, 공연은 무제한. 대신 아가씨는 끝까지 앉아 있어야 돼. 중간에 나가면 안 돼, 알았지? #id:d3j002
+@en One seat, unlimited shows. In exchange, you have to stay seated till the end. No walking out halfway, got it?
+@ja 客席はひとつ、公演は無制限。そのかわりお嬢さんは最後まで座ってなきゃだめ。途中で出ていくのはなし、わかった？
 - 끝까지 볼게요. 청소하면서요. #id:d3j003
 @en I'll watch till the end. While I clean.
 @ja 最後まで見ます。掃除しながら。
@@ -312,15 +312,15 @@ char_jester (grin): 객석은 하나, 공연은 무제한. 대신 아가씨는 �
 	char_jester (gentle): 그거면 돼. 걸레질하는 관객, 나쁘지 않아. #id:d3j004
 	@en That's enough. An audience that mops. Not bad.
 	@ja それでいいよ。雑巾がけする観客、悪くない。
-- 그 약속, 아직 유효해요. #id:d3j005
-@en That promise still stands.
-@ja その約束、まだ有効です。
+- 약속할게요. 끝까지 볼게요. #id:d3j005
+@en I promise. I'll watch till the end.
+@ja 約束します。最後まで見ます。
 	set {affection_jester} += 6
 	set {encroachment} += 2
 	do GameState.advance_time(15)
-	char_jester (surprised): …진짜? 다들 첫날 한 말은 잊던데. #id:d3j006
-	@en …Really? Everyone forgets what they said on the first day.
-	@ja ……ほんと？みんな初日に言ったことなんて忘れるのに。
+	char_jester (surprised): …진짜? 다들 약속은 첫날에만 하던데. #id:d3j006
+	@en …Really? Everyone only makes promises on the first day.
+	@ja ……ほんと？みんな約束なんて初日にしかしないのに。
 - 입장료는 받으시나요? #id:d3j007
 @en Do you charge admission?
 @ja 入場料は取るんですか？
@@ -467,9 +467,9 @@ char_knight (guard): 여긴 제일 위험한 곳이다. 너는 제일 안전한 
 @ja 四分の記録、今日破りに来ました。
 	set {affection_knight} += 4
 	do GameState.advance_time(10)
-	char_knight (tilt): …3분 40초다. 네 기록은. 기억하고 있다. #id:d3k009
-	@en …Three minutes forty. That's your record. I remember.
-	@ja ……三分四十秒だ。お前の記録は。覚えている。
+	char_knight (tilt): …그럼 오늘은 내가 잰다. 한 번도 놓치지 않고. #id:d3k009
+	@en …Then tonight I'll time you. Without missing a second.
+	@ja ……なら今夜は俺が計る。一秒も逃さずに。
 do GameState.advance_time(85)
 비상계단의 난간을 닦아 내려가다가, 세 번째 층계참에서 손이 멈췄다. 난간에 녹슨 손자국이 있었다. 미끄러지듯 길게 끌린 자국. #id:d3k010
 @en Wiping the emergency-stair railing on the way down, my hand stopped at the third landing. A rust-colored handprint on the rail. Dragged long, as if slipping.
@@ -604,9 +604,9 @@ char_arthur (muse): 분필 표시는 그대로 두었습니다. 어제와 같은
 	char_arthur (melancholy): …그렇군요. 표시는 지우지 않겠습니다. 언젠가는 돌아오실 테니. #id:d3a006
 	@en …I see. I won't erase the mark. You'll come back to it someday.
 	@ja ……そうですか。印は消さずにおきます。いつか戻ってこられるでしょうから。
-- 출연료는 박수라고 하셨죠. 선불이에요. #id:d3a007
-@en You said my fee was applause. Pay in advance.
-@ja 出演料は拍手だと言いましたよね。前払いで。
+- 출연료는 박수로 받을게요. 선불로요. #id:d3a007
+@en I'll take my fee in applause. Paid in advance.
+@ja 出演料は拍手でいただきます。前払いで。
 	set {affection_arthur} += 4
 	do GameState.advance_time(10)
 	char_arthur (surprised): 선불…. #id:d3a008

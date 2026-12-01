@@ -91,11 +91,11 @@ char_rabbit (blush): 오늘 밤 내내 스위티가 이 방에 있다니. 시계
 	set {reality_anchor} += 2
 	do GameState.advance_time(10)
 	char_rabbit (teasing): 골랐다고 말해 주는 게, 일보다 더 좋은데요. #id:d3r005
-- 열쇠가 제일 따뜻했거든요. #id:d3r006
+- 이 방이 제일 따뜻할 것 같았거든요. #id:d3r006
 	set {affection_rabbit} += 6
 	set {encroachment} += 2
 	do GameState.advance_time(15)
-	char_rabbit (blush): 그건… 제가 밤새 쥐고 있었으니까요. 들켰네요. #id:d3r007
+	char_rabbit (blush): 그건… 스위티가 올까 봐 하루 종일 벽난로를 지폈으니까요. 들켰네요. #id:d3r007
 - 오너가 정해 줬어요. 저는 시키는 대로 했을 뿐이에요. #id:d3r008
 	set {reality_anchor} += 4
 	do GameState.advance_time(5)
@@ -144,7 +144,7 @@ char_rabbit (teasing): 있잖아요. 오늘 6시 종, 제가 조금만 늦게 �
 - 제때 쳐 주세요. 그게 토끼 씨 일이잖아요. #id:d3r033
 	set {reality_anchor} += 4
 	char_rabbit (cold): …네. 늘 그래 왔듯이요. #id:d3r034
-- 1분은 특권이라고 했죠. 딱 1분만 봐 줄게요. #id:d3r035
+- 1분 정도는 봐 줄게요. 딱 1분만. #id:d3r035
 	set {affection_rabbit} += 4
 	set {encroachment} += 2
 	char_rabbit (blush): 딱 1분. 약속이에요. 그 1분은 스위티만 위해 쓸게요. #id:d3r036
@@ -158,17 +158,17 @@ do Sound.bgm("jester")
 do GameState.advance_time(20)
 join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 왔다, 왔다! 내 열쇠 골랐지? 오늘 밤 카니발 홀은 아가씨 전용이야! #id:d3j001
-char_jester (grin): 객석은 하나, 공연은 무제한. 대신 아가씨는 끝까지 앉아 있어야 돼. 약속했잖아, 끝까지 본다고. #id:d3j002
+char_jester (grin): 객석은 하나, 공연은 무제한. 대신 아가씨는 끝까지 앉아 있어야 돼. 중간에 나가면 안 돼, 알았지? #id:d3j002
 - 끝까지 볼게요. 청소하면서요. #id:d3j003
 	set {affection_jester} += 4
 	set {reality_anchor} += 2
 	do GameState.advance_time(10)
 	char_jester (gentle): 그거면 돼. 걸레질하는 관객, 나쁘지 않아. #id:d3j004
-- 그 약속, 아직 유효해요. #id:d3j005
+- 약속할게요. 끝까지 볼게요. #id:d3j005
 	set {affection_jester} += 6
 	set {encroachment} += 2
 	do GameState.advance_time(15)
-	char_jester (surprised): …진짜? 다들 첫날 한 말은 잊던데. #id:d3j006
+	char_jester (surprised): …진짜? 다들 약속은 첫날에만 하던데. #id:d3j006
 - 입장료는 받으시나요? #id:d3j007
 	set {affection_jester} += 3
 	set {reality_anchor} += 1
@@ -245,7 +245,7 @@ char_knight (guard): 여긴 제일 위험한 곳이다. 너는 제일 안전한 
 - 4분 기록, 오늘 깨러 왔어요. #id:d3k008
 	set {affection_knight} += 4
 	do GameState.advance_time(10)
-	char_knight (tilt): …3분 40초다. 네 기록은. 기억하고 있다. #id:d3k009
+	char_knight (tilt): …그럼 오늘은 내가 잰다. 한 번도 놓치지 않고. #id:d3k009
 do GameState.advance_time(85)
 비상계단의 난간을 닦아 내려가다가, 세 번째 층계참에서 손이 멈췄다. 난간에 녹슨 손자국이 있었다. 미끄러지듯 길게 끌린 자국. #id:d3k010
 char_knight (alert): 그건 만지지 마. #id:d3k011
@@ -314,7 +314,7 @@ char_arthur (muse): 분필 표시는 그대로 두었습니다. 어제와 같은
 	set {affection_arthur} += 2
 	do GameState.advance_time(5)
 	char_arthur (melancholy): …그렇군요. 표시는 지우지 않겠습니다. 언젠가는 돌아오실 테니. #id:d3a006
-- 출연료는 박수라고 하셨죠. 선불이에요. #id:d3a007
+- 출연료는 박수로 받을게요. 선불로요. #id:d3a007
 	set {affection_arthur} += 4
 	do GameState.advance_time(10)
 	char_arthur (surprised): 선불…. #id:d3a008
