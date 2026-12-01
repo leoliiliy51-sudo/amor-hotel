@@ -5,6 +5,8 @@ extends Control
 ## Timeline lines written as `〈Sender〉 message` (optionally several in one line:
 ## `〈앨리〉 오!!! 〈나〉 비밀.`) are shown as chat bubbles instead of in the
 ## textbox: other people on the left, the heroine (나 / Me / 私) on the right.
+## Each contact has its own chat room: a message from someone else switches
+## the screen to that person's room; her replies go to the room that is open.
 ## Incoming bubbles get a short "typing…" beat first. The amour textbox layer
 ## owns this node (so choice cards draw above it) and feeds it lines.
 
@@ -35,7 +37,7 @@ var is_open := false
 var _list: VBoxContainer
 var _scroll: ScrollContainer
 var _title: Label
-var _last_sender := ""
+var _thread := ""   # whose chat room is on screen
 var _tween: Tween
 var _mark := RegEx.new()
 var _tags := RegEx.new()
@@ -111,16 +113,15 @@ func show_line(text: String, instant := false) -> void:
 	var parts := _split(_strip(text))
 	for p in parts:
 		var mine: bool = p[0] in ME
+		if not mine and p[0] != _thread:
+			await _switch_thread(p[0], instant)
 		if not mine and not instant:
 			var dots := _bubble("•••", false, "")
 			await get_tree().create_timer(0.45).timeout
 			if not is_instance_valid(dots):
 				return
 			dots.queue_free()
-		_bubble(p[1], mine, "" if mine or p[0] == _last_sender else p[0])
-		if not mine:
-			_last_sender = p[0]
-			_title.text = p[0]
+		_bubble(p[1], mine, "")
 		var snd := get_node_or_null(^"/root/Sound")
 		if snd:
 			snd.ui("hover", -8.0 if mine else -4.0)
@@ -140,8 +141,29 @@ func close() -> void:
 		visible = false
 		for c in _list.get_children():
 			c.queue_free()
-		_last_sender = ""
+		_thread = ""
 		_title.text = "")
+
+
+## Leave the current chat room for `contact`'s: the old messages slide away.
+func _switch_thread(contact: String, instant: bool) -> void:
+	var had_room := _thread != "" and _list.get_child_count() > 0
+	_thread = contact
+	if had_room and not instant:
+		var out := create_tween().set_parallel(true)
+		out.tween_property(_list, "modulate:a", 0.0, 0.18)
+		out.tween_property(_title, "modulate:a", 0.0, 0.18)
+		await out.finished
+	for c in _list.get_children():
+		_list.remove_child(c)
+		c.queue_free()
+	_title.text = contact
+	_list.modulate.a = 1.0
+	if had_room and not instant:
+		_title.modulate.a = 0.0
+		create_tween().tween_property(_title, "modulate:a", 1.0, 0.2)
+	else:
+		_title.modulate.a = 1.0
 
 
 func _open() -> void:
