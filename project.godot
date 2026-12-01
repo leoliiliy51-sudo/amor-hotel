@@ -37,6 +37,7 @@ Sound="*res://autoload/sound.gd"
 [dialogic]
 
 directories/dch_directory={
+"char_ally": "res://dialogic/characters/char_ally.dch",
 "char_arthur": "res://dialogic/characters/char_arthur.dch",
 "char_jester": "res://dialogic/characters/char_jester.dch",
 "char_manager": "res://dialogic/characters/char_manager.dch",

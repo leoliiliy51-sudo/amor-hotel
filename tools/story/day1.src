@@ -894,15 +894,15 @@ do Sound.sfx("store_chime")
 편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다. #id:d1m002
 @en When I opened the store door, Ally waved from where she was slumped over the counter.
 @ja コンビニのドアを開けると、アリーがレジに突っ伏したまま手だけ振った。
-〈앨리〉 살아 왔네. 어땠어? #id:d1m003
-@en 〈Ally〉 you're alive. how was it?
-@ja 〈アリー〉 生きて帰ってきた。どうだった？
+char_ally: 살아 왔네. 어땠어? #id:d1m003
+@en You're alive. How was it?
+@ja 生きて帰ってきたね。どうだった？
 뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 가면 쓴 유령이 오르간을 쳤다고? #id:d1m004
 @en What could I say? That a rabbit offered me tea, a clown juggled, and a masked ghost played the organ?
 @ja なんて言えばいいだろう。ウサギが紅茶を勧めて、道化がジャグリングをして、仮面の幽霊がオルガンを弾いたって？
-〈나〉 …손님들이 좀 특이해. 시급은 진짜 두 배고. #id:d1m005
-@en 〈Me〉 …the guests are a bit unusual. the pay really is double.
-@ja 〈私〉 ……お客さんがちょっと変わってる。時給は本当に二倍。
+‘…손님들이 좀 특이해. 시급은 진짜 두 배고.’ 결국 그렇게만 대답했다. #id:d1m005
+@en "…The guests are a bit unusual. The pay really is double." That was all I managed to say.
+@ja 「……お客さんがちょっと変わってる。時給は本当に二倍」結局、そう答えるだけだった。
 앨리는 폐기 샌드위치 두 개를 내밀었다. 하나는 햄치즈, 하나는 내가 싫어하는 오이. 나는 둘 다 받았다. #id:d1m006
 @en Ally held out two expired sandwiches. One ham and cheese, one the cucumber I hate. I took both.
 @ja アリーは廃棄のサンドイッチをふたつ差し出した。ハムチーズと、私の嫌いなきゅうり。私はふたつとも受け取った。

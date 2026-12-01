@@ -4,6 +4,7 @@ Character/jester/name,제스터,Jester,ジェスター
 Character/arthur/name,팬텀,Phantom,ファントム
 Character/manager/name,사장님,Boss,支配人
 Character/owner/name,오너,The Owner,オーナー
+Character/ally/name,앨리,Ally,アリー
 Text/d1o001/text,막차 버스 창에 비친 얼굴은 오늘도 별 표정이 없었다.,"The face reflected in the last bus window had no particular expression tonight, either.",終バスの窓に映った顔は、今日も大した表情をしていなかった。
 Text/d1o002/text,"휴대폰이 두 번 울렸다. 은행, 그리고 집주인.","My phone buzzed twice. The bank, then the landlord.",スマホが二回震えた。銀行、それから大家。
 Text/d1o003/text,"〈은행〉 이번 달 상환 예정 금액은 412,000원입니다.","〈Bank〉 Your repayment due this month is ₩412,000.","〈銀行〉 今月のご返済予定額は412,000ウォンです。"
@@ -218,9 +219,9 @@ Text/d1e023/text,〈앨리〉 야 왜 연락이 안 돼? 첫차 끊겼냐? 〈�
 Text/d1e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
 Text/d1m001/text,첫차는 텅 비어 있었다. 손잡이를 잡은 손에서 아직 걸레 냄새가 났다.,The first train was empty. The hand gripping the strap still smelled of the mop.,始発はがらがらだった。吊り革を握る手から、まだ雑巾の匂いがした。
 Text/d1m002/text,편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다.,"When I opened the store door, Ally waved from where she was slumped over the counter.",コンビニのドアを開けると、アリーがレジに突っ伏したまま手だけ振った。
-Text/d1m003/text,〈앨리〉 살아 왔네. 어땠어?,〈Ally〉 you're alive. how was it?,〈アリー〉 生きて帰ってきた。どうだった？
+Text/d1m003/text,살아 왔네. 어땠어?,You're alive. How was it?,生きて帰ってきたね。どうだった？
 Text/d1m004/text,"뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 가면 쓴 유령이 오르간을 쳤다고?","What could I say? That a rabbit offered me tea, a clown juggled, and a masked ghost played the organ?",なんて言えばいいだろう。ウサギが紅茶を勧めて、道化がジャグリングをして、仮面の幽霊がオルガンを弾いたって？
-Text/d1m005/text,〈나〉 …손님들이 좀 특이해. 시급은 진짜 두 배고.,〈Me〉 …the guests are a bit unusual. the pay really is double.,〈私〉 ……お客さんがちょっと変わってる。時給は本当に二倍。
+Text/d1m005/text,‘…손님들이 좀 특이해. 시급은 진짜 두 배고.’ 결국 그렇게만 대답했다.,"""…The guests are a bit unusual. The pay really is double."" That was all I managed to say.",「……お客さんがちょっと変わってる。時給は本当に二倍」結局、そう答えるだけだった。
 Text/d1m006/text,"앨리는 폐기 샌드위치 두 개를 내밀었다. 하나는 햄치즈, 하나는 내가 싫어하는 오이. 나는 둘 다 받았다.","Ally held out two expired sandwiches. One ham and cheese, one the cucumber I hate. I took both.",アリーは廃棄のサンドイッチをふたつ差し出した。ハムチーズと、私の嫌いなきゅうり。私はふたつとも受け取った。
 Text/d1m010/text,앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’,"The red-diamond joker card turned up in my apron pocket. On the back, in crayon: ""come tomorrow for sure~""",エプロンのポケットから赤いダイヤのジョーカーが出てきた。裏にクレヨンで書いてあった。「明日ぜったい来てね〜」
 Text/d1m012/text,"편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지.","Under the store's fluorescent lights, I caught myself humming that melody. Right up to just before the final note.",コンビニの蛍光灯の下で、私は知らず知らずあの旋律を口ずさんでいた。最後の一音の直前まで。
