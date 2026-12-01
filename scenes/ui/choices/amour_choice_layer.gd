@@ -83,13 +83,32 @@ func _on_question_shown(_info: Dictionary) -> void:
 	var spacing := 580.0 if n <= 3 else 470.0
 	if n > 1:
 		spacing = minf(spacing, (minf(view_w, 2200.0) - 2.0 * SIDE_MARGIN - card_w) / float(n - 1))
+	# A text-message reply: stack the cards beside the phone instead of across it.
+	var phone := PhoneOverlay.active_rect
+	var beside := phone.has_area()
+	var col_x := 0.0
+	var col_top := 0.0
+	var col_step := 0.0
+	if beside:
+		card_scale = 0.78
+		var cw: float = shown[0].size.x * card_scale
+		var ch: float = shown[0].size.y * card_scale
+		col_step = ch + 20.0
+		var right_room := view_w - phone.end.x
+		var left_room := phone.position.x
+		col_x = phone.end.x + 48.0 + cw / 2.0 if right_room >= left_room else phone.position.x - 48.0 - cw / 2.0
+		col_top = phone.get_center().y - (col_step * n - 20.0) / 2.0 + ch / 2.0
 	for i in n:
 		var card: Button = shown[i]
 		var k := i - (n - 1) / 2.0
 		card.base_scale = card_scale
 		card.scale = Vector2.ONE * card_scale
-		card.base_position = Vector2(center_x + k * spacing, ROW_Y + abs(k) * 16.0) - card.size / 2.0
-		card.base_rotation = deg_to_rad(k * 3.2)
+		if beside:
+			card.base_position = Vector2(col_x, col_top + i * col_step) - card.size / 2.0
+			card.base_rotation = deg_to_rad(k * 1.2)
+		else:
+			card.base_position = Vector2(center_x + k * spacing, ROW_Y + abs(k) * 16.0) - card.size / 2.0
+			card.base_rotation = deg_to_rad(k * 3.2)
 		card.intro_lock = true
 		card.hover = 0.0
 		card.position = card.base_position + Vector2(0, 420)

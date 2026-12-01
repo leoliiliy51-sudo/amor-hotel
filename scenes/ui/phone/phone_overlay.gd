@@ -8,8 +8,16 @@ extends Control
 ## Incoming bubbles get a short "typing…" beat first. The amour textbox layer
 ## owns this node (so choice cards draw above it) and feeds it lines.
 
-const SIZE := Vector2(470, 860)
-const BUBBLE_MAX_W := 330.0
+const SIZE := Vector2(400, 730)
+const BUBBLE_MAX_W := 280.0
+const FONT_PX := 22
+## The quick menu sits this far above the bottom edge (quick_menu_layer.gd);
+## the phone stays above it.
+const QUICK_BAR_FROM_BOTTOM := 274.0
+
+## Where the phone is while it is open (empty when closed). The choice layer
+## reads this to lay reply cards out beside the phone instead of over it.
+static var active_rect := Rect2()
 const ME := ["나", "Me", "私"]
 const MARK_RE := "〈([^〉]+)〉\\s*"
 const TAG_RE := "\\[/?[a-zA-Z_]+[^\\]]*\\]"
@@ -65,7 +73,7 @@ func _ready() -> void:
 	notch.add_theme_stylebox_override(&"panel", _box(BEZEL, 13))
 	add_child(notch)
 
-	_title = _label("", 26, IVORY)
+	_title = _label("", 24, IVORY)
 	_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	_title.position = Vector2(0, 52)
 	_title.size = Vector2(screen.size.x, 36)
@@ -122,6 +130,7 @@ func close() -> void:
 	if not is_open:
 		return
 	is_open = false
+	active_rect = Rect2()
 	if _tween:
 		_tween.kill()
 	_tween = create_tween().set_parallel(true)
@@ -139,6 +148,7 @@ func _open() -> void:
 	is_open = true
 	visible = true
 	_place()
+	active_rect = Rect2(Vector2(position.x, _rest_y()), SIZE)
 	position.y = _rest_y() + 120.0
 	if _tween:
 		_tween.kill()
@@ -147,15 +157,16 @@ func _open() -> void:
 	_tween.tween_property(self, "position:y", _rest_y(), 0.5).set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
 
 
-## Right side of the (possibly widened) stage, vertically centred.
+## Centre of the (possibly widened) stage, in the space above the quick menu.
 func _place() -> void:
 	var area := get_parent_area_size() if get_parent() else Vector2(1920, 1080)
-	position.x = area.x - SIZE.x - 150.0
+	position.x = (area.x - SIZE.x) / 2.0
 
 
 func _rest_y() -> float:
 	var area := get_parent_area_size() if get_parent() else Vector2(1920, 1080)
-	return (area.y - SIZE.y) / 2.0
+	var free_h := area.y - QUICK_BAR_FROM_BOTTOM - 16.0
+	return maxf(24.0, (free_h - SIZE.y) / 2.0)
 
 
 func _bubble(text: String, mine: bool, sender: String) -> Control:
@@ -179,11 +190,11 @@ func _bubble(text: String, mine: bool, sender: String) -> Control:
 	sb.content_margin_bottom = 12
 	panel.add_theme_stylebox_override(&"panel", sb)
 	holder.add_child(panel)
-	var l := _label(text, 24, INK if mine else IVORY)
+	var l := _label(text, FONT_PX, INK if mine else IVORY)
 	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	# wrap only long messages; short ones hug their text
 	var font: Font = l.get_theme_font(&"font")
-	var w: float = font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, 24).x if font else BUBBLE_MAX_W
+	var w: float = font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, FONT_PX).x if font else BUBBLE_MAX_W
 	l.custom_minimum_size.x = minf(w + 2.0, BUBBLE_MAX_W)
 	panel.add_child(l)
 	_list.add_child(row)
