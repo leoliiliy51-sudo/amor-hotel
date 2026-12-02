@@ -1450,14 +1450,15 @@ Text/d5r068/text,스위티는 그 마카롱을 먹었을 거예요. 기억은 �
 Text/d5r069/text,"입안에, 기억나지 않는 단맛이 맴도는 것 같았다.",A sweetness I couldn't remember seemed to linger in my mouth.,口の中に、覚えていない甘さが残っているような気がした。
 Choice/d5r070/text,지금은 못 듣겠어요. 다음에요.,I can't hear it right now. Another time.,今は聞けません。また今度。
 Text/d5r071/text,…네. 다음에. 다음이 있다면요.,…Yes. Another time. If there is one.,……はい。また今度。今度があるのなら。
-Choice/d5r072/text,엄마도 토끼 씨를 스위티라고 불렀어요?,"Did my mother call you ""Sweetie"" too?",母もウサギさんのことをスウィーティって呼んでたんですか。
-Text/d5r073/text,"반대예요. 그분이 저를 처음 ‘토끼 씨’라고 불렀어요. 그 전엔 다들, 종지기라고만 했거든요.","The other way around. She was the first to call me ""Mr. Rabbit."" Before that, everyone just called me the bell-ringer.",逆です。あの方が初めて僕を「ウサギさん」と呼んだんです。それまでは皆、ただの鐘つきと呼んでいました。
+Choice/d5r072/text,토끼 씨는 엄마도 스위티라고 불렀어요?,"Did you call my mother ""Sweetie"" too?",ウサギさんは、母のこともスウィーティって呼んでたんですか。
+Text/d5r073/text,"네. 여기 오는 분들은 다 스위티였으니까요. 그런데 그분은, 저를 처음으로 ‘토끼 씨’라고 불러 준 사람이에요. 그 전엔 다들 종지기라고만 했거든요.","Yes. Everyone who came here was ""Sweetie."" But she was the first person to call me ""Mr. Rabbit."" Before that, everyone just called me the bell-ringer.",はい。ここに来る方はみんなスウィーティでしたから。でもあの方は、初めて僕を「ウサギさん」と呼んでくれた人なんです。それまでは皆、ただの鐘つきと呼んでいました。
 Text/d5r074/text,"스위티 말투가 그분이랑 똑같아서, 처음에 깜짝 놀랐어요.","You talk just like her, Sweetie. It startled me the first time.",スウィーティの話し方があの方にそっくりで、最初はびっくりしました。
-Text/d5r075/text,"…허니. 오늘은 그렇게 부르게 해 줘요. 스위티는, 그분을 부르던 이름 같아서.","…Honey. Let me call you that tonight. ""Sweetie"" feels like what I called her.",……ハニー。今夜はそう呼ばせてください。スウィーティは、あの方を呼んでいた名前みたいで。
+Text/d5r075/text,"…그러니까 이제부턴, 허니라고 부를게요. 스위티는 그분도 들었던 이름이니까. 허니는, 허니한테만.","…So from now on, I'll call you Honey. She heard ""Sweetie"" too. ""Honey"" is only for you.",……だからこれからは、ハニーって呼びますね。スウィーティはあの方も聞いていた名前だから。ハニーは、ハニーにだけ。
 Text/d5r076/text,— 초침 소리 사이로 또 그 목소리. 그는 웃는 얼굴로 홍차를 따르고 있었다.,"— That voice again, between the ticks. He was pouring tea with a smile.",——秒針の音のあいだから、またあの声。彼は笑顔で紅茶を注いでいた。
 Text/d5r077/text,"[i]정각에 치면, 사람을 잃는다. 늦게 치면, 사람이 떠난다.[/i]","[i]Ring on time, and you lose someone. Ring late, and they leave.[/i]",[i]定刻に鳴らせば、人を失う。遅れて鳴らせば、人は去っていく。[/i]
 Text/d5r078/text,"[i]그럼 치지 않으면. 아예, 치지 않으면.[/i]",[i]Then what if I don't ring it. What if I never ring it at all.[/i],[i]なら、鳴らさなければ。いっそ、鳴らさなければ。[/i]
-Text/d5r079/text,"허니. 아니, 스위티. 부탁이 있어요. 6시에는 계단에 있지 말아요.",Honey. No—Sweetie. I have a favor to ask. Don't be on the stairs at six.,ハニー。いや、スウィーティ。お願いがあります。六時には、階段にいないで。
+Text/d5r079/text,허니. 부탁이 있어요. 6시에는 계단에 있지 말아요.,Honey. I have a favor to ask. Don't be on the stairs at six.,ハニー。お願いがあります。六時には、階段にいないで。
+Text/d5r100/text,스위티. 부탁이 있어요. 6시에는 계단에 있지 말아요.,Sweetie. I have a favor to ask. Don't be on the stairs at six.,スウィーティ。お願いがあります。六時には、階段にいないで。
 Text/d5r080/text,"여기 있어요. 제 옆에. 종이 울릴 때까지, 제가 보이는 곳에.","Stay here. Beside me. Until the bell rings, somewhere I can see you.",ここにいて。僕の隣に。鐘が鳴るまで、僕に見えるところに。
 Choice/d5r081/text,그럴게요. 오늘은 토끼 씨 옆에 있을게요.,All right. Tonight I'll stay beside you.,そうします。今夜はウサギさんの隣にいます。
 Text/d5r082/text,그는 내 손목을 잡았다. 맥박을 세듯이. 놓아 주지 않았다.,"He took my wrist, as if counting my pulse. He didn't let go.",彼は私の手首をつかんだ。脈を数えるように。離してくれなかった。

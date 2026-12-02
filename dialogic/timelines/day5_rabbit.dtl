@@ -136,13 +136,13 @@ char_rabbit (sweet): 그분 얘기, 해 드릴까요. 얼굴 기억 안 난다�
 - 지금은 못 듣겠어요. 다음에요. #id:d5r070
 	set {reality_anchor} += 3
 	char_rabbit (worried): …네. 다음에. 다음이 있다면요. #id:d5r071
-- 엄마도 토끼 씨를 스위티라고 불렀어요? #id:d5r072
+- 토끼 씨는 엄마도 스위티라고 불렀어요? #id:d5r072
 	set {affection_rabbit} += 4
 	do GameState.advance_time(10)
-	char_rabbit (surprised): 반대예요. 그분이 저를 처음 ‘토끼 씨’라고 불렀어요. 그 전엔 다들, 종지기라고만 했거든요. #id:d5r073
+	char_rabbit (surprised): 네. 여기 오는 분들은 다 스위티였으니까요. 그런데 그분은, 저를 처음으로 ‘토끼 씨’라고 불러 준 사람이에요. 그 전엔 다들 종지기라고만 했거든요. #id:d5r073
 	char_rabbit (teasing): 스위티 말투가 그분이랑 똑같아서, 처음에 깜짝 놀랐어요. #id:d5r074
 if {affection_rabbit} >= 30:
-	char_rabbit (blush): …허니. 오늘은 그렇게 부르게 해 줘요. 스위티는, 그분을 부르던 이름 같아서. #id:d5r075
+	char_rabbit (blush): …그러니까 이제부턴, 허니라고 부를게요. 스위티는 그분도 들었던 이름이니까. 허니는, 허니한테만. #id:d5r075
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -151,7 +151,10 @@ if {encroachment} >= 30:
 	char_rabbit: [i]그럼 치지 않으면. 아예, 치지 않으면.[/i] #id:d5r078
 	do Sound.bgm("rabbit", 1.5)
 do GameState.advance_time(30)
-char_rabbit (worried): 허니. 아니, 스위티. 부탁이 있어요. 6시에는 계단에 있지 말아요. #id:d5r079
+if {affection_rabbit} >= 30:
+	char_rabbit (worried): 허니. 부탁이 있어요. 6시에는 계단에 있지 말아요. #id:d5r079
+else:
+	char_rabbit (worried): 스위티. 부탁이 있어요. 6시에는 계단에 있지 말아요. #id:d5r100
 char_rabbit (worried): 여기 있어요. 제 옆에. 종이 울릴 때까지, 제가 보이는 곳에. #id:d5r080
 - 그럴게요. 오늘은 토끼 씨 옆에 있을게요. #id:d5r081
 	set {affection_rabbit} += 5
