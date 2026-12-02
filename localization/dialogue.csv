@@ -426,10 +426,12 @@ Text/d3o025/text,"뚜. 프런트 위에 열쇠 세 개가 놓여 있었다. 금�
 Text/d3o026/text,붉은 다이아 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼.,"Only the red-diamond key was warm, as if someone had been holding it until a moment ago.",赤いダイヤの鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
 Text/d3o028/text,오선지가 감긴 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼.,"Only the key wrapped in staff paper was warm, as if someone had been holding it until a moment ago.",五線紙の巻かれた鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
 Text/d3o029/text,회중시계가 달린 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼.,"Only the pocket-watch key was warm, as if someone had been holding it until a moment ago.",懐中時計のついた鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
+Text/d3o040/text,"그리고 전화기 옆에, 네 번째 열쇠가 있었다. 번호도 장식도 없는 검은 열쇠. 아무도 고르지 않을 것 같은, 차가운 열쇠.",And beside the phone lay a fourth key. A black key with no number and no ornament. A cold key no one would ever pick.,そして電話機の横に、四本目の鍵があった。番号も飾りもない黒い鍵。誰も選ばなそうな、冷たい鍵。
 Text/d3o030/text,"오늘 밤, 한 사람의 방만. 나는 열쇠 하나를 집었다.","Tonight, one person's room only. I picked up a key.",今夜は、ひとりの部屋だけ。私は鍵をひとつ手に取った。
 Choice/d3o031/text,금빛 회중시계 열쇠 · 로열 스위트룸,The gold pocket-watch key · Royal Suite,金の懐中時計の鍵・ロイヤルスイート
 Choice/d3o032/text,붉은 다이아 열쇠 · 카니발 홀,The red-diamond key · Carnival Hall,赤いダイヤの鍵・カーニバルホール
 Choice/d3o034/text,오선지 열쇠 · 0번 연회장,The staff-paper key · Banquet Hall Zero,五線紙の鍵・第零宴会場
+Choice/d3o041/text,번호 없는 검은 열쇠 · 프런트 뒤,The black key with no number · Behind the front desk,番号のない黒い鍵・フロントの裏
 Text/d3r001/text,저를… 골라 주셨어요?,You… chose me?,私を……選んでくださったんですか？
 Text/d3r002/text,오늘 밤 내내 스위티가 이 방에 있다니. 시계들이 다 같이 숨을 죽였어요. 들려요?,"You, in this room, all night long. Every clock here is holding its breath. Can you hear it?",今夜ずっとスウィーティがこの部屋に。時計たちがみんな息をひそめています。聞こえますか？
 Text/d3r003/text,정말로 초침 소리가 한 박자씩 느려져 있었다.,The ticking really had slowed by a beat.,本当に、秒針の音が一拍ずつ遅くなっていた。
@@ -541,6 +543,48 @@ Choice/d3a030/text,그림은 다음에요. 오늘은 청소하러 왔어요.,The
 Text/d3a031/text,"…그렇군요. 미완성은 제 전문이니, 기다리지요.",…I see. Unfinished things are my specialty. I'll wait.,……そうですか。未完成は私の専門ですから、待ちましょう。
 Choice/d3a032/text,모델료는 따로예요.,Modeling fees are separate.,モデル料は別料金です。
 Text/d3a033/text,그럼 평생 갚아 나가겠습니다.,Then I'll pay it off for the rest of my life.,では、一生かけてお支払いしましょう。
+Text/d3w001/text,"검은 열쇠에 맞는 문은 객실 층 어디에도 없었다. 열쇠가 저절로 손바닥 위에서 돌아, 프런트 뒤편 벽을 가리켰다. 벽지의 덩굴무늬 사이에, 손잡이 하나.","No door on any guest floor fit the black key. The key turned by itself on my palm and pointed to the wall behind the front desk. Among the vines of the wallpaper, a single doorknob.",黒い鍵に合う扉は、客室階のどこにもなかった。鍵が手のひらの上でひとりでに回り、フロントの裏の壁を指した。壁紙の蔓模様のあいだに、ドアノブがひとつ。
+Text/d3w002/text,"문 너머는 서재였다. 천장까지 닿는 책장, 꺼진 벽난로, 그리고 수십 개의 창문. 창문마다 다른 밤 풍경이 비치고 있었다.","Beyond the door was a study. Bookshelves to the ceiling, a cold fireplace, and dozens of windows. Each window showed a different night.",扉の向こうは書斎だった。天井まで届く本棚、火の消えた暖炉、そして何十もの窓。窓ごとに違う夜の景色が映っていた。
+Text/d3w003/text,"창가의 높은 등받이 의자에서, 누군가 일어섰다. 키가 컸다. 문틀에 머리가 닿을 만큼. 검은 연미복, 흰 장갑. 얼굴은 늘 등불이 닿지 않는 높이에 있었다.","From a high-backed chair by the window, someone rose. He was tall. Tall enough that his head would brush a doorframe. Black tailcoat, white gloves. His face was always at a height the lamplight couldn't reach.",窓辺の背もたれの高い椅子から、誰かが立ち上がった。背が高かった。扉の枠に頭が届くほど。黒い燕尾服、白い手袋。顔はいつも、灯りの届かない高さにあった。
+Text/d3w004/text,그리고 그의 발밑에는 그림자가 없었다.,And there was no shadow at his feet.,そして彼の足元には、影がなかった。
+Text/d3w005/text,"어서 오십시오, 앨리스 님. 호텔 아무르의 오너입니다. 전화로만 인사드려 송구했습니다.","Welcome, Miss Alice. I am the owner of Hotel Amour. Forgive me for greeting you only by telephone until now.",ようこそ、アリス様。ホテル・アムールのオーナーでございます。これまでお電話でしかご挨拶できず、失礼いたしました。
+Text/d3w006/text,"이 열쇠를 고르실 줄은 알고 있었습니다. 당신은 늘, 아무도 안 고르는 쪽을 고르셨으니까요.",I knew you would choose this key. You have always chosen the one no one else picks.,この鍵をお選びになることは、存じておりました。あなたはいつも、誰も選ばないほうをお選びになる。
+Choice/d3w007/text,…늘이요? 저를 아세요?,…Always? Do you know me?,……いつも？私を知ってるんですか。
+Text/d3w008/text,잘 압니다. 아마 당신보다도.,Very well. Perhaps better than you know yourself.,よく存じております。おそらく、あなたご自身よりも。
+Choice/d3w009/text,그림자가… 없으시네요.,You… don't have a shadow.,影が……ないんですね。
+Text/d3w010/text,…그 말을 두 번째로 들어 보는군요. 첫 번째도 당신이었습니다.,…This is the second time I've heard those words. The first time was also you.,……その言葉を聞くのは、二度目です。一度目も、あなたでした。
+Choice/d3w011/text,"담당 손님이 오너님이면, 시급은 더 주세요?","If my assigned guest is the owner, do I get paid more?",担当のお客様がオーナー様なら、時給は上がりますか。
+Text/d3w012/text,"세 배로 하지요. …당신은 여전히, 무서워해야 할 때 계산을 하시는군요.","Triple, then. …You still do arithmetic when you ought to be afraid.",三倍にいたしましょう。……あなたは相変わらず、怖がるべきときに計算をなさる。
+Text/d3w013/text,오늘 밤 이 방을 청소해 주십시오. 백 년 동안 아무도 들인 적 없는 방입니다.,"Tonight, please clean this room. No one has been let into it for a hundred years.",今夜はこの部屋を掃除してください。百年、誰も入れたことのない部屋です。
+Text/d3w014/text,"창문 하나하나에 먼지가 앉아 있었다. 닦을 때마다, 창 너머의 밤이 또렷해졌다. 그런데 이상했다. 비치는 곳마다 어딘가 익숙했다. 우리 동네 버스 정류장. 다니던 중학교 운동장. 편의점 뒷골목.","Dust lay on every window. Each time I wiped one, the night beyond grew clearer. But something was strange. Every place I saw was somehow familiar. The bus stop in my neighborhood. The field at my old middle school. The alley behind the convenience store.",窓のひとつひとつに埃が積もっていた。拭くたびに、窓の向こうの夜がくっきりしていった。でも、おかしかった。映る場所がどこも見覚えがあった。うちの近所のバス停。通っていた中学校の運動場。コンビニの裏路地。
+Text/d3w015/text,"가장 오래된 창문 앞에서 손이 멈췄다. 창밖은 비 내리는 놀이터였다. 그리고 유리 안쪽에, 커다란 손바닥 자국이 하나 찍혀 있었다. 오래 대고 있었던 것처럼 또렷하게.","I stopped at the oldest window. Outside was a playground in the rain. And on the inside of the glass was a large palm print, sharp and clear, as if a hand had rested there a long time.",いちばん古い窓の前で、手が止まった。窓の外は雨の降る公園だった。そしてガラスの内側に、大きな手のひらの跡がひとつ。長いあいだ押し当てていたように、くっきりと。
+Text/d3w016/text,"작업 지시서에는, 이번만은 오너가 아니라 내 글씨를 닮은 필체로 적혀 있었다. 놀이터 창문의 얼룩.","On the work order, this one time, the hand wasn't the owner's—it looked like my own: the stain on the playground window.",作業指示書には、このときだけオーナーではなく、私の字に似た筆跡で書かれていた。公園の窓の染み。
+Text/d3w017/text,"…그 창은, 닦지 않으셔도 됩니다.",…You needn't clean that window.,……その窓は、拭かなくてもかまいません。
+Text/d3w018/text,"걸레가 닿는 순간, 12년 전 밤 11시. 비 그친 놀이터. 그네에 열 살짜리 여자아이가 혼자 앉아 있었다. 오지 않는 아버지를 기다리면서.","The moment the cloth touched it: 11 p.m., twelve years ago. A playground after rain. A ten-year-old girl sat alone on a swing, waiting for a father who wasn't coming.",雑巾が触れた瞬間、十二年前の夜十一時。雨上がりの公園。ブランコに十歳の女の子がひとりで座っていた。来ない父親を待ちながら。
+Text/d3w019/text,나였다.,It was me.,私だった。
+Text/d3w020/text,가로등 아래에 키 큰 신사가 서 있었다. 아이는 무서워하지 않았다. 그의 발밑을 빤히 보다가 말했다. 아저씨는 그림자가 없네요. 그럼 같이 기다려요. 혼자 기다리면 무서우니까.,"A tall gentleman stood under the streetlight. The child wasn't afraid. She stared at his feet and said: Mister, you don't have a shadow. Then let's wait together. Waiting alone is scary.",街灯の下に背の高い紳士が立っていた。子どもは怖がらなかった。彼の足元をじっと見て、こう言った。おじさん、影がないね。じゃあ一緒に待とう。ひとりで待つのは怖いから。
+Text/d3w021/text,"그는 옆 그네에 앉았다. 그네가 그의 무게에 삐걱거렸다. 둘은 아침이 올 때까지 아무 말 없이 기다렸다. 아버지는 오지 않았다. 해가 뜨기 직전, 그는 사라졌다.","He sat on the swing beside her. It creaked under his weight. The two of them waited without a word until morning. Her father never came. Just before the sun rose, he vanished.",彼は隣のブランコに座った。ブランコが彼の重さにきしんだ。ふたりは朝が来るまで、何も言わずに待った。父親は来なかった。日が昇る直前、彼は消えた。
+Text/d3w022/text,"그날 밤부터, 그는 이 창으로 그 아이를 보았다. 매일 밤. 12년 동안.","From that night on, he watched the child through this window. Every night. For twelve years.",その夜から、彼はこの窓からその子を見ていた。毎晩。十二年間。
+Text/d3w023/text,"…보셨습니까. 저는 밤에만 존재합니다. 아침이 오면 사라지지요. 그래서 그날 이후로, 밤의 당신만 보아 왔습니다.","…So you've seen. I exist only at night. When morning comes, I vanish. And so, ever since that night, I have watched only the nighttime you.",……ご覧になりましたか。私は夜にしか存在しません。朝が来れば消えるのです。ですからあの夜以来、夜のあなただけを見てまいりました。
+Text/d3w024/text,"백 년 동안 나를 보고 도망치지 않은 사람은, 열 살의 당신 하나였습니다.","In a hundred years, the only one who saw me and didn't run was you, at ten.",百年のあいだ、私を見て逃げなかったのは、十歳のあなたひとりでした。
+Text/d3w025/text,얼룩을 어떻게 할까.,What to do with the stain?,染みをどうしよう。
+Choice/d3w026/text,지운다.,Wipe it away.,拭き取る。
+Text/d3w027/text,"손바닥 자국이 걸레에 지워졌다. 창 너머 놀이터가 선명해졌다. 막을 것 하나 없이, 아주 가까이.","The palm print wiped away under the cloth. The playground beyond the glass grew vivid. Close, with nothing in between.",手のひらの跡が雑巾で消えた。窓の向こうの公園がくっきりした。遮るものもなく、すぐそこに。
+Text/d3w028/text,…이제 유리 한 장 사이도 없군요. 당신과 나 사이에.,…Now not even a pane of glass stands between us.,……これでガラス一枚の隔たりもなくなりましたね。あなたと私のあいだに。
+Choice/d3w029/text,돌려준다. 이건 아저씨가 그날 밤 같이 기다려 준 자국이니까.,Give it back. This is the mark of him waiting with me that night.,返す。これはおじさんがあの夜、一緒に待ってくれた跡だから。
+Text/d3w030/text,"걸레를 거두고, 그 큰 손바닥 자국 옆에 내 손바닥을 대 보았다. 절반 크기였다. 열 살 때는 더 작았겠지.","I drew back the cloth and laid my palm beside the big print. Half its size. At ten, it would have been even smaller.",雑巾を下げて、大きな手のひらの跡の隣に自分の手のひらを当ててみた。半分の大きさだった。十歳のときはもっと小さかっただろう。
+Text/d3w031/text,…….,……,……
+Text/d3w032/text,"지우지 않으시는군요. 보는 쪽의 흔적을. …보이는 쪽은 보통, 그것부터 지우고 싶어 하는데.",You don't erase it. The mark of the one who watches. …The one being watched usually wants that gone first.,消さないのですね。見ていた側の痕跡を。……見られていた側は普通、まずそれを消したがるものですが。
+Text/d3w033/text,…나의 앨리스.,…My Alice.,……私のアリス。
+Text/d3w034/text,"명찰의 이름이었다. 그런데 그 앞에 붙은 한 마디가, 명찰보다 무거웠다.",It was the name on my nametag. But the one word in front of it weighed more than the nametag.,名札の名前だった。けれどその前についたひと言が、名札より重かった。
+Text/d3w035/text,"부탁이 있습니다. 6시까지, 이 창 앞에서 등을 보이지 말아 주십시오. 오늘은 유리 너머가 아니라, 이쪽에서 보고 싶습니다.","I have a request. Until six, please don't turn your back to this window. Tonight I'd like to watch you from this side, not through the glass.",お願いがございます。六時まで、この窓の前で背を向けないでください。今夜はガラス越しではなく、こちら側から見ていたいのです。
+Choice/d3w036/text,5시 반까지만요. 그다음엔 가야 해요.,Until five-thirty. Then I have to go.,五時半までです。そのあとは帰らないと。
+Text/d3w037/text,"5시 반. 당신다운 시각입니다. …12년 동안, 당신은 늘 5시 반에 불을 껐지요.","Five-thirty. A very you hour. …For twelve years, you always turned off your light at five-thirty.",五時半。あなたらしい時刻です。……十二年、あなたはいつも五時半に灯りを消していらした。
+Choice/d3w038/text,…보는 건 괜찮아요. 오늘은 저도 볼게요.,…Watching is fine. Tonight I'll watch too.,……見るのはかまいません。今夜は私も見ます。
+Text/d3w039/text,"당신도, 보신다고요. 나를.","You'll watch, too. Me.",あなたも、ご覧になると。私を。
+Text/d3w040/text,"등불이 닿지 않는 높이에서, 그가 아주 조금 몸을 숙였다. 얼굴이 보일 듯 말 듯했다.","From that height the lamplight couldn't reach, he bent down just a little. His face almost came into view.",灯りの届かない高さから、彼がほんの少し身をかがめた。顔が見えそうで、見えなかった。
+Choice/d3w041/text,보는 값은 따로예요. 시간당.,Watching costs extra. By the hour.,見るのは別料金です。時間制で。
+Text/d3w042/text,그럼 12년 치를 정산해 드려야겠군요. 호텔을 통째로 드려도 모자라겠습니다.,Then I owe you twelve years' worth. Handing over the entire hotel wouldn't cover it.,では十二年分を精算せねばなりませんね。ホテルを丸ごと差し上げても足りないでしょう。
 Text/d3s001/text,로비로 내려가는 비상계단. 세 번째 층계참에 손전등 불빛이 서 있었다.,The emergency stairs down to the lobby. A flashlight beam stood waiting on the third landing.,ロビーへ下りる非常階段。三つ目の踊り場に、懐中電灯の光が立っていた。
 Text/d3s002/text,"순찰 중이야. 늦지 않게 내려가, 꼬맹이. 여긴 내가 비춰 줄게.","Doing my rounds. Get down before it's late, kid. I'll light the way.",見回り中だ。遅れないうちに下りな、ちび。ここは俺が照らしてやる。
 Text/d3s003/text,불빛이 내 얼굴에 닿았다. 사장님이 그대로 굳었다. 손전등이 흔들려 벽에 날개 같은 그림자가 크게 일렁였다.,"The beam touched my face. The manager froze where he stood. The flashlight wavered, and a shadow like great wings swelled across the wall.",光が私の顔に当たった。支配人はそのまま固まった。懐中電灯が揺れ、壁に翼のような影が大きく揺らめいた。
@@ -565,6 +609,7 @@ Text/d3e023/text,〈앨리〉 아침 먹기로 했잖아. 〈앨리〉 …예약
 Text/d3e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
 Text/d3m001/text,첫차에서 앨리의 숙제를 생각했다. 하고 싶은 것.,"On the first train, I thought about Ally's homework. Something I want.",始発の中で、アリーの宿題のことを考えた。したいこと。
 Text/d3m002/text,"관객석에 앉아 끝까지 보는 것. 누군가의 공연을, 누군가의 인생을. 그런 생각이 들었다.",To sit in a seat and watch to the end. Someone's show. Someone's life. That was the thought that came.,客席に座って、最後まで見ること。誰かの公演を、誰かの人生を。そんなことを思った。
+Text/d3m009/text,"누군가와 같이 아침을 기다리는 것. 열 살의 그날 밤처럼. 이번엔, 해가 뜰 때까지.","Waiting for morning with someone. Like that night when I was ten. Only this time, until the sun comes up.",誰かと一緒に朝を待つこと。十歳のあの夜みたいに。今度は、日が昇るまで。
 Text/d3m004/text,끝까지 듣는 것. 미완성인 곡의 다음 소절이 어떤 소리인지.,Listening to the end. Hearing what the next bar of an unfinished piece sounds like.,最後まで聴くこと。未完成の曲の次の小節が、どんな音なのか。
 Text/d3m005/text,내일 같은 시간에 누군가를 만나는 것. 그리고 그 약속을 지키는 것.,Meeting someone tomorrow at the same time. And keeping that promise.,明日、同じ時間に誰かに会うこと。そして、その約束を守ること。
 Text/d3m006/text,〈나〉 숙제 했어. 하고 싶은 거 하나 생겼어.,〈Me〉 did the homework. there's one thing I want now.,〈私〉 宿題やった。したいことひとつできた。
@@ -674,6 +719,111 @@ Text/d4jm003/text,"주머니에 조커 카드가 한 장 더 들어 있었다. �
 Text/d4jm004/text,〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시.,"〈Ally〉 still on for breakfast, right? 〈Me〉 yeah. 7.",〈アリー〉 今日朝ごはん食べるんだよね？ 〈私〉 うん。七時。
 Text/d4jm005/text,"편의점 앞 벤치. 앨리가 샌드위치를 내밀다 말고 내 얼굴을 빤히 봤다. ‘너 입가에 뭐 묻었어. 립스틱? 웃는 모양으로?’ 나는 대답 대신, 아주 조금 입꼬리를 올려 보았다. 내가 정한 만큼만.","The bench outside the store. Ally started to hand me a sandwich, then stared at my face. ""You've got something by your mouth. Lipstick? In a smile shape?"" Instead of answering, I lifted the corners of my mouth, just a little. Only as much as I decided.",コンビニ前のベンチ。アリーはサンドイッチを差し出しかけて、私の顔をじっと見た。「口のとこ、何かついてるよ。口紅？笑った形に？」私は返事の代わりに、ほんの少しだけ口角を上げてみた。自分で決めた分だけ。
 Text/d4jm006/text,"— 넷째 밤, 끝.","— The fourth night, end.",——四日目の夜、了。
+Text/d4w001/text,"오후 세 시. 버스 창에 비친 내 얼굴 뒤로, 키 큰 그림자가 서 있었다. 돌아보니 아무도 없었다. 다시 창을 보니, 그림자도 없었다.","Three in the afternoon. In the bus window, behind my reflected face, a tall shape was standing. When I turned around, no one was there. When I looked back at the window, the shape was gone too.",午後三時。バスの窓に映った私の顔の後ろに、背の高い影が立っていた。振り返ると誰もいなかった。もう一度窓を見ると、影もいなかった。
+Text/d4w002/text,낮에는 없다고 했다. 밤에만 존재한다고. 그런데 지금은 오후 세 시였다.,He'd said he didn't exist in daylight. Only at night. But it was three in the afternoon.,昼間はいないと言っていた。夜にしか存在しないと。なのに今は午後三時だった。
+Text/d4w003/text,〈은행〉 상환일이 이틀 남았습니다.,〈Bank〉 Your repayment is due in two days.,〈銀行〉 ご返済日まであと二日です。
+Text/d4w004/text,〈앨리〉 야 아까 편의점 앞에서 너 봤는데 뒤에 엄청 키 큰 사람 있었지? 일행이야? 사진 찍었는데 너밖에 안 나와. 뭐임,"〈Ally〉 hey I saw you outside the store earlier, there was a super tall guy behind you right? is he with you? I took a pic but only you showed up. wtf",〈アリー〉 ねえさっきコンビニの前であんた見たけど、後ろにめっちゃ背の高い人いたよね？連れ？写真撮ったらあんたしか写ってない。なにこれ
+Choice/d4w005/text,〈나〉 …일하는 곳 사장님일 거야. 아마.,〈Me〉 …probably the owner from work. I think.,〈私〉 ……たぶん職場のオーナーだと思う。たぶん。
+Text/d4w006/text,〈앨리〉 사장님이 낮에 직원을 따라다녀? 그거 신고해야 되는 거 아님? 〈앨리〉 …농담 아니고 조심해.,〈Ally〉 the owner follows his employees around in the daytime? isn't that report-to-the-police territory? 〈Ally〉 …not joking. be careful.,〈アリー〉 オーナーが昼間に従業員つけ回してんの？それ通報案件じゃない？ 〈アリー〉 ……冗談じゃなくて、気をつけて。
+Choice/d4w007/text,〈나〉 아무도 없었어. 잘못 봤겠지.,〈Me〉 there was no one. you must've seen wrong.,〈私〉 誰もいなかったよ。見間違いでしょ。
+Text/d4w008/text,〈앨리〉 그래? 그럼 다행이고. 무슨 일 있으면 바로 전화해. 진짜로.,〈Ally〉 really? then good. call me right away if anything happens. seriously.,〈アリー〉 そう？ならいいけど。何かあったらすぐ電話して。ほんとに。
+Choice/d4w009/text,〈나〉 그 사진 지우지 말고 보내 줘.,〈Me〉 don't delete that pic. send it to me.,〈私〉 その写真、消さないで送って。
+Text/d4w010/text,"사진이 왔다. 편의점 앞의 나. 내 뒤의 유리문에만, 아주 희미하게, 흰 장갑 낀 손 하나가 비쳐 있었다. 내 어깨 바로 위에서 멈춘.","The picture came. Me, outside the store. Only in the glass door behind me, very faintly, the reflection of a white-gloved hand. Stopped just above my shoulder.",写真が届いた。コンビニの前の私。後ろのガラス戸にだけ、ごくかすかに、白い手袋をはめた手がひとつ映っていた。私の肩のすぐ上で止まった手が。
+Text/d4w011/text,"…너, 어제 검은 열쇠 골랐냐.","…You picked the black key yesterday, didn't you.",……お前、昨日黒い鍵を選んだのか。
+Text/d4w012/text,"그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일한 동안, 그 방에 들어간 앨리스는 하나도 없었다.","That's not a key. It's an invitation. The owner isn't a guest. He's the hotel itself. In all my years here, not one Alice has ever gone into that room.",あれは鍵じゃない、招待状だ。オーナーは客じゃない。このホテルそのものだ。俺がここで働いてきたあいだ、あの部屋に入ったアリスはひとりもいなかった。
+Text/d4w013/text,"그 사람이 왜 널 이 호텔로 불렀는지, 이제 알겠다. 시급 두 배짜리 구인 광고, 네 집 우편함에만 들어갔었지.","Now I know why he called you to this hotel. That double-pay job ad—it only went into your mailbox, didn't it.",あの人がなぜお前をこのホテルに呼んだのか、やっとわかった。時給二倍の求人広告、お前の家の郵便受けにしか入ってなかっただろう。
+Choice/d4w014/text,…저를 일부러 부른 거예요?,…He called me here on purpose?,……私をわざと呼んだんですか。
+Text/d4w015/text,그 사람이 하는 일 중에 우연은 없다. 수칙서 한 줄까지.,Nothing he does is an accident. Down to the last line of the rulebook.,あの人のすることに偶然はない。規則書の一行に至るまでな。
+Choice/d4w016/text,"그래도 그 사람, 저한테 나쁜 짓은 안 했어요.","Still, he hasn't done anything bad to me.",それでもあの人、私に悪いことはしてません。
+Text/d4w017/text,…아직은. 그 사람한테 '나쁜 짓'이라는 개념이 있는지도 모르겠다만.,"…Not yet. Though I'm not sure he even has a concept of ""bad.""",……今のところはな。あの人に「悪いこと」って概念があるのかも怪しいが。
+Choice/d4w018/text,그럼 시급 두 배는 진짜인 거죠?,"So the double pay is real, right?",じゃあ時給二倍は本当なんですよね？
+Text/d4w019/text,…그건 진짜다. 너는 참 끝까지 너다.,…That part's real. You really are yourself to the very end.,……それは本当だ。お前はほんとに最後までお前だな。
+Text/d4w020/text,하나만 기억해. 창문 앞에서 오래 서 있지 마라. 창은 그 사람 눈이다.,Remember one thing. Don't stand in front of windows for long. Windows are his eyes.,ひとつだけ覚えとけ。窓の前に長く立つな。窓はあの人の目だ。
+Text/d4w021/text,"댕——. 네 번째 자정. 로비가 뒤집히자, 프런트 뒤 벽의 문이 저절로 열려 있었다.","Dong——. The fourth midnight. When the lobby turned inside out, the door in the wall behind the front desk was already standing open.",ゴーン——。四度目の真夜中。ロビーが裏返ると、フロントの裏の壁の扉がひとりでに開いていた。
+Text/d4w022/text,"서재의 창문들이 모두 커튼으로 가려져 있었다. 책장 대신, 벽 한 면이 작은 서랍들로 가득했다. 서랍마다 놋쇠 명패. 10세. 11세. 12세. …22세.","All the study's windows were covered with curtains. Instead of bookshelves, one entire wall was filled with small drawers. A brass plate on each. Age 10. Age 11. Age 12. …Age 22.",書斎の窓はすべてカーテンで覆われていた。本棚の代わりに、壁一面が小さな引き出しで埋まっていた。引き出しごとに真鍮の名札。十歳。十一歳。十二歳。……二十二歳。
+Text/d4w023/text,"어서 오십시오, 앨리스 님. 오늘은 창을 가려 두었습니다. 지배인이 창 앞에 서지 말라고 했지요. 옳은 말입니다.","Welcome, Miss Alice. I've covered the windows tonight. The manager told you not to stand before them. He's quite right.",ようこそ、アリス様。今夜は窓を覆っておきました。支配人が窓の前に立つなと申したでしょう。もっともなことです。
+Text/d4w024/text,그는 그걸 어떻게 알았을까. 묻지 않아도 알 것 같았다.,How did he know that? I felt I knew without asking.,彼はどうしてそれを知っていたのだろう。聞かなくてもわかる気がした。
+Text/d4w025/text,오늘은 이 서랍들을 정리해 주십시오. 12년 치입니다. 당신이 잃어버린 것들이지요.,"Tonight, please put these drawers in order. Twelve years' worth. The things you lost.",今夜はこの引き出しを整理してください。十二年分です。あなたが失くしたものたちです。
+Text/d4w026/text,가장 아래 서랍을 열었다. 10세. 한 짝뿐인 털장갑. 놀이터에서 잃어버렸던. 11세. 반쯤 쓴 크레용. 12세. 버스 카드. 15세. 끊어진 머리끈.,I opened the bottom drawer. Age 10. A single knitted mitten. The one I lost at the playground. Age 11. A half-used crayon. Age 12. A bus card. Age 15. A snapped hair tie.,いちばん下の引き出しを開けた。十歳。片方だけの毛糸の手袋。公園で失くしたもの。十一歳。半分使ったクレヨン。十二歳。バスのカード。十五歳。切れた髪ゴム。
+Choice/d4w027/text,"…이거 전부, 제 거예요.",…All of this is mine.,……これ、全部私のです。
+Text/d4w028/text,"네. 당신이 두고 간 것들입니다. 버려진 것은 하나도 없습니다. 당신 것은, 하나도.",Yes. Things you left behind. Not one of them was thrown away. Nothing of yours. Not one thing.,はい。あなたが置いていったものです。捨てられたものはひとつもありません。あなたのものは、ひとつも。
+Choice/d4w029/text,(말없이 장갑을 손에 끼어 본다.),(Silently try the mitten on.),（黙って手袋をはめてみる。）
+Text/d4w030/text,"작았다. 손가락 끝까지 들어가지도 않았다. 그래도 따뜻했다. 12년 동안, 누가 계속 쥐고 있었던 것처럼.",It was small. My fingers didn't even reach the tips. But it was warm. As if someone had been holding it for twelve years.,小さかった。指先まで入らなかった。それでも温かかった。十二年のあいだ、誰かがずっと握っていたみたいに。
+Choice/d4w031/text,"이거 다 훔친 거면, 신고할 거예요.","If you stole all of this, I'm reporting you.",これ全部盗んだんなら、通報しますよ。
+Text/d4w032/text,"경찰이 밤에만 존재하는 신사를 체포할 수 있다면, 기꺼이. …훔친 것은 없습니다. 주운 것뿐입니다. 당신이 등 뒤에 떨어뜨린 것을.","If the police can arrest a gentleman who exists only at night, gladly. …I stole nothing. I only picked things up. Things you dropped behind you.",夜にしか存在しない紳士を警察が逮捕できるのなら、喜んで。……盗んだものはございません。拾っただけです。あなたが背後に落としたものを。
+Text/d4w033/text,"책상 위에 낡은 원고 뭉치가 있었다. 표지에 손글씨로. 수칙서, 초고. 넘겨 보니, 수칙마다 여백에 작은 메모가 달려 있었다.","On the desk lay an old bundle of manuscript pages. On the cover, by hand: The Rulebook, first draft. Leafing through, every rule had a small note in the margin.",机の上に古い原稿の束があった。表紙に手書きで、規則書・草稿。めくってみると、規則ごとに余白に小さなメモが添えられていた。
+Text/d4w034/text,[i]수칙 3. 손님이 권하는 음식은 한 입까지만. — 그 아이는 어릴 때 남이 준 걸 거절 못 하고 다 먹다가 탈이 났다.[/i],"[i]Rule 3. No more than one bite of food a guest offers. — As a child she could never refuse what people gave her, ate all of it, and fell ill.[/i]",[i]規則三。客が勧める食べ物はひと口まで。——あの子は幼い頃、人にもらったものを断れずに全部食べて、具合を悪くした。[/i]
+Text/d4w035/text,[i]수칙 1. 6시 종이 울리기 전에 반드시 로비로. — 그 아이는 아침에 혼자 남겨지는 걸 제일 무서워한다.[/i],"[i]Rule 1. Back to the lobby before the six o'clock bell, without fail. — What she fears most is being left alone in the morning.[/i]",[i]規則一。六時の鐘が鳴る前に必ずロビーへ。——あの子は、朝ひとり取り残されることを何より怖がる。[/i]
+Text/d4w036/text,"수칙서는 처음부터, 나 하나를 위해 쓰여 있었다.","The rulebook had been written, from the very start, for me alone.",規則書は最初から、私ひとりのために書かれていた。
+Text/d4w037/text,맨 위 서랍. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다.,"The top drawer. Age 17. When I opened it, the bottom of the drawer was black. Soot. On top of it, a half-burned sheet of paper. In my handwriting at seventeen.",いちばん上の引き出し。十七歳。開けると、引き出しの底が真っ黒だった。煤。その上に半分焼けた紙が一枚。十七歳の私の字だった。
+Text/d4w038/text,‘…누가 나 좀 봐 줬으면 좋겠다.’ 그 뒤는 타서 없었다.,"""…I wish someone would look at me."" The rest had burned away.",「……誰か、私を見てくれたらいいのに」その先は焼けてなかった。
+Text/d4w039/text,"작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 열일곱 서랍의 얼룩.","On the work order, in handwriting like my own: the stain in the seventeen drawer.",作業指示書には、私の字に似た筆跡で書かれていた。十七歳の引き出しの染み。
+Text/d4w040/text,"…그 서랍은, 열지 않으셨으면 했습니다.",…I had hoped you wouldn't open that drawer.,……その引き出しは、開けないでいただきたかった。
+Text/d4w041/text,"걸레가 닿는 순간, 5년 전 겨울밤. 편의점 뒷골목. 열일곱의 내가 쭈그려 앉아, 아무에게도 부치지 못할 편지에 라이터를 대고 있었다.","The moment the cloth touched it: a winter night five years ago. The alley behind the convenience store. Seventeen-year-old me crouched down, holding a lighter to a letter I could never send to anyone.",雑巾が触れた瞬間、五年前の冬の夜。コンビニの裏路地。十七歳の私がしゃがみ込み、誰にも出せない手紙にライターの火を当てていた。
+Text/d4w042/text,"그 골목의 빗물 웅덩이에, 키 큰 신사가 비쳐 있었다. 웅덩이 밖으로는 나올 수 없었다. 그는 유리와 물과 어둠 속에만 서 있을 수 있었으니까.","In a rain puddle in that alley, a tall gentleman was reflected. He couldn't step out of the puddle. He could only stand inside glass, water, and darkness.",その路地の水たまりに、背の高い紳士が映っていた。水たまりの外には出られなかった。彼はガラスと水と暗闇の中にしか立てなかったから。
+Text/d4w043/text,"편지가 다 타기 전에, 나는 울면서 자리를 떴다. 웅덩이 속의 그가 손을 뻗었다. 그리고 꺼져 가는 불씨 속에서, 반쯤 남은 종이를 건져 냈다. 장갑이 그을렸다.","Before the letter had burned all the way, I left, crying. The man in the puddle reached out. And from the dying embers, he rescued the half that remained. His glove was scorched.",手紙が燃えきる前に、私は泣きながらその場を離れた。水たまりの中の彼が手を伸ばした。そして消えかけた火の中から、半分残った紙をすくい上げた。手袋が焦げた。
+Text/d4w044/text,…보셨습니까. 당신이 봐 달라고 하셨습니다. 그래서 보았습니다. 그것뿐입니다.,…So you've seen. You asked for someone to look at you. So I looked. That is all.,……ご覧になりましたか。あなたが、見てほしいとおっしゃった。ですから見ました。それだけです。
+Text/d4w045/text,"그 편지는 아무에게도 부치지 않았지요. 그래서 제가 받기로 했습니다. 수신인 없는 편지는, 보는 사람이 받는 것이니까.",You never sent that letter to anyone. So I decided to receive it. A letter with no addressee belongs to whoever is watching.,あの手紙は、誰にも出さなかった。ですから私が受け取ることにしたのです。宛名のない手紙は、見ている者が受け取るものですから。
+Text/d4w046/text,얼룩을 어떻게 할까.,What to do with the stain?,染みをどうしよう。
+Choice/d4w047/text,지운다.,Wipe it away.,拭き取る。
+Text/d4w048/text,"그을음이 걸레에 묻어 나왔다. 서랍 바닥은 새것처럼 하얘졌다. 반쯤 탄 편지만, 그 위에 덩그러니 남았다.","The soot came away on the cloth. The bottom of the drawer turned white as new. Only the half-burned letter was left, sitting there alone.",煤は雑巾に移って取れた。引き出しの底は新品のように白くなった。半分焼けた手紙だけが、その上にぽつんと残った。
+Text/d4w049/text,"깨끗해졌군요. 이제 이 서랍에는, 앞으로의 당신만 들어가면 됩니다. 23세, 24세, …영원히.","It's clean. Now this drawer need only hold the you yet to come. Age 23, age 24, …forever.",きれいになりました。これでこの引き出しには、これからのあなただけを入れればいい。二十三歳、二十四歳、……永遠に。
+Choice/d4w050/text,돌려준다. 이건 그때의 내가 진심이었던 흔적이니까.,Give it back. This is the mark of how much I meant it back then.,返す。これはあのときの私が本気だった跡だから。
+Text/d4w051/text,"걸레를 거두고, 반쯤 탄 편지를 집어 들었다. 그리고 남은 여백에, 볼펜으로 한 줄을 더 적었다. ‘봐 줘서 고마워요. 근데 이제는 몰래 말고, 앞에서 봐요.’","I put the cloth away and picked up the half-burned letter. In the margin that remained, I added one more line in ballpoint. ""Thank you for looking. But from now on, not in secret. Look at me to my face.""",雑巾を下げ、半分焼けた手紙を手に取った。そして残った余白に、ボールペンでもう一行書き足した。「見ていてくれてありがとう。でもこれからは、こっそりじゃなくて、正面から見て」
+Text/d4w052/text,…….,……,……
+Text/d4w053/text,"앞에서. …제 얼굴은, 등불이 닿지 않는 곳에 있습니다. 보시면 도망치실 겁니다.","To your face. …My face is somewhere the lamplight doesn't reach. If you saw it, you'd run.",正面から。……私の顔は、灯りの届かないところにございます。ご覧になれば、お逃げになるでしょう。
+Text/d4w054/text,‘열 살 때도 안 도망쳤어요.’,"""I didn't run when I was ten.""",「十歳のときも逃げませんでした」
+Text/d4w055/text,"그는 한참 대답하지 않았다. 흰 장갑 끝이, 아주 조금 떨렸다.","He didn't answer for a long time. The tips of his white gloves trembled, very slightly.",彼は長いあいだ答えなかった。白い手袋の先が、ほんの少し震えていた。
+Text/d4w056/text,…나의 앨리스.,…My Alice.,……私のアリス。
+Text/d4w057/text,"이번엔 확실히 들었다. 다정하게, 그리고 서랍을 닫듯이.","This time I heard it clearly. Tenderly, and like a drawer sliding shut.",今度ははっきり聞こえた。優しく、そして引き出しを閉めるように。
+Text/d4w058/text,"— 그 순간, 서랍장 전체에서 목소리가 울렸다. 그는 움직이지 않았다.","— In that moment, a voice rang out from the whole wall of drawers. He didn't move.",——その瞬間、引き出しの壁全体から声が響いた。彼は動かなかった。
+Text/d4w059/text,[i]서랍이 하나 남았다. 22세 다음 칸. 그 아이가 통째로 들어갈 만큼 큰.[/i],[i]One drawer remains. The one after Age 22. Large enough for her to fit inside entirely.[/i],[i]引き出しがひとつ残っている。二十二歳の次の段。あの子がまるごと入るほど大きな。[/i]
+Text/d4w060/text,"[i]…아니. 그건 보는 것이 아니라 가두는 것이다. 그런데 왜, 이렇게 안심이 되는가.[/i]","[i]…No. That isn't watching, it's caging. So why does it feel so safe?[/i]",[i]……いや。それは見ることではない、閉じ込めることだ。なのに、どうしてこんなに安堵するのか。[/i]
+Text/d4w061/text,그가 서랍 하나를 조용히 닫았다. 평소와 똑같이 정중한 몸짓으로. 방금 그 목소리가 서랍 닫히는 소리였던 것처럼.,"He quietly closed a drawer, with his usual courteous movement. As if that voice had only been the sound of a drawer closing.",彼が引き出しをひとつ静かに閉めた。いつもと同じ丁寧な所作で。今の声が、引き出しの閉まる音だったかのように。
+Text/d4w062/text,"제안이 하나 있습니다. 당신의 대출, 제가 전부 갚아 드리지요. 아버지께서 남기신 것까지.",I have a proposal. Your loan—I'll pay all of it off. Even what your father left you.,ひとつご提案がございます。あなたのローン、私がすべてお返しいたしましょう。お父上が残されたものまで。
+Text/d4w063/text,"대신, 이 호텔에 머무르십시오. 바깥의 아침은 당신에게 빚만 남겼습니다. 여기에는 빚이 없습니다. 아침도 없지만.","In exchange, stay in this hotel. The mornings outside have left you nothing but debt. There is no debt here. No morning, either.",その代わり、このホテルにお留まりください。外の朝は、あなたに借金しか残さなかった。ここには借金はございません。朝もございませんが。
+Choice/d4w064/text,거절할게요. 제 빚은 제가 갚아요.,I'll pass. I'll pay my own debts.,お断りします。私の借金は、私が返します。
+Text/d4w065/text,"…그렇게 말씀하실 줄 알았습니다. 열네 살 때, 아르바이트비를 처음 받던 날도 그런 얼굴이었지요.","…I knew you'd say that. You wore that same face at fourteen, the day you got your first part-time paycheck.",……そうおっしゃると思っておりました。十四歳で初めてアルバイト代を受け取った日も、同じお顔をなさっていた。
+Choice/d4w066/text,…생각해 볼게요.,…I'll think about it.,……考えておきます。
+Text/d4w067/text,"천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.","Take your time. In this hotel, there is always enough time.",ごゆっくりお考えください。このホテルでは、時間はいつでも十分にございますから。
+Text/d4w068/text,그 말이 이상하게 달았다. 마지막 남은 빚을 다 갚은 날의 꿈처럼.,The words were strangely sweet. Like a dream of the day the last debt is paid off.,その言葉は妙に甘かった。最後の借金を返し終えた日の夢のように。
+Choice/d4w069/text,그럼 이자는 몇 퍼센트예요?,So what's the interest rate?,じゃあ利息は何パーセントですか。
+Text/d4w070/text,이자….,Interest….,利息……。
+Text/d4w071/text,"…0퍼센트입니다. 대신 원금 상환은, 영원히 불가능하지요. 당신은 정말, 무서워해야 할 때 계산을 하시는군요.",…Zero percent. Though repaying the principal would be forever impossible. You truly do arithmetic when you ought to be afraid.,……〇パーセントです。その代わり元金の返済は、永遠に不可能ですが。あなたは本当に、怖がるべきときに計算をなさる。
+Text/d4w072/text,하나만 여쭈어도 되겠습니까. 12년 동안 묻고 싶었던 것입니다.,May I ask you one thing? Something I've wanted to ask for twelve years.,ひとつお尋ねしてもよろしいですか。十二年、お聞きしたかったことです。
+Text/d4w073/text,"6시가 지나면, 저는 당신을 볼 수 없습니다. 아침의 당신은, 어떤 얼굴입니까.","After six, I can't see you. What does the morning you look like?",六時を過ぎれば、私はあなたを見ることができません。朝のあなたは、どんなお顔をなさっているのですか。
+Choice/d4w074/text,"졸린 얼굴이요. 그리고 7시에 친구 만나면, 조금 웃어요.","A sleepy face. And when I meet my friend at seven, I smile a little.",眠そうな顔です。それで七時に友達に会うと、ちょっと笑います。
+Text/d4w075/text,"웃으십니까. 아침에. …밤의 당신은, 12년 동안 거의 웃지 않으셨습니다.","You smile. In the morning. …The nighttime you hardly ever smiled, in twelve years.",笑われるのですか。朝に。……夜のあなたは、十二年のあいだほとんど笑われなかった。
+Text/d4w076/text,"다행입니다. 제가 볼 수 없는 곳에, 그런 얼굴이 있어서.",I'm glad. That such a face exists somewhere I can't see.,よかった。私の見られないところに、そんなお顔があって。
+Choice/d4w077/text,밤이랑 똑같아요. 별로 다를 거 없어요.,Same as at night. Not much different.,夜と同じです。たいして変わりません。
+Text/d4w078/text,"…그렇다면, 아침은 필요 없겠군요. 밤만으로 충분하지 않겠습니까.","…Then you don't need the morning, do you. Wouldn't night be enough?",……でしたら、朝は要りませんね。夜だけで十分ではありませんか。
+Text/d4w079/text,그 말이 이상하게 달았다. 끝나지 않는 밤처럼.,The words were strangely sweet. Like a night that never ends.,その言葉は妙に甘かった。終わらない夜のように。
+Choice/d4w080/text,궁금하면 사진 보내 드릴까요?,"Want me to send you a photo, if you're curious?",気になるなら、写真送りましょうか。
+Text/d4w081/text,"사진…. 저는 사진에 찍히지 않지만, 사진을 볼 수는 있을까요. 시도해 본 적이 없습니다.",A photograph…. I don't show up in photographs. But I wonder if I can see one. I've never tried.,写真……。私は写真には写りませんが、写真を見ることはできるのでしょうか。試したことがございません。
+Text/d4w082/text,…받아 보고 싶군요. 아침의 당신을. 그런 날이 온다면.,…I'd like to receive it. The morning you. If such a day ever comes.,……受け取ってみたいですね。朝のあなたを。そんな日が来るのなら。
+Text/d4w083/text,"비상계단의 창문마다, 키 큰 그림자가 한 층씩 나를 따라 내려왔다. 무섭지는 않았다. 열 살 때처럼.","In every window of the emergency stairs, a tall shape followed me down, one floor at a time. I wasn't scared. Like when I was ten.",非常階段の窓ごとに、背の高い影が一階ずつ私についてきた。怖くはなかった。十歳のときのように。
+Text/d4w084/text,"창문 앞에서 오래 서 있지 말 것. 사장님의 말이 떠올라, 걸음을 서둘렀다.","Don't stand in front of windows for long. Remembering the manager's words, I hurried my steps.",窓の前に長く立たないこと。支配人の言葉を思い出して、足を速めた。
+Text/d4wh030/text,"다섯 시 반이 넘었다. 계단참의 창문 속에서, 흰 장갑이 손짓하고 있었다. 이쪽으로 오면, 아침 같은 건 오지 않는다고.","It was past five-thirty. In the landing window, a white glove was beckoning. Come this way, and morning will never come.",五時半を過ぎていた。踊り場の窓の中で、白い手袋が手招きしていた。こちらへ来れば、朝なんて来ないと。
+Choice/d4wh031/text,창을 보지 않고 로비로 달린다.,Run for the lobby without looking at the window.,窓を見ずにロビーへ走る。
+Choice/d4wh032/text,…창 앞에 잠깐 선다.,"…Stop in front of the window, just for a moment.",……窓の前に少しだけ立つ。
+Text/d4we001/text,왔냐. 창문은 안 봤지.,You made it. You didn't look at the windows.,来たか。窓は見なかったな。
+Text/d4we002/text,"그 사람이 서랍을 보여 줬으면, 하나만 지켜라. 그 서랍에 네가 직접 뭘 넣지는 마. 네 손으로 넣은 건, 영영 못 돌려받는다.","If he's shown you his drawers, keep one rule. Never put anything in them yourself. What you put in with your own hands, you never get back.",あの人が引き出しを見せたなら、ひとつだけ守れ。その引き出しに自分で何かを入れるな。自分の手で入れたものは、二度と返ってこない。
+Text/d4we003/text,"여섯 번째 종. 로비의 모든 창문에서, 키 큰 그림자가 동시에 사라졌다.","The sixth bell. From every window in the lobby, the tall shape vanished at once.",六つ目の鐘。ロビーのすべての窓から、背の高い影が一斉に消えた。
+Text/d4we010/text,"다섯 번째 종에서, 계단참의 창문이 물처럼 일렁였다. 흰 장갑이 유리 밖으로 나와, 내 손목 바로 앞에서 멈췄다.","At the fifth bell, the landing window rippled like water. A white glove came out through the glass and stopped just short of my wrist.",五つ目の鐘で、踊り場の窓が水のように揺らいだ。白い手袋がガラスの外へ出てきて、私の手首のすぐ手前で止まった。
+Text/d4we011/text,"창 보지 말고 손 내밀어, 꼬맹이!","Don't look at the window, give me your hand, kid!",窓を見るな、手を出せ、ちび！
+Text/d4we012/text,"발톱이 내 손목을 낚아채는 순간, 흰 장갑은 유리 속으로 천천히 물러났다. 잡지 않았다. 잡을 수 있었는데도.","The moment the talons caught my wrist, the white glove withdrew slowly into the glass. It didn't grab me. Even though it could have.",鉤爪が私の手首をつかんだ瞬間、白い手袋はゆっくりとガラスの中へ退いた。つかまなかった。つかめたはずなのに。
+Text/d4we013/text,"…그 사람, 너를 안 잡더라. 잡을 수 있었는데. 그게 더 무섭다.",…He didn't grab you. He could have. That scares me more.,……あの人、お前をつかまなかったな。つかめたのに。そっちのほうが怖い。
+Text/d4we020/text,"다섯 번째 종을, 창문 앞에서 들었다. 유리 속의 그가 손을 내밀었다. 나는 그 손을 잡았다. 열 살 때처럼.","I heard the fifth bell standing at the window. In the glass, he held out his hand. I took it. Like when I was ten.",五つ目の鐘を、窓の前で聞いた。ガラスの中の彼が手を差し出した。私はその手を取った。十歳のときのように。
+Text/d4we021/text,"여섯 번째 종이 울렸을 때, 나는 유리의 안쪽에 있었다. 바깥의 아침이, 창문 너머 풍경이 되었다.","When the sixth bell rang, I was on the inside of the glass. The morning outside had become a view beyond a window.",六つ目の鐘が鳴ったとき、私はガラスの内側にいた。外の朝が、窓の向こうの景色になっていた。
+Text/d4we022/text,"아침. 서재의 서랍장에 서랍이 하나 늘었다. 놋쇠 명패. 22세, 영원히.","Morning. The wall of drawers in the study had gained one more. A brass plate: Age 22, forever.",朝。書斎の引き出しの壁に、引き出しがひとつ増えた。真鍮の名札。二十二歳、永遠に。
+Text/d4we023/text,〈앨리〉 조심하라고 했잖아. 〈앨리〉 …야.,〈Ally〉 I told you to be careful. 〈Ally〉 …hey.,〈アリー〉 気をつけてって言ったじゃん。 〈アリー〉 ……ねえ。
+Text/d4we024/text,— BAD END · 마지막 서랍,— BAD END · The Last Drawer,——BAD END・最後の引き出し
+Text/d4wm001/text,첫차 창문에 내 얼굴이 비쳤다. 그 뒤에는 아무도 없었다. 해가 떴으니까.,My face was reflected in the first train's window. No one stood behind it. The sun was up.,始発の窓に私の顔が映った。その後ろには誰もいなかった。日が昇ったから。
+Text/d4wm002/text,"주머니에 반쯤 탄 편지가 들어 있었다. 내가 적은 한 줄 아래에, 단정한 필체로 답장이 있었다. ‘노력해 보겠습니다. 앞에서.’","The half-burned letter was in my pocket. Under the line I'd written was a reply, in neat handwriting: ""I shall try. To your face.""",ポケットに半分焼けた手紙が入っていた。私が書いた一行の下に、端正な筆跡で返事があった。「努力いたします。正面から」
+Text/d4wm003/text,"주머니에 한 짝뿐인 털장갑이 들어 있었다. 열 살 때 잃어버린 그것. 12년 만에 돌아왔는데, 이상하게 무서웠다.","A single knitted mitten was in my pocket. The one I lost at ten. It had come back after twelve years, and somehow that was frightening.",ポケットに片方だけの毛糸の手袋が入っていた。十歳のときに失くしたもの。十二年ぶりに戻ってきたのに、なぜか怖かった。
+Text/d4wm004/text,〈앨리〉 오늘 아침 먹는 거 맞지? 별일 없지? 〈나〉 응. 7시.,"〈Ally〉 still on for breakfast, right? you okay? 〈Me〉 yeah. 7.",〈アリー〉 今日朝ごはん食べるんだよね？何もない？ 〈私〉 うん。七時。
+Text/d4wm005/text,편의점 앞 벤치. 앨리가 샌드위치를 내밀며 내 얼굴을 살폈다. 나는 휴대폰 카메라로 아침의 내 얼굴을 한 장 찍었다. 받을 사람이 볼 수 있을지는 모르지만.,"The bench outside the store. Ally held out a sandwich, studying my face. I took one photo of my morning face with my phone. I didn't know if the one I meant it for could see it.",コンビニ前のベンチ。アリーがサンドイッチを差し出しながら私の顔をうかがった。私はスマホのカメラで、朝の自分の顔を一枚撮った。受け取る人が見られるかどうかは、わからないけれど。
+Text/d4wm006/text,"— 넷째 밤, 끝.","— The fourth night, end.",——四日目の夜、了。
 Text/d4p001/text,"오후 네 시. 설거지를 하다가 손이 멈췄다. 내가 흥얼거리고 있던 건, 끝나지 않는 그 소절이었다.",Four in the afternoon. My hands stopped in the dishwater. What I'd been humming was that phrase—the one that never ends.,午後四時。皿洗いの手が止まった。私が口ずさんでいたのは、あの終わらない小節だった。
 Text/d4p002/text,"마지막 음 직전에서 숨이 막혔다. 다음 음이 뭔지 알 것 같은데, 입이 거기서 멈췄다.","My breath caught just before the last note. I felt I knew what came next, but my mouth stopped there.",最後の音の直前で息が詰まった。次の音が何かわかる気がするのに、口がそこで止まった。
 Text/d4p003/text,〈은행〉 상환일이 이틀 남았습니다.,〈Bank〉 Your repayment is due in two days.,〈銀行〉 ご返済日まであと二日です。
@@ -1008,6 +1158,117 @@ Text/d5jm002/text,"그림 속 입가가, 아주 조금 웃는 모양으로 보�
 Text/d5jm003/text,"그림 속 여자는 여전히 문만 보고 있었다. 웃지도, 울지도 않고.",The woman in the painting was still only watching the door. Neither laughing nor crying.,絵の中の女は、相変わらず扉だけを見ていた。笑いも泣きもせずに。
 Text/d5jm004/text,"6시 59분. 앨리가 내 머리의 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 그 말에, 코끝이 간질간질했다.","6:59. Ally gave the pin in my hair a little tap. ""Cute. It suits you."" At that, the tip of my nose tickled.",六時五十九分。アリーが私の髪のピンを指でちょんとつついた。「かわいい。似合ってる」その言葉に、鼻の先がむずむずした。
 Text/d5jm005/text,"— 다섯째 밤, 끝.","— The fifth night, end.",——五日目の夜、了。
+Text/d5w001/text,오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다.,Two in the afternoon. I took the tin box out from the very back of the drawer. This box is all I have of my mother.,午後二時。引き出しのいちばん奥からブリキの箱を取り出した。母について私が持っているのは、この箱ひとつだけだ。
+Text/d5w002/text,"안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다.","Inside, a single hairpin with a red ribbon. I was told she pinned it in my hair when I was three, before she left for her night shift. She didn't come back that day.",中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に留めてくれたのだと聞いた。その日、母は帰ってこなかった。
+Text/d5w003/text,"아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다.",My father said she ran away. I grew up neither believing nor disbelieving him.,父は、母は逃げたのだと言った。私はその言葉を信じるでもなく、信じないでもなく育った。
+Choice/d5w004/text,오늘은 핀을 꽂고 나간다.,Wear the pin today.,今日はピンを留めて出かける。
+Text/d5w005/text,"거울 속의 나는 처음 보는 사람처럼 보였다. 이유는 모르겠다. 그냥, 오늘은 꽂고 싶었다.",The me in the mirror looked like a stranger. I don't know why. I just wanted to wear it today.,鏡の中の私は、初めて見る人のようだった。理由はわからない。ただ、今日は留めたかった。
+Choice/d5w006/text,주머니에 넣어 간다.,Put it in my pocket.,ポケットに入れていく。
+Text/d5w007/text,"핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다.","Inside my apron pocket, the pin clicked softly with every step.",ピンはエプロンのポケットの中で、歩くたびに小さくカチリと鳴った。
+Choice/d5w008/text,상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다.,Close the box and put it back. …Then take it out after all.,箱を閉じてしまい込む。……けれど結局、取り出す。
+Text/d5w009/text,서랍을 닫았다가 다시 열었다. 호텔이 나를 부르는 것 같은 기분이었다. 핀을 머리에 꽂았다.,"I shut the drawer, then opened it again. It felt like the hotel was calling me. I put the pin in my hair.",引き出しを閉めて、また開けた。ホテルに呼ばれているような気がした。ピンを髪に留めた。
+Text/d5w010/text,〈앨리〉 내일 7시 맞지? 이번 주 아침 연속 출석이다 너. 상 줘야 됨.,〈Ally〉 7 tomorrow right? perfect breakfast attendance this week. you deserve a prize.,〈アリー〉 明日7時でいいよね？今週の朝ごはん皆勤じゃん。賞あげなきゃ。
+Text/d5w011/text,〈나〉 상은 햄치즈로 줘.,〈Me〉 make the prize ham and cheese.,〈私〉 賞はハムチーズでお願い。
+Text/d5w012/text,"밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다.","11:40 p.m. As I was about to pass the Woman Who Watches the Door, I heard something drop behind me.",夜十一時四十分。扉を見る女の前を通り過ぎようとしたとき、背後で何かが落ちる音がした。
+Text/d5w013/text,"사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을.","The manager had dropped his ring of keys and was staring at the pin—in my hair, or in my hand if I'd pocketed it.",支配人が鍵の束を取り落としたまま、私の髪のピンを見ていた。ポケットに入れてきたのなら、手に握ったそれを。
+Text/d5w014/text,"…그 리본, 어디서 났냐.",…Where'd you get that ribbon?,……そのリボン、どこで手に入れた。
+Choice/d5w015/text,엄마 거예요. 얼굴도 기억 안 나지만.,It was my mother's. I don't even remember her face.,母のものです。顔も覚えていませんけど。
+Choice/d5w016/text,왜요? 사장님이 아는 물건이에요?,Why? Do you know it?,どうしてですか。支配人が知ってるものなんですか。
+Choice/d5w017/text,…그냥 싸구려 핀이에요.,…It's just a cheap pin.,……ただの安物のピンです。
+Text/d5w018/text,"…19년 전에도, 이 호텔에 앨리스가 하나 있었다. 빨간 리본 핀을 늘 앞치마에 꽂고 다녔지.","…Nineteen years ago, this hotel had an Alice too. She always wore a red ribbon pin on her apron.",……十九年前にも、このホテルにはアリスがひとりいた。赤いリボンのピンを、いつもエプロンに留めていた。
+Text/d5w019/text,"입만 열면 딸 얘기였다. 우리 애는 아침 7시에 일어나요, 그 전에 가야 해요. 매일 그 소리.","Every time she opened her mouth it was about her daughter. My kid wakes up at seven, I have to be home before then. Every single day.",口を開けば娘の話だった。うちの子は朝七時に起きるんです、その前に帰らなきゃ。毎日そればかり。
+Text/d5w020/text,"마지막 날 아침, 비상계단에서. …내가 그 손을 놓쳤다.","On her last morning, on the emergency stairs. …I lost my grip on her hand.",最後の朝、非常階段で。……俺が、その手を離した。
+Text/d5w021/text,그의 시선이 내 어깨 너머로 옮겨 갔다. 돌아보지 않아도 알았다. 문을 보는 여인.,His gaze moved past my shoulder. I didn't need to turn around to know. The Woman Who Watches the Door.,彼の視線が私の肩越しに移った。振り返らなくてもわかった。扉を見る女。
+Text/d5w022/text,"돌아보았다. 초상화 속 여자의 앞치마 가슴께에, 빨간 리본 끝이 아주 작게 그려져 있었다. 그리고 그 얼굴은—","I turned. On the chest of the woman's apron, the tip of a red ribbon was painted, very small. And her face—",振り返った。肖像画の女のエプロンの胸元に、赤いリボンの端がとても小さく描かれていた。そしてその顔は——
+Text/d5w023/text,매일 아침 거울에서 보던 얼굴이었다.,—was the face I saw in the mirror every morning.,——毎朝、鏡で見ていた顔だった。
+Choice/d5w024/text,…엄마?,…Mom?,……お母さん？
+Text/d5w025/text,목소리가 내 것 같지 않았다. 그림은 대답하지 않았다. 문만 보고 있었다. 7시 전에 돌아가야 하는 사람처럼.,"My voice didn't sound like mine. The painting didn't answer. It only watched the door, like someone who had to be home before seven.",声が自分のものじゃないみたいだった。絵は答えなかった。扉だけを見ていた。七時前に帰らなければならない人のように。
+Choice/d5w026/text,사장님. 왜 지금까지 말 안 했어요.,Boss. Why didn't you tell me until now?,支配人。どうして今まで黙ってたんですか。
+Text/d5w027/text,첫날 네 얼굴 보고 알았다. 그래서 더 말 못 했다. …비겁했지.,I knew the first night I saw your face. That's exactly why I couldn't say it. …Cowardly of me.,初日にお前の顔を見てわかった。だから余計に言えなかった。……卑怯だったな。
+Choice/d5w028/text,(아무 말 없이 초상화 앞에 선다.),(Stand before the portrait without a word.),（何も言わずに肖像画の前に立つ。）
+Text/d5w029/text,"수칙 6. 로비의 초상화 앞에서 걸음을 멈추지 말 것. 나는 멈췄다. 오너가 왜 그 수칙을 하필 둘째 날 만들었는지, 이제 알 것 같았다.","Rule 6. Don't stop walking in front of the lobby portrait. I stopped. I thought I finally understood why the owner made that rule on the second day, of all days.",規則六。ロビーの肖像画の前で足を止めないこと。私は止まった。オーナーがなぜよりによって二日目にその規則を作ったのか、今ならわかる気がした。
+Text/d5w030/text,"프런트 뒤로 가지 말라고 하고 싶다만, 넌 갈 거지.","I'd like to tell you not to go behind the front desk, but you're going anyway, aren't you.",フロントの裏へ行くなと言いたいが、お前は行くんだろう。
+Text/d5w031/text,"하나만. 6시 종이 울릴 때, 절대로 계단에 있지 마라.","Just one thing. When the six o'clock bell rings, don't you dare be on the stairs.",ひとつだけ。六時の鐘が鳴るとき、絶対に階段にいるな。
+Text/d5w032/text,"댕——. 다섯 번째 자정. 프런트 뒤의 문은, 오늘은 열려 있지 않았다. 대신 문 앞에 그가 서 있었다.","Dong——. The fifth midnight. Tonight the door behind the front desk wasn't open. Instead, he was standing in front of it.",ゴーン——。五度目の真夜中。フロントの裏の扉は、今夜は開いていなかった。代わりに、扉の前に彼が立っていた。
+Text/d5w033/text,"오셨습니까, 앨리스 님. 지배인에게 들으셨군요. 그 리본을 보면 압니다.","You've come, Miss Alice. The manager told you. I can tell from that ribbon.",いらっしゃいましたか、アリス様。支配人からお聞きになったのですね。そのリボンを見ればわかります。
+Text/d5w034/text,"오늘은 서재가 아니라, 이쪽으로 모시겠습니다. 당신이 보셔야 할 것이 있습니다.","Tonight I'll take you not to the study, but this way. There's something you need to see.",今夜は書斎ではなく、こちらへご案内いたします。あなたがご覧になるべきものがございます。
+Text/d5w035/text,"그가 프런트 뒤의 벽을 밀었다. 서재 안쪽 벽 한 칸이 미닫이처럼 열렸다. 그 너머에 나무틀에 씌운 캔버스의 뒷면이 보였다. 로비 쪽 벽에 걸린, 문을 보는 여인의 뒷면이었다.","He pushed on the wall behind the front desk. A section of the study's inner wall slid open like a panel. Beyond it was the back of a canvas stretched on a wooden frame. The back of the Woman Who Watches the Door, hanging on the lobby side.",彼がフロントの裏の壁を押した。書斎の奥の壁の一区画が、引き戸のように開いた。その向こうに、木枠に張られたキャンバスの裏側が見えた。ロビー側の壁に掛けられた、扉を見る女の裏側だった。
+Choice/d5w036/text,엄마를… 여기서 보고 있었어요?,You've been watching my mother… from here?,母を……ここから見ていたんですか。
+Text/d5w037/text,"19년 동안. 앞에서는 문을 보고, 뒤에서는 제가 보았습니다.","For nineteen years. From the front, she watched the door. From behind, I watched her.",十九年間。前からは彼女が扉を見て、後ろからは私が見ておりました。
+Choice/d5w038/text,(말없이 캔버스 뒷면에 손을 댄다.),(Lay my hand on the back of the canvas without a word.),（黙ってキャンバスの裏に手を当てる。）
+Text/d5w039/text,캔버스는 따뜻했다. 사람의 등처럼.,The canvas was warm. Like someone's back.,キャンバスは温かかった。人の背中のように。
+Choice/d5w040/text,"저랑 엄마를, 둘 다 몰래 본 거네요.",So you've been secretly watching both of us. Me and my mother.,私と母を、ふたりともこっそり見てたんですね。
+Text/d5w041/text,…네. 변명은 하지 않겠습니다.,…Yes. I won't make excuses.,……はい。弁解はいたしません。
+Text/d5w042/text,"캔버스 뒷면 한가운데에, 물감 얼룩이 있었다. 앞면에서 배어 나온 것 같은 붉은 자국. 숫자 7의 모양이었다.","In the center of the canvas's back was a paint stain. A red mark, as if it had soaked through from the front. In the shape of the number 7.",キャンバスの裏の真ん中に、絵の具の染みがあった。表から滲み出てきたような赤い跡。数字の7の形だった。
+Text/d5w043/text,"작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 초상화 뒷면의 얼룩.","On the work order, in handwriting like my own: the stain on the back of the portrait.",作業指示書には、私の字に似た筆跡で書かれていた。肖像画の裏の染み。
+Text/d5w044/text,"닦기 전에, 먼저 말씀드려야 할 것이 있습니다. 보시고 나서 들으시면, 저를 용서하실 것 같아서. 그건 공정하지 않습니다.","Before you clean it, there's something I must tell you. If you hear it after you've seen, I think you'd forgive me. That wouldn't be fair.",拭く前に、申し上げねばならないことがございます。ご覧になってからお聞きになれば、私を許してしまわれる気がして。それは公正ではありません。
+Text/d5w045/text,"19년 전 그 아침, 6시 종을 정각에 치라고 명한 것은 저였습니다.","Nineteen years ago, that morning, I was the one who ordered the six o'clock bell rung on the hour.",十九年前のあの朝、六時の鐘を定刻に鳴らせと命じたのは、私でした。
+Text/d5w046/text,"그날은 그녀의 마지막 출근이었습니다. 사표를 냈지요. 딸을 아침마다 보고 싶다고. …떠나는 것이 싫었습니다. 그 호텔에서 유일하게, 빈 프런트에 대고 좋은 아침이라고 인사하던 사람이었으니까.","It was her last day of work. She'd handed in her notice. She wanted to see her daughter every morning, she said. …I didn't want her to leave. She was the only one in the hotel who said good morning to the empty front desk.",あの日は彼女の最後の出勤日でした。辞表を出していたのです。毎朝娘の顔が見たいと。……去られるのが嫌でした。このホテルでただひとり、誰もいないフロントにおはようございますと挨拶していた人でしたから。
+Choice/d5w047/text,"…당신이, 엄마를.",…You. You did that to my mother.,……あなたが、母を。
+Text/d5w048/text,네. 제가 했습니다.,Yes. I did.,はい。私がいたしました。
+Choice/d5w049/text,"(아무 말 없이, 그를 똑바로 올려다본다.)","(Without a word, look straight up at him.)",（何も言わずに、彼をまっすぐ見上げる。）
+Text/d5w050/text,"등불이 닿지 않는 높이. 거기 있을 얼굴을, 나는 끝까지 올려다보았다. 그가 먼저 고개를 돌렸다.",At that height the lamplight couldn't reach. I kept looking up at the face that must be there. He was the one who looked away first.,灯りの届かない高さ。そこにあるはずの顔を、私は最後まで見上げた。先に顔を背けたのは、彼のほうだった。
+Text/d5w051/text,"걸레가 닿는 순간, 19년 전 새벽 6시. 비상계단. 앞치마를 두른 여자의 몸이, 발끝부터 물감으로 변해 가고 있었다.","The moment the cloth touched it: 6 a.m., nineteen years ago. The emergency stairs. A woman in an apron, turning into paint from her toes up.",雑巾が触れた瞬間、十九年前の明け方六時。非常階段。エプロン姿の女の体が、つま先から絵の具に変わっていくところだった。
+Text/d5w052/text,"계단참 창문 속에서 키 큰 신사가 그것을 보고 있었다. 여자는 창을 향해, 무섭지도 않은 얼굴로 말했다. 오너 님이죠. 맨날 빈 프런트에 계시던.","From inside the landing window, a tall gentleman was watching. The woman turned to the window and spoke, without a trace of fear: You're the owner, aren't you. You were always at the empty front desk.",踊り場の窓の中から、背の高い紳士がそれを見ていた。女は窓のほうを向き、少しも怖がらない顔で言った。オーナーさんでしょう。いつも誰もいないフロントにいらした。
+Text/d5w053/text,그 애한테 아침을 전해 줘요. 7시에 일어나는 애한테. 엄마가 못 가서 미안하다고.,Bring my child her mornings. The one who wakes at seven. Tell her I'm sorry Mom couldn't make it.,あの子に朝を届けてあげて。七時に起きる子に。お母さん、行けなくてごめんねって。
+Text/d5w054/text,"그는 아침에 나갈 수 없었다. 대신 7년 동안 유리와 물과 어둠 속을 건너는 법을 익혔다. 그리고 비 그친 놀이터에서, 그네에 앉은 열 살짜리를 찾아냈다.","He couldn't go out into the morning. Instead, over seven years, he learned to cross through glass and water and darkness. And at a playground after the rain, he found a ten-year-old sitting on a swing.",彼は朝には出られなかった。代わりに七年かけて、ガラスと水と暗闇の中を渡る術を覚えた。そして雨上がりの公園で、ブランコに座る十歳の子を見つけた。
+Text/d5w055/text,아침은 끝내 전하지 못했다. 그래서 밤마다 보았다. 전하지 못한 말을 대신하듯이. 12년 동안.,"He never managed to bring her the morning. So he watched her every night instead, as if to make up for the words he couldn't deliver. For twelve years.",朝はとうとう届けられなかった。だから毎晩見ていた。届けられなかった言葉の代わりのように。十二年間。
+Text/d5w056/text,"…그 7은, 그녀가 그림이 되면서 마지막으로 남긴 숫자입니다. 저는 아직도 그 약속을 지키지 못했습니다.",…That 7 is the last number she left as she became a painting. I still haven't kept that promise.,……その7は、彼女が絵になりながら最後に残した数字です。私はいまだに、その約束を果たせておりません。
+Text/d5w057/text,"아침을 전해 달라고 했는데, 저는 밤밖에 드릴 수 없었습니다. 그러다 어느새, 밤의 당신을 놓을 수 없게 되었습니다.","She asked me to bring you mornings, and all I could give you was night. And before I knew it, I couldn't let go of the nighttime you.",朝を届けてと言われたのに、私には夜しか差し上げられなかった。そうしているうちにいつの間にか、夜のあなたを手放せなくなっていたのです。
+Text/d5w058/text,얼룩을 어떻게 할까.,What to do with the stain?,染みをどうしよう。
+Choice/d5w059/text,지운다.,Wipe it away.,拭き取る。
+Text/d5w060/text,붉은 7이 걸레에 번져 사라졌다. 캔버스 뒷면은 그냥 천이 되었다. 약속 같은 건 적혀 있지 않은.,The red 7 smeared onto the cloth and was gone. The back of the canvas became just cloth. With no promise written on it.,赤い7は雑巾ににじんで消えた。キャンバスの裏は、ただの布になった。約束なんて書かれていない。
+Text/d5w061/text,"…지우셨군요. 그녀의 약속을. 그렇다면 이제 저는, 아침을 전할 필요가 없습니다.",…You've erased it. Her promise. Then I no longer need to bring you mornings.,……消されましたね。彼女の約束を。でしたらもう私は、朝を届ける必要はございません。
+Text/d5w062/text,밤만 드리면 되겠군요. 영원히.,I need only give you night. Forever.,夜だけを差し上げればよいのですね。永遠に。
+Choice/d5w063/text,돌려준다. 이건 엄마가 당신한테 맡긴 거니까.,Give it back. This is what my mother entrusted to you.,返す。これは母があなたに託したものだから。
+Text/d5w064/text,"걸레를 내렸다. 붉은 7 옆에, 손가락으로 먼지를 쓸어 작은 글씨를 하나 남겼다. 아직.","I lowered the cloth. Beside the red 7, I drew a small word in the dust with my finger. Not yet.",雑巾を下ろした。赤い7の横に、指で埃をなぞって小さな字をひとつ残した。まだ。
+Text/d5w065/text,"‘아직 안 늦었어요. 약속은, 지금부터 지키면 돼요. 저 아직 7시에 일어나니까.’","""It's not too late. You can start keeping the promise now. I still wake up at seven.""",「まだ遅くないです。約束は、今から守ればいいんです。私、まだ七時に起きてるから」
+Text/d5w066/text,…….,……,……
+Text/d5w067/text,저를 미워하셔야 합니다. 그런데 당신은 약속을 돌려주시는군요. 그녀와 똑같이. 빈 프런트에 인사하는 사람처럼.,You ought to hate me. And yet you give the promise back. Exactly like her. Like someone who says good morning to an empty front desk.,私を憎むべきなのです。なのにあなたは約束をお返しになる。彼女とまったく同じに。誰もいないフロントに挨拶をする人のように。
+Text/d5w068/text,"그녀의 얘기를 해 드릴까요. 저는 그녀의 얼굴을, 19년 동안 뒤에서만 보았습니다만.",Shall I tell you about her? Though for nineteen years I've only seen her face from behind.,彼女のお話をいたしましょうか。私は十九年、彼女の顔を後ろからしか見ておりませんが。
+Choice/d5w069/text,들려주세요. 전부요.,Tell me. Everything.,聞かせてください。全部。
+Text/d5w070/text,"출근할 때마다 프런트에 인사했습니다. 좋은 아침이에요, 아무도 안 계셔도요. 밤 11시 40분에. 아침이라고.","Every time she came in, she greeted the front desk. Good morning, even if no one's there. At 11:40 at night. Calling it morning.",出勤するたびに、フロントに挨拶しました。おはようございます、誰もいなくても。夜の十一時四十分に。朝だと。
+Text/d5w071/text,"그녀에게는 출근이 하루의 시작이었으니까요. 저는 백 년 동안, 그 인사를 받은 유일한 밤이었습니다.","For her, coming to work was the start of the day. In a hundred years, I was the only night that ever received that greeting.",彼女にとっては出勤が一日の始まりでしたから。私は百年のあいだで、その挨拶を受けた唯一の夜でした。
+Choice/d5w072/text,지금은 못 듣겠어요. 다음에요.,I can't hear it right now. Another time.,今は聞けません。また今度。
+Text/d5w073/text,…네. 다음에. 당신이 다음을 허락하신다면.,…Yes. Another time. If you'll allow me a next time.,……はい。また今度。あなたが次をお許しくださるなら。
+Choice/d5w074/text,엄마도 당신 그림자 없는 거 알았어요?,Did my mother know you didn't have a shadow?,母も、あなたに影がないって知ってたんですか。
+Text/d5w075/text,"알았습니다. 그래서 프런트 불을 늘 켜 두었지요. 그림자가 없어도, 불빛 속에 서 있으면 외롭지 않을 거라고.","She did. That's why she always left the front desk lamp on. Even without a shadow, she said, standing in the light might keep me from being lonely.",知っていました。だからフロントの灯りをいつもつけておいてくれたのです。影がなくても、灯りの中に立っていれば寂しくないだろうと。
+Text/d5w076/text,"…당신은 열 살 때, 같이 기다리자고 하셨지요. 모녀가, 같은 걸 주셨습니다.","…And you, at ten, said let's wait together. Mother and daughter gave me the same thing.",……あなたは十歳のとき、一緒に待とうとおっしゃった。母娘が、同じものをくださいました。
+Text/d5w077/text,"나의 앨리스. …아니, 오늘은 명찰로 부르지 않겠습니다.",My Alice. …No. Tonight I won't call you by your nametag.,私のアリス。……いいえ、今夜は名札でお呼びしません。
+Text/d5w078/text,{mc_name} 님.,Miss {mc_name}.,{mc_name}様。
+Text/d5w079/text,12년 동안 알고 있었을 이름이었다. 처음으로 소리 내어 불린 것뿐.,A name he must have known for twelve years. It was only the first time he'd said it out loud.,十二年間知っていたはずの名前だった。声に出して呼ばれたのが、初めてだっただけで。
+Text/d5w080/text,— 서재의 창문들이 일제히 덜컹거렸다. 그는 움직이지 않았다.,— Every window in the study rattled at once. He didn't move.,——書斎の窓が一斉にがたがたと鳴った。彼は動かなかった。
+Text/d5w081/text,[i]아침을 전해 달라고 했다. 하지만 아침이 오면 나는 사라진다. 그 아이도 떠난다.[/i],"[i]She asked me to bring the morning. But when morning comes, I vanish. And the child leaves.[/i]",[i]朝を届けてと言われた。だが朝が来れば私は消える。あの子も去っていく。[/i]
+Text/d5w082/text,"[i]그렇다면 아침을 오지 못하게 하면. 창을 전부 닫으면. 약속은 지키지 못해도, 그 아이는 남는다.[/i]","[i]Then I'll keep the morning from coming. Close every window. I won't keep the promise, but the child will stay.[/i]",[i]ならば朝を来させなければいい。窓をすべて閉めれば。約束は果たせなくとも、あの子は残る。[/i]
+Text/d5w083/text,"부탁이 있습니다. 6시가 가까워지면, 창문 앞에 서지 마십시오. 오늘 밤의 저는, 창을 닫고 싶어질지도 모릅니다.","I have a request. When six draws near, don't stand by a window. Tonight I might want to close them all.",お願いがございます。六時が近づいたら、窓の前に立たないでください。今夜の私は、窓を閉めたくなるかもしれません。
+Choice/d5w084/text,그럼 5시 반에 창 없는 계단으로 갈게요.,Then at five-thirty I'll take the stairs with no windows.,じゃあ五時半に、窓のない階段で行きます。
+Text/d5w085/text,"현명하십니다. 이번엔, 제가 등을 돌리고 있겠습니다.","Wise of you. This time, I'll keep my back turned.",賢明です。今度は、私が背を向けておりましょう。
+Choice/d5w086/text,닫아도 괜찮아요. 오늘은.,It's all right if you close them. Tonight.,閉めてもいいですよ。今夜は。
+Text/d5w087/text,"…그런 말씀은, 밤에게 하시면 안 됩니다. 영원히 아침을 가두게 되니까요.",…You mustn't say such things to the night. It will lock the morning away forever.,……そのようなことを、夜に言ってはいけません。永遠に朝を閉じ込めてしまいますから。
+Choice/d5w088/text,그럼 프런트 불은 켜 두세요. 엄마처럼.,Then leave the front desk lamp on. Like my mother did.,じゃあフロントの灯りはつけておいてください。母みたいに。
+Text/d5w089/text,"…19년 만에, 그 불을 켜겠습니다. 당신이 계단을 다 내려갈 때까지.","…For the first time in nineteen years, I'll light that lamp. Until you've reached the bottom of the stairs.",……十九年ぶりに、あの灯りをつけましょう。あなたが階段を下りきるまで。
+Text/d5w090/text,"비상계단. 엄마가 물감이 되어 간 계단. 창문마다 그의 그림자가 서 있었다. 오늘은, 등을 돌린 채로.","The emergency stairs. The stairs where my mother turned into paint. His shape stood in every window. Tonight, with its back turned.",非常階段。母が絵の具になっていった階段。窓ごとに彼の影が立っていた。今夜は、背を向けたまま。
+Text/d5wh030/text,다섯 시 반이 넘었다. 창문의 그림자들이 하나씩 이쪽으로 돌아서기 시작했다.,"It was past five-thirty. One by one, the shapes in the windows began to turn toward me.",五時半を過ぎていた。窓の影たちがひとつずつ、こちらへ振り向き始めた。
+Choice/d5wh031/text,창을 보지 않고 뛴다.,Run without looking at the windows.,窓を見ずに走る。
+Choice/d5wh032/text,…돌아선 그를 본다.,…Look at him as he turns around.,……振り向いた彼を見る。
+Text/d5we001/text,…왔냐. 계단에서 안 멈췄지.,…You made it. You didn't stop on the stairs.,……来たか。階段で止まらなかったな。
+Text/d5we002/text,…프런트 불이 켜져 있네. 19년 만이다. 그 사람이 켠 거냐.,…The front desk lamp is on. First time in nineteen years. Did he turn it on?,……フロントの灯りがついてる。十九年ぶりだ。あの人がつけたのか。
+Text/d5we003/text,"여섯 번째 종. 프런트의 작은 등불만, 종소리 속에서 끝까지 꺼지지 않았다.",The sixth bell. Only the small lamp at the front desk stayed lit to the very end of the ringing.,六つ目の鐘。フロントの小さな灯りだけが、鐘の音の中で最後まで消えなかった。
+Text/d5we010/text,"다섯 번째 종이 울렸을 때, 나는 아직 계단 위에 있었다. 발끝이 차가웠다. 물감처럼. 19년 전의 엄마처럼.","When the fifth bell rang, I was still on the stairs. My toes were cold. Like paint. Like my mother, nineteen years ago.",五つ目の鐘が鳴ったとき、私はまだ階段の上にいた。つま先が冷たかった。絵の具のように。十九年前の母のように。
+Text/d5we011/text,이번엔 안 놓친다!,Not this time! I'm not letting go!,今度は離さない！
+Text/d5we012/text,"발톱이 내 손목을 감쌌다. 계단참의 창문 속에서, 흰 장갑이 사장님의 날개를 아주 잠깐 밀어 주는 것이 보였다.","Talons closed around my wrist. In the landing window, I saw a white glove give the manager's wing a brief push.",鉤爪が私の手首を包んだ。踊り場の窓の中で、白い手袋が支配人の翼をほんの一瞬、押してやるのが見えた。
+Text/d5we013/text,"…잡았다. 이번엔, 잡았어. …이상하지. 등 뒤에서 누가 밀어 준 것 같았다.","…Got you. This time, I got you. …Strange. It felt like someone pushed me from behind.",……つかんだ。今度は、つかんだぞ。……妙だな。誰かに背中を押された気がした。
+Text/d5we020/text,"다섯 번째 종에서, 그를 보았다. 돌아선 그의 얼굴이 처음으로 등불 아래로 내려왔다. 거기에는—","At the fifth bell, I saw him. His face, turned toward me, came down into the lamplight for the first time. And there—",五つ目の鐘で、彼を見た。振り向いた彼の顔が、初めて灯りの下へ降りてきた。そこには——
+Text/d5we021/text,"창문이 있었다. 얼굴이 있어야 할 자리에, 수십 개의 창. 창마다 내가 비쳐 있었다. 열 살의 나, 열일곱의 나, 지금의 나. 그리고 그 창들이, 하나씩 닫혔다.","There were windows. Where a face should be, dozens of windows. Each one held me. Me at ten, me at seventeen, me now. And those windows began to close, one by one.",窓があった。顔があるべき場所に、何十もの窓。窓ごとに私が映っていた。十歳の私、十七歳の私、今の私。そしてその窓が、ひとつずつ閉じていった。
+Text/d5we022/text,"아침. 로비의 초상화가 하나 늘었다. 문을 보는 여인 옆에, 이번엔 문이 아니라 프런트 뒤의 벽을 보고 있는 또 한 사람. 빨간 리본 핀.","Morning. There was one more portrait in the lobby. Beside the Woman Who Watches the Door, another one—this one watching not the door but the wall behind the front desk. A red ribbon pin.",朝。ロビーの肖像画がひとつ増えた。扉を見る女の隣に、今度は扉ではなくフロントの裏の壁を見ているもうひとり。赤いリボンのピン。
+Text/d5we023/text,〈앨리〉 7시. 〈앨리〉 …야. 이번 주 개근상 줘야 된다니까.,〈Ally〉 seven. 〈Ally〉 …hey. I said I owe you a perfect-attendance prize.,〈アリー〉 七時。 〈アリー〉 ……ねえ。皆勤賞あげるって言ったじゃん。
+Text/d5we024/text,— BAD END · 닫힌 창,— BAD END · Closed Windows,——BAD END・閉じた窓
+Text/d5wm001/text,"로비를 나서다가, 이번에는 일부러 걸음을 멈췄다. 문을 보는 여인. 엄마. 빈 프런트에 아침 인사를 하던 사람.","On my way out of the lobby, this time I stopped on purpose. The Woman Who Watches the Door. Mom. Someone who said good morning to an empty front desk.",ロビーを出るとき、今度はわざと足を止めた。扉を見る女。お母さん。誰もいないフロントに朝の挨拶をしていた人。
+Text/d5wm002/text,프런트를 돌아보았다. 아무도 없었다. 작게 말했다. ‘좋은 아침이에요.’ 아침 6시에. 진짜 아침에.,"I turned back toward the front desk. No one was there. I said it softly. ""Good morning."" At six a.m. A real morning.",フロントを振り返った。誰もいなかった。小さく言った。「おはようございます」朝の六時に。本当の朝に。
+Text/d5wm003/text,"프런트의 작은 등불이, 아침 햇빛 속에서 한 번 깜빡였다. 대답처럼. 기분 탓일 것이다.",The small front desk lamp flickered once in the morning sunlight. Like an answer. Probably my imagination.,フロントの小さな灯りが、朝日の中で一度またたいた。返事のように。気のせいだろう。
+Text/d5wm004/text,프런트의 등불은 꺼져 있었다. 아침에는 켜질 일이 없는 불이었다.,The front desk lamp was off. A lamp that never had reason to be lit in the morning.,フロントの灯りは消えていた。朝には灯る理由のない灯りだった。
+Text/d5wm005/text,"6시 59분. 앨리가 내 머리의 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 앨리한테도 말했다. ‘좋은 아침.’","6:59. Ally gave the pin in my hair a little tap. ""Cute. It suits you."" Instead of answering, I said it to Ally too. ""Good morning.""",六時五十九分。アリーが私の髪のピンを指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、アリーにも言った。「おはよう」
+Text/d5wm006/text,"— 다섯째 밤, 끝.","— The fifth night, end.",——五日目の夜、了。
 Text/d5p001/text,오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다.,Two in the afternoon. I took the tin box out from the very back of the drawer. This box is all I have of my mother.,午後二時。引き出しのいちばん奥からブリキの箱を取り出した。母について私が持っているのは、この箱ひとつだけだ。
 Text/d5p002/text,"안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다.","Inside, a single hairpin with a red ribbon. I was told she pinned it in my hair when I was three, before she left for her night shift. She didn't come back that day.",中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に留めてくれたのだと聞いた。その日、母は帰ってこなかった。
 Text/d5p003/text,"아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다.",My father said she ran away. I grew up neither believing nor disbelieving him.,父は、母は逃げたのだと言った。私はその言葉を信じるでもなく、信じないでもなく育った。
@@ -1308,6 +1569,81 @@ Text/d6jm002/text,"주머니의 조커 카드 뒷면에, 크레용 글씨가 새
 Text/d6jm003/text,"손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 리본에 쓸린 자국도. 두 가지가 동시에 나를 붙잡은 흔적.","Red talon marks remained on my wrist. And on top of them, the chafe of ribbons. Two things had held on to me at the same time.",手首に鉤爪の跡が赤く残っていた。その上に、リボンで擦れた跡も。ふたつのものが同時に私をつかんでいた痕。
 Text/d6jm004/text,〈앨리〉 내일 7시. 마지막 날. 파티. 잊지 마라. 〈나〉 안 잊어.,〈Ally〉 tomorrow 7. last day. party. don't forget. 〈Me〉 I won't.,〈アリー〉 明日七時。最終日。パーティー。忘れないでよ。 〈私〉 忘れない。
 Text/d6jm005/text,"— 여섯째 밤, 끝.","— The sixth night, end.",——六日目の夜、了。
+Text/d6w001/text,"오후 네 시. 낮잠에서 깨니 방 창문의 커튼이 전부 닫혀 있었다. 내가 닫은 기억은 없었다. 틈새로 들어온 햇빛만, 바닥에 길게 누워 있었다.",Four in the afternoon. I woke from a nap to find every curtain in my room drawn shut. I didn't remember closing them. Only the sunlight through the gap lay stretched across the floor.,午後四時。昼寝から覚めると、部屋の窓のカーテンが全部閉まっていた。閉めた覚えはなかった。隙間から差し込んだ日差しだけが、床に長く横たわっていた。
+Text/d6w002/text,〈앨리〉 내일이 마지막 출근이지? 7일 계약이랬잖아. 〈앨리〉 끝나면 7시에 축하 파티. 샌드위치 세 개 산다.,〈Ally〉 tomorrow's your last shift right? you said 7-day contract. 〈Ally〉 party at 7 when it's over. I'm buying THREE sandwiches.,〈アリー〉 明日が最後の出勤だよね？七日契約って言ってたじゃん。 〈アリー〉 終わったら七時にお祝いパーティー。サンドイッチ三つ買う。
+Choice/d6w003/text,〈나〉 응. 1분도 안 늦을게.,〈Me〉 yep. not a minute late.,〈私〉 うん。一分も遅れない。
+Choice/d6w004/text,〈나〉 …자고 일어났더니 커튼이 다 닫혀 있어. 이상하지.,"〈Me〉 …woke up and all my curtains were shut. weird, right.",〈私〉 ……起きたらカーテンが全部閉まってた。変だよね。
+Text/d6w005/text,〈앨리〉 …그거 진짜 무섭다. 오늘 우리 집에서 자. 아님 내가 암막 커튼 말고 레이스 커튼 사 줌. 축하 선물로.,〈Ally〉 …that's actually scary. sleep at my place tonight. or I'll buy you lace curtains instead. as a party gift.,〈アリー〉 ……それマジで怖い。今日うちに泊まりなよ。それかレースのカーテン買ってあげる。お祝いに。
+Choice/d6w006/text,〈나〉 세 개면 하나는 오이 아니지?,"〈Me〉 if it's three, none of them are cucumber, right?",〈私〉 三つってことは、きゅうりは入ってないよね？
+Text/d6w007/text,〈앨리〉 하나는 오이임. 사람은 성장해야 돼.,〈Ally〉 one's cucumber. people have to grow.,〈アリー〉 ひとつはきゅうり。人は成長しなきゃ。
+Text/d6w008/text,"오늘 밤, 호텔의 창문이 전부 프런트 뒤쪽을 향해 돌아앉았다. 그 사람이 뭔가 하려는 거다. 좋은 일일 리 없지.",Tonight every window in the hotel turned to face the room behind the front desk. He's planning something. Can't be good.,今夜、ホテルの窓が全部フロントの裏のほうを向いた。あの人が何かしようとしてる。いいことのはずがない。
+Text/d6w009/text,"이거 가져가. 내 깃털이다. 무슨 일이 있으면 던져. 어디서든, 내가 간다.","Take this. One of my feathers. If anything happens, throw it. Wherever you are, I'll come.",これを持っていけ。俺の羽根だ。何かあったら投げろ。どこにいても、俺が行く。
+Text/d6w010/text,검고 큰 깃털. 손바닥에 올려놓으니 아직 따뜻했다.,"A large black feather. When I laid it on my palm, it was still warm.",黒くて大きな羽根。手のひらに載せると、まだ温かかった。
+Choice/d6w011/text,고마워요. 꼭 가지고 있을게요.,Thank you. I'll keep it with me.,ありがとうございます。必ず持っています。
+Text/d6w012/text,"그래. 19년 만에 처음으로, 누가 내 깃털을 받아 주네.",Good. First time in nineteen years anyone's taken one of my feathers.,ああ。十九年ぶりに、誰かが俺の羽根を受け取ってくれた。
+Choice/d6w013/text,오너는 나쁜 사람 아니에요. 이건 필요 없을 거예요.,The owner isn't a bad person. I won't need this.,オーナーは悪い人じゃありません。これは要らないと思います。
+Text/d6w014/text,나쁜 놈이라서 무서운 게 아니야. 너무 좋아해서 무서운 거지. …그래도 가져가.,It's not that he's bad. It's that he loves too much. …Take it anyway.,悪いやつだから怖いんじゃない。好きすぎるから怖いんだ。……それでも持っていけ。
+Choice/d6w015/text,이걸로 베개 만들면 잘 자겠다.,This would make a great pillow.,これで枕を作ったら、よく眠れそう。
+Text/d6w016/text,"하나로 베개 만들 생각 말고, 무사히 돌아와서 더 달라고 해.",Don't make a pillow out of one. Come back in one piece and ask me for more.,一枚で枕なんか作ろうとするな。無事に帰ってきて、もっとくれって言え。
+Text/d6w017/text,"댕——. 여섯 번째 자정. 로비가 뒤집혔다. 그런데 로비의 창문이 하나도 보이지 않았다. 전부, 검은 커튼으로 덮여 있었다.",Dong——. The sixth midnight. The lobby turned inside out. But I couldn't see a single lobby window. All of them were covered with black curtains.,ゴーン——。六度目の真夜中。ロビーが裏返った。けれどロビーの窓がひとつも見えなかった。すべて、黒いカーテンで覆われていた。
+Text/d6w018/text,"서재의 문이 열려 있었다. 안의 창문들도 모두 검은 천으로 덮여 있었다. 단 하나, 가장 오래된 창문만 빼고. 비 내리는 놀이터가 비치는 창.",The study door stood open. Every window inside was covered in black cloth too. All but one—the oldest window. The one that showed the playground in the rain.,書斎の扉が開いていた。中の窓もすべて黒い布で覆われていた。ただひとつ、いちばん古い窓を除いて。雨の降る公園が映る窓。
+Text/d6w019/text,"어서 오십시오, {mc_name} 님. 오늘 밤, 이 호텔의 창을 전부 닫았습니다. 아침은 들어오지 못합니다.","Welcome, Miss {mc_name}. Tonight I have closed every window in this hotel. The morning cannot get in.",ようこそ、{mc_name}様。今夜、このホテルの窓をすべて閉めました。朝は入ってこられません。
+Text/d6w020/text,"그가 서 있었다. 그런데 오늘은, 등불이 닿지 않는 높이에서 무언가가 반짝이고 있었다. 얼굴이 있어야 할 자리에서. 유리처럼.","He was standing there. But tonight, something glinted at that height the lamplight couldn't reach. Where a face should be. Like glass.",彼が立っていた。けれど今夜は、灯りの届かない高さで何かがきらめいていた。顔があるべき場所で。ガラスのように。
+Choice/d6w021/text,창을 왜 닫았어요?,Why did you close the windows?,どうして窓を閉めたんですか。
+Text/d6w022/text,"창은 저의 눈이고, 아침의 입구입니다. 이제 당신만 보면 되니, 눈은 하나면 충분합니다. 아침은 필요 없고요.","Windows are my eyes, and the morning's way in. Now that I need only watch you, one eye is enough. And the morning is unnecessary.",窓は私の目であり、朝の入り口です。今はあなただけを見ればよいので、目はひとつで十分です。朝は必要ありません。
+Choice/d6w023/text,얼굴이… 보여요. 조금.,Your face… I can see it. A little.,顔が……見えます。少し。
+Text/d6w024/text,"보지 마십시오. …아니, 보십시오. 오늘 밤만은, 도망치셔도 상관없습니다. 문은 이미 잠갔으니까요.","Don't look. …No, look. Just for tonight, it doesn't matter if you run. The doors are already locked.",見ないでください。……いえ、ご覧ください。今夜だけは、お逃げになってもかまいません。扉はもう鍵をかけましたから。
+Choice/d6w025/text,커튼 값은 누가 내요?,Who's paying for the curtains?,カーテン代は誰が払うんですか。
+Text/d6w026/text,"…당신은 이런 밤에도, 계산을 하시는군요.","…Even on a night like this, you do arithmetic.",……あなたはこんな夜でも、計算をなさるのですね。
+Text/d6w027/text,"그래서 붙잡아야 합니다. 계산이 끝나면, 당신은 언제나 바깥을 고르시니까.","That's why I must keep you. When you finish your sums, you always choose the outside.",ですから、引き留めねばならないのです。計算が終われば、あなたはいつも外をお選びになるから。
+Text/d6w028/text,"서랍장의 맨 끝에, 서랍이 하나 새로 생겨 있었다. 다른 서랍보다 훨씬 컸다. 사람이 몸을 웅크리면 들어갈 만큼. 놋쇠 명패는 비어 있었다.","At the very end of the wall of drawers, a new one had appeared. Far larger than the others. Large enough for a person to curl up inside. Its brass plate was blank.",引き出しの壁のいちばん端に、新しい引き出しがひとつできていた。ほかよりずっと大きかった。人が体を丸めれば入れるほど。真鍮の名札は空白だった。
+Text/d6w029/text,"명패에는 이렇게 새길 생각입니다. {mc_name}, 영원히.","I intend to engrave the plate like this: {mc_name}, forever.",名札にはこう刻むつもりです。{mc_name}、永遠に。
+Text/d6w030/text,"걱정하지 마십시오. 서랍 안은 따뜻합니다. 12년 동안 당신 물건들이 그랬듯이. 아무것도 잃어버리지 않고, 아무것도 버려지지 않습니다.","Don't worry. It's warm inside the drawer. As your things have been, for twelve years. Nothing lost, nothing thrown away.",ご心配なく。引き出しの中は温かい。十二年間、あなたの品々がそうであったように。何も失われず、何も捨てられない。
+Text/d6w031/text,"그가 등불 아래로 한 걸음 내려섰다. 얼굴이 보였다. 아니, 얼굴이 있어야 할 자리에, 작은 창문 수십 개가. 창마다 내가 비쳐 있었다. 열 살, 열일곱, 지금. 모두 그를 보고 있지 않았다.","He stepped down into the lamplight. I saw his face. No—where a face should be, dozens of small windows. I was reflected in each. Ten, seventeen, now. Not one of me was looking at him.",彼が灯りの下へ一歩降りてきた。顔が見えた。いや、顔があるべき場所に、小さな窓が何十も。窓ごとに私が映っていた。十歳、十七歳、今。どの私も、彼を見てはいなかった。
+Text/d6w032/text,"…보셨군요. 저는 이렇습니다. 얼굴이 없습니다. 당신을 비추는 창만 있지요. 당신이 사라지면, 저는 비출 것이 없는 빈 창입니다.","…So you've seen. This is what I am. I have no face. Only windows that reflect you. If you disappear, I'm an empty window with nothing to show.",……ご覧になりましたね。私はこうなのです。顔がない。あなたを映す窓があるだけです。あなたが消えれば、私は何も映さない空っぽの窓になる。
+Choice/d6w033/text,"그 창들, 저를 보고 있지 않아요. 아무도 당신을 안 보고 있어요.",Those windows—none of me in them is looking at you. No one is looking at you.,その窓たち、私を見てないです。誰もあなたを見てない。
+Text/d6w034/text,…….,……,……
+Text/d6w035/text,"그렇습니다. 12년 동안, 당신은 한 번도 이쪽을 보지 않았습니다. 그게 당연하지요. 저는 몰래 보았으니까.","That's right. In twelve years, you never once looked this way. Naturally. I was watching in secret.",そうです。十二年間、あなたは一度もこちらを見なかった。当然です。私は隠れて見ていたのですから。
+Choice/d6w036/text,(못 본 척 고개를 돌린다.),(Look away and pretend not to see.),（見なかったふりをして顔を背ける。）
+Text/d6w037/text,그렇지요. 그게 맞습니다. 보지 않으셔도 됩니다. 제가 보겠습니다. 영원히.,Yes. That's right. You needn't look. I'll do the looking. Forever.,そうですね。それでよいのです。ご覧にならなくてかまいません。私が見ます。永遠に。
+Text/d6w038/text,"열려 있는 단 하나의 창. 비 내리는 놀이터. 빈 그네 두 개가 바람에 흔들리고 있었다. 그걸 보다가, 아주 오래된 기억이 목까지 올라왔다.","The one open window. The playground in the rain. Two empty swings rocking in the wind. Watching them, a very old memory rose up into my throat.",開いているただひとつの窓。雨の降る公園。空っぽのブランコがふたつ、風に揺れていた。それを見ているうちに、ずっと昔の記憶が喉元までせり上がってきた。
+Text/d6w039/text,"그 밤, 해가 뜨기 직전. 옆 그네가 비어 있었다. 나는 울지 않았다. 대신 말했다. 아무도 없는 그네에 대고. 내일도 와요, 아저씨.","That night, just before sunrise. The swing beside me was empty. I didn't cry. Instead I said it, to the empty swing. Come again tomorrow, mister.",あの夜、日が昇る直前。隣のブランコが空っぽだった。私は泣かなかった。代わりに言った。誰もいないブランコに向かって。明日も来てね、おじさん。
+Choice/d6w040/text,…아저씨.,…Mister.,……おじさん。
+Text/d6w041/text,…….,……,……
+Text/d6w042/text,"얼굴의 창들 중 하나에, 처음으로 그를 올려다보는 내가 비쳤다. 지금의 나. 그가 그 창을, 손으로 가렸다. 떨리는 흰 장갑으로.","In one of the windows of his face, for the first time, I was reflected looking up at him. The me of now. He covered that window with his hand. With a trembling white glove.",顔の窓のひとつに、初めて彼を見上げる私が映った。今の私が。彼はその窓を手で覆った。震える白い手袋で。
+Choice/d6w043/text,오너 님. 그렇게 부를게요.,Owner. I'll call you that.,オーナーさん。そう呼びます。
+Text/d6w044/text,"…그녀도 그렇게 불렀습니다. 오너 님. 모녀가 같은 이름으로. 그것도, 나쁘지 않습니다.","…She called me that too. Owner. Mother and daughter, the same name. That's not bad either.",……彼女もそう呼びました。オーナーさん。母娘が同じ名で。それも、悪くありません。
+Text/d6w045/text,"열린 창 너머 하늘 끝이, 아주 조금 묽어지기 시작했다. 그가 마지막 남은 창의 커튼에 손을 뻗었다.","Beyond the open window, the edge of the sky began to thin, just slightly. He reached for the curtain of the last window left.",開いた窓の向こうの空の端が、ほんの少し薄らぎ始めた。彼が、最後に残った窓のカーテンに手を伸ばした。
+Text/d6w046/text,"이 창을 닫으면, 이 호텔에 아침은 영영 오지 않습니다. 당신은 서랍 속에서, 영원히 22세의 밤에 있게 됩니다. 제 곁에서.","Close this window, and morning will never come to this hotel. You'll be in the drawer, forever in the night of your twenty-second year. Beside me.",この窓を閉めれば、このホテルに朝は永遠に来ません。あなたは引き出しの中で、永遠に二十二歳の夜にいる。私のそばで。
+Text/d6w047/text,"그녀와의 약속은 지키지 못하겠지요. 하지만 이번엔, 아무것도 잃지 않습니다.","I won't keep my promise to her. But this time, I'll lose nothing.",彼女との約束は果たせないでしょう。ですが今度は、何も失わない。
+Text/d6w048/text,주머니 속 깃털이 뜨거워졌다. 그의 장갑이 커튼 끝을 쥐었다. 어떻게 할까.,The feather in my pocket grew hot. His glove closed on the edge of the curtain. What should I do?,ポケットの中の羽根が熱くなった。彼の手袋がカーテンの端をつかんだ。どうしよう。
+Choice/d6w049/text,그의 손을 잡는다. ‘같이 기다려요. 그네에서처럼. 이번엔 해 뜰 때까지 사라지지 말고.’,"Take his hand. ""Let's wait together. Like on the swings. Only this time, don't disappear before the sun comes up.""",彼の手を取る。「一緒に待ちましょう。ブランコのときみたいに。今度は日が昇るまで消えないで」
+Choice/d6w050/text,큰 서랍 앞에 선다.,Stand before the large drawer.,大きな引き出しの前に立つ。
+Choice/d6w051/text,깃털을 던진다.,Throw the feather.,羽根を投げる。
+Text/d6wc001/text,"커튼을 쥔 흰 장갑 위에, 내 손을 겹쳤다. 크고, 차가운 손이었다. 그가 굳었다. 12년 동안, 한 번도 닿은 적 없는 손이었으니까.","I laid my hand over the white glove gripping the curtain. A large, cold hand. He froze. For twelve years, it was a hand that had never once been touched.",カーテンをつかむ白い手袋の上に、私の手を重ねた。大きくて、冷たい手だった。彼が固まった。十二年間、一度も触れられたことのない手だったから。
+Text/d6wc002/text,"…아침이 오면, 저는 사라집니다. 당신이 보는 앞에서. 그건— 그건 견딜 수 없습니다.","…When morning comes, I vanish. Right in front of you. That— I can't bear that.",……朝が来れば、私は消えます。あなたの目の前で。それは——それは耐えられません。
+Text/d6wc003/text,"‘열 살 때도 사라졌잖아요. 그래도 저는 내일도 오라고 했어요. 이번엔 사라지는 거, 끝까지 볼게요. 그리고 내일도 오라고 할게요.’","""You disappeared when I was ten, too. I still told you to come again tomorrow. This time I'll watch you disappear, all the way. And I'll tell you to come again tomorrow.""",「十歳のときも消えたじゃないですか。それでも私は、明日も来てって言いました。今度は消えるところを、最後まで見ます。それでまた、明日も来てって言います」
+Text/d6wc004/text,…….,……,……
+Text/d6wc005/text,"그는 커튼을 놓았다. 우리는 그네 대신 창가에 나란히 서서, 하늘 끝을 보았다. 아무 말 없이. 열 살의 그 밤처럼.","He let go of the curtain. Instead of on swings, we stood side by side at the window and watched the edge of the sky. Without a word. Like that night when I was ten.",彼はカーテンを離した。私たちはブランコの代わりに窓辺に並んで立ち、空の端を見ていた。何も言わずに。十歳のあの夜のように。
+Text/d6wc006/text,"여섯 번째 종. 첫 햇빛이 창으로 들어왔다. 그의 발끝부터, 빛 속으로 투명해졌다. 장갑 낀 손만은, 마지막까지 내 손 안에 있었다.","The sixth bell. The first sunlight came in through the window. From his toes up, he turned transparent in the light. Only his gloved hand stayed in mine until the very last.",六つ目の鐘。最初の朝日が窓から差し込んだ。彼のつま先から、光の中へ透き通っていった。手袋をはめた手だけは、最後まで私の手の中にあった。
+Text/d6wc007/text,"…내일, 오겠습니다. 이번엔 창 너머가 아니라, 문으로.",…I'll come tomorrow. Not through a window this time. Through the door.,……明日、参ります。今度は窓越しではなく、扉から。
+Text/d6wc010/text,큰 서랍 앞에 섰다. 안은 정말로 따뜻했다. 열 살의 장갑 냄새가 났다. 눈꺼풀이 무거워졌다.,"I stood before the large drawer. Inside, it really was warm. It smelled of the mitten from when I was ten. My eyelids grew heavy.",大きな引き出しの前に立った。中は本当に温かかった。十歳のときの手袋の匂いがした。まぶたが重くなった。
+Text/d6wc011/text,그렇습니다. 그곳입니다. 아무것도 잃지 않는 곳.,Yes. That's the place. Where nothing is ever lost.,そうです。そこです。何も失われない場所。
+Text/d6wc020/text,깃털을 허공에 던졌다. 검은 깃털이 커튼 사이에서 불꽃처럼 타올랐다. 커튼 한 장이 불길에 말려 올라갔다.,"I threw the feather into the air. Among the curtains, the black feather flared like a flame. One curtain curled up into the fire.",羽根を宙に投げた。黒い羽根がカーテンのあいだで炎のように燃え上がった。カーテンが一枚、火に巻き上げられた。
+Text/d6wc021/text,"지배인을, 부르셨군요. …그렇지요. 그게 맞습니다.",You've called the manager. …Yes. That's as it should be.,支配人を、お呼びになったのですね。……そうですね。それが正しい。
+Text/d6we010/text,"서재의 검은 커튼이 한꺼번에 찢기며, 검은 날개가 쏟아져 들어왔다.","The black curtains of the study tore all at once, and black wings poured in.",書斎の黒いカーテンが一斉に裂け、黒い翼がなだれ込んできた。
+Text/d6we011/text,오너! 19년 전에 한 번으로 충분하잖아! 그 애 엄마한테 한 짓을 또 할 거야!,"Owner! Once was enough, nineteen years ago! Are you going to do to her what you did to her mother?",オーナー！十九年前の一度で十分だろう！あの子の母親にしたことを、また繰り返す気か！
+Text/d6we012/text,찢긴 커튼 사이로 아침이 쏟아져 들어왔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 빛 속에서 그가 사라지는 것이 보였다. 이번엔 나를 보면서.,"Morning poured in through the torn curtains. The sixth bell. Talons snatched my wrist. In the light, I saw him vanish. Looking at me, this time.",裂けたカーテンのあいだから朝がなだれ込んできた。六つ目の鐘。鉤爪が私の手首をさらった。光の中で彼が消えていくのが見えた。今度は、私を見ながら。
+Text/d6we013/text,"그 사람, 사라지기 직전에 나한테 고개를 숙이더라. 처음이다. …내일이 마지막 밤이다. 오고 싶지 않으면, 안 와도 돼.","Just before he vanished, he bowed his head to me. First time ever. …Tomorrow's the last night. If you don't want to come, you don't have to.",あの人、消える直前に俺に頭を下げたぞ。初めてだ。……明日が最後の夜だ。来たくなけりゃ、来なくていい。
+Text/d6we020/text,"마지막 커튼이 닫혔다. 서랍 안은 따뜻하고, 어두웠다. 밖에서 놋쇠 명패를 새기는 소리가 들렸다. 사각, 사각. 내 이름. 영원히.","The last curtain closed. Inside the drawer it was warm, and dark. From outside came the sound of a brass plate being engraved. Scratch, scratch. My name. Forever.",最後のカーテンが閉じた。引き出しの中は温かくて、暗かった。外から真鍮の名札を彫る音が聞こえた。かり、かり。私の名前。永遠に。
+Text/d6we021/text,"서재의 서랍장 맨 끝, 가장 큰 서랍. 놋쇠 명패에는 이름이 새겨져 있다. 그 앞에서, 얼굴의 창이 전부 닫힌 신사가 매일 밤 서 있다.","At the very end of the study's wall of drawers, the largest drawer. A name is engraved on its brass plate. Before it, every night, stands a gentleman whose face-windows are all closed.",書斎の引き出しの壁のいちばん端、いちばん大きな引き出し。真鍮の名札には名前が刻まれている。その前に毎晩、顔の窓がすべて閉じた紳士が立っている。
+Text/d6we022/text,"이제 비출 것이 없는데, 왜 아직도 보고 싶으냐고. 그는 대답할 사람이 없는 질문을, 매일 밤 서랍에 묻는다.","There's nothing left to reflect, so why does he still want to look? Every night, he asks the drawer a question no one is left to answer.",もう映すものはないのに、なぜまだ見ていたいのか。彼は答える人のいない問いを、毎晩引き出しに尋ねる。
+Text/d6we023/text,— BAD END · 영원히,— BAD END · Forever,——BAD END・永遠に
+Text/d6wm001/text,"첫차 창문에 아침 햇살이 가득했다. 그 안에 비친 건, 내 얼굴뿐이었다.",The first train's window was full of morning sun. The only thing reflected in it was my face.,始発の窓に朝の日差しがあふれていた。そこに映っていたのは、私の顔だけだった。
+Text/d6wm002/text,"손에 흰 장갑 한 짝이 쥐여 있었다. 아직 차가웠다. 손바닥 쪽에, 잉크로 한 줄. ‘문으로 가겠습니다.’","A single white glove was clutched in my hand. It was still cold. On the palm, one line in ink: ""I'll come by the door.""",手に白い手袋が片方握られていた。まだ冷たかった。手のひらの側に、インクで一行。「扉から参ります」
+Text/d6wm003/text,"손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 아주 희미하게, 큰 장갑의 손가락 자국도. 두 손이 동시에 나를 붙잡은 흔적.","Red talon marks remained on my wrist. And on top of them, very faintly, the fingers of a large glove. Two hands had held on to me at the same time.",手首に鉤爪の跡が赤く残っていた。その上に、ごくかすかに、大きな手袋の指の跡も。ふたつの手が同時に私をつかんでいた痕。
+Text/d6wm004/text,〈앨리〉 내일 7시. 마지막 날. 파티. 잊지 마라. 〈나〉 안 잊어.,〈Ally〉 tomorrow 7. last day. party. don't forget. 〈Me〉 I won't.,〈アリー〉 明日七時。最終日。パーティー。忘れないでよ。 〈私〉 忘れない。
+Text/d6wm005/text,"— 여섯째 밤, 끝.","— The sixth night, end.",——六日目の夜、了。
 Text/d6p001/text,"오후 네 시. 낮잠에서 깨니 거울 속 내 얼굴이 이상했다. 눈썹 한쪽이, 연필로 그린 선처럼 흐렸다. 문지르자 다시 또렷해졌다.","Four in the afternoon. I woke from a nap and my face in the mirror looked wrong. One eyebrow was faint, like a pencil line. When I rubbed it, it came back clear.",午後四時。昼寝から覚めると、鏡の中の顔がおかしかった。片方の眉が、鉛筆で描いた線のように薄かった。こすると、またはっきりした。
 Text/d6p002/text,〈앨리〉 내일이 마지막 출근이지? 7일 계약이랬잖아. 〈앨리〉 끝나면 7시에 축하 파티. 샌드위치 세 개 산다.,〈Ally〉 tomorrow's your last shift right? you said 7-day contract. 〈Ally〉 party at 7 when it's over. I'm buying THREE sandwiches.,〈アリー〉 明日が最後の出勤だよね？七日契約って言ってたじゃん。 〈アリー〉 終わったら七時にお祝いパーティー。サンドイッチ三つ買う。
 Choice/d6p003/text,〈나〉 응. 1분도 안 늦을게.,〈Me〉 yep. not a minute late.,〈私〉 うん。一分も遅れない。
@@ -1562,6 +1898,104 @@ Text/d7jb005/text,"다음 주, 새 앨리스가 출근했다. 카니발 홀의 �
 Text/d7jb006/text,"짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. 이름이 뭐야? 맞혀 볼까?","Ta-da! Tonight's first audience member, entering~! Welcome, cleaning lady. What's your name? Want me to guess?",じゃじゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、お掃除のお嬢さん。名前は何？当ててみようか？
 Text/d7jb007/text,"그의 그려진 눈물은, 다시 한 줄로 돌아가 있었다.",His painted tear was back to a single line.,彼の描かれた涙は、また一筋に戻っていた。
 Text/d7jb008/text,— BAD END · 초상화,— BAD END · The Portrait,——BAD END・肖像画
+Text/d7w001/text,"오후 다섯 시. 일곱 번째 날. 커튼을 전부 열었다. 창마다 내 얼굴만 비쳤다. 그 뒤에는 아무도 없었다. 일주일 만에 처음으로, 그게 조금 쓸쓸했다.","Five in the afternoon. The seventh day. I opened every curtain. Each window showed only my face. No one stood behind it. For the first time in a week, that felt a little lonely.",午後五時。七日目。カーテンを全部開けた。窓ごとに私の顔だけが映った。その後ろには誰もいなかった。一週間ぶりに初めて、それが少しさびしかった。
+Text/d7w002/text,〈은행〉 상환이 확인되었습니다. 감사합니다.,〈Bank〉 Your repayment has been confirmed. Thank you.,〈銀行〉 ご返済を確認いたしました。ありがとうございます。
+Text/d7w003/text,〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속.,〈Ally〉 good luck on the last day. 7. three sandwiches. one's cucumber. 〈Ally〉 when it's over you're telling me EVERYTHING that happened there. promise.,〈アリー〉 最終日がんばれ。七時。サンドイッチ三つ。ひとつはきゅうり。 〈アリー〉 終わったら、そこであったこと全部話してもらうからね。約束。
+Choice/d7w004/text,〈나〉 약속. 전부 말해 줄게.,〈Me〉 promise. I'll tell you everything.,〈私〉 約束。全部話す。
+Choice/d7w005/text,〈나〉 …믿을 수 있을지 모르겠지만.,〈Me〉 …not sure you'll believe it though.,〈私〉 ……信じてもらえるかわからないけど。
+Text/d7w006/text,〈앨리〉 너 말이면 믿음. 사진에 안 찍히는 키 큰 아저씨가 있다고 해도 믿음. 이미 봤으니까.,〈Ally〉 if you say it I believe it. even if there's a tall guy who doesn't show up in photos. I already saw him.,〈アリー〉 あんたが言うなら信じる。写真に写らない背の高いおじさんがいるって言われても信じる。もう見たし。
+Text/d7w007/text,"마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야.","Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.",最終日だ。一週間分の時給、先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
+Text/d7w008/text,…그리고 하나. 19년 동안 하고 싶었던 말이 있다.,…And one more thing. There's something I've wanted to say for nineteen years.,……それと、ひとつ。十九年、言いたかったことがある。
+Text/d7w009/text,미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서.,I'm sorry. For letting go of your mother's hand. For taking your mornings from you.,すまなかった。お前の母親の手を離して。お前の朝を奪って。
+Choice/d7w010/text,사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요.,All week you never let go of mine. You even gave me a feather. That's enough.,支配人は今週ずっと、私の手を離さなかったじゃないですか。羽根までくれて。それで十分です。
+Text/d7w011/text,…….,……,……
+Text/d7w012/text,"…그래. 그건, 잘했지.",…Yeah. That one I did right.,……ああ。あれは、よくやった。
+Choice/d7w013/text,엄마한테 직접 사과해요. 저 말고.,Apologize to my mother yourself. Not to me.,母に直接謝ってください。私じゃなくて。
+Text/d7w014/text,…매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만.,"…I do, every morning. In front of that painting. She's never once answered.",……毎朝やってる。あの絵の前で。返事は一度もなかったがな。
+Choice/d7w015/text,(말없이 그의 날개 끝 깃털 하나를 정리해 준다.),(Silently smooth down a feather at the tip of his wing.),（黙って、彼の翼の先の羽根を一枚整えてやる。）
+Text/d7w016/text,…청소부가 끝까지 청소부네.,…A cleaner to the very end.,……最後まで掃除屋だな。
+Text/d7w017/text,프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다.,The old phone at the front desk rang. I knew who it was before I picked up.,フロントの古い電話が鳴った。取る前から誰だかわかった。
+Text/d7w018/text,[i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i],[i]Miss Alice. It is the last night. Thank you for your hard work this week.[/i],[i]アリス様。最後の夜でございます。一週間、お疲れさまでした。[/i]
+Text/d7w019/text,"[i]원하신다면 6시가 지나도 머무르실 수 있습니다. 제 곁에. 그리고, 어머님 곁에.[/i]","[i]If you wish, you may stay past six. Beside me. And beside your mother.[/i]",[i]お望みでしたら、六時を過ぎてもお留まりいただけます。私のそばに。そして、母君のおそばに。[/i]
+Choice/d7w020/text,엄마를 그림으로 만든 건 당신이죠.,You're the one who turned my mother into a painting.,母を絵にしたのは、あなたですよね。
+Text/d7w021/text,"[i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i]","[i]I paint no one, Miss Alice. The wish to stay simply becomes a painting.[/i]",[i]私は誰も描きません、アリス様。留まりたいという心が、絵になるだけです。[/i]
+Choice/d7w022/text,…생각해 볼게요.,…I'll think about it.,……考えておきます。
+Text/d7w023/text,"[i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i]","[i]Take your time. In this hotel, there is always enough time.[/i]",[i]ごゆっくりお考えください。このホテルでは、時間はいつでも十分にございますから。[/i]
+Choice/d7w024/text,(아무 말 없이 수화기를 내려놓는다.),(Hang up without a word.),（何も言わずに受話器を置く。）
+Text/d7w025/text,뚜. 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다.,"Click. In the caller display, instead of a room number, a single 0.",プツッ。発信表示には客室番号の代わりに、0がひとつ浮かんでいた。
+Text/d7w026/text,댕——. 일곱 번째 자정. 마지막 자정.,Dong——. The seventh midnight. The last midnight.,ゴーン——。七度目の真夜中。最後の真夜中。
+Text/d7w027/text,"회전문이 돌았다. 밖에서 안으로. 키 큰 신사가 문을 지나 로비로 들어왔다. 창도 거울도 아닌, 문으로. 한쪽 손에만 장갑을 끼고서.","The revolving door turned. From outside, in. A tall gentleman passed through the door into the lobby. Not through a window, not through a mirror—through the door. Wearing a glove on one hand only.",回転扉が回った。外から中へ。背の高い紳士が扉を抜けてロビーへ入ってきた。窓でも鏡でもなく、扉から。片方の手にだけ手袋をはめて。
+Text/d7w028/text,…문으로 왔습니다. 생각보다 어렵더군요. 백 년 동안 한 번도 해 본 적이 없어서.,…I came by the door. It was harder than I thought. I'd never once done it in a hundred years.,……扉から参りました。思ったより難しいものですね。百年、一度もしたことがなかったので。
+Text/d7w029/text,장갑을 돌려받으러 왔습니다. 핑계입니다만.,"I've come to get my glove back. That's an excuse, of course.",手袋を返していただきに参りました。口実ですが。
+Text/d7w030/text,"서재의 커튼은 모두 걷혀 있었다. 찢긴 채로. 그는 가장 오래된 창 앞에 등을 돌리고 서 있었다. 얼굴의 창들은, 전부 닫혀 있었다.","Every curtain in the study had been pulled back. Torn, as they were. He stood with his back to me before the oldest window. The windows of his face were all closed.",書斎のカーテンはすべて取り払われていた。裂けたままで。彼はいちばん古い窓の前に、背を向けて立っていた。顔の窓は、すべて閉じていた。
+Text/d7w031/text,…오셨군요. 어제 그런 짓을 했는데도.,…You came. Even after what I did yesterday.,……いらっしゃったのですね。昨日あのようなことをしたのに。
+Text/d7w032/text,"용서는 구하지 않겠습니다. 저는 그녀에게 한 일을, 당신에게 다시 하려 했습니다. 이번엔 더 다정한 얼굴로.",I won't ask your forgiveness. I tried to do to you what I did to her. This time with a gentler face.,許しは請いません。私は彼女にしたことを、あなたにもう一度しようとした。今度はもっと優しい顔で。
+Choice/d7w033/text,괜찮아요. 저 여기 있잖아요.,"It's okay. I'm here, aren't I?",大丈夫です。私、ここにいるじゃないですか。
+Text/d7w034/text,"…네. 여기 계십니다. 유리 너머가 아니라, 손이 닿는 곳에.",…Yes. You're here. Not beyond the glass. Within reach.,……はい。ここにいらっしゃる。ガラスの向こうではなく、手の届くところに。
+Choice/d7w035/text,오늘은 마지막 날이에요. 그래서 왔어요.,It's the last day. That's why I came.,今日は最後の日です。だから来ました。
+Text/d7w036/text,"마지막…. 네. 6시가 지나면 계약은 끝나고, 이 호텔의 문은 다시는 당신에게 열리지 않습니다. 그 규칙을 만든 것도, 저였지요.","The last…. Yes. After six, the contract ends, and this hotel's doors will never open for you again. I was the one who made that rule, too.",最後……。はい。六時を過ぎれば契約は終わり、このホテルの扉は二度とあなたには開きません。その規則を作ったのも、私でした。
+Choice/d7w037/text,"오늘은 창 말고, 저만 봐요. 앞에서.","Tonight, don't look through windows. Just look at me. To my face.",今夜は窓じゃなくて、私だけ見てください。正面から。
+Text/d7w038/text,"앞에서…. 12년 동안 몰래 보던 자에게, 잔인하시군요.","To your face…. Cruel, to someone who spent twelve years watching in secret.",正面から……。十二年こっそり見ていた者に、残酷ですね。
+Text/d7w039/text,…그래도 해 보겠습니다. 처음으로.,…But I'll try. For the first time.,……それでも、やってみましょう。初めて。
+Text/d7w040/text,"우리는 마지막 청소를 했다. 서재의 서랍을 하나씩 열어, 12년 치 물건들을 꺼내 상자에 담았다. 한 짝뿐인 장갑, 크레용, 버스 카드, 반쯤 탄 편지. 주인에게 돌려줄 것들.","We did the last cleaning. We opened the study's drawers one by one and packed twelve years of things into a box. A single mitten, a crayon, a bus card, a half-burned letter. Things to return to their owner.",私たちは最後の掃除をした。書斎の引き出しをひとつずつ開け、十二年分の品々を箱に詰めた。片方だけの手袋、クレヨン、バスのカード、半分焼けた手紙。持ち主に返すものたち。
+Text/d7w041/text,"그녀의 얘기를, 마저 해 드리겠습니다. 마지막 출근 날, 그녀가 프런트에 대고 이렇게 말했습니다.","Let me finish telling you about her. On her last day of work, she said this to the front desk.",彼女のお話を、最後までいたしましょう。最後の出勤の日、彼女はフロントに向かってこう言いました。
+Text/d7w042/text,"오너 님도 언젠가 아침을 보세요. 우리 애가 그러는데, 아침에는 그림자가 엄청 길대요. 그림자 없는 분한테는 좀 부럽겠죠. …웃으면서.","Someday you should see the morning too, Owner. My kid says shadows get really long in the morning. Must make someone without a shadow a little jealous. …She said it laughing.",オーナーさんもいつか朝を見てくださいね。うちの子が言うには、朝は影がすごく長いんですって。影のない方にはちょっとうらやましいかしら。……笑いながら。
+Choice/d7w043/text,"엄마다운 말이네요. 기억은 안 나도, 알 것 같아요.","That sounds like her. I don't remember, but I think I know.",母らしい言葉ですね。覚えてないけど、わかる気がします。
+Choice/d7w044/text,그거 제가 한 말이에요. 세 살 때. 아침 그림자 밟기 놀이 좋아했거든요.,I said that. When I was three. I loved playing shadow-tag in the morning.,それ、私が言ったんです。三歳のとき。朝の影踏み遊びが好きだったから。
+Text/d7w045/text,"당신이…. 그렇다면 저는 19년 전부터, 당신의 말을 전해 듣고 있었군요.","You…. Then I've been hearing your words, secondhand, for nineteen years.",あなたが……。でしたら私は十九年前から、あなたの言葉を伝え聞いていたのですね。
+Choice/d7w046/text,…엄마는 왜 당신을 무서워하지 않았을까요.,…Why wasn't my mother afraid of you?,……母はどうして、あなたを怖がらなかったんでしょう。
+Text/d7w047/text,"7시에 일어나는 아이가 있었으니까요. 아침을 아는 사람은, 밤을 무서워하지 않습니다. 언젠가 끝나는 걸 아니까.",Because there was a child who woke at seven. People who know the morning aren't afraid of the night. They know it will end someday.,七時に起きる子がいたからです。朝を知る人は、夜を怖がりません。いつか終わると知っているから。
+Text/d7w048/text,"{mc_name} 님. 이제 거의 6시입니다. 이번엔 제가 여쭙겠습니다. 12년 동안, 창 너머에서만 묻던 것을.","Miss {mc_name}. It's almost six. This time I'll ask. Something I've only ever asked from beyond the glass, for twelve years.",{mc_name}様。もうすぐ六時です。今度は私がお尋ねします。十二年、窓の向こうからしか尋ねられなかったことを。
+Text/d7w049/text,"아침이 오면, 당신은 어디에 계시겠습니까.","When morning comes, where will you be?",朝が来たら、あなたはどこにいらっしゃいますか。
+Text/d7w050/text,5시 50분. 마지막 선택.,5:50. The last choice.,五時五十分。最後の選択。
+Choice/d7w051/text,"아저씨. 같이 아침으로 가요. 엄마 약속, 같이 지켜요.",Mister. Let's go into the morning together. Let's keep Mom's promise together.,おじさん。一緒に朝へ行きましょう。母との約束、一緒に守りましょう。
+Choice/d7w052/text,저는 돌아갈게요. 7시에 기다리는 친구가 있어요.,I'm going back. A friend is waiting for me at seven.,私は帰ります。七時に待ってる友達がいるんです。
+Choice/d7w053/text,여기 남을게요. 당신 곁에.,I'll stay here. Beside you.,ここに残ります。あなたのそばに。
+Text/d7wt001/text,"같이, 아침으로…. 아침이 오면 저는 사라집니다. 그것이 저라는 것의 규칙입니다.","Into the morning, together…. When morning comes, I vanish. That is the rule of what I am.",一緒に、朝へ……。朝が来れば、私は消えます。それが私というものの規則です。
+Text/d7wt002/text,"‘머무르고 싶다는 마음이 그림이 된다고 했잖아요. 그럼 머물러 달라는 마음은요? 저는 당신이 아침에도 있었으면 좋겠어요. 그 마음이 뭐가 되는지, 보러 가요.’","""You said the wish to stay becomes a painting. Then what about the wish for someone to stay? I want you to be there in the morning too. Let's go see what that wish becomes.""",「留まりたいという心が絵になるって言いましたよね。じゃあ、留まってほしいという心は？私は、あなたに朝にもいてほしい。その心が何になるのか、見に行きましょう」
+Text/d7wt003/text,…….,……,……
+Text/d7wt004/text,"그가 서재의 창을 하나씩 열었다. 마지막 남은 검은 천까지 걷어 냈다. 호텔 전체의 창문이, 동시에 아침 쪽으로 돌아섰다.",He opened the study's windows one by one. He pulled away even the last black cloth. Every window in the whole hotel turned toward the morning at once.,彼が書斎の窓をひとつずつ開けた。最後に残った黒い布まで取り払った。ホテルじゅうの窓が、一斉に朝のほうへ向き直った。
+Text/d7wt005/text,계약을 해지합니다. 호텔 아무르의 오너는 오늘부로 퇴근합니다. 그리고 이 호텔의 모든 앨리스께— 좋은 아침입니다.,"I terminate the contract. As of today, the owner of Hotel Amour clocks out. And to every Alice in this hotel— good morning.",契約を解除いたします。ホテル・アムールのオーナーは本日をもって退勤いたします。そしてこのホテルのすべてのアリスへ——おはようございます。
+Text/d7wt006/text,"여섯 번째 종. 직원용 복도의 초상화들이 하나씩 비어 갔다. 앞치마를 두른 여자들이, 액자 밖으로 걸어 나와 아침 쪽으로 사라졌다.","The sixth bell. One by one, the portraits in the staff corridor emptied. Women in aprons walked out of their frames and disappeared toward the morning.",六つ目の鐘。従業員用廊下の肖像画が、ひとつずつ空になっていった。エプロン姿の女たちが額の外へ歩み出て、朝のほうへ消えていった。
+Text/d7wt007/text,"문을 보는 여인의 액자도 비어 있었다. 정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 프런트 쪽을 향해, 작게 고개를 숙였다. 좋은 아침이에요, 라고 말하는 것처럼.","The frame of the Woman Who Watches the Door was empty too. Beyond the front gate, a woman in an apron was walking into the dawn light. She looked back once. Toward the front desk, she gave a small bow. As if saying good morning.",扉を見る女の額も空っぽだった。正門の向こう、明け方の光の中をエプロン姿の女が歩いていた。一度だけ振り返った。フロントのほうへ、小さく頭を下げた。おはようございます、と言うように。
+Text/d7wt008/text,나는 그의 손을 잡고 회전문을 지났다. 첫 햇빛이 그의 발끝에 닿았다. 그는 사라지지 않았다.,"Holding his hand, I passed through the revolving door. The first sunlight touched the tips of his shoes. He didn't vanish.",私は彼の手を取って回転扉を抜けた。最初の朝日が彼のつま先に触れた。彼は消えなかった。
+Text/d7wt009/text,"대신 그의 발밑에서, 무언가가 길게 뻗어 나왔다. 검고, 길고, 내 그림자보다 두 배는 긴.","Instead, something stretched out long from beneath his feet. Black, long, twice as long as my own shadow.",代わりに彼の足元から、何かが長く伸びていった。黒くて、長くて、私の影の倍はある。
+Text/d7wt010/text,"…이것이, 그림자입니까. 머물러 달라는 마음은, 이렇게 되는군요.",…Is this a shadow? So this is what the wish for someone to stay becomes.,……これが、影というものですか。留まってほしいという心は、こうなるのですね。
+Text/d7wt011/text,…오너가 아침에 서 있다. 그림자까지 달고. 내 평생 처음 보는 광경이다.,"…The owner's standing in the morning. With a shadow, no less. First time in my life I've seen that.",……オーナーが朝に立ってる。影までつけて。生まれて初めて見る光景だ。
+Text/d7wt012/text,"가세요. 둘 다. 지각하지 말고. …오너님한테 존댓말 하는 것도, 오늘이 마지막이네.","Go on. Both of you. Don't be late. …Guess today's the last time I talk polite to the owner, too.",行ってください。ふたりとも。遅刻しないように。……オーナーに敬語使うのも、今日で最後か。
+Text/d7wt013/text,"6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 휴대폰을 떨어뜨릴 뻔했다.","6:59. The bench outside the store. Ally was standing with three sandwiches, and when she saw who was beside me, she nearly dropped her phone.",六時五十九分。コンビニ前のベンチ。サンドイッチを三つ持って立っていたアリーが、私の隣の人を見て、スマホを落としそうになった。
+Text/d7wt014/text,…그 키 큰 사람! 사진에 안 찍히던! …어? 지금은 찍히네? 그림자도 있고?,…That tall guy! The one who wouldn't show up in photos! …Huh? He shows up now? And he's got a shadow?,……あの背の高い人！写真に写らなかった！……え？今は写る？影もある？
+Text/d7wt015/text,"‘약속한 거, 전부 말해 줄게. 엄청 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다.","""I'll tell you everything, like I promised. It's really long."" I handed him one of the sandwiches. It was the cucumber.",「約束どおり、全部話すね。すごく長いよ」私はサンドイッチをひとつ彼に渡した。きゅうりだった。
+Text/d7wt016/text,"그는 아침 햇빛 속에서 나를 내려다보았다. 처음으로, 등불이 아니라 해가 그의 얼굴에 닿았다. 창이 아니었다. 눈을 가늘게 뜬, 아주 평범하게 다정한 얼굴이었다.","He looked down at me in the morning sunlight. For the first time, it wasn't lamplight but the sun that touched his face. It wasn't windows. It was a squinting, quite ordinarily kind face.",彼は朝の日差しの中で私を見下ろした。初めて、灯りではなく太陽が彼の顔に触れた。窓ではなかった。目を細めた、ごく普通に優しい顔だった。
+Text/d7wt017/text,"아침의 당신은, 이런 얼굴이었군요. 12년 동안 궁금했습니다.",So this is the face of the morning you. I've wondered for twelve years.,朝のあなたは、こんなお顔だったのですね。十二年、ずっと気になっておりました。
+Text/d7wt018/text,"좋은 아침입니다, {mc_name} 님. 앞에서 말씀드리는 건, 처음입니다.","Good morning, Miss {mc_name}. This is the first time I've said it to your face.",おはようございます、{mc_name}様。正面から申し上げるのは、初めてです。
+Text/d7wt019/text,— TRUE END · 좋은 아침,— TRUE END · Good Morning,——TRUE END・おはよう
+Text/d7wn001/text,…그렇지요. 7시. 그녀도 그랬습니다.,…Of course. Seven. She was the same.,……そうですね。七時。彼女もそうでした。
+Text/d7wn002/text,"그럼 이번엔 붙잡지 않겠습니다. 지금 가십시오. 넉넉하게. 그리고 하나만 약속드리지요. 오늘부터, 저는 당신을 보지 않겠습니다. 창으로도, 물로도, 어둠으로도.","Then this time I won't hold you. Go now. With time to spare. And let me promise you one thing. From today, I won't watch you. Not through windows, not through water, not through the dark.",では今度は引き留めません。今お行きなさい。余裕をもって。そしてひとつだけ、お約束いたしましょう。今日から、私はあなたを見ません。窓からも、水からも、暗闇からも。
+Text/d7wn003/text,‘당신은요?’,"""What about you?""",「あなたは？」
+Text/d7wn004/text,"저는 밤이니까요. 이 호텔에 남겠습니다. …내일 뵙겠습니다, 라고는 하지 않겠습니다. 이번엔 거짓말이 되니까.","I'm the night. I'll remain in this hotel. …I won't say ""until tomorrow."" This time it would be a lie.",私は夜ですから。このホテルに残ります。……また明日、とは申しません。今度は嘘になりますから。
+Text/d7wn005/text,"안녕히 가십시오, {mc_name} 님. 이번엔 정면에서 배웅하겠습니다.","Farewell, Miss {mc_name}. This time, I'll see you off to your face.",お気をつけて、{mc_name}様。今度は正面からお見送りいたします。
+Text/d7wn006/text,"계단을 내려가는 동안, 창문마다 그의 모습이 비쳤다. 한 층 내려갈 때마다 하나씩, 창에서 그가 사라졌다. 마지막 창에서, 그는 정면으로 고개를 숙였다.","As I went down the stairs, he appeared in every window. With each floor I descended, he vanished from one more. In the last window, he bowed, facing me.",階段を下りていくあいだ、窓ごとに彼の姿が映った。一階下りるたびにひとつずつ、窓から彼が消えていった。最後の窓で、彼は正面から頭を下げた。
+Text/d7wn007/text,"그다음 날 밤, 호텔이 있던 자리에는 공사 가림막이 둘러져 있었다. 주머니에 봉투가 하나 들어 있었다. 수칙서의 마지막 장.","The next night, construction hoardings surrounded the place where the hotel had stood. There was an envelope in my pocket. The last page of the rulebook.",次の夜、ホテルがあった場所には工事の囲いが巡らされていた。ポケットに封筒がひとつ入っていた。規則書の最後のページ。
+Text/d7wn008/text,[i]수칙 마지막. 이제 아무도 당신을 몰래 보지 않습니다. 앞에서 봐 줄 사람을 찾으십시오. — 오너[/i],[i]Final rule. No one watches you in secret anymore. Find someone who will look at you to your face. — The Owner[/i],[i]最後の規則。もう誰も、あなたを隠れて見てはいません。正面から見てくれる人を探してください。——オーナー[/i]
+Text/d7wn009/text,"창에 비친 내 뒤에는 이제 아무도 없다. 나는 가끔, 빈 방에 대고 좋은 아침이라고 말한다. 그리고 7시에, 앞에서 봐 주는 친구를 만나러 간다.","Now no one stands behind my reflection in the window. Sometimes I say good morning to an empty room. And at seven, I go to meet the friend who looks at me to my face.",窓に映る私の後ろには、もう誰もいない。私はときどき、空っぽの部屋におはようと言う。そして七時に、正面から見てくれる友達に会いに行く。
+Text/d7wn010/text,— NORMAL END · 마지막 수칙,— NORMAL END · The Final Rule,——NORMAL END・最後の規則
+Text/d7wm001/text,…남으시겠다고. 제 곁에.,…You'll stay? Beside me?,……残ると。私のそばに。
+Text/d7wm002/text,"그렇다면 창은 필요 없겠군요. 이제 유리 너머가 아니라, 바로 곁에서 볼 수 있으니까.","Then I won't need windows. Now I can watch you from right beside you, not from beyond the glass.",でしたら窓は要りませんね。もうガラスの向こうではなく、すぐそばで見られるのですから。
+Text/d7wm003/text,"그가 서재의 창을 하나씩 닫았다. 마지막 창, 비 내리는 놀이터까지. 아침은 다시는 들어오지 않았다.","He closed the study's windows one by one. Even the last one, the playground in the rain. The morning never came in again.",彼が書斎の窓をひとつずつ閉めた。最後の窓、雨の降る公園まで。朝は二度と入ってこなかった。
+Text/d7wm004/text,"서재의 등불은 늘 같은 밝기였다. 그는 늘 나를 보았다. 나는 늘 그 시선 속에 있었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다.","The study's lamp was always the same brightness. He was always watching me. I was always inside his gaze. Nothing ended, and nothing began.",書斎の灯りはいつも同じ明るさだった。彼はいつも私を見ていた。私はいつもその視線の中にいた。何も終わらず、何も始まらなかった。
+Text/d7wm005/text,"좋은 밤입니다, 나의 앨리스. 오늘도.","Good evening, my Alice. Again tonight.",こんばんは、私のアリス。今夜も。
+Text/d7wm006/text,"아침 인사는 다시 들을 일이 없었다. 그는 매일 밤, 처음처럼 나를 보았다.","I would never hear a morning greeting again. Every night, he looked at me as if for the first time.",朝の挨拶を聞くことは、もう二度となかった。彼は毎晩、初めてのように私を見た。
+Text/d7wm007/text,〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야.,〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.,〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
+Text/d7wm008/text,"그 메시지들은, 창이 모두 닫힌 서재에는 영원히 도착하지 않았다.",Those messages never reached the study where every window was closed. Not ever.,そのメッセージは、窓がすべて閉じた書斎には永遠に届かなかった。
+Text/d7wm009/text,— MERRY BAD END · 영원한 밤,— MERRY BAD END · An Eternal Night,——MERRY BAD END・永遠の夜
+Text/d7wb001/text,{mc_name} 님…?,Miss {mc_name}…?,{mc_name}様……？
+Text/d7wb002/text,"말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다.","I tried to speak, but no voice came. My fingertips began to smell of paint. The wish to stay was just a little heavier than the wish to leave.",何か言おうとしたのに、声が出なかった。指先から絵の具の匂いがした。残りたいという気持ちが、去りたいという気持ちより、ほんの少しだけ重かった。
+Text/d7wb003/text,"아니. 아니, 이건 제가 바란 것이— 머무르고 싶다는 마음은, 그림이 됩니다. 제가 만든 규칙입니다. 제가 멈출 수 없는.","No. No, this isn't what I— The wish to stay becomes a painting. It's my rule. One I can't stop.",いいえ。いいえ、これは私が望んだのでは——留まりたいという心は、絵になる。私が作った規則です。私には止められない。
+Text/d7wb004/text,"서재. 높은 등받이 의자 맞은편에, 초상화 하나가 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 이쪽을 보고 있다. 처음으로, 정면에서.","The study. Across from the high-backed chair hangs a portrait. A young Alice with a red ribbon pin. She's looking this way. For the first time, face to face.",書斎。背もたれの高い椅子の向かいに、肖像画が一枚掛けられた。赤いリボンのピンを留めた若いアリス。こちらを見ている。初めて、正面から。
+Text/d7wb005/text,"그는 다시는 앨리스를 고용하지 않았다. 창도 보지 않았다. 매일 밤 의자에 앉아, 정면에서 자신을 보는 유일한 그림만 보았다.","He never hired another Alice. He stopped looking through windows. Every night he sat in his chair and looked only at the one painting that looked back at him, face to face.",彼は二度とアリスを雇わなかった。窓も見なくなった。毎晩椅子に座り、正面から自分を見る唯一の絵だけを見ていた。
+Text/d7wb006/text,"그 그림은, 끝내 좋은 아침이라고 말하지 않았다.",That painting never once said good morning.,その絵は、とうとうおはようとは言わなかった。
+Text/d7wb007/text,— BAD END · 정면,— BAD END · Face to Face,——BAD END・正面
 Text/d7p001/text,"오후 다섯 시. 일곱 번째 날. 거울 속 내 얼굴은 선 하나 흐리지 않았다. 일주일 만에 처음으로, 끝까지 흥얼거리지 못한 소절이 머리에서 조용했다.","Five in the afternoon. The seventh day. Not one line of my face in the mirror was faint. For the first time in a week, the unfinished phrase was quiet in my head.",午後五時。七日目。鏡の中の顔は、線ひとつぼやけていなかった。一週間ぶりに初めて、歌いきれない小節が頭の中で静かだった。
 Text/d7p002/text,〈은행〉 상환이 확인되었습니다. 감사합니다.,〈Bank〉 Your repayment has been confirmed. Thank you.,〈銀行〉 ご返済を確認いたしました。ありがとうございます。
 Text/d7p003/text,〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속.,〈Ally〉 good luck on the last day. 7. three sandwiches. one's cucumber. 〈Ally〉 when it's over you're telling me EVERYTHING that happened there. promise.,〈アリー〉 最終日がんばれ。七時。サンドイッチ三つ。ひとつはきゅうり。 〈アリー〉 終わったら、そこであったこと全部話してもらうからね。約束。

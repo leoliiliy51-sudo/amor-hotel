@@ -469,6 +469,7 @@ do GameState.leave_wonderland()
 — BAD END · 같은 계단 #id:d5re024
 @en — BAD END · The Same Stairs
 @ja ——BAD END・同じ階段
+do GameState.record_ending("day5_rabbit:ending_dawn")
 [end_timeline]
 
 label morning

@@ -322,6 +322,7 @@ do GameState.leave_wonderland()
 — BAD END · 5시 59분 #id:d6re023
 @en — BAD END · 5:59
 @ja ——BAD END・五時五十九分
+do GameState.record_ending("day6_rabbit:ending_dawn")
 [end_timeline]
 
 label morning

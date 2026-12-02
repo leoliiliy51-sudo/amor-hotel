@@ -176,6 +176,7 @@ do GameState.leave_wonderland()
 객석 뒤편의 빈 캔버스에 그림이 채워졌다. 1열 A석에 앉은 여자. 빨간 리본. 제목은 내 이름이었다. #id:d6pe021
 그림 앞에서, 얼굴이 전부 지워진 남자가 무릎을 꿇고 있었다. 완성했는데, 왜 아무것도 남지 않았느냐고. #id:d6pe022
 — BAD END · 초연 #id:d6pe023
+do GameState.record_ending("day6_phantom:ending_dawn")
 [end_timeline]
 
 label morning

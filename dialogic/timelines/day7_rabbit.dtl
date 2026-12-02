@@ -158,6 +158,7 @@ char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #i
 char_rabbit (sweet): …홍차랑 잘 어울리겠네요. #id:d7rt017
 char_rabbit (blush): 내일 봐요, 허니. 같은 시간에. …이번엔, 진짜 내일. #id:d7rt018
 — TRUE END · 내일 봐요 #id:d7rt019
+do GameState.record_ending("day7_rabbit:end_true")
 [end_timeline]
 
 label end_normal
@@ -183,6 +184,7 @@ leave --All-- [animation="fade out" length="0.4"]
 그래도 매일 아침 6시, 어디선가 종소리가 들렸다. 정각에. 한 번도 늦지 않고. #id:d7rn008
 나는 그 소리를 듣고 일어나, 7시에 앨리를 만나러 간다. 1분 일찍. 기다리는 쪽에게 1분은 길다는 걸, 이제는 아니까. #id:d7rn009
 — NORMAL END · 여섯 번째 종 #id:d7rn010
+do GameState.record_ending("day7_rabbit:end_normal")
 [end_timeline]
 
 label end_merry
@@ -200,6 +202,7 @@ char_rabbit (sweet): 허니. 오늘도 와 줬네요. 같은 시간에. #id:d7rm
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7rm007
 그 메시지들은, 5시 59분의 탑에는 영원히 도착하지 않았다. #id:d7rm008
 — MERRY BAD END · 영원한 오늘 #id:d7rm009
+do GameState.record_ending("day7_rabbit:end_merry")
 [end_timeline]
 
 label end_bad
@@ -221,4 +224,5 @@ do GameState.leave_wonderland()
 char_rabbit (sweet): 어서 와요, 스위티. 각설탕은 몇 개 넣어 드릴까요? #id:d7rb006
 그의 종은 다시, 1분씩 늦게 울렸다. #id:d7rb007
 — BAD END · 초상화 #id:d7rb008
+do GameState.record_ending("day7_rabbit:end_bad")
 [end_timeline]

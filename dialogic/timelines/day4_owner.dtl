@@ -1,0 +1,257 @@
+# Day 4 — Owner route (hidden). Generated from tools/story/day4_owner.src.
+# The owner: a tall, shadowless gentleman who exists only at night; has watched the heroine through windows and
+# reflections since she was ten (the playground). Wound: in a hundred years only ten-year-old her didn't run from him.
+# Obsession: to keep her where he can see her — forever, as the hotel keeps everyone who wishes to stay.
+# Address: "앨리스 님" -> "나의 앨리스" (affection >= 30). He knows her real name and saves it.
+# Day 4–5: monologue at encroachment >= 30. No madness before day 6. His face stays out of the light.
+do GameState.start_night()
+set {night4.stain} = 0
+set {night4.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 세 시. 버스 창에 비친 내 얼굴 뒤로, 키 큰 그림자가 서 있었다. 돌아보니 아무도 없었다. 다시 창을 보니, 그림자도 없었다. #id:d4w001
+낮에는 없다고 했다. 밤에만 존재한다고. 그런데 지금은 오후 세 시였다. #id:d4w002
+do Sound.sfx("phone_buzz")
+〈은행〉 상환일이 이틀 남았습니다. #id:d4w003
+〈앨리〉 야 아까 편의점 앞에서 너 봤는데 뒤에 엄청 키 큰 사람 있었지? 일행이야? 사진 찍었는데 너밖에 안 나와. 뭐임 #id:d4w004
+- 〈나〉 …일하는 곳 사장님일 거야. 아마. #id:d4w005
+	set {affection_owner} += 2
+	set {encroachment} += 1
+	〈앨리〉 사장님이 낮에 직원을 따라다녀? 그거 신고해야 되는 거 아님? 〈앨리〉 …농담 아니고 조심해. #id:d4w006
+- 〈나〉 아무도 없었어. 잘못 봤겠지. #id:d4w007
+	set {reality_anchor} += 2
+	〈앨리〉 그래? 그럼 다행이고. 무슨 일 있으면 바로 전화해. 진짜로. #id:d4w008
+- 〈나〉 그 사진 지우지 말고 보내 줘. #id:d4w009
+	set {reality_anchor} += 4
+	사진이 왔다. 편의점 앞의 나. 내 뒤의 유리문에만, 아주 희미하게, 흰 장갑 낀 손 하나가 비쳐 있었다. 내 어깨 바로 위에서 멈춘. #id:d4w010
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (surprised) center [animation="fade in up" length="0.6"]
+char_manager (surprised): …너, 어제 검은 열쇠 골랐냐. #id:d4w011
+char_manager (serious): 그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일한 동안, 그 방에 들어간 앨리스는 하나도 없었다. #id:d4w012
+char_manager (worried): 그 사람이 왜 널 이 호텔로 불렀는지, 이제 알겠다. 시급 두 배짜리 구인 광고, 네 집 우편함에만 들어갔었지. #id:d4w013
+- …저를 일부러 부른 거예요? #id:d4w014
+	set {reality_anchor} += 3
+	char_manager (sigh): 그 사람이 하는 일 중에 우연은 없다. 수칙서 한 줄까지. #id:d4w015
+- 그래도 그 사람, 저한테 나쁜 짓은 안 했어요. #id:d4w016
+	set {affection_owner} += 3
+	set {encroachment} += 1
+	char_manager (worried): …아직은. 그 사람한테 '나쁜 짓'이라는 개념이 있는지도 모르겠다만. #id:d4w017
+- 그럼 시급 두 배는 진짜인 거죠? #id:d4w018
+	set {reality_anchor} += 2
+	char_manager (lazy): …그건 진짜다. 너는 참 끝까지 너다. #id:d4w019
+char_manager (serious): 하나만 기억해. 창문 앞에서 오래 서 있지 마라. 창은 그 사람 눈이다. #id:d4w020
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 네 번째 자정. 로비가 뒤집히자, 프런트 뒤 벽의 문이 저절로 열려 있었다. #id:d4w021
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+서재의 창문들이 모두 커튼으로 가려져 있었다. 책장 대신, 벽 한 면이 작은 서랍들로 가득했다. 서랍마다 놋쇠 명패. 10세. 11세. 12세. …22세. #id:d4w022
+char_owner: 어서 오십시오, 앨리스 님. 오늘은 창을 가려 두었습니다. 지배인이 창 앞에 서지 말라고 했지요. 옳은 말입니다. #id:d4w023
+그는 그걸 어떻게 알았을까. 묻지 않아도 알 것 같았다. #id:d4w024
+char_owner: 오늘은 이 서랍들을 정리해 주십시오. 12년 치입니다. 당신이 잃어버린 것들이지요. #id:d4w025
+가장 아래 서랍을 열었다. 10세. 한 짝뿐인 털장갑. 놀이터에서 잃어버렸던. 11세. 반쯤 쓴 크레용. 12세. 버스 카드. 15세. 끊어진 머리끈. #id:d4w026
+- …이거 전부, 제 거예요. #id:d4w027
+	set {reality_anchor} += 3
+	set {affection_owner} += 2
+	char_owner: 네. 당신이 두고 간 것들입니다. 버려진 것은 하나도 없습니다. 당신 것은, 하나도. #id:d4w028
+- (말없이 장갑을 손에 끼어 본다.) #id:d4w029
+	set {affection_owner} += 5
+	set {encroachment} += 2
+	작았다. 손가락 끝까지 들어가지도 않았다. 그래도 따뜻했다. 12년 동안, 누가 계속 쥐고 있었던 것처럼. #id:d4w030
+- 이거 다 훔친 거면, 신고할 거예요. #id:d4w031
+	set {reality_anchor} += 4
+	set {affection_owner} += 1
+	char_owner: 경찰이 밤에만 존재하는 신사를 체포할 수 있다면, 기꺼이. …훔친 것은 없습니다. 주운 것뿐입니다. 당신이 등 뒤에 떨어뜨린 것을. #id:d4w032
+do GameState.advance_time(40)
+책상 위에 낡은 원고 뭉치가 있었다. 표지에 손글씨로. 수칙서, 초고. 넘겨 보니, 수칙마다 여백에 작은 메모가 달려 있었다. #id:d4w033
+char_owner: [i]수칙 3. 손님이 권하는 음식은 한 입까지만. — 그 아이는 어릴 때 남이 준 걸 거절 못 하고 다 먹다가 탈이 났다.[/i] #id:d4w034
+char_owner: [i]수칙 1. 6시 종이 울리기 전에 반드시 로비로. — 그 아이는 아침에 혼자 남겨지는 걸 제일 무서워한다.[/i] #id:d4w035
+수칙서는 처음부터, 나 하나를 위해 쓰여 있었다. #id:d4w036
+do GameState.advance_time(40)
+맨 위 서랍. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다. #id:d4w037
+‘…누가 나 좀 봐 줬으면 좋겠다.’ 그 뒤는 타서 없었다. #id:d4w038
+작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 열일곱 서랍의 얼룩. #id:d4w039
+char_owner: …그 서랍은, 열지 않으셨으면 했습니다. #id:d4w040
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 5년 전 겨울밤. 편의점 뒷골목. 열일곱의 내가 쭈그려 앉아, 아무에게도 부치지 못할 편지에 라이터를 대고 있었다. #id:d4w041
+그 골목의 빗물 웅덩이에, 키 큰 신사가 비쳐 있었다. 웅덩이 밖으로는 나올 수 없었다. 그는 유리와 물과 어둠 속에만 서 있을 수 있었으니까. #id:d4w042
+편지가 다 타기 전에, 나는 울면서 자리를 떴다. 웅덩이 속의 그가 손을 뻗었다. 그리고 꺼져 가는 불씨 속에서, 반쯤 남은 종이를 건져 냈다. 장갑이 그을렸다. #id:d4w043
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("clocktower", 1.5)
+char_owner: …보셨습니까. 당신이 봐 달라고 하셨습니다. 그래서 보았습니다. 그것뿐입니다. #id:d4w044
+char_owner: 그 편지는 아무에게도 부치지 않았지요. 그래서 제가 받기로 했습니다. 수신인 없는 편지는, 보는 사람이 받는 것이니까. #id:d4w045
+얼룩을 어떻게 할까. #id:d4w046
+- 지운다. #id:d4w047
+	set {night4.stain} = 1
+	set {affection_owner} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	그을음이 걸레에 묻어 나왔다. 서랍 바닥은 새것처럼 하얘졌다. 반쯤 탄 편지만, 그 위에 덩그러니 남았다. #id:d4w048
+	char_owner: 깨끗해졌군요. 이제 이 서랍에는, 앞으로의 당신만 들어가면 됩니다. 23세, 24세, …영원히. #id:d4w049
+- 돌려준다. 이건 그때의 내가 진심이었던 흔적이니까. #id:d4w050
+	set {night4.stain} = 2
+	set {true_flags.owner} += 1
+	set {affection_owner} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 거두고, 반쯤 탄 편지를 집어 들었다. 그리고 남은 여백에, 볼펜으로 한 줄을 더 적었다. ‘봐 줘서 고마워요. 근데 이제는 몰래 말고, 앞에서 봐요.’ #id:d4w051
+	char_owner: ……. #id:d4w052
+	char_owner: 앞에서. …제 얼굴은, 등불이 닿지 않는 곳에 있습니다. 보시면 도망치실 겁니다. #id:d4w053
+	‘열 살 때도 안 도망쳤어요.’ #id:d4w054
+	그는 한참 대답하지 않았다. 흰 장갑 끝이, 아주 조금 떨렸다. #id:d4w055
+if {affection_owner} >= 30:
+	char_owner: …나의 앨리스. #id:d4w056
+	이번엔 확실히 들었다. 다정하게, 그리고 서랍을 닫듯이. #id:d4w057
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 그 순간, 서랍장 전체에서 목소리가 울렸다. 그는 움직이지 않았다. #id:d4w058
+	char_owner: [i]서랍이 하나 남았다. 22세 다음 칸. 그 아이가 통째로 들어갈 만큼 큰.[/i] #id:d4w059
+	char_owner: [i]…아니. 그건 보는 것이 아니라 가두는 것이다. 그런데 왜, 이렇게 안심이 되는가.[/i] #id:d4w060
+	do Sound.bgm("clocktower", 1.5)
+	그가 서랍 하나를 조용히 닫았다. 평소와 똑같이 정중한 몸짓으로. 방금 그 목소리가 서랍 닫히는 소리였던 것처럼. #id:d4w061
+do GameState.advance_time(40)
+char_owner: 제안이 하나 있습니다. 당신의 대출, 제가 전부 갚아 드리지요. 아버지께서 남기신 것까지. #id:d4w062
+char_owner: 대신, 이 호텔에 머무르십시오. 바깥의 아침은 당신에게 빚만 남겼습니다. 여기에는 빚이 없습니다. 아침도 없지만. #id:d4w063
+- 거절할게요. 제 빚은 제가 갚아요. #id:d4w064
+	set {reality_anchor} += 5
+	set {affection_owner} += 2
+	do GameState.advance_time(5)
+	char_owner: …그렇게 말씀하실 줄 알았습니다. 열네 살 때, 아르바이트비를 처음 받던 날도 그런 얼굴이었지요. #id:d4w065
+- …생각해 볼게요. #id:d4w066
+	set {affection_owner} += 5
+	set {encroachment} += 4
+	do GameState.advance_time(10)
+	char_owner: 천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요. #id:d4w067
+	그 말이 이상하게 달았다. 마지막 남은 빚을 다 갚은 날의 꿈처럼. #id:d4w068
+- 그럼 이자는 몇 퍼센트예요? #id:d4w069
+	set {affection_owner} += 4
+	set {reality_anchor} += 2
+	do GameState.advance_time(5)
+	char_owner: 이자…. #id:d4w070
+	char_owner: …0퍼센트입니다. 대신 원금 상환은, 영원히 불가능하지요. 당신은 정말, 무서워해야 할 때 계산을 하시는군요. #id:d4w071
+do GameState.advance_time(35)
+char_owner: 하나만 여쭈어도 되겠습니까. 12년 동안 묻고 싶었던 것입니다. #id:d4w072
+char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 아침의 당신은, 어떤 얼굴입니까. #id:d4w073
+- 졸린 얼굴이요. 그리고 7시에 친구 만나면, 조금 웃어요. #id:d4w074
+	set {reality_anchor} += 4
+	char_owner: 웃으십니까. 아침에. …밤의 당신은, 12년 동안 거의 웃지 않으셨습니다. #id:d4w075
+	char_owner: 다행입니다. 제가 볼 수 없는 곳에, 그런 얼굴이 있어서. #id:d4w076
+- 밤이랑 똑같아요. 별로 다를 거 없어요. #id:d4w077
+	set {affection_owner} += 4
+	set {encroachment} += 3
+	char_owner: …그렇다면, 아침은 필요 없겠군요. 밤만으로 충분하지 않겠습니까. #id:d4w078
+	그 말이 이상하게 달았다. 끝나지 않는 밤처럼. #id:d4w079
+- 궁금하면 사진 보내 드릴까요? #id:d4w080
+	set {affection_owner} += 3
+	set {reality_anchor} += 2
+	char_owner: 사진…. 저는 사진에 찍히지 않지만, 사진을 볼 수는 있을까요. 시도해 본 적이 없습니다. #id:d4w081
+	char_owner: …받아 보고 싶군요. 아침의 당신을. 그런 날이 온다면. #id:d4w082
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("stairs", 1.5)
+do GameState.advance_time(15)
+비상계단의 창문마다, 키 큰 그림자가 한 층씩 나를 따라 내려왔다. 무섭지는 않았다. 열 살 때처럼. #id:d4w083
+창문 앞에서 오래 서 있지 말 것. 사장님의 말이 떠올라, 걸음을 서둘렀다. #id:d4w084
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 계단참의 창문 속에서, 흰 장갑이 손짓하고 있었다. 이쪽으로 오면, 아침 같은 건 오지 않는다고. #id:d4wh030
+- 창을 보지 않고 로비로 달린다. #id:d4wh031
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …창 앞에 잠깐 선다. #id:d4wh032
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): 왔냐. 창문은 안 봤지. #id:d4we001
+char_manager (serious): 그 사람이 서랍을 보여 줬으면, 하나만 지켜라. 그 서랍에 네가 직접 뭘 넣지는 마. 네 손으로 넣은 건, 영영 못 돌려받는다. #id:d4we002
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 로비의 모든 창문에서, 키 큰 그림자가 동시에 사라졌다. #id:d4we003
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night4.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(5)
+다섯 번째 종에서, 계단참의 창문이 물처럼 일렁였다. 흰 장갑이 유리 밖으로 나와, 내 손목 바로 앞에서 멈췄다. #id:d4we010
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 창 보지 말고 손 내밀어, 꼬맹이! #id:d4we011
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 내 손목을 낚아채는 순간, 흰 장갑은 유리 속으로 천천히 물러났다. 잡지 않았다. 잡을 수 있었는데도. #id:d4we012
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …그 사람, 너를 안 잡더라. 잡을 수 있었는데. 그게 더 무섭다. #id:d4we013
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(5)
+다섯 번째 종을, 창문 앞에서 들었다. 유리 속의 그가 손을 내밀었다. 나는 그 손을 잡았다. 열 살 때처럼. #id:d4we020
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+여섯 번째 종이 울렸을 때, 나는 유리의 안쪽에 있었다. 바깥의 아침이, 창문 너머 풍경이 되었다. #id:d4we021
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 서재의 서랍장에 서랍이 하나 늘었다. 놋쇠 명패. 22세, 영원히. #id:d4we022
+〈앨리〉 조심하라고 했잖아. 〈앨리〉 …야. #id:d4we023
+— BAD END · 마지막 서랍 #id:d4we024
+do GameState.record_ending("day4_owner:ending_dawn")
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 내 얼굴이 비쳤다. 그 뒤에는 아무도 없었다. 해가 떴으니까. #id:d4wm001
+if {night4.stain} == 2:
+	주머니에 반쯤 탄 편지가 들어 있었다. 내가 적은 한 줄 아래에, 단정한 필체로 답장이 있었다. ‘노력해 보겠습니다. 앞에서.’ #id:d4wm002
+else:
+	주머니에 한 짝뿐인 털장갑이 들어 있었다. 열 살 때 잃어버린 그것. 12년 만에 돌아왔는데, 이상하게 무서웠다. #id:d4wm003
+〈앨리〉 오늘 아침 먹는 거 맞지? 별일 없지? 〈나〉 응. 7시. #id:d4wm004
+편의점 앞 벤치. 앨리가 샌드위치를 내밀며 내 얼굴을 살폈다. 나는 휴대폰 카메라로 아침의 내 얼굴을 한 장 찍었다. 받을 사람이 볼 수 있을지는 모르지만. #id:d4wm005
+— 넷째 밤, 끝. #id:d4wm006
+jump day5_owner/

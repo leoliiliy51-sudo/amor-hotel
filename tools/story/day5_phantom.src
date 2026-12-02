@@ -456,6 +456,7 @@ do GameState.leave_wonderland()
 — BAD END · 자장가의 끝 #id:d5pe024
 @en — BAD END · The End of the Lullaby
 @ja ——BAD END・子守唄の終わり
+do GameState.record_ending("day5_phantom:ending_dawn")
 [end_timeline]
 
 label morning

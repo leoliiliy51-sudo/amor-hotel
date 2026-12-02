@@ -322,6 +322,7 @@ do GameState.leave_wonderland()
 — BAD END · 이름 #id:d6je023
 @en — BAD END · The Name
 @ja ——BAD END・名前
+do GameState.record_ending("day6_jester:ending_dawn")
 [end_timeline]
 
 label morning

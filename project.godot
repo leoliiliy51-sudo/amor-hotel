@@ -58,7 +58,11 @@ directories/dtl_directory={
 "day4_jester": "res://dialogic/timelines/day4_jester.dtl",
 "day5_jester": "res://dialogic/timelines/day5_jester.dtl",
 "day6_jester": "res://dialogic/timelines/day6_jester.dtl",
-"day7_jester": "res://dialogic/timelines/day7_jester.dtl"
+"day7_jester": "res://dialogic/timelines/day7_jester.dtl",
+"day4_owner": "res://dialogic/timelines/day4_owner.dtl",
+"day5_owner": "res://dialogic/timelines/day5_owner.dtl",
+"day6_owner": "res://dialogic/timelines/day6_owner.dtl",
+"day7_owner": "res://dialogic/timelines/day7_owner.dtl"
 }
 variables={
 "affection_arthur": 0,
@@ -67,6 +71,7 @@ variables={
 "audio_amb": "",
 "audio_bgm": "",
 "current_minute": 0,
+"affection_owner": 0,
 "debug_ending": 0,
 "debug_route": 0,
 "encroachment": 0,
@@ -118,6 +123,7 @@ variables={
 "route": 0,
 "true_flags": {
 "jester": 0,
+"owner": 0,
 "phantom": 0,
 "rabbit": 0
 }

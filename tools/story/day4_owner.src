@@ -1,0 +1,467 @@
+# Day 4 — Owner route (hidden). Generated from tools/story/day4_owner.src.
+# The owner: a tall, shadowless gentleman who exists only at night; has watched the heroine through windows and
+# reflections since she was ten (the playground). Wound: in a hundred years only ten-year-old her didn't run from him.
+# Obsession: to keep her where he can see her — forever, as the hotel keeps everyone who wishes to stay.
+# Address: "앨리스 님" -> "나의 앨리스" (affection >= 30). He knows her real name and saves it.
+# Day 4–5: monologue at encroachment >= 30. No madness before day 6. His face stays out of the light.
+do GameState.start_night()
+set {night4.stain} = 0
+set {night4.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 세 시. 버스 창에 비친 내 얼굴 뒤로, 키 큰 그림자가 서 있었다. 돌아보니 아무도 없었다. 다시 창을 보니, 그림자도 없었다. #id:d4w001
+@en Three in the afternoon. In the bus window, behind my reflected face, a tall shape was standing. When I turned around, no one was there. When I looked back at the window, the shape was gone too.
+@ja 午後三時。バスの窓に映った私の顔の後ろに、背の高い影が立っていた。振り返ると誰もいなかった。もう一度窓を見ると、影もいなかった。
+낮에는 없다고 했다. 밤에만 존재한다고. 그런데 지금은 오후 세 시였다. #id:d4w002
+@en He'd said he didn't exist in daylight. Only at night. But it was three in the afternoon.
+@ja 昼間はいないと言っていた。夜にしか存在しないと。なのに今は午後三時だった。
+do Sound.sfx("phone_buzz")
+〈은행〉 상환일이 이틀 남았습니다. #id:d4w003
+@en 〈Bank〉 Your repayment is due in two days.
+@ja 〈銀行〉 ご返済日まであと二日です。
+〈앨리〉 야 아까 편의점 앞에서 너 봤는데 뒤에 엄청 키 큰 사람 있었지? 일행이야? 사진 찍었는데 너밖에 안 나와. 뭐임 #id:d4w004
+@en 〈Ally〉 hey I saw you outside the store earlier, there was a super tall guy behind you right? is he with you? I took a pic but only you showed up. wtf
+@ja 〈アリー〉 ねえさっきコンビニの前であんた見たけど、後ろにめっちゃ背の高い人いたよね？連れ？写真撮ったらあんたしか写ってない。なにこれ
+- 〈나〉 …일하는 곳 사장님일 거야. 아마. #id:d4w005
+@en 〈Me〉 …probably the owner from work. I think.
+@ja 〈私〉 ……たぶん職場のオーナーだと思う。たぶん。
+	set {affection_owner} += 2
+	set {encroachment} += 1
+	〈앨리〉 사장님이 낮에 직원을 따라다녀? 그거 신고해야 되는 거 아님? 〈앨리〉 …농담 아니고 조심해. #id:d4w006
+	@en 〈Ally〉 the owner follows his employees around in the daytime? isn't that report-to-the-police territory? 〈Ally〉 …not joking. be careful.
+	@ja 〈アリー〉 オーナーが昼間に従業員つけ回してんの？それ通報案件じゃない？ 〈アリー〉 ……冗談じゃなくて、気をつけて。
+- 〈나〉 아무도 없었어. 잘못 봤겠지. #id:d4w007
+@en 〈Me〉 there was no one. you must've seen wrong.
+@ja 〈私〉 誰もいなかったよ。見間違いでしょ。
+	set {reality_anchor} += 2
+	〈앨리〉 그래? 그럼 다행이고. 무슨 일 있으면 바로 전화해. 진짜로. #id:d4w008
+	@en 〈Ally〉 really? then good. call me right away if anything happens. seriously.
+	@ja 〈アリー〉 そう？ならいいけど。何かあったらすぐ電話して。ほんとに。
+- 〈나〉 그 사진 지우지 말고 보내 줘. #id:d4w009
+@en 〈Me〉 don't delete that pic. send it to me.
+@ja 〈私〉 その写真、消さないで送って。
+	set {reality_anchor} += 4
+	사진이 왔다. 편의점 앞의 나. 내 뒤의 유리문에만, 아주 희미하게, 흰 장갑 낀 손 하나가 비쳐 있었다. 내 어깨 바로 위에서 멈춘. #id:d4w010
+	@en The picture came. Me, outside the store. Only in the glass door behind me, very faintly, the reflection of a white-gloved hand. Stopped just above my shoulder.
+	@ja 写真が届いた。コンビニの前の私。後ろのガラス戸にだけ、ごくかすかに、白い手袋をはめた手がひとつ映っていた。私の肩のすぐ上で止まった手が。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (surprised) center [animation="fade in up" length="0.6"]
+char_manager (surprised): …너, 어제 검은 열쇠 골랐냐. #id:d4w011
+@en …You picked the black key yesterday, didn't you.
+@ja ……お前、昨日黒い鍵を選んだのか。
+char_manager (serious): 그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일한 동안, 그 방에 들어간 앨리스는 하나도 없었다. #id:d4w012
+@en That's not a key. It's an invitation. The owner isn't a guest. He's the hotel itself. In all my years here, not one Alice has ever gone into that room.
+@ja あれは鍵じゃない、招待状だ。オーナーは客じゃない。このホテルそのものだ。俺がここで働いてきたあいだ、あの部屋に入ったアリスはひとりもいなかった。
+char_manager (worried): 그 사람이 왜 널 이 호텔로 불렀는지, 이제 알겠다. 시급 두 배짜리 구인 광고, 네 집 우편함에만 들어갔었지. #id:d4w013
+@en Now I know why he called you to this hotel. That double-pay job ad—it only went into your mailbox, didn't it.
+@ja あの人がなぜお前をこのホテルに呼んだのか、やっとわかった。時給二倍の求人広告、お前の家の郵便受けにしか入ってなかっただろう。
+- …저를 일부러 부른 거예요? #id:d4w014
+@en …He called me here on purpose?
+@ja ……私をわざと呼んだんですか。
+	set {reality_anchor} += 3
+	char_manager (sigh): 그 사람이 하는 일 중에 우연은 없다. 수칙서 한 줄까지. #id:d4w015
+	@en Nothing he does is an accident. Down to the last line of the rulebook.
+	@ja あの人のすることに偶然はない。規則書の一行に至るまでな。
+- 그래도 그 사람, 저한테 나쁜 짓은 안 했어요. #id:d4w016
+@en Still, he hasn't done anything bad to me.
+@ja それでもあの人、私に悪いことはしてません。
+	set {affection_owner} += 3
+	set {encroachment} += 1
+	char_manager (worried): …아직은. 그 사람한테 '나쁜 짓'이라는 개념이 있는지도 모르겠다만. #id:d4w017
+	@en …Not yet. Though I'm not sure he even has a concept of "bad."
+	@ja ……今のところはな。あの人に「悪いこと」って概念があるのかも怪しいが。
+- 그럼 시급 두 배는 진짜인 거죠? #id:d4w018
+@en So the double pay is real, right?
+@ja じゃあ時給二倍は本当なんですよね？
+	set {reality_anchor} += 2
+	char_manager (lazy): …그건 진짜다. 너는 참 끝까지 너다. #id:d4w019
+	@en …That part's real. You really are yourself to the very end.
+	@ja ……それは本当だ。お前はほんとに最後までお前だな。
+char_manager (serious): 하나만 기억해. 창문 앞에서 오래 서 있지 마라. 창은 그 사람 눈이다. #id:d4w020
+@en Remember one thing. Don't stand in front of windows for long. Windows are his eyes.
+@ja ひとつだけ覚えとけ。窓の前に長く立つな。窓はあの人の目だ。
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 네 번째 자정. 로비가 뒤집히자, 프런트 뒤 벽의 문이 저절로 열려 있었다. #id:d4w021
+@en Dong——. The fourth midnight. When the lobby turned inside out, the door in the wall behind the front desk was already standing open.
+@ja ゴーン——。四度目の真夜中。ロビーが裏返ると、フロントの裏の壁の扉がひとりでに開いていた。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+서재의 창문들이 모두 커튼으로 가려져 있었다. 책장 대신, 벽 한 면이 작은 서랍들로 가득했다. 서랍마다 놋쇠 명패. 10세. 11세. 12세. …22세. #id:d4w022
+@en All the study's windows were covered with curtains. Instead of bookshelves, one entire wall was filled with small drawers. A brass plate on each. Age 10. Age 11. Age 12. …Age 22.
+@ja 書斎の窓はすべてカーテンで覆われていた。本棚の代わりに、壁一面が小さな引き出しで埋まっていた。引き出しごとに真鍮の名札。十歳。十一歳。十二歳。……二十二歳。
+char_owner: 어서 오십시오, 앨리스 님. 오늘은 창을 가려 두었습니다. 지배인이 창 앞에 서지 말라고 했지요. 옳은 말입니다. #id:d4w023
+@en Welcome, Miss Alice. I've covered the windows tonight. The manager told you not to stand before them. He's quite right.
+@ja ようこそ、アリス様。今夜は窓を覆っておきました。支配人が窓の前に立つなと申したでしょう。もっともなことです。
+그는 그걸 어떻게 알았을까. 묻지 않아도 알 것 같았다. #id:d4w024
+@en How did he know that? I felt I knew without asking.
+@ja 彼はどうしてそれを知っていたのだろう。聞かなくてもわかる気がした。
+char_owner: 오늘은 이 서랍들을 정리해 주십시오. 12년 치입니다. 당신이 잃어버린 것들이지요. #id:d4w025
+@en Tonight, please put these drawers in order. Twelve years' worth. The things you lost.
+@ja 今夜はこの引き出しを整理してください。十二年分です。あなたが失くしたものたちです。
+가장 아래 서랍을 열었다. 10세. 한 짝뿐인 털장갑. 놀이터에서 잃어버렸던. 11세. 반쯤 쓴 크레용. 12세. 버스 카드. 15세. 끊어진 머리끈. #id:d4w026
+@en I opened the bottom drawer. Age 10. A single knitted mitten. The one I lost at the playground. Age 11. A half-used crayon. Age 12. A bus card. Age 15. A snapped hair tie.
+@ja いちばん下の引き出しを開けた。十歳。片方だけの毛糸の手袋。公園で失くしたもの。十一歳。半分使ったクレヨン。十二歳。バスのカード。十五歳。切れた髪ゴム。
+- …이거 전부, 제 거예요. #id:d4w027
+@en …All of this is mine.
+@ja ……これ、全部私のです。
+	set {reality_anchor} += 3
+	set {affection_owner} += 2
+	char_owner: 네. 당신이 두고 간 것들입니다. 버려진 것은 하나도 없습니다. 당신 것은, 하나도. #id:d4w028
+	@en Yes. Things you left behind. Not one of them was thrown away. Nothing of yours. Not one thing.
+	@ja はい。あなたが置いていったものです。捨てられたものはひとつもありません。あなたのものは、ひとつも。
+- (말없이 장갑을 손에 끼어 본다.) #id:d4w029
+@en (Silently try the mitten on.)
+@ja （黙って手袋をはめてみる。）
+	set {affection_owner} += 5
+	set {encroachment} += 2
+	작았다. 손가락 끝까지 들어가지도 않았다. 그래도 따뜻했다. 12년 동안, 누가 계속 쥐고 있었던 것처럼. #id:d4w030
+	@en It was small. My fingers didn't even reach the tips. But it was warm. As if someone had been holding it for twelve years.
+	@ja 小さかった。指先まで入らなかった。それでも温かかった。十二年のあいだ、誰かがずっと握っていたみたいに。
+- 이거 다 훔친 거면, 신고할 거예요. #id:d4w031
+@en If you stole all of this, I'm reporting you.
+@ja これ全部盗んだんなら、通報しますよ。
+	set {reality_anchor} += 4
+	set {affection_owner} += 1
+	char_owner: 경찰이 밤에만 존재하는 신사를 체포할 수 있다면, 기꺼이. …훔친 것은 없습니다. 주운 것뿐입니다. 당신이 등 뒤에 떨어뜨린 것을. #id:d4w032
+	@en If the police can arrest a gentleman who exists only at night, gladly. …I stole nothing. I only picked things up. Things you dropped behind you.
+	@ja 夜にしか存在しない紳士を警察が逮捕できるのなら、喜んで。……盗んだものはございません。拾っただけです。あなたが背後に落としたものを。
+do GameState.advance_time(40)
+책상 위에 낡은 원고 뭉치가 있었다. 표지에 손글씨로. 수칙서, 초고. 넘겨 보니, 수칙마다 여백에 작은 메모가 달려 있었다. #id:d4w033
+@en On the desk lay an old bundle of manuscript pages. On the cover, by hand: The Rulebook, first draft. Leafing through, every rule had a small note in the margin.
+@ja 机の上に古い原稿の束があった。表紙に手書きで、規則書・草稿。めくってみると、規則ごとに余白に小さなメモが添えられていた。
+char_owner: [i]수칙 3. 손님이 권하는 음식은 한 입까지만. — 그 아이는 어릴 때 남이 준 걸 거절 못 하고 다 먹다가 탈이 났다.[/i] #id:d4w034
+@en [i]Rule 3. No more than one bite of food a guest offers. — As a child she could never refuse what people gave her, ate all of it, and fell ill.[/i]
+@ja [i]規則三。客が勧める食べ物はひと口まで。——あの子は幼い頃、人にもらったものを断れずに全部食べて、具合を悪くした。[/i]
+char_owner: [i]수칙 1. 6시 종이 울리기 전에 반드시 로비로. — 그 아이는 아침에 혼자 남겨지는 걸 제일 무서워한다.[/i] #id:d4w035
+@en [i]Rule 1. Back to the lobby before the six o'clock bell, without fail. — What she fears most is being left alone in the morning.[/i]
+@ja [i]規則一。六時の鐘が鳴る前に必ずロビーへ。——あの子は、朝ひとり取り残されることを何より怖がる。[/i]
+수칙서는 처음부터, 나 하나를 위해 쓰여 있었다. #id:d4w036
+@en The rulebook had been written, from the very start, for me alone.
+@ja 規則書は最初から、私ひとりのために書かれていた。
+do GameState.advance_time(40)
+맨 위 서랍. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다. #id:d4w037
+@en The top drawer. Age 17. When I opened it, the bottom of the drawer was black. Soot. On top of it, a half-burned sheet of paper. In my handwriting at seventeen.
+@ja いちばん上の引き出し。十七歳。開けると、引き出しの底が真っ黒だった。煤。その上に半分焼けた紙が一枚。十七歳の私の字だった。
+‘…누가 나 좀 봐 줬으면 좋겠다.’ 그 뒤는 타서 없었다. #id:d4w038
+@en "…I wish someone would look at me." The rest had burned away.
+@ja 「……誰か、私を見てくれたらいいのに」その先は焼けてなかった。
+작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 열일곱 서랍의 얼룩. #id:d4w039
+@en On the work order, in handwriting like my own: the stain in the seventeen drawer.
+@ja 作業指示書には、私の字に似た筆跡で書かれていた。十七歳の引き出しの染み。
+char_owner: …그 서랍은, 열지 않으셨으면 했습니다. #id:d4w040
+@en …I had hoped you wouldn't open that drawer.
+@ja ……その引き出しは、開けないでいただきたかった。
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 5년 전 겨울밤. 편의점 뒷골목. 열일곱의 내가 쭈그려 앉아, 아무에게도 부치지 못할 편지에 라이터를 대고 있었다. #id:d4w041
+@en The moment the cloth touched it: a winter night five years ago. The alley behind the convenience store. Seventeen-year-old me crouched down, holding a lighter to a letter I could never send to anyone.
+@ja 雑巾が触れた瞬間、五年前の冬の夜。コンビニの裏路地。十七歳の私がしゃがみ込み、誰にも出せない手紙にライターの火を当てていた。
+그 골목의 빗물 웅덩이에, 키 큰 신사가 비쳐 있었다. 웅덩이 밖으로는 나올 수 없었다. 그는 유리와 물과 어둠 속에만 서 있을 수 있었으니까. #id:d4w042
+@en In a rain puddle in that alley, a tall gentleman was reflected. He couldn't step out of the puddle. He could only stand inside glass, water, and darkness.
+@ja その路地の水たまりに、背の高い紳士が映っていた。水たまりの外には出られなかった。彼はガラスと水と暗闇の中にしか立てなかったから。
+편지가 다 타기 전에, 나는 울면서 자리를 떴다. 웅덩이 속의 그가 손을 뻗었다. 그리고 꺼져 가는 불씨 속에서, 반쯤 남은 종이를 건져 냈다. 장갑이 그을렸다. #id:d4w043
+@en Before the letter had burned all the way, I left, crying. The man in the puddle reached out. And from the dying embers, he rescued the half that remained. His glove was scorched.
+@ja 手紙が燃えきる前に、私は泣きながらその場を離れた。水たまりの中の彼が手を伸ばした。そして消えかけた火の中から、半分残った紙をすくい上げた。手袋が焦げた。
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("clocktower", 1.5)
+char_owner: …보셨습니까. 당신이 봐 달라고 하셨습니다. 그래서 보았습니다. 그것뿐입니다. #id:d4w044
+@en …So you've seen. You asked for someone to look at you. So I looked. That is all.
+@ja ……ご覧になりましたか。あなたが、見てほしいとおっしゃった。ですから見ました。それだけです。
+char_owner: 그 편지는 아무에게도 부치지 않았지요. 그래서 제가 받기로 했습니다. 수신인 없는 편지는, 보는 사람이 받는 것이니까. #id:d4w045
+@en You never sent that letter to anyone. So I decided to receive it. A letter with no addressee belongs to whoever is watching.
+@ja あの手紙は、誰にも出さなかった。ですから私が受け取ることにしたのです。宛名のない手紙は、見ている者が受け取るものですから。
+얼룩을 어떻게 할까. #id:d4w046
+@en What to do with the stain?
+@ja 染みをどうしよう。
+- 지운다. #id:d4w047
+@en Wipe it away.
+@ja 拭き取る。
+	set {night4.stain} = 1
+	set {affection_owner} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	그을음이 걸레에 묻어 나왔다. 서랍 바닥은 새것처럼 하얘졌다. 반쯤 탄 편지만, 그 위에 덩그러니 남았다. #id:d4w048
+	@en The soot came away on the cloth. The bottom of the drawer turned white as new. Only the half-burned letter was left, sitting there alone.
+	@ja 煤は雑巾に移って取れた。引き出しの底は新品のように白くなった。半分焼けた手紙だけが、その上にぽつんと残った。
+	char_owner: 깨끗해졌군요. 이제 이 서랍에는, 앞으로의 당신만 들어가면 됩니다. 23세, 24세, …영원히. #id:d4w049
+	@en It's clean. Now this drawer need only hold the you yet to come. Age 23, age 24, …forever.
+	@ja きれいになりました。これでこの引き出しには、これからのあなただけを入れればいい。二十三歳、二十四歳、……永遠に。
+- 돌려준다. 이건 그때의 내가 진심이었던 흔적이니까. #id:d4w050
+@en Give it back. This is the mark of how much I meant it back then.
+@ja 返す。これはあのときの私が本気だった跡だから。
+	set {night4.stain} = 2
+	set {true_flags.owner} += 1
+	set {affection_owner} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 거두고, 반쯤 탄 편지를 집어 들었다. 그리고 남은 여백에, 볼펜으로 한 줄을 더 적었다. ‘봐 줘서 고마워요. 근데 이제는 몰래 말고, 앞에서 봐요.’ #id:d4w051
+	@en I put the cloth away and picked up the half-burned letter. In the margin that remained, I added one more line in ballpoint. "Thank you for looking. But from now on, not in secret. Look at me to my face."
+	@ja 雑巾を下げ、半分焼けた手紙を手に取った。そして残った余白に、ボールペンでもう一行書き足した。「見ていてくれてありがとう。でもこれからは、こっそりじゃなくて、正面から見て」
+	char_owner: ……. #id:d4w052
+	@en ……
+	@ja ……
+	char_owner: 앞에서. …제 얼굴은, 등불이 닿지 않는 곳에 있습니다. 보시면 도망치실 겁니다. #id:d4w053
+	@en To your face. …My face is somewhere the lamplight doesn't reach. If you saw it, you'd run.
+	@ja 正面から。……私の顔は、灯りの届かないところにございます。ご覧になれば、お逃げになるでしょう。
+	‘열 살 때도 안 도망쳤어요.’ #id:d4w054
+	@en "I didn't run when I was ten."
+	@ja 「十歳のときも逃げませんでした」
+	그는 한참 대답하지 않았다. 흰 장갑 끝이, 아주 조금 떨렸다. #id:d4w055
+	@en He didn't answer for a long time. The tips of his white gloves trembled, very slightly.
+	@ja 彼は長いあいだ答えなかった。白い手袋の先が、ほんの少し震えていた。
+if {affection_owner} >= 30:
+	char_owner: …나의 앨리스. #id:d4w056
+	@en …My Alice.
+	@ja ……私のアリス。
+	이번엔 확실히 들었다. 다정하게, 그리고 서랍을 닫듯이. #id:d4w057
+	@en This time I heard it clearly. Tenderly, and like a drawer sliding shut.
+	@ja 今度ははっきり聞こえた。優しく、そして引き出しを閉めるように。
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 그 순간, 서랍장 전체에서 목소리가 울렸다. 그는 움직이지 않았다. #id:d4w058
+	@en — In that moment, a voice rang out from the whole wall of drawers. He didn't move.
+	@ja ——その瞬間、引き出しの壁全体から声が響いた。彼は動かなかった。
+	char_owner: [i]서랍이 하나 남았다. 22세 다음 칸. 그 아이가 통째로 들어갈 만큼 큰.[/i] #id:d4w059
+	@en [i]One drawer remains. The one after Age 22. Large enough for her to fit inside entirely.[/i]
+	@ja [i]引き出しがひとつ残っている。二十二歳の次の段。あの子がまるごと入るほど大きな。[/i]
+	char_owner: [i]…아니. 그건 보는 것이 아니라 가두는 것이다. 그런데 왜, 이렇게 안심이 되는가.[/i] #id:d4w060
+	@en [i]…No. That isn't watching, it's caging. So why does it feel so safe?[/i]
+	@ja [i]……いや。それは見ることではない、閉じ込めることだ。なのに、どうしてこんなに安堵するのか。[/i]
+	do Sound.bgm("clocktower", 1.5)
+	그가 서랍 하나를 조용히 닫았다. 평소와 똑같이 정중한 몸짓으로. 방금 그 목소리가 서랍 닫히는 소리였던 것처럼. #id:d4w061
+	@en He quietly closed a drawer, with his usual courteous movement. As if that voice had only been the sound of a drawer closing.
+	@ja 彼が引き出しをひとつ静かに閉めた。いつもと同じ丁寧な所作で。今の声が、引き出しの閉まる音だったかのように。
+do GameState.advance_time(40)
+char_owner: 제안이 하나 있습니다. 당신의 대출, 제가 전부 갚아 드리지요. 아버지께서 남기신 것까지. #id:d4w062
+@en I have a proposal. Your loan—I'll pay all of it off. Even what your father left you.
+@ja ひとつご提案がございます。あなたのローン、私がすべてお返しいたしましょう。お父上が残されたものまで。
+char_owner: 대신, 이 호텔에 머무르십시오. 바깥의 아침은 당신에게 빚만 남겼습니다. 여기에는 빚이 없습니다. 아침도 없지만. #id:d4w063
+@en In exchange, stay in this hotel. The mornings outside have left you nothing but debt. There is no debt here. No morning, either.
+@ja その代わり、このホテルにお留まりください。外の朝は、あなたに借金しか残さなかった。ここには借金はございません。朝もございませんが。
+- 거절할게요. 제 빚은 제가 갚아요. #id:d4w064
+@en I'll pass. I'll pay my own debts.
+@ja お断りします。私の借金は、私が返します。
+	set {reality_anchor} += 5
+	set {affection_owner} += 2
+	do GameState.advance_time(5)
+	char_owner: …그렇게 말씀하실 줄 알았습니다. 열네 살 때, 아르바이트비를 처음 받던 날도 그런 얼굴이었지요. #id:d4w065
+	@en …I knew you'd say that. You wore that same face at fourteen, the day you got your first part-time paycheck.
+	@ja ……そうおっしゃると思っておりました。十四歳で初めてアルバイト代を受け取った日も、同じお顔をなさっていた。
+- …생각해 볼게요. #id:d4w066
+@en …I'll think about it.
+@ja ……考えておきます。
+	set {affection_owner} += 5
+	set {encroachment} += 4
+	do GameState.advance_time(10)
+	char_owner: 천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요. #id:d4w067
+	@en Take your time. In this hotel, there is always enough time.
+	@ja ごゆっくりお考えください。このホテルでは、時間はいつでも十分にございますから。
+	그 말이 이상하게 달았다. 마지막 남은 빚을 다 갚은 날의 꿈처럼. #id:d4w068
+	@en The words were strangely sweet. Like a dream of the day the last debt is paid off.
+	@ja その言葉は妙に甘かった。最後の借金を返し終えた日の夢のように。
+- 그럼 이자는 몇 퍼센트예요? #id:d4w069
+@en So what's the interest rate?
+@ja じゃあ利息は何パーセントですか。
+	set {affection_owner} += 4
+	set {reality_anchor} += 2
+	do GameState.advance_time(5)
+	char_owner: 이자…. #id:d4w070
+	@en Interest….
+	@ja 利息……。
+	char_owner: …0퍼센트입니다. 대신 원금 상환은, 영원히 불가능하지요. 당신은 정말, 무서워해야 할 때 계산을 하시는군요. #id:d4w071
+	@en …Zero percent. Though repaying the principal would be forever impossible. You truly do arithmetic when you ought to be afraid.
+	@ja ……〇パーセントです。その代わり元金の返済は、永遠に不可能ですが。あなたは本当に、怖がるべきときに計算をなさる。
+do GameState.advance_time(35)
+char_owner: 하나만 여쭈어도 되겠습니까. 12년 동안 묻고 싶었던 것입니다. #id:d4w072
+@en May I ask you one thing? Something I've wanted to ask for twelve years.
+@ja ひとつお尋ねしてもよろしいですか。十二年、お聞きしたかったことです。
+char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 아침의 당신은, 어떤 얼굴입니까. #id:d4w073
+@en After six, I can't see you. What does the morning you look like?
+@ja 六時を過ぎれば、私はあなたを見ることができません。朝のあなたは、どんなお顔をなさっているのですか。
+- 졸린 얼굴이요. 그리고 7시에 친구 만나면, 조금 웃어요. #id:d4w074
+@en A sleepy face. And when I meet my friend at seven, I smile a little.
+@ja 眠そうな顔です。それで七時に友達に会うと、ちょっと笑います。
+	set {reality_anchor} += 4
+	char_owner: 웃으십니까. 아침에. …밤의 당신은, 12년 동안 거의 웃지 않으셨습니다. #id:d4w075
+	@en You smile. In the morning. …The nighttime you hardly ever smiled, in twelve years.
+	@ja 笑われるのですか。朝に。……夜のあなたは、十二年のあいだほとんど笑われなかった。
+	char_owner: 다행입니다. 제가 볼 수 없는 곳에, 그런 얼굴이 있어서. #id:d4w076
+	@en I'm glad. That such a face exists somewhere I can't see.
+	@ja よかった。私の見られないところに、そんなお顔があって。
+- 밤이랑 똑같아요. 별로 다를 거 없어요. #id:d4w077
+@en Same as at night. Not much different.
+@ja 夜と同じです。たいして変わりません。
+	set {affection_owner} += 4
+	set {encroachment} += 3
+	char_owner: …그렇다면, 아침은 필요 없겠군요. 밤만으로 충분하지 않겠습니까. #id:d4w078
+	@en …Then you don't need the morning, do you. Wouldn't night be enough?
+	@ja ……でしたら、朝は要りませんね。夜だけで十分ではありませんか。
+	그 말이 이상하게 달았다. 끝나지 않는 밤처럼. #id:d4w079
+	@en The words were strangely sweet. Like a night that never ends.
+	@ja その言葉は妙に甘かった。終わらない夜のように。
+- 궁금하면 사진 보내 드릴까요? #id:d4w080
+@en Want me to send you a photo, if you're curious?
+@ja 気になるなら、写真送りましょうか。
+	set {affection_owner} += 3
+	set {reality_anchor} += 2
+	char_owner: 사진…. 저는 사진에 찍히지 않지만, 사진을 볼 수는 있을까요. 시도해 본 적이 없습니다. #id:d4w081
+	@en A photograph…. I don't show up in photographs. But I wonder if I can see one. I've never tried.
+	@ja 写真……。私は写真には写りませんが、写真を見ることはできるのでしょうか。試したことがございません。
+	char_owner: …받아 보고 싶군요. 아침의 당신을. 그런 날이 온다면. #id:d4w082
+	@en …I'd like to receive it. The morning you. If such a day ever comes.
+	@ja ……受け取ってみたいですね。朝のあなたを。そんな日が来るのなら。
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("stairs", 1.5)
+do GameState.advance_time(15)
+비상계단의 창문마다, 키 큰 그림자가 한 층씩 나를 따라 내려왔다. 무섭지는 않았다. 열 살 때처럼. #id:d4w083
+@en In every window of the emergency stairs, a tall shape followed me down, one floor at a time. I wasn't scared. Like when I was ten.
+@ja 非常階段の窓ごとに、背の高い影が一階ずつ私についてきた。怖くはなかった。十歳のときのように。
+창문 앞에서 오래 서 있지 말 것. 사장님의 말이 떠올라, 걸음을 서둘렀다. #id:d4w084
+@en Don't stand in front of windows for long. Remembering the manager's words, I hurried my steps.
+@ja 窓の前に長く立たないこと。支配人の言葉を思い出して、足を速めた。
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 계단참의 창문 속에서, 흰 장갑이 손짓하고 있었다. 이쪽으로 오면, 아침 같은 건 오지 않는다고. #id:d4wh030
+@en It was past five-thirty. In the landing window, a white glove was beckoning. Come this way, and morning will never come.
+@ja 五時半を過ぎていた。踊り場の窓の中で、白い手袋が手招きしていた。こちらへ来れば、朝なんて来ないと。
+- 창을 보지 않고 로비로 달린다. #id:d4wh031
+@en Run for the lobby without looking at the window.
+@ja 窓を見ずにロビーへ走る。
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …창 앞에 잠깐 선다. #id:d4wh032
+@en …Stop in front of the window, just for a moment.
+@ja ……窓の前に少しだけ立つ。
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): 왔냐. 창문은 안 봤지. #id:d4we001
+@en You made it. You didn't look at the windows.
+@ja 来たか。窓は見なかったな。
+char_manager (serious): 그 사람이 서랍을 보여 줬으면, 하나만 지켜라. 그 서랍에 네가 직접 뭘 넣지는 마. 네 손으로 넣은 건, 영영 못 돌려받는다. #id:d4we002
+@en If he's shown you his drawers, keep one rule. Never put anything in them yourself. What you put in with your own hands, you never get back.
+@ja あの人が引き出しを見せたなら、ひとつだけ守れ。その引き出しに自分で何かを入れるな。自分の手で入れたものは、二度と返ってこない。
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 로비의 모든 창문에서, 키 큰 그림자가 동시에 사라졌다. #id:d4we003
+@en The sixth bell. From every window in the lobby, the tall shape vanished at once.
+@ja 六つ目の鐘。ロビーのすべての窓から、背の高い影が一斉に消えた。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night4.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(5)
+다섯 번째 종에서, 계단참의 창문이 물처럼 일렁였다. 흰 장갑이 유리 밖으로 나와, 내 손목 바로 앞에서 멈췄다. #id:d4we010
+@en At the fifth bell, the landing window rippled like water. A white glove came out through the glass and stopped just short of my wrist.
+@ja 五つ目の鐘で、踊り場の窓が水のように揺らいだ。白い手袋がガラスの外へ出てきて、私の手首のすぐ手前で止まった。
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 창 보지 말고 손 내밀어, 꼬맹이! #id:d4we011
+@en Don't look at the window, give me your hand, kid!
+@ja 窓を見るな、手を出せ、ちび！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 내 손목을 낚아채는 순간, 흰 장갑은 유리 속으로 천천히 물러났다. 잡지 않았다. 잡을 수 있었는데도. #id:d4we012
+@en The moment the talons caught my wrist, the white glove withdrew slowly into the glass. It didn't grab me. Even though it could have.
+@ja 鉤爪が私の手首をつかんだ瞬間、白い手袋はゆっくりとガラスの中へ退いた。つかまなかった。つかめたはずなのに。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …그 사람, 너를 안 잡더라. 잡을 수 있었는데. 그게 더 무섭다. #id:d4we013
+@en …He didn't grab you. He could have. That scares me more.
+@ja ……あの人、お前をつかまなかったな。つかめたのに。そっちのほうが怖い。
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(5)
+다섯 번째 종을, 창문 앞에서 들었다. 유리 속의 그가 손을 내밀었다. 나는 그 손을 잡았다. 열 살 때처럼. #id:d4we020
+@en I heard the fifth bell standing at the window. In the glass, he held out his hand. I took it. Like when I was ten.
+@ja 五つ目の鐘を、窓の前で聞いた。ガラスの中の彼が手を差し出した。私はその手を取った。十歳のときのように。
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+여섯 번째 종이 울렸을 때, 나는 유리의 안쪽에 있었다. 바깥의 아침이, 창문 너머 풍경이 되었다. #id:d4we021
+@en When the sixth bell rang, I was on the inside of the glass. The morning outside had become a view beyond a window.
+@ja 六つ目の鐘が鳴ったとき、私はガラスの内側にいた。外の朝が、窓の向こうの景色になっていた。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 서재의 서랍장에 서랍이 하나 늘었다. 놋쇠 명패. 22세, 영원히. #id:d4we022
+@en Morning. The wall of drawers in the study had gained one more. A brass plate: Age 22, forever.
+@ja 朝。書斎の引き出しの壁に、引き出しがひとつ増えた。真鍮の名札。二十二歳、永遠に。
+〈앨리〉 조심하라고 했잖아. 〈앨리〉 …야. #id:d4we023
+@en 〈Ally〉 I told you to be careful. 〈Ally〉 …hey.
+@ja 〈アリー〉 気をつけてって言ったじゃん。 〈アリー〉 ……ねえ。
+— BAD END · 마지막 서랍 #id:d4we024
+@en — BAD END · The Last Drawer
+@ja ——BAD END・最後の引き出し
+do GameState.record_ending("day4_owner:ending_dawn")
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 내 얼굴이 비쳤다. 그 뒤에는 아무도 없었다. 해가 떴으니까. #id:d4wm001
+@en My face was reflected in the first train's window. No one stood behind it. The sun was up.
+@ja 始発の窓に私の顔が映った。その後ろには誰もいなかった。日が昇ったから。
+if {night4.stain} == 2:
+	주머니에 반쯤 탄 편지가 들어 있었다. 내가 적은 한 줄 아래에, 단정한 필체로 답장이 있었다. ‘노력해 보겠습니다. 앞에서.’ #id:d4wm002
+	@en The half-burned letter was in my pocket. Under the line I'd written was a reply, in neat handwriting: "I shall try. To your face."
+	@ja ポケットに半分焼けた手紙が入っていた。私が書いた一行の下に、端正な筆跡で返事があった。「努力いたします。正面から」
+else:
+	주머니에 한 짝뿐인 털장갑이 들어 있었다. 열 살 때 잃어버린 그것. 12년 만에 돌아왔는데, 이상하게 무서웠다. #id:d4wm003
+	@en A single knitted mitten was in my pocket. The one I lost at ten. It had come back after twelve years, and somehow that was frightening.
+	@ja ポケットに片方だけの毛糸の手袋が入っていた。十歳のときに失くしたもの。十二年ぶりに戻ってきたのに、なぜか怖かった。
+〈앨리〉 오늘 아침 먹는 거 맞지? 별일 없지? 〈나〉 응. 7시. #id:d4wm004
+@en 〈Ally〉 still on for breakfast, right? you okay? 〈Me〉 yeah. 7.
+@ja 〈アリー〉 今日朝ごはん食べるんだよね？何もない？ 〈私〉 うん。七時。
+편의점 앞 벤치. 앨리가 샌드위치를 내밀며 내 얼굴을 살폈다. 나는 휴대폰 카메라로 아침의 내 얼굴을 한 장 찍었다. 받을 사람이 볼 수 있을지는 모르지만. #id:d4wm005
+@en The bench outside the store. Ally held out a sandwich, studying my face. I took one photo of my morning face with my phone. I didn't know if the one I meant it for could see it.
+@ja コンビニ前のベンチ。アリーがサンドイッチを差し出しながら私の顔をうかがった。私はスマホのカメラで、朝の自分の顔を一枚撮った。受け取る人が見られるかどうかは、わからないけれど。
+— 넷째 밤, 끝. #id:d4wm006
+@en — The fourth night, end.
+@ja ——四日目の夜、了。
+jump day5_owner/

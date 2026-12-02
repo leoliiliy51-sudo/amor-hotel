@@ -258,6 +258,7 @@ do GameState.leave_wonderland()
 아침. 직원용 복도에 새 초상화가 걸렸다. 찻상 앞에 앉은 여자. 손목시계는 5시 59분. 제목은 「내일, 같은 시간에」. #id:d4re022
 〈앨리〉 7시 맞지? 〈앨리〉 …야. 어디야. #id:d4re023
 — BAD END · 내일을 잃다 #id:d4re024
+do GameState.record_ending("day4_rabbit:ending_dawn")
 [end_timeline]
 
 label morning

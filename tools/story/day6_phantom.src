@@ -320,6 +320,7 @@ do GameState.leave_wonderland()
 — BAD END · 초연 #id:d6pe023
 @en — BAD END · Premiere
 @ja ——BAD END・初演
+do GameState.record_ending("day6_phantom:ending_dawn")
 [end_timeline]
 
 label morning

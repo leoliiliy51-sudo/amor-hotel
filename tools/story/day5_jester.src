@@ -459,6 +459,7 @@ do GameState.leave_wonderland()
 — BAD END · 6시 1분 #id:d5je024
 @en — BAD END · 6:01
 @ja ——BAD END・六時一分
+do GameState.record_ending("day5_jester:ending_dawn")
 [end_timeline]
 
 label morning

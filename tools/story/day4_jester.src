@@ -435,6 +435,7 @@ do GameState.leave_wonderland()
 — BAD END · 영구 지정석 #id:d4je024
 @en — BAD END · Permanently Reserved
 @ja ——BAD END・永久指定席
+do GameState.record_ending("day4_jester:ending_dawn")
 [end_timeline]
 
 label morning

@@ -302,6 +302,7 @@ char_rabbit (blush): 내일 봐요, 허니. 같은 시간에. …이번엔, 진�
 — TRUE END · 내일 봐요 #id:d7rt019
 @en — TRUE END · See You Tomorrow
 @ja ——TRUE END・明日会いましょう
+do GameState.record_ending("day7_rabbit:end_true")
 [end_timeline]
 
 label end_normal
@@ -347,6 +348,7 @@ leave --All-- [animation="fade out" length="0.4"]
 — NORMAL END · 여섯 번째 종 #id:d7rn010
 @en — NORMAL END · The Sixth Bell
 @ja ——NORMAL END・六つ目の鐘
+do GameState.record_ending("day7_rabbit:end_normal")
 [end_timeline]
 
 label end_merry
@@ -382,6 +384,7 @@ char_rabbit (sweet): 허니. 오늘도 와 줬네요. 같은 시간에. #id:d7rm
 — MERRY BAD END · 영원한 오늘 #id:d7rm009
 @en — MERRY BAD END · An Eternal Today
 @ja ——MERRY BAD END・永遠の今日
+do GameState.record_ending("day7_rabbit:end_merry")
 [end_timeline]
 
 label end_bad
@@ -419,4 +422,5 @@ char_rabbit (sweet): 어서 와요, 스위티. 각설탕은 몇 개 넣어 드�
 — BAD END · 초상화 #id:d7rb008
 @en — BAD END · The Portrait
 @ja ——BAD END・肖像画
+do GameState.record_ending("day7_rabbit:end_bad")
 [end_timeline]

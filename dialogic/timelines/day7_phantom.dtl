@@ -153,6 +153,7 @@ char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #i
 char_arthur (surprised): 형광등은… 정말 밝군요. 촛불보다. #id:d7pt018
 char_arthur (tender): 오늘 밤에도 앙코르를 청해도 되겠습니까, {mc_name}. 이 빛 아래서. #id:d7pt019
 — TRUE END · 앙코르는 내일 #id:d7pt020
+do GameState.record_ending("day7_phantom:end_true")
 [end_timeline]
 
 label end_normal
@@ -178,6 +179,7 @@ leave --All-- [animation="fade out" length="0.4"]
 그래도 가끔, 편의점 라디오에서 그 곡이 흘러나왔다. 작곡가 미상. 끝까지 다 흐르는 곡이었다. #id:d7pn008
 나는 마지막 음을 반음 낮게 따라 부르고, 7시에 앨리를 만나러 간다. 끝난 노래는, 또 부를 수 있으니까. #id:d7pn009
 — NORMAL END · 마지막 마디 #id:d7pn010
+do GameState.record_ending("day7_phantom:end_normal")
 [end_timeline]
 
 label end_merry
@@ -194,6 +196,7 @@ char_arthur (tender): 나의 뮤즈. 오늘도 와 주셨군요. 같은 자리�
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7pm007
 그 메시지들은, 끝나지 않는 소절 속에는 영원히 도착하지 않았다. #id:d7pm008
 — MERRY BAD END · 영원한 리허설 #id:d7pm009
+do GameState.record_ending("day7_phantom:end_merry")
 [end_timeline]
 
 label end_bad
@@ -214,4 +217,5 @@ do GameState.leave_wonderland()
 char_arthur (grace): 이곳의 작곡가입니다. 다들 팬텀이라 부르더군요. 가면 탓이겠지요. #id:d7pb006
 그 소절은 다시, 마지막 음 직전에서 멈추기 시작했다. #id:d7pb007
 — BAD END · 완성 #id:d7pb008
+do GameState.record_ending("day7_phantom:end_bad")
 [end_timeline]

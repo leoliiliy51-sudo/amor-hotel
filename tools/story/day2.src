@@ -645,6 +645,7 @@ do GameState.leave_wonderland()
 — BAD END · 내일을 잃다 #id:d2e024
 @en — BAD END · Tomorrow, Lost
 @ja ——BAD END・明日を失う
+do GameState.record_ending("day2:ending_dawn")
 [end_timeline]
 
 label morning

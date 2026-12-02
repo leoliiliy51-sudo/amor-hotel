@@ -1,0 +1,341 @@
+# Day 6 — Owner route (hidden). Madness: he closes every window so morning can't come; his face is windows reflecting her.
+# A drawer large enough for her. Name moment: she remembers him as "mister" from the swings.
+# Climax {night6.climax}: 1 wait for the dawn together (true flag), 2 the drawer, 3 throw the manager's feather.
+do GameState.start_night()
+set {night6.climax} = 0
+set {night6.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 네 시. 낮잠에서 깨니 방 창문의 커튼이 전부 닫혀 있었다. 내가 닫은 기억은 없었다. 틈새로 들어온 햇빛만, 바닥에 길게 누워 있었다. #id:d6w001
+@en Four in the afternoon. I woke from a nap to find every curtain in my room drawn shut. I didn't remember closing them. Only the sunlight through the gap lay stretched across the floor.
+@ja 午後四時。昼寝から覚めると、部屋の窓のカーテンが全部閉まっていた。閉めた覚えはなかった。隙間から差し込んだ日差しだけが、床に長く横たわっていた。
+do Sound.sfx("phone_buzz")
+〈앨리〉 내일이 마지막 출근이지? 7일 계약이랬잖아. 〈앨리〉 끝나면 7시에 축하 파티. 샌드위치 세 개 산다. #id:d6w002
+@en 〈Ally〉 tomorrow's your last shift right? you said 7-day contract. 〈Ally〉 party at 7 when it's over. I'm buying THREE sandwiches.
+@ja 〈アリー〉 明日が最後の出勤だよね？七日契約って言ってたじゃん。 〈アリー〉 終わったら七時にお祝いパーティー。サンドイッチ三つ買う。
+- 〈나〉 응. 1분도 안 늦을게. #id:d6w003
+@en 〈Me〉 yep. not a minute late.
+@ja 〈私〉 うん。一分も遅れない。
+	set {reality_anchor} += 3
+- 〈나〉 …자고 일어났더니 커튼이 다 닫혀 있어. 이상하지. #id:d6w004
+@en 〈Me〉 …woke up and all my curtains were shut. weird, right.
+@ja 〈私〉 ……起きたらカーテンが全部閉まってた。変だよね。
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	〈앨리〉 …그거 진짜 무섭다. 오늘 우리 집에서 자. 아님 내가 암막 커튼 말고 레이스 커튼 사 줌. 축하 선물로. #id:d6w005
+	@en 〈Ally〉 …that's actually scary. sleep at my place tonight. or I'll buy you lace curtains instead. as a party gift.
+	@ja 〈アリー〉 ……それマジで怖い。今日うちに泊まりなよ。それかレースのカーテン買ってあげる。お祝いに。
+- 〈나〉 세 개면 하나는 오이 아니지? #id:d6w006
+@en 〈Me〉 if it's three, none of them are cucumber, right?
+@ja 〈私〉 三つってことは、きゅうりは入ってないよね？
+	set {reality_anchor} += 2
+	set {affection_owner} += 1
+	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6w007
+	@en 〈Ally〉 one's cucumber. people have to grow.
+	@ja 〈アリー〉 ひとつはきゅうり。人は成長しなきゃ。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 오늘 밤, 호텔의 창문이 전부 프런트 뒤쪽을 향해 돌아앉았다. 그 사람이 뭔가 하려는 거다. 좋은 일일 리 없지. #id:d6w008
+@en Tonight every window in the hotel turned to face the room behind the front desk. He's planning something. Can't be good.
+@ja 今夜、ホテルの窓が全部フロントの裏のほうを向いた。あの人が何かしようとしてる。いいことのはずがない。
+char_manager (worried): 이거 가져가. 내 깃털이다. 무슨 일이 있으면 던져. 어디서든, 내가 간다. #id:d6w009
+@en Take this. One of my feathers. If anything happens, throw it. Wherever you are, I'll come.
+@ja これを持っていけ。俺の羽根だ。何かあったら投げろ。どこにいても、俺が行く。
+검고 큰 깃털. 손바닥에 올려놓으니 아직 따뜻했다. #id:d6w010
+@en A large black feather. When I laid it on my palm, it was still warm.
+@ja 黒くて大きな羽根。手のひらに載せると、まだ温かかった。
+- 고마워요. 꼭 가지고 있을게요. #id:d6w011
+@en Thank you. I'll keep it with me.
+@ja ありがとうございます。必ず持っています。
+	set {reality_anchor} += 3
+	char_manager (grin): 그래. 19년 만에 처음으로, 누가 내 깃털을 받아 주네. #id:d6w012
+	@en Good. First time in nineteen years anyone's taken one of my feathers.
+	@ja ああ。十九年ぶりに、誰かが俺の羽根を受け取ってくれた。
+- 오너는 나쁜 사람 아니에요. 이건 필요 없을 거예요. #id:d6w013
+@en The owner isn't a bad person. I won't need this.
+@ja オーナーは悪い人じゃありません。これは要らないと思います。
+	set {affection_owner} += 3
+	set {encroachment} += 1
+	char_manager (sigh): 나쁜 놈이라서 무서운 게 아니야. 너무 좋아해서 무서운 거지. …그래도 가져가. #id:d6w014
+	@en It's not that he's bad. It's that he loves too much. …Take it anyway.
+	@ja 悪いやつだから怖いんじゃない。好きすぎるから怖いんだ。……それでも持っていけ。
+- 이걸로 베개 만들면 잘 자겠다. #id:d6w015
+@en This would make a great pillow.
+@ja これで枕を作ったら、よく眠れそう。
+	set {reality_anchor} += 2
+	char_manager (lazy): 하나로 베개 만들 생각 말고, 무사히 돌아와서 더 달라고 해. #id:d6w016
+	@en Don't make a pillow out of one. Come back in one piece and ask me for more.
+	@ja 一枚で枕なんか作ろうとするな。無事に帰ってきて、もっとくれって言え。
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 여섯 번째 자정. 로비가 뒤집혔다. 그런데 로비의 창문이 하나도 보이지 않았다. 전부, 검은 커튼으로 덮여 있었다. #id:d6w017
+@en Dong——. The sixth midnight. The lobby turned inside out. But I couldn't see a single lobby window. All of them were covered with black curtains.
+@ja ゴーン——。六度目の真夜中。ロビーが裏返った。けれどロビーの窓がひとつも見えなかった。すべて、黒いカーテンで覆われていた。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+서재의 문이 열려 있었다. 안의 창문들도 모두 검은 천으로 덮여 있었다. 단 하나, 가장 오래된 창문만 빼고. 비 내리는 놀이터가 비치는 창. #id:d6w018
+@en The study door stood open. Every window inside was covered in black cloth too. All but one—the oldest window. The one that showed the playground in the rain.
+@ja 書斎の扉が開いていた。中の窓もすべて黒い布で覆われていた。ただひとつ、いちばん古い窓を除いて。雨の降る公園が映る窓。
+char_owner: 어서 오십시오, {mc_name} 님. 오늘 밤, 이 호텔의 창을 전부 닫았습니다. 아침은 들어오지 못합니다. #id:d6w019
+@en Welcome, Miss {mc_name}. Tonight I have closed every window in this hotel. The morning cannot get in.
+@ja ようこそ、{mc_name}様。今夜、このホテルの窓をすべて閉めました。朝は入ってこられません。
+그가 서 있었다. 그런데 오늘은, 등불이 닿지 않는 높이에서 무언가가 반짝이고 있었다. 얼굴이 있어야 할 자리에서. 유리처럼. #id:d6w020
+@en He was standing there. But tonight, something glinted at that height the lamplight couldn't reach. Where a face should be. Like glass.
+@ja 彼が立っていた。けれど今夜は、灯りの届かない高さで何かがきらめいていた。顔があるべき場所で。ガラスのように。
+- 창을 왜 닫았어요? #id:d6w021
+@en Why did you close the windows?
+@ja どうして窓を閉めたんですか。
+	set {reality_anchor} += 3
+	char_owner: 창은 저의 눈이고, 아침의 입구입니다. 이제 당신만 보면 되니, 눈은 하나면 충분합니다. 아침은 필요 없고요. #id:d6w022
+	@en Windows are my eyes, and the morning's way in. Now that I need only watch you, one eye is enough. And the morning is unnecessary.
+	@ja 窓は私の目であり、朝の入り口です。今はあなただけを見ればよいので、目はひとつで十分です。朝は必要ありません。
+- 얼굴이… 보여요. 조금. #id:d6w023
+@en Your face… I can see it. A little.
+@ja 顔が……見えます。少し。
+	set {encroachment} += 2
+	set {affection_owner} += 2
+	char_owner: 보지 마십시오. …아니, 보십시오. 오늘 밤만은, 도망치셔도 상관없습니다. 문은 이미 잠갔으니까요. #id:d6w024
+	@en Don't look. …No, look. Just for tonight, it doesn't matter if you run. The doors are already locked.
+	@ja 見ないでください。……いえ、ご覧ください。今夜だけは、お逃げになってもかまいません。扉はもう鍵をかけましたから。
+- 커튼 값은 누가 내요? #id:d6w025
+@en Who's paying for the curtains?
+@ja カーテン代は誰が払うんですか。
+	set {affection_owner} += 2
+	set {reality_anchor} += 2
+	char_owner: …당신은 이런 밤에도, 계산을 하시는군요. #id:d6w026
+	@en …Even on a night like this, you do arithmetic.
+	@ja ……あなたはこんな夜でも、計算をなさるのですね。
+	char_owner: 그래서 붙잡아야 합니다. 계산이 끝나면, 당신은 언제나 바깥을 고르시니까. #id:d6w027
+	@en That's why I must keep you. When you finish your sums, you always choose the outside.
+	@ja ですから、引き留めねばならないのです。計算が終われば、あなたはいつも外をお選びになるから。
+do GameState.advance_time(60)
+서랍장의 맨 끝에, 서랍이 하나 새로 생겨 있었다. 다른 서랍보다 훨씬 컸다. 사람이 몸을 웅크리면 들어갈 만큼. 놋쇠 명패는 비어 있었다. #id:d6w028
+@en At the very end of the wall of drawers, a new one had appeared. Far larger than the others. Large enough for a person to curl up inside. Its brass plate was blank.
+@ja 引き出しの壁のいちばん端に、新しい引き出しがひとつできていた。ほかよりずっと大きかった。人が体を丸めれば入れるほど。真鍮の名札は空白だった。
+char_owner: 명패에는 이렇게 새길 생각입니다. {mc_name}, 영원히. #id:d6w029
+@en I intend to engrave the plate like this: {mc_name}, forever.
+@ja 名札にはこう刻むつもりです。{mc_name}、永遠に。
+char_owner: 걱정하지 마십시오. 서랍 안은 따뜻합니다. 12년 동안 당신 물건들이 그랬듯이. 아무것도 잃어버리지 않고, 아무것도 버려지지 않습니다. #id:d6w030
+@en Don't worry. It's warm inside the drawer. As your things have been, for twelve years. Nothing lost, nothing thrown away.
+@ja ご心配なく。引き出しの中は温かい。十二年間、あなたの品々がそうであったように。何も失われず、何も捨てられない。
+do Sound.sfx("heartbeat")
+do ScreenFX.glitch(0.5, 0.6)
+그가 등불 아래로 한 걸음 내려섰다. 얼굴이 보였다. 아니, 얼굴이 있어야 할 자리에, 작은 창문 수십 개가. 창마다 내가 비쳐 있었다. 열 살, 열일곱, 지금. 모두 그를 보고 있지 않았다. #id:d6w031
+@en He stepped down into the lamplight. I saw his face. No—where a face should be, dozens of small windows. I was reflected in each. Ten, seventeen, now. Not one of me was looking at him.
+@ja 彼が灯りの下へ一歩降りてきた。顔が見えた。いや、顔があるべき場所に、小さな窓が何十も。窓ごとに私が映っていた。十歳、十七歳、今。どの私も、彼を見てはいなかった。
+char_owner: …보셨군요. 저는 이렇습니다. 얼굴이 없습니다. 당신을 비추는 창만 있지요. 당신이 사라지면, 저는 비출 것이 없는 빈 창입니다. #id:d6w032
+@en …So you've seen. This is what I am. I have no face. Only windows that reflect you. If you disappear, I'm an empty window with nothing to show.
+@ja ……ご覧になりましたね。私はこうなのです。顔がない。あなたを映す窓があるだけです。あなたが消えれば、私は何も映さない空っぽの窓になる。
+do GameState.advance_time(40)
+- 그 창들, 저를 보고 있지 않아요. 아무도 당신을 안 보고 있어요. #id:d6w033
+@en Those windows—none of me in them is looking at you. No one is looking at you.
+@ja その窓たち、私を見てないです。誰もあなたを見てない。
+	set {reality_anchor} += 4
+	char_owner: ……. #id:d6w034
+	@en ……
+	@ja ……
+	char_owner: 그렇습니다. 12년 동안, 당신은 한 번도 이쪽을 보지 않았습니다. 그게 당연하지요. 저는 몰래 보았으니까. #id:d6w035
+	@en That's right. In twelve years, you never once looked this way. Naturally. I was watching in secret.
+	@ja そうです。十二年間、あなたは一度もこちらを見なかった。当然です。私は隠れて見ていたのですから。
+- (못 본 척 고개를 돌린다.) #id:d6w036
+@en (Look away and pretend not to see.)
+@ja （見なかったふりをして顔を背ける。）
+	set {encroachment} += 4
+	char_owner: 그렇지요. 그게 맞습니다. 보지 않으셔도 됩니다. 제가 보겠습니다. 영원히. #id:d6w037
+	@en Yes. That's right. You needn't look. I'll do the looking. Forever.
+	@ja そうですね。それでよいのです。ご覧にならなくてかまいません。私が見ます。永遠に。
+do GameState.advance_time(40)
+열려 있는 단 하나의 창. 비 내리는 놀이터. 빈 그네 두 개가 바람에 흔들리고 있었다. 그걸 보다가, 아주 오래된 기억이 목까지 올라왔다. #id:d6w038
+@en The one open window. The playground in the rain. Two empty swings rocking in the wind. Watching them, a very old memory rose up into my throat.
+@ja 開いているただひとつの窓。雨の降る公園。空っぽのブランコがふたつ、風に揺れていた。それを見ているうちに、ずっと昔の記憶が喉元までせり上がってきた。
+그 밤, 해가 뜨기 직전. 옆 그네가 비어 있었다. 나는 울지 않았다. 대신 말했다. 아무도 없는 그네에 대고. 내일도 와요, 아저씨. #id:d6w039
+@en That night, just before sunrise. The swing beside me was empty. I didn't cry. Instead I said it, to the empty swing. Come again tomorrow, mister.
+@ja あの夜、日が昇る直前。隣のブランコが空っぽだった。私は泣かなかった。代わりに言った。誰もいないブランコに向かって。明日も来てね、おじさん。
+- …아저씨. #id:d6w040
+@en …Mister.
+@ja ……おじさん。
+	set {affection_owner} += 6
+	set {true_flags.owner} += 1
+	char_owner: ……. #id:d6w041
+	@en ……
+	@ja ……
+	얼굴의 창들 중 하나에, 처음으로 그를 올려다보는 내가 비쳤다. 지금의 나. 그가 그 창을, 손으로 가렸다. 떨리는 흰 장갑으로. #id:d6w042
+	@en In one of the windows of his face, for the first time, I was reflected looking up at him. The me of now. He covered that window with his hand. With a trembling white glove.
+	@ja 顔の窓のひとつに、初めて彼を見上げる私が映った。今の私が。彼はその窓を手で覆った。震える白い手袋で。
+- 오너 님. 그렇게 부를게요. #id:d6w043
+@en Owner. I'll call you that.
+@ja オーナーさん。そう呼びます。
+	set {affection_owner} += 3
+	set {reality_anchor} += 1
+	char_owner: …그녀도 그렇게 불렀습니다. 오너 님. 모녀가 같은 이름으로. 그것도, 나쁘지 않습니다. #id:d6w044
+	@en …She called me that too. Owner. Mother and daughter, the same name. That's not bad either.
+	@ja ……彼女もそう呼びました。オーナーさん。母娘が同じ名で。それも、悪くありません。
+do GameState.advance_time(60)
+do Sound.sfx("heartbeat")
+열린 창 너머 하늘 끝이, 아주 조금 묽어지기 시작했다. 그가 마지막 남은 창의 커튼에 손을 뻗었다. #id:d6w045
+@en Beyond the open window, the edge of the sky began to thin, just slightly. He reached for the curtain of the last window left.
+@ja 開いた窓の向こうの空の端が、ほんの少し薄らぎ始めた。彼が、最後に残った窓のカーテンに手を伸ばした。
+char_owner: 이 창을 닫으면, 이 호텔에 아침은 영영 오지 않습니다. 당신은 서랍 속에서, 영원히 22세의 밤에 있게 됩니다. 제 곁에서. #id:d6w046
+@en Close this window, and morning will never come to this hotel. You'll be in the drawer, forever in the night of your twenty-second year. Beside me.
+@ja この窓を閉めれば、このホテルに朝は永遠に来ません。あなたは引き出しの中で、永遠に二十二歳の夜にいる。私のそばで。
+char_owner: 그녀와의 약속은 지키지 못하겠지요. 하지만 이번엔, 아무것도 잃지 않습니다. #id:d6w047
+@en I won't keep my promise to her. But this time, I'll lose nothing.
+@ja 彼女との約束は果たせないでしょう。ですが今度は、何も失わない。
+do GameState.advance_time(40)
+주머니 속 깃털이 뜨거워졌다. 그의 장갑이 커튼 끝을 쥐었다. 어떻게 할까. #id:d6w048
+@en The feather in my pocket grew hot. His glove closed on the edge of the curtain. What should I do?
+@ja ポケットの中の羽根が熱くなった。彼の手袋がカーテンの端をつかんだ。どうしよう。
+- 그의 손을 잡는다. ‘같이 기다려요. 그네에서처럼. 이번엔 해 뜰 때까지 사라지지 말고.’ #id:d6w049
+@en Take his hand. "Let's wait together. Like on the swings. Only this time, don't disappear before the sun comes up."
+@ja 彼の手を取る。「一緒に待ちましょう。ブランコのときみたいに。今度は日が昇るまで消えないで」
+	set {night6.climax} = 1
+	set {true_flags.owner} += 1
+	set {reality_anchor} += 4
+	set {affection_owner} += 4
+	jump climax_wait
+- 큰 서랍 앞에 선다. #id:d6w050
+@en Stand before the large drawer.
+@ja 大きな引き出しの前に立つ。
+	set {night6.climax} = 2
+	set {encroachment} += 8
+	set {affection_owner} += 6
+	jump climax_stay
+- 깃털을 던진다. #id:d6w051
+@en Throw the feather.
+@ja 羽根を投げる。
+	set {night6.climax} = 3
+	set {reality_anchor} += 5
+	set {affection_owner} -= 3
+	jump climax_feather
+
+label climax_wait
+do GameState.advance_time(10)
+커튼을 쥔 흰 장갑 위에, 내 손을 겹쳤다. 크고, 차가운 손이었다. 그가 굳었다. 12년 동안, 한 번도 닿은 적 없는 손이었으니까. #id:d6wc001
+@en I laid my hand over the white glove gripping the curtain. A large, cold hand. He froze. For twelve years, it was a hand that had never once been touched.
+@ja カーテンをつかむ白い手袋の上に、私の手を重ねた。大きくて、冷たい手だった。彼が固まった。十二年間、一度も触れられたことのない手だったから。
+char_owner: …아침이 오면, 저는 사라집니다. 당신이 보는 앞에서. 그건— 그건 견딜 수 없습니다. #id:d6wc002
+@en …When morning comes, I vanish. Right in front of you. That— I can't bear that.
+@ja ……朝が来れば、私は消えます。あなたの目の前で。それは——それは耐えられません。
+‘열 살 때도 사라졌잖아요. 그래도 저는 내일도 오라고 했어요. 이번엔 사라지는 거, 끝까지 볼게요. 그리고 내일도 오라고 할게요.’ #id:d6wc003
+@en "You disappeared when I was ten, too. I still told you to come again tomorrow. This time I'll watch you disappear, all the way. And I'll tell you to come again tomorrow."
+@ja 「十歳のときも消えたじゃないですか。それでも私は、明日も来てって言いました。今度は消えるところを、最後まで見ます。それでまた、明日も来てって言います」
+char_owner: ……. #id:d6wc004
+@en ……
+@ja ……
+그는 커튼을 놓았다. 우리는 그네 대신 창가에 나란히 서서, 하늘 끝을 보았다. 아무 말 없이. 열 살의 그 밤처럼. #id:d6wc005
+@en He let go of the curtain. Instead of on swings, we stood side by side at the window and watched the edge of the sky. Without a word. Like that night when I was ten.
+@ja 彼はカーテンを離した。私たちはブランコの代わりに窓辺に並んで立ち、空の端を見ていた。何も言わずに。十歳のあの夜のように。
+do ScreenFX.bell(6)
+여섯 번째 종. 첫 햇빛이 창으로 들어왔다. 그의 발끝부터, 빛 속으로 투명해졌다. 장갑 낀 손만은, 마지막까지 내 손 안에 있었다. #id:d6wc006
+@en The sixth bell. The first sunlight came in through the window. From his toes up, he turned transparent in the light. Only his gloved hand stayed in mine until the very last.
+@ja 六つ目の鐘。最初の朝日が窓から差し込んだ。彼のつま先から、光の中へ透き通っていった。手袋をはめた手だけは、最後まで私の手の中にあった。
+char_owner: …내일, 오겠습니다. 이번엔 창 너머가 아니라, 문으로. #id:d6wc007
+@en …I'll come tomorrow. Not through a window this time. Through the door.
+@ja ……明日、参ります。今度は窓越しではなく、扉から。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label climax_stay
+do GameState.advance_time(10)
+큰 서랍 앞에 섰다. 안은 정말로 따뜻했다. 열 살의 장갑 냄새가 났다. 눈꺼풀이 무거워졌다. #id:d6wc010
+@en I stood before the large drawer. Inside, it really was warm. It smelled of the mitten from when I was ten. My eyelids grew heavy.
+@ja 大きな引き出しの前に立った。中は本当に温かかった。十歳のときの手袋の匂いがした。まぶたが重くなった。
+char_owner: 그렇습니다. 그곳입니다. 아무것도 잃지 않는 곳. #id:d6wc011
+@en Yes. That's the place. Where nothing is ever lost.
+@ja そうです。そこです。何も失われない場所。
+if {reality_anchor} >= 15:
+	jump rescue
+jump ending_dawn
+
+label climax_feather
+do GameState.advance_time(5)
+깃털을 허공에 던졌다. 검은 깃털이 커튼 사이에서 불꽃처럼 타올랐다. 커튼 한 장이 불길에 말려 올라갔다. #id:d6wc020
+@en I threw the feather into the air. Among the curtains, the black feather flared like a flame. One curtain curled up into the fire.
+@ja 羽根を宙に投げた。黒い羽根がカーテンのあいだで炎のように燃え上がった。カーテンが一枚、火に巻き上げられた。
+char_owner: 지배인을, 부르셨군요. …그렇지요. 그게 맞습니다. #id:d6wc021
+@en You've called the manager. …Yes. That's as it should be.
+@ja 支配人を、お呼びになったのですね。……そうですね。それが正しい。
+set {night6.rescued} = 1
+jump rescue
+
+label rescue
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+서재의 검은 커튼이 한꺼번에 찢기며, 검은 날개가 쏟아져 들어왔다. #id:d6we010
+@en The black curtains of the study tore all at once, and black wings poured in.
+@ja 書斎の黒いカーテンが一斉に裂け、黒い翼がなだれ込んできた。
+char_manager (harpy_wings): 오너! 19년 전에 한 번으로 충분하잖아! 그 애 엄마한테 한 짓을 또 할 거야! #id:d6we011
+@en Owner! Once was enough, nineteen years ago! Are you going to do to her what you did to her mother?
+@ja オーナー！十九年前の一度で十分だろう！あの子の母親にしたことを、また繰り返す気か！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+찢긴 커튼 사이로 아침이 쏟아져 들어왔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 빛 속에서 그가 사라지는 것이 보였다. 이번엔 나를 보면서. #id:d6we012
+@en Morning poured in through the torn curtains. The sixth bell. Talons snatched my wrist. In the light, I saw him vanish. Looking at me, this time.
+@ja 裂けたカーテンのあいだから朝がなだれ込んできた。六つ目の鐘。鉤爪が私の手首をさらった。光の中で彼が消えていくのが見えた。今度は、私を見ながら。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+set {night6.rescued} = 1
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): 그 사람, 사라지기 직전에 나한테 고개를 숙이더라. 처음이다. …내일이 마지막 밤이다. 오고 싶지 않으면, 안 와도 돼. #id:d6we013
+@en Just before he vanished, he bowed his head to me. First time ever. …Tomorrow's the last night. If you don't want to come, you don't have to.
+@ja あの人、消える直前に俺に頭を下げたぞ。初めてだ。……明日が最後の夜だ。来たくなけりゃ、来なくていい。
+jump morning
+
+label ending_dawn
+do Sound.bgm("bad_end", 1.5)
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+마지막 커튼이 닫혔다. 서랍 안은 따뜻하고, 어두웠다. 밖에서 놋쇠 명패를 새기는 소리가 들렸다. 사각, 사각. 내 이름. 영원히. #id:d6we020
+@en The last curtain closed. Inside the drawer it was warm, and dark. From outside came the sound of a brass plate being engraved. Scratch, scratch. My name. Forever.
+@ja 最後のカーテンが閉じた。引き出しの中は温かくて、暗かった。外から真鍮の名札を彫る音が聞こえた。かり、かり。私の名前。永遠に。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+서재의 서랍장 맨 끝, 가장 큰 서랍. 놋쇠 명패에는 이름이 새겨져 있다. 그 앞에서, 얼굴의 창이 전부 닫힌 신사가 매일 밤 서 있다. #id:d6we021
+@en At the very end of the study's wall of drawers, the largest drawer. A name is engraved on its brass plate. Before it, every night, stands a gentleman whose face-windows are all closed.
+@ja 書斎の引き出しの壁のいちばん端、いちばん大きな引き出し。真鍮の名札には名前が刻まれている。その前に毎晩、顔の窓がすべて閉じた紳士が立っている。
+이제 비출 것이 없는데, 왜 아직도 보고 싶으냐고. 그는 대답할 사람이 없는 질문을, 매일 밤 서랍에 묻는다. #id:d6we022
+@en There's nothing left to reflect, so why does he still want to look? Every night, he asks the drawer a question no one is left to answer.
+@ja もう映すものはないのに、なぜまだ見ていたいのか。彼は答える人のいない問いを、毎晩引き出しに尋ねる。
+— BAD END · 영원히 #id:d6we023
+@en — BAD END · Forever
+@ja ——BAD END・永遠に
+do GameState.record_ending("day6_owner:ending_dawn")
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 아침 햇살이 가득했다. 그 안에 비친 건, 내 얼굴뿐이었다. #id:d6wm001
+@en The first train's window was full of morning sun. The only thing reflected in it was my face.
+@ja 始発の窓に朝の日差しがあふれていた。そこに映っていたのは、私の顔だけだった。
+if {night6.climax} == 1:
+	손에 흰 장갑 한 짝이 쥐여 있었다. 아직 차가웠다. 손바닥 쪽에, 잉크로 한 줄. ‘문으로 가겠습니다.’ #id:d6wm002
+	@en A single white glove was clutched in my hand. It was still cold. On the palm, one line in ink: "I'll come by the door."
+	@ja 手に白い手袋が片方握られていた。まだ冷たかった。手のひらの側に、インクで一行。「扉から参ります」
+else:
+	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 아주 희미하게, 큰 장갑의 손가락 자국도. 두 손이 동시에 나를 붙잡은 흔적. #id:d6wm003
+	@en Red talon marks remained on my wrist. And on top of them, very faintly, the fingers of a large glove. Two hands had held on to me at the same time.
+	@ja 手首に鉤爪の跡が赤く残っていた。その上に、ごくかすかに、大きな手袋の指の跡も。ふたつの手が同時に私をつかんでいた痕。
+〈앨리〉 내일 7시. 마지막 날. 파티. 잊지 마라. 〈나〉 안 잊어. #id:d6wm004
+@en 〈Ally〉 tomorrow 7. last day. party. don't forget. 〈Me〉 I won't.
+@ja 〈アリー〉 明日七時。最終日。パーティー。忘れないでよ。 〈私〉 忘れない。
+— 여섯째 밤, 끝. #id:d6wm005
+@en — The sixth night, end.
+@ja ——六日目の夜、了。
+jump day7_owner/

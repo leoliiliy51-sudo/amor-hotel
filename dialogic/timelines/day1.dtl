@@ -476,6 +476,7 @@ do GameState.leave_wonderland()
 아침. 직원용 복도 끝에, 어제는 없던 액자가 하나 늘어 있었다. 앞치마, 무표정. 명패에는 Alice. #id:d1e022
 〈앨리〉 야 왜 연락이 안 돼? 첫차 끊겼냐? 〈앨리〉 …야. #id:d1e023
 — BAD END · 내일을 잃다 #id:d1e024
+do GameState.record_ending("day1:ending_dawn")
 [end_timeline]
 
 label morning

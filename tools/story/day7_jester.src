@@ -300,6 +300,7 @@ char_jester (laugh): 봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄�
 — TRUE END · 진짜 웃음 #id:d7jt020
 @en — TRUE END · A Real Laugh
 @ja ——TRUE END・本当の笑顔
+do GameState.record_ending("day7_jester:end_true")
 [end_timeline]
 
 label end_normal
@@ -345,6 +346,7 @@ leave --All-- [animation="fade out" length="0.4"]
 — NORMAL END · 커튼콜 #id:d7jn010
 @en — NORMAL END · Curtain Call
 @ja ——NORMAL END・カーテンコール
+do GameState.record_ending("day7_jester:end_normal")
 [end_timeline]
 
 label end_merry
@@ -379,6 +381,7 @@ char_jester (grin): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, {m
 — MERRY BAD END · 영원한 객석 #id:d7jm009
 @en — MERRY BAD END · An Eternal Audience
 @ja ——MERRY BAD END・永遠の客席
+do GameState.record_ending("day7_jester:end_merry")
 [end_timeline]
 
 label end_bad
@@ -415,4 +418,5 @@ char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, �
 — BAD END · 초상화 #id:d7jb008
 @en — BAD END · The Portrait
 @ja ——BAD END・肖像画
+do GameState.record_ending("day7_jester:end_bad")
 [end_timeline]

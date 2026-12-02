@@ -1,0 +1,407 @@
+# Day 7 — Owner route (hidden), the last night.
+# Endings: TRUE (true_flags.owner >= 3, affection_owner >= 40; he gains a shadow in the morning) / NORMAL (reality >= 20) /
+# MERRY BAD (affection_owner >= 50) / BAD. {debug_ending} 1..4 jumps straight to an ending.
+do GameState.start_night()
+set {night7.ending} = 0
+if {debug_ending} == 1:
+	jump end_true
+elif {debug_ending} == 2:
+	jump end_normal
+elif {debug_ending} == 3:
+	jump end_merry
+elif {debug_ending} == 4:
+	jump end_bad
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 다섯 시. 일곱 번째 날. 커튼을 전부 열었다. 창마다 내 얼굴만 비쳤다. 그 뒤에는 아무도 없었다. 일주일 만에 처음으로, 그게 조금 쓸쓸했다. #id:d7w001
+@en Five in the afternoon. The seventh day. I opened every curtain. Each window showed only my face. No one stood behind it. For the first time in a week, that felt a little lonely.
+@ja 午後五時。七日目。カーテンを全部開けた。窓ごとに私の顔だけが映った。その後ろには誰もいなかった。一週間ぶりに初めて、それが少しさびしかった。
+do Sound.sfx("phone_buzz")
+〈은행〉 상환이 확인되었습니다. 감사합니다. #id:d7w002
+@en 〈Bank〉 Your repayment has been confirmed. Thank you.
+@ja 〈銀行〉 ご返済を確認いたしました。ありがとうございます。
+〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속. #id:d7w003
+@en 〈Ally〉 good luck on the last day. 7. three sandwiches. one's cucumber. 〈Ally〉 when it's over you're telling me EVERYTHING that happened there. promise.
+@ja 〈アリー〉 最終日がんばれ。七時。サンドイッチ三つ。ひとつはきゅうり。 〈アリー〉 終わったら、そこであったこと全部話してもらうからね。約束。
+- 〈나〉 약속. 전부 말해 줄게. #id:d7w004
+@en 〈Me〉 promise. I'll tell you everything.
+@ja 〈私〉 約束。全部話す。
+	set {reality_anchor} += 3
+- 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7w005
+@en 〈Me〉 …not sure you'll believe it though.
+@ja 〈私〉 ……信じてもらえるかわからないけど。
+	set {reality_anchor} += 2
+	〈앨리〉 너 말이면 믿음. 사진에 안 찍히는 키 큰 아저씨가 있다고 해도 믿음. 이미 봤으니까. #id:d7w006
+	@en 〈Ally〉 if you say it I believe it. even if there's a tall guy who doesn't show up in photos. I already saw him.
+	@ja 〈アリー〉 あんたが言うなら信じる。写真に写らない背の高いおじさんがいるって言われても信じる。もう見たし。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (lazy) center [animation="fade in up" length="0.6"]
+char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7w007
+@en Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
+@ja 最終日だ。一週間分の時給、先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
+char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7w008
+@en …And one more thing. There's something I've wanted to say for nineteen years.
+@ja ……それと、ひとつ。十九年、言いたかったことがある。
+char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7w009
+@en I'm sorry. For letting go of your mother's hand. For taking your mornings from you.
+@ja すまなかった。お前の母親の手を離して。お前の朝を奪って。
+- 사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요. #id:d7w010
+@en All week you never let go of mine. You even gave me a feather. That's enough.
+@ja 支配人は今週ずっと、私の手を離さなかったじゃないですか。羽根までくれて。それで十分です。
+	set {reality_anchor} += 3
+	char_manager (surprised): ……. #id:d7w011
+	@en ……
+	@ja ……
+	char_manager (grin): …그래. 그건, 잘했지. #id:d7w012
+	@en …Yeah. That one I did right.
+	@ja ……ああ。あれは、よくやった。
+- 엄마한테 직접 사과해요. 저 말고. #id:d7w013
+@en Apologize to my mother yourself. Not to me.
+@ja 母に直接謝ってください。私じゃなくて。
+	set {reality_anchor} += 2
+	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7w014
+	@en …I do, every morning. In front of that painting. She's never once answered.
+	@ja ……毎朝やってる。あの絵の前で。返事は一度もなかったがな。
+- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7w015
+@en (Silently smooth down a feather at the tip of his wing.)
+@ja （黙って、彼の翼の先の羽根を一枚整えてやる。）
+	set {affection_owner} += 1
+	set {reality_anchor} += 1
+	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7w016
+	@en …A cleaner to the very end.
+	@ja ……最後まで掃除屋だな。
+leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("phone_ring")
+프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7w017
+@en The old phone at the front desk rang. I knew who it was before I picked up.
+@ja フロントの古い電話が鳴った。取る前から誰だかわかった。
+char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7w018
+@en [i]Miss Alice. It is the last night. Thank you for your hard work this week.[/i]
+@ja [i]アリス様。最後の夜でございます。一週間、お疲れさまでした。[/i]
+char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 제 곁에. 그리고, 어머님 곁에.[/i] #id:d7w019
+@en [i]If you wish, you may stay past six. Beside me. And beside your mother.[/i]
+@ja [i]お望みでしたら、六時を過ぎてもお留まりいただけます。私のそばに。そして、母君のおそばに。[/i]
+- 엄마를 그림으로 만든 건 당신이죠. #id:d7w020
+@en You're the one who turned my mother into a painting.
+@ja 母を絵にしたのは、あなたですよね。
+	set {reality_anchor} += 3
+	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7w021
+	@en [i]I paint no one, Miss Alice. The wish to stay simply becomes a painting.[/i]
+	@ja [i]私は誰も描きません、アリス様。留まりたいという心が、絵になるだけです。[/i]
+- …생각해 볼게요. #id:d7w022
+@en …I'll think about it.
+@ja ……考えておきます。
+	set {encroachment} += 3
+	char_owner: [i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i] #id:d7w023
+	@en [i]Take your time. In this hotel, there is always enough time.[/i]
+	@ja [i]ごゆっくりお考えください。このホテルでは、時間はいつでも十分にございますから。[/i]
+- (아무 말 없이 수화기를 내려놓는다.) #id:d7w024
+@en (Hang up without a word.)
+@ja （何も言わずに受話器を置く。）
+	set {reality_anchor} += 2
+뚜. 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d7w025
+@en Click. In the caller display, instead of a room number, a single 0.
+@ja プツッ。発信表示には客室番号の代わりに、0がひとつ浮かんでいた。
+do ScreenFX.bell(3)
+댕——. 일곱 번째 자정. 마지막 자정. #id:d7w026
+@en Dong——. The seventh midnight. The last midnight.
+@ja ゴーン——。七度目の真夜中。最後の真夜中。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+if {night6.climax} == 1:
+	회전문이 돌았다. 밖에서 안으로. 키 큰 신사가 문을 지나 로비로 들어왔다. 창도 거울도 아닌, 문으로. 한쪽 손에만 장갑을 끼고서. #id:d7w027
+	@en The revolving door turned. From outside, in. A tall gentleman passed through the door into the lobby. Not through a window, not through a mirror—through the door. Wearing a glove on one hand only.
+	@ja 回転扉が回った。外から中へ。背の高い紳士が扉を抜けてロビーへ入ってきた。窓でも鏡でもなく、扉から。片方の手にだけ手袋をはめて。
+	char_owner: …문으로 왔습니다. 생각보다 어렵더군요. 백 년 동안 한 번도 해 본 적이 없어서. #id:d7w028
+	@en …I came by the door. It was harder than I thought. I'd never once done it in a hundred years.
+	@ja ……扉から参りました。思ったより難しいものですね。百年、一度もしたことがなかったので。
+	char_owner: 장갑을 돌려받으러 왔습니다. 핑계입니다만. #id:d7w029
+	@en I've come to get my glove back. That's an excuse, of course.
+	@ja 手袋を返していただきに参りました。口実ですが。
+else:
+	서재의 커튼은 모두 걷혀 있었다. 찢긴 채로. 그는 가장 오래된 창 앞에 등을 돌리고 서 있었다. 얼굴의 창들은, 전부 닫혀 있었다. #id:d7w030
+	@en Every curtain in the study had been pulled back. Torn, as they were. He stood with his back to me before the oldest window. The windows of his face were all closed.
+	@ja 書斎のカーテンはすべて取り払われていた。裂けたままで。彼はいちばん古い窓の前に、背を向けて立っていた。顔の窓は、すべて閉じていた。
+	char_owner: …오셨군요. 어제 그런 짓을 했는데도. #id:d7w031
+	@en …You came. Even after what I did yesterday.
+	@ja ……いらっしゃったのですね。昨日あのようなことをしたのに。
+	char_owner: 용서는 구하지 않겠습니다. 저는 그녀에게 한 일을, 당신에게 다시 하려 했습니다. 이번엔 더 다정한 얼굴로. #id:d7w032
+	@en I won't ask your forgiveness. I tried to do to you what I did to her. This time with a gentler face.
+	@ja 許しは請いません。私は彼女にしたことを、あなたにもう一度しようとした。今度はもっと優しい顔で。
+- 괜찮아요. 저 여기 있잖아요. #id:d7w033
+@en It's okay. I'm here, aren't I?
+@ja 大丈夫です。私、ここにいるじゃないですか。
+	set {affection_owner} += 5
+	set {encroachment} += 2
+	char_owner: …네. 여기 계십니다. 유리 너머가 아니라, 손이 닿는 곳에. #id:d7w034
+	@en …Yes. You're here. Not beyond the glass. Within reach.
+	@ja ……はい。ここにいらっしゃる。ガラスの向こうではなく、手の届くところに。
+- 오늘은 마지막 날이에요. 그래서 왔어요. #id:d7w035
+@en It's the last day. That's why I came.
+@ja 今日は最後の日です。だから来ました。
+	set {reality_anchor} += 3
+	char_owner: 마지막…. 네. 6시가 지나면 계약은 끝나고, 이 호텔의 문은 다시는 당신에게 열리지 않습니다. 그 규칙을 만든 것도, 저였지요. #id:d7w036
+	@en The last…. Yes. After six, the contract ends, and this hotel's doors will never open for you again. I was the one who made that rule, too.
+	@ja 最後……。はい。六時を過ぎれば契約は終わり、このホテルの扉は二度とあなたには開きません。その規則を作ったのも、私でした。
+- 오늘은 창 말고, 저만 봐요. 앞에서. #id:d7w037
+@en Tonight, don't look through windows. Just look at me. To my face.
+@ja 今夜は窓じゃなくて、私だけ見てください。正面から。
+	set {affection_owner} += 3
+	set {reality_anchor} += 1
+	char_owner: 앞에서…. 12년 동안 몰래 보던 자에게, 잔인하시군요. #id:d7w038
+	@en To your face…. Cruel, to someone who spent twelve years watching in secret.
+	@ja 正面から……。十二年こっそり見ていた者に、残酷ですね。
+	char_owner: …그래도 해 보겠습니다. 처음으로. #id:d7w039
+	@en …But I'll try. For the first time.
+	@ja ……それでも、やってみましょう。初めて。
+do GameState.advance_time(60)
+우리는 마지막 청소를 했다. 서재의 서랍을 하나씩 열어, 12년 치 물건들을 꺼내 상자에 담았다. 한 짝뿐인 장갑, 크레용, 버스 카드, 반쯤 탄 편지. 주인에게 돌려줄 것들. #id:d7w040
+@en We did the last cleaning. We opened the study's drawers one by one and packed twelve years of things into a box. A single mitten, a crayon, a bus card, a half-burned letter. Things to return to their owner.
+@ja 私たちは最後の掃除をした。書斎の引き出しをひとつずつ開け、十二年分の品々を箱に詰めた。片方だけの手袋、クレヨン、バスのカード、半分焼けた手紙。持ち主に返すものたち。
+char_owner: 그녀의 얘기를, 마저 해 드리겠습니다. 마지막 출근 날, 그녀가 프런트에 대고 이렇게 말했습니다. #id:d7w041
+@en Let me finish telling you about her. On her last day of work, she said this to the front desk.
+@ja 彼女のお話を、最後までいたしましょう。最後の出勤の日、彼女はフロントに向かってこう言いました。
+char_owner: 오너 님도 언젠가 아침을 보세요. 우리 애가 그러는데, 아침에는 그림자가 엄청 길대요. 그림자 없는 분한테는 좀 부럽겠죠. …웃으면서. #id:d7w042
+@en Someday you should see the morning too, Owner. My kid says shadows get really long in the morning. Must make someone without a shadow a little jealous. …She said it laughing.
+@ja オーナーさんもいつか朝を見てくださいね。うちの子が言うには、朝は影がすごく長いんですって。影のない方にはちょっとうらやましいかしら。……笑いながら。
+- 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7w043
+@en That sounds like her. I don't remember, but I think I know.
+@ja 母らしい言葉ですね。覚えてないけど、わかる気がします。
+	set {reality_anchor} += 3
+	set {affection_owner} += 2
+- 그거 제가 한 말이에요. 세 살 때. 아침 그림자 밟기 놀이 좋아했거든요. #id:d7w044
+@en I said that. When I was three. I loved playing shadow-tag in the morning.
+@ja それ、私が言ったんです。三歳のとき。朝の影踏み遊びが好きだったから。
+	set {affection_owner} += 5
+	char_owner: 당신이…. 그렇다면 저는 19년 전부터, 당신의 말을 전해 듣고 있었군요. #id:d7w045
+	@en You…. Then I've been hearing your words, secondhand, for nineteen years.
+	@ja あなたが……。でしたら私は十九年前から、あなたの言葉を伝え聞いていたのですね。
+- …엄마는 왜 당신을 무서워하지 않았을까요. #id:d7w046
+@en …Why wasn't my mother afraid of you?
+@ja ……母はどうして、あなたを怖がらなかったんでしょう。
+	set {encroachment} += 3
+	char_owner: 7시에 일어나는 아이가 있었으니까요. 아침을 아는 사람은, 밤을 무서워하지 않습니다. 언젠가 끝나는 걸 아니까. #id:d7w047
+	@en Because there was a child who woke at seven. People who know the morning aren't afraid of the night. They know it will end someday.
+	@ja 七時に起きる子がいたからです。朝を知る人は、夜を怖がりません。いつか終わると知っているから。
+do GameState.advance_time(60)
+char_owner: {mc_name} 님. 이제 거의 6시입니다. 이번엔 제가 여쭙겠습니다. 12년 동안, 창 너머에서만 묻던 것을. #id:d7w048
+@en Miss {mc_name}. It's almost six. This time I'll ask. Something I've only ever asked from beyond the glass, for twelve years.
+@ja {mc_name}様。もうすぐ六時です。今度は私がお尋ねします。十二年、窓の向こうからしか尋ねられなかったことを。
+char_owner: 아침이 오면, 당신은 어디에 계시겠습니까. #id:d7w049
+@en When morning comes, where will you be?
+@ja 朝が来たら、あなたはどこにいらっしゃいますか。
+do GameState.advance_time(210)
+do Sound.sfx("heartbeat")
+5시 50분. 마지막 선택. #id:d7w050
+@en 5:50. The last choice.
+@ja 五時五十分。最後の選択。
+- 아저씨. 같이 아침으로 가요. 엄마 약속, 같이 지켜요. | [if {true_flags.owner} >= 3 and {affection_owner} >= 40] [else="hide"] #id:d7w051
+@en Mister. Let's go into the morning together. Let's keep Mom's promise together.
+@ja おじさん。一緒に朝へ行きましょう。母との約束、一緒に守りましょう。
+	set {night7.ending} = 1
+	jump end_true
+- 저는 돌아갈게요. 7시에 기다리는 친구가 있어요. #id:d7w052
+@en I'm going back. A friend is waiting for me at seven.
+@ja 私は帰ります。七時に待ってる友達がいるんです。
+	if {reality_anchor} >= 20:
+		set {night7.ending} = 2
+		jump end_normal
+	set {night7.ending} = 4
+	jump end_bad
+- 여기 남을게요. 당신 곁에. #id:d7w053
+@en I'll stay here. Beside you.
+@ja ここに残ります。あなたのそばに。
+	if {affection_owner} >= 50:
+		set {night7.ending} = 3
+		jump end_merry
+	set {night7.ending} = 4
+	jump end_bad
+
+label end_true
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("clocktower", 1.5)
+char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 그것이 저라는 것의 규칙입니다. #id:d7wt001
+@en Into the morning, together…. When morning comes, I vanish. That is the rule of what I am.
+@ja 一緒に、朝へ……。朝が来れば、私は消えます。それが私というものの規則です。
+‘머무르고 싶다는 마음이 그림이 된다고 했잖아요. 그럼 머물러 달라는 마음은요? 저는 당신이 아침에도 있었으면 좋겠어요. 그 마음이 뭐가 되는지, 보러 가요.’ #id:d7wt002
+@en "You said the wish to stay becomes a painting. Then what about the wish for someone to stay? I want you to be there in the morning too. Let's go see what that wish becomes."
+@ja 「留まりたいという心が絵になるって言いましたよね。じゃあ、留まってほしいという心は？私は、あなたに朝にもいてほしい。その心が何になるのか、見に行きましょう」
+char_owner: ……. #id:d7wt003
+@en ……
+@ja ……
+그가 서재의 창을 하나씩 열었다. 마지막 남은 검은 천까지 걷어 냈다. 호텔 전체의 창문이, 동시에 아침 쪽으로 돌아섰다. #id:d7wt004
+@en He opened the study's windows one by one. He pulled away even the last black cloth. Every window in the whole hotel turned toward the morning at once.
+@ja 彼が書斎の窓をひとつずつ開けた。最後に残った黒い布まで取り払った。ホテルじゅうの窓が、一斉に朝のほうへ向き直った。
+char_owner: 계약을 해지합니다. 호텔 아무르의 오너는 오늘부로 퇴근합니다. 그리고 이 호텔의 모든 앨리스께— 좋은 아침입니다. #id:d7wt005
+@en I terminate the contract. As of today, the owner of Hotel Amour clocks out. And to every Alice in this hotel— good morning.
+@ja 契約を解除いたします。ホテル・アムールのオーナーは本日をもって退勤いたします。そしてこのホテルのすべてのアリスへ——おはようございます。
+do ScreenFX.bell(6)
+여섯 번째 종. 직원용 복도의 초상화들이 하나씩 비어 갔다. 앞치마를 두른 여자들이, 액자 밖으로 걸어 나와 아침 쪽으로 사라졌다. #id:d7wt006
+@en The sixth bell. One by one, the portraits in the staff corridor emptied. Women in aprons walked out of their frames and disappeared toward the morning.
+@ja 六つ目の鐘。従業員用廊下の肖像画が、ひとつずつ空になっていった。エプロン姿の女たちが額の外へ歩み出て、朝のほうへ消えていった。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+문을 보는 여인의 액자도 비어 있었다. 정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 프런트 쪽을 향해, 작게 고개를 숙였다. 좋은 아침이에요, 라고 말하는 것처럼. #id:d7wt007
+@en The frame of the Woman Who Watches the Door was empty too. Beyond the front gate, a woman in an apron was walking into the dawn light. She looked back once. Toward the front desk, she gave a small bow. As if saying good morning.
+@ja 扉を見る女の額も空っぽだった。正門の向こう、明け方の光の中をエプロン姿の女が歩いていた。一度だけ振り返った。フロントのほうへ、小さく頭を下げた。おはようございます、と言うように。
+나는 그의 손을 잡고 회전문을 지났다. 첫 햇빛이 그의 발끝에 닿았다. 그는 사라지지 않았다. #id:d7wt008
+@en Holding his hand, I passed through the revolving door. The first sunlight touched the tips of his shoes. He didn't vanish.
+@ja 私は彼の手を取って回転扉を抜けた。最初の朝日が彼のつま先に触れた。彼は消えなかった。
+대신 그의 발밑에서, 무언가가 길게 뻗어 나왔다. 검고, 길고, 내 그림자보다 두 배는 긴. #id:d7wt009
+@en Instead, something stretched out long from beneath his feet. Black, long, twice as long as my own shadow.
+@ja 代わりに彼の足元から、何かが長く伸びていった。黒くて、長くて、私の影の倍はある。
+char_owner: …이것이, 그림자입니까. 머물러 달라는 마음은, 이렇게 되는군요. #id:d7wt010
+@en …Is this a shadow? So this is what the wish for someone to stay becomes.
+@ja ……これが、影というものですか。留まってほしいという心は、こうなるのですね。
+join char_manager (surprised) center [animation="fade in" length="0.5"]
+char_manager (surprised): …오너가 아침에 서 있다. 그림자까지 달고. 내 평생 처음 보는 광경이다. #id:d7wt011
+@en …The owner's standing in the morning. With a shadow, no less. First time in my life I've seen that.
+@ja ……オーナーが朝に立ってる。影までつけて。生まれて初めて見る光景だ。
+char_manager (grin): 가세요. 둘 다. 지각하지 말고. …오너님한테 존댓말 하는 것도, 오늘이 마지막이네. #id:d7wt012
+@en Go on. Both of you. Don't be late. …Guess today's the last time I talk polite to the owner, too.
+@ja 行ってください。ふたりとも。遅刻しないように。……オーナーに敬語使うのも、今日で最後か。
+leave char_manager [animation="fade out" length="0.5"]
+[background arg="" fade="1.2" wait="true"]
+6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 휴대폰을 떨어뜨릴 뻔했다. #id:d7wt013
+@en 6:59. The bench outside the store. Ally was standing with three sandwiches, and when she saw who was beside me, she nearly dropped her phone.
+@ja 六時五十九分。コンビニ前のベンチ。サンドイッチを三つ持って立っていたアリーが、私の隣の人を見て、スマホを落としそうになった。
+char_ally: …그 키 큰 사람! 사진에 안 찍히던! …어? 지금은 찍히네? 그림자도 있고? #id:d7wt014
+@en …That tall guy! The one who wouldn't show up in photos! …Huh? He shows up now? And he's got a shadow?
+@ja ……あの背の高い人！写真に写らなかった！……え？今は写る？影もある？
+‘약속한 거, 전부 말해 줄게. 엄청 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7wt015
+@en "I'll tell you everything, like I promised. It's really long." I handed him one of the sandwiches. It was the cucumber.
+@ja 「約束どおり、全部話すね。すごく長いよ」私はサンドイッチをひとつ彼に渡した。きゅうりだった。
+그는 아침 햇빛 속에서 나를 내려다보았다. 처음으로, 등불이 아니라 해가 그의 얼굴에 닿았다. 창이 아니었다. 눈을 가늘게 뜬, 아주 평범하게 다정한 얼굴이었다. #id:d7wt016
+@en He looked down at me in the morning sunlight. For the first time, it wasn't lamplight but the sun that touched his face. It wasn't windows. It was a squinting, quite ordinarily kind face.
+@ja 彼は朝の日差しの中で私を見下ろした。初めて、灯りではなく太陽が彼の顔に触れた。窓ではなかった。目を細めた、ごく普通に優しい顔だった。
+char_owner: 아침의 당신은, 이런 얼굴이었군요. 12년 동안 궁금했습니다. #id:d7wt017
+@en So this is the face of the morning you. I've wondered for twelve years.
+@ja 朝のあなたは、こんなお顔だったのですね。十二年、ずっと気になっておりました。
+char_owner: 좋은 아침입니다, {mc_name} 님. 앞에서 말씀드리는 건, 처음입니다. #id:d7wt018
+@en Good morning, Miss {mc_name}. This is the first time I've said it to your face.
+@ja おはようございます、{mc_name}様。正面から申し上げるのは、初めてです。
+— TRUE END · 좋은 아침 #id:d7wt019
+@en — TRUE END · Good Morning
+@ja ——TRUE END・おはよう
+do GameState.record_ending("day7_owner:end_true")
+[end_timeline]
+
+label end_normal
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("clocktower", 1.5)
+char_owner: …그렇지요. 7시. 그녀도 그랬습니다. #id:d7wn001
+@en …Of course. Seven. She was the same.
+@ja ……そうですね。七時。彼女もそうでした。
+char_owner: 그럼 이번엔 붙잡지 않겠습니다. 지금 가십시오. 넉넉하게. 그리고 하나만 약속드리지요. 오늘부터, 저는 당신을 보지 않겠습니다. 창으로도, 물로도, 어둠으로도. #id:d7wn002
+@en Then this time I won't hold you. Go now. With time to spare. And let me promise you one thing. From today, I won't watch you. Not through windows, not through water, not through the dark.
+@ja では今度は引き留めません。今お行きなさい。余裕をもって。そしてひとつだけ、お約束いたしましょう。今日から、私はあなたを見ません。窓からも、水からも、暗闇からも。
+‘당신은요?’ #id:d7wn003
+@en "What about you?"
+@ja 「あなたは？」
+char_owner: 저는 밤이니까요. 이 호텔에 남겠습니다. …내일 뵙겠습니다, 라고는 하지 않겠습니다. 이번엔 거짓말이 되니까. #id:d7wn004
+@en I'm the night. I'll remain in this hotel. …I won't say "until tomorrow." This time it would be a lie.
+@ja 私は夜ですから。このホテルに残ります。……また明日、とは申しません。今度は嘘になりますから。
+char_owner: 안녕히 가십시오, {mc_name} 님. 이번엔 정면에서 배웅하겠습니다. #id:d7wn005
+@en Farewell, Miss {mc_name}. This time, I'll see you off to your face.
+@ja お気をつけて、{mc_name}様。今度は正面からお見送りいたします。
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
+계단을 내려가는 동안, 창문마다 그의 모습이 비쳤다. 한 층 내려갈 때마다 하나씩, 창에서 그가 사라졌다. 마지막 창에서, 그는 정면으로 고개를 숙였다. #id:d7wn006
+@en As I went down the stairs, he appeared in every window. With each floor I descended, he vanished from one more. In the last window, he bowed, facing me.
+@ja 階段を下りていくあいだ、窓ごとに彼の姿が映った。一階下りるたびにひとつずつ、窓から彼が消えていった。最後の窓で、彼は正面から頭を下げた。
+do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+leave --All-- [animation="fade out" length="0.4"]
+그다음 날 밤, 호텔이 있던 자리에는 공사 가림막이 둘러져 있었다. 주머니에 봉투가 하나 들어 있었다. 수칙서의 마지막 장. #id:d7wn007
+@en The next night, construction hoardings surrounded the place where the hotel had stood. There was an envelope in my pocket. The last page of the rulebook.
+@ja 次の夜、ホテルがあった場所には工事の囲いが巡らされていた。ポケットに封筒がひとつ入っていた。規則書の最後のページ。
+char_owner: [i]수칙 마지막. 이제 아무도 당신을 몰래 보지 않습니다. 앞에서 봐 줄 사람을 찾으십시오. — 오너[/i] #id:d7wn008
+@en [i]Final rule. No one watches you in secret anymore. Find someone who will look at you to your face. — The Owner[/i]
+@ja [i]最後の規則。もう誰も、あなたを隠れて見てはいません。正面から見てくれる人を探してください。——オーナー[/i]
+창에 비친 내 뒤에는 이제 아무도 없다. 나는 가끔, 빈 방에 대고 좋은 아침이라고 말한다. 그리고 7시에, 앞에서 봐 주는 친구를 만나러 간다. #id:d7wn009
+@en Now no one stands behind my reflection in the window. Sometimes I say good morning to an empty room. And at seven, I go to meet the friend who looks at me to my face.
+@ja 窓に映る私の後ろには、もう誰もいない。私はときどき、空っぽの部屋におはようと言う。そして七時に、正面から見てくれる友達に会いに行く。
+— NORMAL END · 마지막 수칙 #id:d7wn010
+@en — NORMAL END · The Final Rule
+@ja ——NORMAL END・最後の規則
+do GameState.record_ending("day7_owner:end_normal")
+[end_timeline]
+
+label end_merry
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("clocktower", 1.5)
+char_owner: …남으시겠다고. 제 곁에. #id:d7wm001
+@en …You'll stay? Beside me?
+@ja ……残ると。私のそばに。
+char_owner: 그렇다면 창은 필요 없겠군요. 이제 유리 너머가 아니라, 바로 곁에서 볼 수 있으니까. #id:d7wm002
+@en Then I won't need windows. Now I can watch you from right beside you, not from beyond the glass.
+@ja でしたら窓は要りませんね。もうガラスの向こうではなく、すぐそばで見られるのですから。
+그가 서재의 창을 하나씩 닫았다. 마지막 창, 비 내리는 놀이터까지. 아침은 다시는 들어오지 않았다. #id:d7wm003
+@en He closed the study's windows one by one. Even the last one, the playground in the rain. The morning never came in again.
+@ja 彼が書斎の窓をひとつずつ閉めた。最後の窓、雨の降る公園まで。朝は二度と入ってこなかった。
+do Sound.bgm("bad_end", 2.0)
+서재의 등불은 늘 같은 밝기였다. 그는 늘 나를 보았다. 나는 늘 그 시선 속에 있었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7wm004
+@en The study's lamp was always the same brightness. He was always watching me. I was always inside his gaze. Nothing ended, and nothing began.
+@ja 書斎の灯りはいつも同じ明るさだった。彼はいつも私を見ていた。私はいつもその視線の中にいた。何も終わらず、何も始まらなかった。
+char_owner: 좋은 밤입니다, 나의 앨리스. 오늘도. #id:d7wm005
+@en Good evening, my Alice. Again tonight.
+@ja こんばんは、私のアリス。今夜も。
+아침 인사는 다시 들을 일이 없었다. 그는 매일 밤, 처음처럼 나를 보았다. #id:d7wm006
+@en I would never hear a morning greeting again. Every night, he looked at me as if for the first time.
+@ja 朝の挨拶を聞くことは、もう二度となかった。彼は毎晩、初めてのように私を見た。
+〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7wm007
+@en 〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.
+@ja 〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
+그 메시지들은, 창이 모두 닫힌 서재에는 영원히 도착하지 않았다. #id:d7wm008
+@en Those messages never reached the study where every window was closed. Not ever.
+@ja そのメッセージは、窓がすべて閉じた書斎には永遠に届かなかった。
+— MERRY BAD END · 영원한 밤 #id:d7wm009
+@en — MERRY BAD END · An Eternal Night
+@ja ——MERRY BAD END・永遠の夜
+do GameState.record_ending("day7_owner:end_merry")
+[end_timeline]
+
+label end_bad
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("bad_end", 1.5)
+char_owner: {mc_name} 님…? #id:d7wb001
+@en Miss {mc_name}…?
+@ja {mc_name}様……？
+말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7wb002
+@en I tried to speak, but no voice came. My fingertips began to smell of paint. The wish to stay was just a little heavier than the wish to leave.
+@ja 何か言おうとしたのに、声が出なかった。指先から絵の具の匂いがした。残りたいという気持ちが、去りたいという気持ちより、ほんの少しだけ重かった。
+char_owner: 아니. 아니, 이건 제가 바란 것이— 머무르고 싶다는 마음은, 그림이 됩니다. 제가 만든 규칙입니다. 제가 멈출 수 없는. #id:d7wb003
+@en No. No, this isn't what I— The wish to stay becomes a painting. It's my rule. One I can't stop.
+@ja いいえ。いいえ、これは私が望んだのでは——留まりたいという心は、絵になる。私が作った規則です。私には止められない。
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+서재. 높은 등받이 의자 맞은편에, 초상화 하나가 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 이쪽을 보고 있다. 처음으로, 정면에서. #id:d7wb004
+@en The study. Across from the high-backed chair hangs a portrait. A young Alice with a red ribbon pin. She's looking this way. For the first time, face to face.
+@ja 書斎。背もたれの高い椅子の向かいに、肖像画が一枚掛けられた。赤いリボンのピンを留めた若いアリス。こちらを見ている。初めて、正面から。
+그는 다시는 앨리스를 고용하지 않았다. 창도 보지 않았다. 매일 밤 의자에 앉아, 정면에서 자신을 보는 유일한 그림만 보았다. #id:d7wb005
+@en He never hired another Alice. He stopped looking through windows. Every night he sat in his chair and looked only at the one painting that looked back at him, face to face.
+@ja 彼は二度とアリスを雇わなかった。窓も見なくなった。毎晩椅子に座り、正面から自分を見る唯一の絵だけを見ていた。
+그 그림은, 끝내 좋은 아침이라고 말하지 않았다. #id:d7wb006
+@en That painting never once said good morning.
+@ja その絵は、とうとうおはようとは言わなかった。
+— BAD END · 정면 #id:d7wb007
+@en — BAD END · Face to Face
+@ja ——BAD END・正面
+do GameState.record_ending("day7_owner:end_bad")
+[end_timeline]

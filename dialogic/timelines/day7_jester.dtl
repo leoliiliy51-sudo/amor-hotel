@@ -154,6 +154,7 @@ char_ally: …누구야? 왜 우리 아침을 저글링해? 그리고 너, 지�
 ‘약속한 거, 전부 말해 줄게. 길어. 그리고 웃겨.’ 샌드위치 하나가 그의 머리에 떨어졌다. 오이였다. 앨리와 내가 동시에 웃음을 터뜨렸다. #id:d7jt018
 char_jester (laugh): 봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
 — TRUE END · 진짜 웃음 #id:d7jt020
+do GameState.record_ending("day7_jester:end_true")
 [end_timeline]
 
 label end_normal
@@ -179,6 +180,7 @@ leave --All-- [animation="fade out" length="0.4"]
 그래도 가끔, 역 앞 광장에서 저글링하는 거리의 광대를 본다. 얼굴은 매번 다른데, 한쪽 눈만은 늘 청록색이다. 나는 끝까지 보고, 박수를 친다. #id:d7jn008
 그리고 7시에 앨리를 만나러 간다. 웃고 싶을 때 웃으면서. #id:d7jn009
 — NORMAL END · 커튼콜 #id:d7jn010
+do GameState.record_ending("day7_jester:end_normal")
 [end_timeline]
 
 label end_merry
@@ -195,6 +197,7 @@ char_jester (grin): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, {m
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7jm007
 그 메시지들은, 막이 내리지 않는 홀에는 영원히 도착하지 않았다. #id:d7jm008
 — MERRY BAD END · 영원한 객석 #id:d7jm009
+do GameState.record_ending("day7_jester:end_merry")
 [end_timeline]
 
 label end_bad
@@ -215,4 +218,5 @@ do GameState.leave_wonderland()
 char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. 이름이 뭐야? 맞혀 볼까? #id:d7jb006
 그의 그려진 눈물은, 다시 한 줄로 돌아가 있었다. #id:d7jb007
 — BAD END · 초상화 #id:d7jb008
+do GameState.record_ending("day7_jester:end_bad")
 [end_timeline]

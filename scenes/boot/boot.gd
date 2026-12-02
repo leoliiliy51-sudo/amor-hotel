@@ -29,7 +29,7 @@ func _ready() -> void:
 	_demo = args.has("demo")
 	_autoplay = args.has("autoplay") or _demo
 	_choice_index = int(args.get("choice", 0))
-	# tests only: --route=N (1 rabbit, 2 jester, 3 phantom) picks the night-3 key
+	# tests only: --route=N (1 rabbit, 2 jester, 3 phantom, 4 owner) picks the night-3 key
 	if args.has("route"):
 		Dialogic.VAR.set_variable("debug_route", int(args.get("route", 0)))
 	# tests only: --ending=N (1 TRUE, 2 NORMAL, 3 MERRY BAD, 4 BAD) jumps straight to that night-7 ending

@@ -1,0 +1,490 @@
+# Day 5 — Owner route (hidden). Generated from tools/story/day5_owner.src.
+# The mother's truth from the owner's side: her last day of work; he ordered the bell rung on time so she couldn't leave.
+# As she became a painting she asked him to bring her child mornings ("7"). He couldn't, so he watched the nights.
+# Third stain: the red "7" on the back of the lobby portrait (seen from the study).
+do GameState.start_night()
+set {night5.stain} = 0
+set {night5.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다. #id:d5w001
+@en Two in the afternoon. I took the tin box out from the very back of the drawer. This box is all I have of my mother.
+@ja 午後二時。引き出しのいちばん奥からブリキの箱を取り出した。母について私が持っているのは、この箱ひとつだけだ。
+안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5w002
+@en Inside, a single hairpin with a red ribbon. I was told she pinned it in my hair when I was three, before she left for her night shift. She didn't come back that day.
+@ja 中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に留めてくれたのだと聞いた。その日、母は帰ってこなかった。
+아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다. #id:d5w003
+@en My father said she ran away. I grew up neither believing nor disbelieving him.
+@ja 父は、母は逃げたのだと言った。私はその言葉を信じるでもなく、信じないでもなく育った。
+- 오늘은 핀을 꽂고 나간다. #id:d5w004
+@en Wear the pin today.
+@ja 今日はピンを留めて出かける。
+	set {reality_anchor} += 2
+	set {affection_owner} += 1
+	거울 속의 나는 처음 보는 사람처럼 보였다. 이유는 모르겠다. 그냥, 오늘은 꽂고 싶었다. #id:d5w005
+	@en The me in the mirror looked like a stranger. I don't know why. I just wanted to wear it today.
+	@ja 鏡の中の私は、初めて見る人のようだった。理由はわからない。ただ、今日は留めたかった。
+- 주머니에 넣어 간다. #id:d5w006
+@en Put it in my pocket.
+@ja ポケットに入れていく。
+	set {reality_anchor} += 3
+	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. #id:d5w007
+	@en Inside my apron pocket, the pin clicked softly with every step.
+	@ja ピンはエプロンのポケットの中で、歩くたびに小さくカチリと鳴った。
+- 상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다. #id:d5w008
+@en Close the box and put it back. …Then take it out after all.
+@ja 箱を閉じてしまい込む。……けれど結局、取り出す。
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	서랍을 닫았다가 다시 열었다. 호텔이 나를 부르는 것 같은 기분이었다. 핀을 머리에 꽂았다. #id:d5w009
+	@en I shut the drawer, then opened it again. It felt like the hotel was calling me. I put the pin in my hair.
+	@ja 引き出しを閉めて、また開けた。ホテルに呼ばれているような気がした。ピンを髪に留めた。
+do Sound.sfx("phone_buzz")
+〈앨리〉 내일 7시 맞지? 이번 주 아침 연속 출석이다 너. 상 줘야 됨. #id:d5w010
+@en 〈Ally〉 7 tomorrow right? perfect breakfast attendance this week. you deserve a prize.
+@ja 〈アリー〉 明日7時でいいよね？今週の朝ごはん皆勤じゃん。賞あげなきゃ。
+〈나〉 상은 햄치즈로 줘. #id:d5w011
+@en 〈Me〉 make the prize ham and cheese.
+@ja 〈私〉 賞はハムチーズでお願い。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5w012
+@en 11:40 p.m. As I was about to pass the Woman Who Watches the Door, I heard something drop behind me.
+@ja 夜十一時四十分。扉を見る女の前を通り過ぎようとしたとき、背後で何かが落ちる音がした。
+join char_manager (surprised) center [animation="fade in" length="0.4"]
+사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을. #id:d5w013
+@en The manager had dropped his ring of keys and was staring at the pin—in my hair, or in my hand if I'd pocketed it.
+@ja 支配人が鍵の束を取り落としたまま、私の髪のピンを見ていた。ポケットに入れてきたのなら、手に握ったそれを。
+char_manager (serious): …그 리본, 어디서 났냐. #id:d5w014
+@en …Where'd you get that ribbon?
+@ja ……そのリボン、どこで手に入れた。
+- 엄마 거예요. 얼굴도 기억 안 나지만. #id:d5w015
+@en It was my mother's. I don't even remember her face.
+@ja 母のものです。顔も覚えていませんけど。
+	set {reality_anchor} += 2
+- 왜요? 사장님이 아는 물건이에요? #id:d5w016
+@en Why? Do you know it?
+@ja どうしてですか。支配人が知ってるものなんですか。
+	set {reality_anchor} += 2
+- …그냥 싸구려 핀이에요. #id:d5w017
+@en …It's just a cheap pin.
+@ja ……ただの安物のピンです。
+	set {encroachment} += 1
+char_manager (sigh): …19년 전에도, 이 호텔에 앨리스가 하나 있었다. 빨간 리본 핀을 늘 앞치마에 꽂고 다녔지. #id:d5w018
+@en …Nineteen years ago, this hotel had an Alice too. She always wore a red ribbon pin on her apron.
+@ja ……十九年前にも、このホテルにはアリスがひとりいた。赤いリボンのピンを、いつもエプロンに留めていた。
+char_manager (lazy): 입만 열면 딸 얘기였다. 우리 애는 아침 7시에 일어나요, 그 전에 가야 해요. 매일 그 소리. #id:d5w019
+@en Every time she opened her mouth it was about her daughter. My kid wakes up at seven, I have to be home before then. Every single day.
+@ja 口を開けば娘の話だった。うちの子は朝七時に起きるんです、その前に帰らなきゃ。毎日そればかり。
+char_manager (serious): 마지막 날 아침, 비상계단에서. …내가 그 손을 놓쳤다. #id:d5w020
+@en On her last morning, on the emergency stairs. …I lost my grip on her hand.
+@ja 最後の朝、非常階段で。……俺が、その手を離した。
+그의 시선이 내 어깨 너머로 옮겨 갔다. 돌아보지 않아도 알았다. 문을 보는 여인. #id:d5w021
+@en His gaze moved past my shoulder. I didn't need to turn around to know. The Woman Who Watches the Door.
+@ja 彼の視線が私の肩越しに移った。振り返らなくてもわかった。扉を見る女。
+돌아보았다. 초상화 속 여자의 앞치마 가슴께에, 빨간 리본 끝이 아주 작게 그려져 있었다. 그리고 그 얼굴은— #id:d5w022
+@en I turned. On the chest of the woman's apron, the tip of a red ribbon was painted, very small. And her face—
+@ja 振り返った。肖像画の女のエプロンの胸元に、赤いリボンの端がとても小さく描かれていた。そしてその顔は——
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(5.0, 0.4)
+매일 아침 거울에서 보던 얼굴이었다. #id:d5w023
+@en —was the face I saw in the mirror every morning.
+@ja ——毎朝、鏡で見ていた顔だった。
+- …엄마? #id:d5w024
+@en …Mom?
+@ja ……お母さん？
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	목소리가 내 것 같지 않았다. 그림은 대답하지 않았다. 문만 보고 있었다. 7시 전에 돌아가야 하는 사람처럼. #id:d5w025
+	@en My voice didn't sound like mine. The painting didn't answer. It only watched the door, like someone who had to be home before seven.
+	@ja 声が自分のものじゃないみたいだった。絵は答えなかった。扉だけを見ていた。七時前に帰らなければならない人のように。
+- 사장님. 왜 지금까지 말 안 했어요. #id:d5w026
+@en Boss. Why didn't you tell me until now?
+@ja 支配人。どうして今まで黙ってたんですか。
+	set {reality_anchor} += 3
+	char_manager (worried): 첫날 네 얼굴 보고 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5w027
+	@en I knew the first night I saw your face. That's exactly why I couldn't say it. …Cowardly of me.
+	@ja 初日にお前の顔を見てわかった。だから余計に言えなかった。……卑怯だったな。
+- (아무 말 없이 초상화 앞에 선다.) #id:d5w028
+@en (Stand before the portrait without a word.)
+@ja （何も言わずに肖像画の前に立つ。）
+	set {encroachment} += 2
+	수칙 6. 로비의 초상화 앞에서 걸음을 멈추지 말 것. 나는 멈췄다. 오너가 왜 그 수칙을 하필 둘째 날 만들었는지, 이제 알 것 같았다. #id:d5w029
+	@en Rule 6. Don't stop walking in front of the lobby portrait. I stopped. I thought I finally understood why the owner made that rule on the second day, of all days.
+	@ja 規則六。ロビーの肖像画の前で足を止めないこと。私は止まった。オーナーがなぜよりによって二日目にその規則を作ったのか、今ならわかる気がした。
+char_manager (serious): 프런트 뒤로 가지 말라고 하고 싶다만, 넌 갈 거지. #id:d5w030
+@en I'd like to tell you not to go behind the front desk, but you're going anyway, aren't you.
+@ja フロントの裏へ行くなと言いたいが、お前は行くんだろう。
+char_manager (worried): 하나만. 6시 종이 울릴 때, 절대로 계단에 있지 마라. #id:d5w031
+@en Just one thing. When the six o'clock bell rings, don't you dare be on the stairs.
+@ja ひとつだけ。六時の鐘が鳴るとき、絶対に階段にいるな。
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 다섯 번째 자정. 프런트 뒤의 문은, 오늘은 열려 있지 않았다. 대신 문 앞에 그가 서 있었다. #id:d5w032
+@en Dong——. The fifth midnight. Tonight the door behind the front desk wasn't open. Instead, he was standing in front of it.
+@ja ゴーン——。五度目の真夜中。フロントの裏の扉は、今夜は開いていなかった。代わりに、扉の前に彼が立っていた。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+char_owner: 오셨습니까, 앨리스 님. 지배인에게 들으셨군요. 그 리본을 보면 압니다. #id:d5w033
+@en You've come, Miss Alice. The manager told you. I can tell from that ribbon.
+@ja いらっしゃいましたか、アリス様。支配人からお聞きになったのですね。そのリボンを見ればわかります。
+char_owner: 오늘은 서재가 아니라, 이쪽으로 모시겠습니다. 당신이 보셔야 할 것이 있습니다. #id:d5w034
+@en Tonight I'll take you not to the study, but this way. There's something you need to see.
+@ja 今夜は書斎ではなく、こちらへご案内いたします。あなたがご覧になるべきものがございます。
+그가 프런트 뒤의 벽을 밀었다. 서재 안쪽 벽 한 칸이 미닫이처럼 열렸다. 그 너머에 나무틀에 씌운 캔버스의 뒷면이 보였다. 로비 쪽 벽에 걸린, 문을 보는 여인의 뒷면이었다. #id:d5w035
+@en He pushed on the wall behind the front desk. A section of the study's inner wall slid open like a panel. Beyond it was the back of a canvas stretched on a wooden frame. The back of the Woman Who Watches the Door, hanging on the lobby side.
+@ja 彼がフロントの裏の壁を押した。書斎の奥の壁の一区画が、引き戸のように開いた。その向こうに、木枠に張られたキャンバスの裏側が見えた。ロビー側の壁に掛けられた、扉を見る女の裏側だった。
+- 엄마를… 여기서 보고 있었어요? #id:d5w036
+@en You've been watching my mother… from here?
+@ja 母を……ここから見ていたんですか。
+	set {reality_anchor} += 3
+	set {affection_owner} += 2
+	char_owner: 19년 동안. 앞에서는 문을 보고, 뒤에서는 제가 보았습니다. #id:d5w037
+	@en For nineteen years. From the front, she watched the door. From behind, I watched her.
+	@ja 十九年間。前からは彼女が扉を見て、後ろからは私が見ておりました。
+- (말없이 캔버스 뒷면에 손을 댄다.) #id:d5w038
+@en (Lay my hand on the back of the canvas without a word.)
+@ja （黙ってキャンバスの裏に手を当てる。）
+	set {encroachment} += 2
+	set {affection_owner} += 3
+	캔버스는 따뜻했다. 사람의 등처럼. #id:d5w039
+	@en The canvas was warm. Like someone's back.
+	@ja キャンバスは温かかった。人の背中のように。
+- 저랑 엄마를, 둘 다 몰래 본 거네요. #id:d5w040
+@en So you've been secretly watching both of us. Me and my mother.
+@ja 私と母を、ふたりともこっそり見てたんですね。
+	set {reality_anchor} += 4
+	set {affection_owner} += 1
+	char_owner: …네. 변명은 하지 않겠습니다. #id:d5w041
+	@en …Yes. I won't make excuses.
+	@ja ……はい。弁解はいたしません。
+do GameState.advance_time(40)
+캔버스 뒷면 한가운데에, 물감 얼룩이 있었다. 앞면에서 배어 나온 것 같은 붉은 자국. 숫자 7의 모양이었다. #id:d5w042
+@en In the center of the canvas's back was a paint stain. A red mark, as if it had soaked through from the front. In the shape of the number 7.
+@ja キャンバスの裏の真ん中に、絵の具の染みがあった。表から滲み出てきたような赤い跡。数字の7の形だった。
+작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 초상화 뒷면의 얼룩. #id:d5w043
+@en On the work order, in handwriting like my own: the stain on the back of the portrait.
+@ja 作業指示書には、私の字に似た筆跡で書かれていた。肖像画の裏の染み。
+char_owner: 닦기 전에, 먼저 말씀드려야 할 것이 있습니다. 보시고 나서 들으시면, 저를 용서하실 것 같아서. 그건 공정하지 않습니다. #id:d5w044
+@en Before you clean it, there's something I must tell you. If you hear it after you've seen, I think you'd forgive me. That wouldn't be fair.
+@ja 拭く前に、申し上げねばならないことがございます。ご覧になってからお聞きになれば、私を許してしまわれる気がして。それは公正ではありません。
+char_owner: 19년 전 그 아침, 6시 종을 정각에 치라고 명한 것은 저였습니다. #id:d5w045
+@en Nineteen years ago, that morning, I was the one who ordered the six o'clock bell rung on the hour.
+@ja 十九年前のあの朝、六時の鐘を定刻に鳴らせと命じたのは、私でした。
+char_owner: 그날은 그녀의 마지막 출근이었습니다. 사표를 냈지요. 딸을 아침마다 보고 싶다고. …떠나는 것이 싫었습니다. 그 호텔에서 유일하게, 빈 프런트에 대고 좋은 아침이라고 인사하던 사람이었으니까. #id:d5w046
+@en It was her last day of work. She'd handed in her notice. She wanted to see her daughter every morning, she said. …I didn't want her to leave. She was the only one in the hotel who said good morning to the empty front desk.
+@ja あの日は彼女の最後の出勤日でした。辞表を出していたのです。毎朝娘の顔が見たいと。……去られるのが嫌でした。このホテルでただひとり、誰もいないフロントにおはようございますと挨拶していた人でしたから。
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(5.0, 0.4)
+- …당신이, 엄마를. #id:d5w047
+@en …You. You did that to my mother.
+@ja ……あなたが、母を。
+	set {reality_anchor} += 4
+	char_owner: 네. 제가 했습니다. #id:d5w048
+	@en Yes. I did.
+	@ja はい。私がいたしました。
+- (아무 말 없이, 그를 똑바로 올려다본다.) #id:d5w049
+@en (Without a word, look straight up at him.)
+@ja （何も言わずに、彼をまっすぐ見上げる。）
+	set {affection_owner} += 2
+	set {reality_anchor} += 2
+	등불이 닿지 않는 높이. 거기 있을 얼굴을, 나는 끝까지 올려다보았다. 그가 먼저 고개를 돌렸다. #id:d5w050
+	@en At that height the lamplight couldn't reach. I kept looking up at the face that must be there. He was the one who looked away first.
+	@ja 灯りの届かない高さ。そこにあるはずの顔を、私は最後まで見上げた。先に顔を背けたのは、彼のほうだった。
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 19년 전 새벽 6시. 비상계단. 앞치마를 두른 여자의 몸이, 발끝부터 물감으로 변해 가고 있었다. #id:d5w051
+@en The moment the cloth touched it: 6 a.m., nineteen years ago. The emergency stairs. A woman in an apron, turning into paint from her toes up.
+@ja 雑巾が触れた瞬間、十九年前の明け方六時。非常階段。エプロン姿の女の体が、つま先から絵の具に変わっていくところだった。
+계단참 창문 속에서 키 큰 신사가 그것을 보고 있었다. 여자는 창을 향해, 무섭지도 않은 얼굴로 말했다. 오너 님이죠. 맨날 빈 프런트에 계시던. #id:d5w052
+@en From inside the landing window, a tall gentleman was watching. The woman turned to the window and spoke, without a trace of fear: You're the owner, aren't you. You were always at the empty front desk.
+@ja 踊り場の窓の中から、背の高い紳士がそれを見ていた。女は窓のほうを向き、少しも怖がらない顔で言った。オーナーさんでしょう。いつも誰もいないフロントにいらした。
+그 애한테 아침을 전해 줘요. 7시에 일어나는 애한테. 엄마가 못 가서 미안하다고. #id:d5w053
+@en Bring my child her mornings. The one who wakes at seven. Tell her I'm sorry Mom couldn't make it.
+@ja あの子に朝を届けてあげて。七時に起きる子に。お母さん、行けなくてごめんねって。
+그는 아침에 나갈 수 없었다. 대신 7년 동안 유리와 물과 어둠 속을 건너는 법을 익혔다. 그리고 비 그친 놀이터에서, 그네에 앉은 열 살짜리를 찾아냈다. #id:d5w054
+@en He couldn't go out into the morning. Instead, over seven years, he learned to cross through glass and water and darkness. And at a playground after the rain, he found a ten-year-old sitting on a swing.
+@ja 彼は朝には出られなかった。代わりに七年かけて、ガラスと水と暗闇の中を渡る術を覚えた。そして雨上がりの公園で、ブランコに座る十歳の子を見つけた。
+아침은 끝내 전하지 못했다. 그래서 밤마다 보았다. 전하지 못한 말을 대신하듯이. 12년 동안. #id:d5w055
+@en He never managed to bring her the morning. So he watched her every night instead, as if to make up for the words he couldn't deliver. For twelve years.
+@ja 朝はとうとう届けられなかった。だから毎晩見ていた。届けられなかった言葉の代わりのように。十二年間。
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("clocktower", 1.5)
+char_owner: …그 7은, 그녀가 그림이 되면서 마지막으로 남긴 숫자입니다. 저는 아직도 그 약속을 지키지 못했습니다. #id:d5w056
+@en …That 7 is the last number she left as she became a painting. I still haven't kept that promise.
+@ja ……その7は、彼女が絵になりながら最後に残した数字です。私はいまだに、その約束を果たせておりません。
+char_owner: 아침을 전해 달라고 했는데, 저는 밤밖에 드릴 수 없었습니다. 그러다 어느새, 밤의 당신을 놓을 수 없게 되었습니다. #id:d5w057
+@en She asked me to bring you mornings, and all I could give you was night. And before I knew it, I couldn't let go of the nighttime you.
+@ja 朝を届けてと言われたのに、私には夜しか差し上げられなかった。そうしているうちにいつの間にか、夜のあなたを手放せなくなっていたのです。
+얼룩을 어떻게 할까. #id:d5w058
+@en What to do with the stain?
+@ja 染みをどうしよう。
+- 지운다. #id:d5w059
+@en Wipe it away.
+@ja 拭き取る。
+	set {night5.stain} = 1
+	set {affection_owner} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	붉은 7이 걸레에 번져 사라졌다. 캔버스 뒷면은 그냥 천이 되었다. 약속 같은 건 적혀 있지 않은. #id:d5w060
+	@en The red 7 smeared onto the cloth and was gone. The back of the canvas became just cloth. With no promise written on it.
+	@ja 赤い7は雑巾ににじんで消えた。キャンバスの裏は、ただの布になった。約束なんて書かれていない。
+	char_owner: …지우셨군요. 그녀의 약속을. 그렇다면 이제 저는, 아침을 전할 필요가 없습니다. #id:d5w061
+	@en …You've erased it. Her promise. Then I no longer need to bring you mornings.
+	@ja ……消されましたね。彼女の約束を。でしたらもう私は、朝を届ける必要はございません。
+	char_owner: 밤만 드리면 되겠군요. 영원히. #id:d5w062
+	@en I need only give you night. Forever.
+	@ja 夜だけを差し上げればよいのですね。永遠に。
+- 돌려준다. 이건 엄마가 당신한테 맡긴 거니까. #id:d5w063
+@en Give it back. This is what my mother entrusted to you.
+@ja 返す。これは母があなたに託したものだから。
+	set {night5.stain} = 2
+	set {true_flags.owner} += 1
+	set {affection_owner} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 내렸다. 붉은 7 옆에, 손가락으로 먼지를 쓸어 작은 글씨를 하나 남겼다. 아직. #id:d5w064
+	@en I lowered the cloth. Beside the red 7, I drew a small word in the dust with my finger. Not yet.
+	@ja 雑巾を下ろした。赤い7の横に、指で埃をなぞって小さな字をひとつ残した。まだ。
+	‘아직 안 늦었어요. 약속은, 지금부터 지키면 돼요. 저 아직 7시에 일어나니까.’ #id:d5w065
+	@en "It's not too late. You can start keeping the promise now. I still wake up at seven."
+	@ja 「まだ遅くないです。約束は、今から守ればいいんです。私、まだ七時に起きてるから」
+	char_owner: ……. #id:d5w066
+	@en ……
+	@ja ……
+	char_owner: 저를 미워하셔야 합니다. 그런데 당신은 약속을 돌려주시는군요. 그녀와 똑같이. 빈 프런트에 인사하는 사람처럼. #id:d5w067
+	@en You ought to hate me. And yet you give the promise back. Exactly like her. Like someone who says good morning to an empty front desk.
+	@ja 私を憎むべきなのです。なのにあなたは約束をお返しになる。彼女とまったく同じに。誰もいないフロントに挨拶をする人のように。
+do GameState.advance_time(30)
+char_owner: 그녀의 얘기를 해 드릴까요. 저는 그녀의 얼굴을, 19년 동안 뒤에서만 보았습니다만. #id:d5w068
+@en Shall I tell you about her? Though for nineteen years I've only seen her face from behind.
+@ja 彼女のお話をいたしましょうか。私は十九年、彼女の顔を後ろからしか見ておりませんが。
+- 들려주세요. 전부요. #id:d5w069
+@en Tell me. Everything.
+@ja 聞かせてください。全部。
+	set {affection_owner} += 5
+	set {reality_anchor} += 2
+	do GameState.advance_time(20)
+	char_owner: 출근할 때마다 프런트에 인사했습니다. 좋은 아침이에요, 아무도 안 계셔도요. 밤 11시 40분에. 아침이라고. #id:d5w070
+	@en Every time she came in, she greeted the front desk. Good morning, even if no one's there. At 11:40 at night. Calling it morning.
+	@ja 出勤するたびに、フロントに挨拶しました。おはようございます、誰もいなくても。夜の十一時四十分に。朝だと。
+	char_owner: 그녀에게는 출근이 하루의 시작이었으니까요. 저는 백 년 동안, 그 인사를 받은 유일한 밤이었습니다. #id:d5w071
+	@en For her, coming to work was the start of the day. In a hundred years, I was the only night that ever received that greeting.
+	@ja 彼女にとっては出勤が一日の始まりでしたから。私は百年のあいだで、その挨拶を受けた唯一の夜でした。
+- 지금은 못 듣겠어요. 다음에요. #id:d5w072
+@en I can't hear it right now. Another time.
+@ja 今は聞けません。また今度。
+	set {reality_anchor} += 3
+	char_owner: …네. 다음에. 당신이 다음을 허락하신다면. #id:d5w073
+	@en …Yes. Another time. If you'll allow me a next time.
+	@ja ……はい。また今度。あなたが次をお許しくださるなら。
+- 엄마도 당신 그림자 없는 거 알았어요? #id:d5w074
+@en Did my mother know you didn't have a shadow?
+@ja 母も、あなたに影がないって知ってたんですか。
+	set {affection_owner} += 4
+	do GameState.advance_time(10)
+	char_owner: 알았습니다. 그래서 프런트 불을 늘 켜 두었지요. 그림자가 없어도, 불빛 속에 서 있으면 외롭지 않을 거라고. #id:d5w075
+	@en She did. That's why she always left the front desk lamp on. Even without a shadow, she said, standing in the light might keep me from being lonely.
+	@ja 知っていました。だからフロントの灯りをいつもつけておいてくれたのです。影がなくても、灯りの中に立っていれば寂しくないだろうと。
+	char_owner: …당신은 열 살 때, 같이 기다리자고 하셨지요. 모녀가, 같은 걸 주셨습니다. #id:d5w076
+	@en …And you, at ten, said let's wait together. Mother and daughter gave me the same thing.
+	@ja ……あなたは十歳のとき、一緒に待とうとおっしゃった。母娘が、同じものをくださいました。
+if {affection_owner} >= 30:
+	char_owner: 나의 앨리스. …아니, 오늘은 명찰로 부르지 않겠습니다. #id:d5w077
+	@en My Alice. …No. Tonight I won't call you by your nametag.
+	@ja 私のアリス。……いいえ、今夜は名札でお呼びしません。
+	char_owner: {mc_name} 님. #id:d5w078
+	@en Miss {mc_name}.
+	@ja {mc_name}様。
+	12년 동안 알고 있었을 이름이었다. 처음으로 소리 내어 불린 것뿐. #id:d5w079
+	@en A name he must have known for twelve years. It was only the first time he'd said it out loud.
+	@ja 十二年間知っていたはずの名前だった。声に出して呼ばれたのが、初めてだっただけで。
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 서재의 창문들이 일제히 덜컹거렸다. 그는 움직이지 않았다. #id:d5w080
+	@en — Every window in the study rattled at once. He didn't move.
+	@ja ——書斎の窓が一斉にがたがたと鳴った。彼は動かなかった。
+	char_owner: [i]아침을 전해 달라고 했다. 하지만 아침이 오면 나는 사라진다. 그 아이도 떠난다.[/i] #id:d5w081
+	@en [i]She asked me to bring the morning. But when morning comes, I vanish. And the child leaves.[/i]
+	@ja [i]朝を届けてと言われた。だが朝が来れば私は消える。あの子も去っていく。[/i]
+	char_owner: [i]그렇다면 아침을 오지 못하게 하면. 창을 전부 닫으면. 약속은 지키지 못해도, 그 아이는 남는다.[/i] #id:d5w082
+	@en [i]Then I'll keep the morning from coming. Close every window. I won't keep the promise, but the child will stay.[/i]
+	@ja [i]ならば朝を来させなければいい。窓をすべて閉めれば。約束は果たせなくとも、あの子は残る。[/i]
+	do Sound.bgm("clocktower", 1.5)
+do GameState.advance_time(30)
+char_owner: 부탁이 있습니다. 6시가 가까워지면, 창문 앞에 서지 마십시오. 오늘 밤의 저는, 창을 닫고 싶어질지도 모릅니다. #id:d5w083
+@en I have a request. When six draws near, don't stand by a window. Tonight I might want to close them all.
+@ja お願いがございます。六時が近づいたら、窓の前に立たないでください。今夜の私は、窓を閉めたくなるかもしれません。
+- 그럼 5시 반에 창 없는 계단으로 갈게요. #id:d5w084
+@en Then at five-thirty I'll take the stairs with no windows.
+@ja じゃあ五時半に、窓のない階段で行きます。
+	set {reality_anchor} += 5
+	set {affection_owner} += 2
+	char_owner: 현명하십니다. 이번엔, 제가 등을 돌리고 있겠습니다. #id:d5w085
+	@en Wise of you. This time, I'll keep my back turned.
+	@ja 賢明です。今度は、私が背を向けておりましょう。
+- 닫아도 괜찮아요. 오늘은. #id:d5w086
+@en It's all right if you close them. Tonight.
+@ja 閉めてもいいですよ。今夜は。
+	set {affection_owner} += 5
+	set {encroachment} += 4
+	char_owner: …그런 말씀은, 밤에게 하시면 안 됩니다. 영원히 아침을 가두게 되니까요. #id:d5w087
+	@en …You mustn't say such things to the night. It will lock the morning away forever.
+	@ja ……そのようなことを、夜に言ってはいけません。永遠に朝を閉じ込めてしまいますから。
+- 그럼 프런트 불은 켜 두세요. 엄마처럼. #id:d5w088
+@en Then leave the front desk lamp on. Like my mother did.
+@ja じゃあフロントの灯りはつけておいてください。母みたいに。
+	set {affection_owner} += 4
+	set {reality_anchor} += 2
+	char_owner: …19년 만에, 그 불을 켜겠습니다. 당신이 계단을 다 내려갈 때까지. #id:d5w089
+	@en …For the first time in nineteen years, I'll light that lamp. Until you've reached the bottom of the stairs.
+	@ja ……十九年ぶりに、あの灯りをつけましょう。あなたが階段を下りきるまで。
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("stairs", 1.5)
+do GameState.advance_time(15)
+비상계단. 엄마가 물감이 되어 간 계단. 창문마다 그의 그림자가 서 있었다. 오늘은, 등을 돌린 채로. #id:d5w090
+@en The emergency stairs. The stairs where my mother turned into paint. His shape stood in every window. Tonight, with its back turned.
+@ja 非常階段。母が絵の具になっていった階段。窓ごとに彼の影が立っていた。今夜は、背を向けたまま。
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 창문의 그림자들이 하나씩 이쪽으로 돌아서기 시작했다. #id:d5wh030
+@en It was past five-thirty. One by one, the shapes in the windows began to turn toward me.
+@ja 五時半を過ぎていた。窓の影たちがひとつずつ、こちらへ振り向き始めた。
+- 창을 보지 않고 뛴다. #id:d5wh031
+@en Run without looking at the windows.
+@ja 窓を見ずに走る。
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …돌아선 그를 본다. #id:d5wh032
+@en …Look at him as he turns around.
+@ja ……振り向いた彼を見る。
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): …왔냐. 계단에서 안 멈췄지. #id:d5we001
+@en …You made it. You didn't stop on the stairs.
+@ja ……来たか。階段で止まらなかったな。
+char_manager (surprised): …프런트 불이 켜져 있네. 19년 만이다. 그 사람이 켠 거냐. #id:d5we002
+@en …The front desk lamp is on. First time in nineteen years. Did he turn it on?
+@ja ……フロントの灯りがついてる。十九年ぶりだ。あの人がつけたのか。
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 프런트의 작은 등불만, 종소리 속에서 끝까지 꺼지지 않았다. #id:d5we003
+@en The sixth bell. Only the small lamp at the front desk stayed lit to the very end of the ringing.
+@ja 六つ目の鐘。フロントの小さな灯りだけが、鐘の音の中で最後まで消えなかった。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night5.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(5)
+다섯 번째 종이 울렸을 때, 나는 아직 계단 위에 있었다. 발끝이 차가웠다. 물감처럼. 19년 전의 엄마처럼. #id:d5we010
+@en When the fifth bell rang, I was still on the stairs. My toes were cold. Like paint. Like my mother, nineteen years ago.
+@ja 五つ目の鐘が鳴ったとき、私はまだ階段の上にいた。つま先が冷たかった。絵の具のように。十九年前の母のように。
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 이번엔 안 놓친다! #id:d5we011
+@en Not this time! I'm not letting go!
+@ja 今度は離さない！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 내 손목을 감쌌다. 계단참의 창문 속에서, 흰 장갑이 사장님의 날개를 아주 잠깐 밀어 주는 것이 보였다. #id:d5we012
+@en Talons closed around my wrist. In the landing window, I saw a white glove give the manager's wing a brief push.
+@ja 鉤爪が私の手首を包んだ。踊り場の窓の中で、白い手袋が支配人の翼をほんの一瞬、押してやるのが見えた。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …잡았다. 이번엔, 잡았어. …이상하지. 등 뒤에서 누가 밀어 준 것 같았다. #id:d5we013
+@en …Got you. This time, I got you. …Strange. It felt like someone pushed me from behind.
+@ja ……つかんだ。今度は、つかんだぞ。……妙だな。誰かに背中を押された気がした。
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(5)
+다섯 번째 종에서, 그를 보았다. 돌아선 그의 얼굴이 처음으로 등불 아래로 내려왔다. 거기에는— #id:d5we020
+@en At the fifth bell, I saw him. His face, turned toward me, came down into the lamplight for the first time. And there—
+@ja 五つ目の鐘で、彼を見た。振り向いた彼の顔が、初めて灯りの下へ降りてきた。そこには——
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+창문이 있었다. 얼굴이 있어야 할 자리에, 수십 개의 창. 창마다 내가 비쳐 있었다. 열 살의 나, 열일곱의 나, 지금의 나. 그리고 그 창들이, 하나씩 닫혔다. #id:d5we021
+@en There were windows. Where a face should be, dozens of windows. Each one held me. Me at ten, me at seventeen, me now. And those windows began to close, one by one.
+@ja 窓があった。顔があるべき場所に、何十もの窓。窓ごとに私が映っていた。十歳の私、十七歳の私、今の私。そしてその窓が、ひとつずつ閉じていった。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 로비의 초상화가 하나 늘었다. 문을 보는 여인 옆에, 이번엔 문이 아니라 프런트 뒤의 벽을 보고 있는 또 한 사람. 빨간 리본 핀. #id:d5we022
+@en Morning. There was one more portrait in the lobby. Beside the Woman Who Watches the Door, another one—this one watching not the door but the wall behind the front desk. A red ribbon pin.
+@ja 朝。ロビーの肖像画がひとつ増えた。扉を見る女の隣に、今度は扉ではなくフロントの裏の壁を見ているもうひとり。赤いリボンのピン。
+〈앨리〉 7시. 〈앨리〉 …야. 이번 주 개근상 줘야 된다니까. #id:d5we023
+@en 〈Ally〉 seven. 〈Ally〉 …hey. I said I owe you a perfect-attendance prize.
+@ja 〈アリー〉 七時。 〈アリー〉 ……ねえ。皆勤賞あげるって言ったじゃん。
+— BAD END · 닫힌 창 #id:d5we024
+@en — BAD END · Closed Windows
+@ja ——BAD END・閉じた窓
+do GameState.record_ending("day5_owner:ending_dawn")
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+do Sound.bgm("morning", 2.0)
+로비를 나서다가, 이번에는 일부러 걸음을 멈췄다. 문을 보는 여인. 엄마. 빈 프런트에 아침 인사를 하던 사람. #id:d5wm001
+@en On my way out of the lobby, this time I stopped on purpose. The Woman Who Watches the Door. Mom. Someone who said good morning to an empty front desk.
+@ja ロビーを出るとき、今度はわざと足を止めた。扉を見る女。お母さん。誰もいないフロントに朝の挨拶をしていた人。
+프런트를 돌아보았다. 아무도 없었다. 작게 말했다. ‘좋은 아침이에요.’ 아침 6시에. 진짜 아침에. #id:d5wm002
+@en I turned back toward the front desk. No one was there. I said it softly. "Good morning." At six a.m. A real morning.
+@ja フロントを振り返った。誰もいなかった。小さく言った。「おはようございます」朝の六時に。本当の朝に。
+if {night5.stain} == 2:
+	프런트의 작은 등불이, 아침 햇빛 속에서 한 번 깜빡였다. 대답처럼. 기분 탓일 것이다. #id:d5wm003
+	@en The small front desk lamp flickered once in the morning sunlight. Like an answer. Probably my imagination.
+	@ja フロントの小さな灯りが、朝日の中で一度またたいた。返事のように。気のせいだろう。
+else:
+	프런트의 등불은 꺼져 있었다. 아침에는 켜질 일이 없는 불이었다. #id:d5wm004
+	@en The front desk lamp was off. A lamp that never had reason to be lit in the morning.
+	@ja フロントの灯りは消えていた。朝には灯る理由のない灯りだった。
+6시 59분. 앨리가 내 머리의 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 앨리한테도 말했다. ‘좋은 아침.’ #id:d5wm005
+@en 6:59. Ally gave the pin in my hair a little tap. "Cute. It suits you." Instead of answering, I said it to Ally too. "Good morning."
+@ja 六時五十九分。アリーが私の髪のピンを指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、アリーにも言った。「おはよう」
+— 다섯째 밤, 끝. #id:d5wm006
+@en — The fifth night, end.
+@ja ——五日目の夜、了。
+jump day6_owner/

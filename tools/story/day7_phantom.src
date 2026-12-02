@@ -299,6 +299,7 @@ char_arthur (tender): 오늘 밤에도 앙코르를 청해도 되겠습니까, {
 — TRUE END · 앙코르는 내일 #id:d7pt020
 @en — TRUE END · The Encore Is Tomorrow
 @ja ——TRUE END・アンコールは明日
+do GameState.record_ending("day7_phantom:end_true")
 [end_timeline]
 
 label end_normal
@@ -344,6 +345,7 @@ leave --All-- [animation="fade out" length="0.4"]
 — NORMAL END · 마지막 마디 #id:d7pn010
 @en — NORMAL END · The Final Bar
 @ja ——NORMAL END・最後の小節
+do GameState.record_ending("day7_phantom:end_normal")
 [end_timeline]
 
 label end_merry
@@ -378,6 +380,7 @@ char_arthur (tender): 나의 뮤즈. 오늘도 와 주셨군요. 같은 자리�
 — MERRY BAD END · 영원한 리허설 #id:d7pm009
 @en — MERRY BAD END · An Eternal Rehearsal
 @ja ——MERRY BAD END・永遠のリハーサル
+do GameState.record_ending("day7_phantom:end_merry")
 [end_timeline]
 
 label end_bad
@@ -414,4 +417,5 @@ char_arthur (grace): 이곳의 작곡가입니다. 다들 팬텀이라 부르더
 — BAD END · 완성 #id:d7pb008
 @en — BAD END · Finished
 @ja ——BAD END・完成
+do GameState.record_ending("day7_phantom:end_bad")
 [end_timeline]

@@ -239,6 +239,7 @@ do GameState.leave_wonderland()
 아침. 직원용 복도에 새 초상화가 걸렸다. 무대 앞 의자에 앉은 여자. 웃는 분장. 제목은 「영구 지정석」. #id:d4je022
 〈앨리〉 7시에 웃어 본다며. 〈앨리〉 …야. #id:d4je023
 — BAD END · 영구 지정석 #id:d4je024
+do GameState.record_ending("day4_jester:ending_dawn")
 [end_timeline]
 
 label morning

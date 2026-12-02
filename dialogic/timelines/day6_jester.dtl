@@ -176,6 +176,7 @@ do GameState.leave_wonderland()
 객석 뒤편의 빈 캔버스에 그림이 채워졌다. 무대 앞 의자에 앉은 여자. 빨간 리본. 웃지도 울지도 않는 얼굴. 제목은 내 이름이었다. #id:d6je021
 그림 앞에서, 웃는 분장이 다 번진 광대가 공연을 계속하고 있었다. 이 관객은 끝까지 안 웃는다고. 끝까지 안 간다고. 그런데 왜 하나도 기쁘지 않으냐고. #id:d6je022
 — BAD END · 이름 #id:d6je023
+do GameState.record_ending("day6_jester:ending_dawn")
 [end_timeline]
 
 label morning

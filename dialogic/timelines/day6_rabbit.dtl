@@ -178,6 +178,7 @@ do GameState.leave_wonderland()
 직원용 복도의 빈 캔버스에 그림이 채워졌다. 찻잔을 든 여자. 빨간 리본. 제목은 「5시 59분」. #id:d6re021
 그림 앞에서, 하얀 토끼 귀의 사환이 하염없이 울고 있었다. 이건 부탁한 적이 없다고. 그런 뜻이 아니었다고. #id:d6re022
 — BAD END · 5시 59분 #id:d6re023
+do GameState.record_ending("day6_rabbit:ending_dawn")
 [end_timeline]
 
 label morning

@@ -357,6 +357,7 @@ do GameState.leave_wonderland()
 아침. 직원용 복도 끝의 빈 액자가, 더는 비어 있지 않았다. #id:d2e022
 〈앨리〉 이상하면 말한다며. 〈앨리〉 …말해 줘. #id:d2e023
 — BAD END · 내일을 잃다 #id:d2e024
+do GameState.record_ending("day2:ending_dawn")
 [end_timeline]
 
 label morning

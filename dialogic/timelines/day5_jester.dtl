@@ -251,6 +251,7 @@ do GameState.leave_wonderland()
 아침. 로비의 초상화가 하나 늘었다. 문을 보는 여인 옆에, 계단 쪽을 돌아보는 또 한 사람. 빨간 리본 핀. 손에는 그을린 카드. #id:d5je022
 〈앨리〉 7시. 〈앨리〉 …야. 이번 주 개근상 줘야 된다니까. #id:d5je023
 — BAD END · 6시 1분 #id:d5je024
+do GameState.record_ending("day5_jester:ending_dawn")
 [end_timeline]
 
 label morning

@@ -117,6 +117,10 @@ else:
 	회중시계가 달린 열쇠만 미지근했다. 누가 방금까지 쥐고 있었던 것처럼. #id:d3o029
 	@en Only the pocket-watch key was warm, as if someone had been holding it until a moment ago.
 	@ja 懐中時計のついた鍵だけが、生ぬるかった。誰かがさっきまで握っていたみたいに。
+if GameState.has_seen_ending():
+	그리고 전화기 옆에, 네 번째 열쇠가 있었다. 번호도 장식도 없는 검은 열쇠. 아무도 고르지 않을 것 같은, 차가운 열쇠. #id:d3o040
+	@en And beside the phone lay a fourth key. A black key with no number and no ornament. A cold key no one would ever pick.
+	@ja そして電話機の横に、四本目の鍵があった。番号も飾りもない黒い鍵。誰も選ばなそうな、冷たい鍵。
 if {debug_route} == 1:
 	set {route} = 1
 	jump route_rabbit
@@ -126,6 +130,9 @@ elif {debug_route} == 2:
 elif {debug_route} == 3:
 	set {route} = 3
 	jump route_phantom
+elif {debug_route} == 4:
+	set {route} = 4
+	jump route_owner
 오늘 밤, 한 사람의 방만. 나는 열쇠 하나를 집었다. #id:d3o030
 @en Tonight, one person's room only. I picked up a key.
 @ja 今夜は、ひとりの部屋だけ。私は鍵をひとつ手に取った。
@@ -144,6 +151,11 @@ elif {debug_route} == 3:
 @ja 五線紙の鍵・第零宴会場
 	set {route} = 3
 	jump route_phantom
+- 번호 없는 검은 열쇠 · 프런트 뒤 | [if GameState.has_seen_ending()] [else="hide"] #id:d3o041
+@en The black key with no number · Behind the front desk
+@ja 番号のない黒い鍵・フロントの裏
+	set {route} = 4
+	jump route_owner
 
 label route_rabbit
 [background arg="res://assets/bg/bg_royal_suite.webp" fade="1.0" wait="true"]
@@ -592,6 +604,164 @@ char_arthur (tender): 부탁이 있습니다. 6시까지 그 자리에서 움직
 leave char_arthur [animation="fade out down" length="0.6"]
 jump stairs_home
 
+label route_owner
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+검은 열쇠에 맞는 문은 객실 층 어디에도 없었다. 열쇠가 저절로 손바닥 위에서 돌아, 프런트 뒤편 벽을 가리켰다. 벽지의 덩굴무늬 사이에, 손잡이 하나. #id:d3w001
+@en No door on any guest floor fit the black key. The key turned by itself on my palm and pointed to the wall behind the front desk. Among the vines of the wallpaper, a single doorknob.
+@ja 黒い鍵に合う扉は、客室階のどこにもなかった。鍵が手のひらの上でひとりでに回り、フロントの裏の壁を指した。壁紙の蔓模様のあいだに、ドアノブがひとつ。
+문 너머는 서재였다. 천장까지 닿는 책장, 꺼진 벽난로, 그리고 수십 개의 창문. 창문마다 다른 밤 풍경이 비치고 있었다. #id:d3w002
+@en Beyond the door was a study. Bookshelves to the ceiling, a cold fireplace, and dozens of windows. Each window showed a different night.
+@ja 扉の向こうは書斎だった。天井まで届く本棚、火の消えた暖炉、そして何十もの窓。窓ごとに違う夜の景色が映っていた。
+창가의 높은 등받이 의자에서, 누군가 일어섰다. 키가 컸다. 문틀에 머리가 닿을 만큼. 검은 연미복, 흰 장갑. 얼굴은 늘 등불이 닿지 않는 높이에 있었다. #id:d3w003
+@en From a high-backed chair by the window, someone rose. He was tall. Tall enough that his head would brush a doorframe. Black tailcoat, white gloves. His face was always at a height the lamplight couldn't reach.
+@ja 窓辺の背もたれの高い椅子から、誰かが立ち上がった。背が高かった。扉の枠に頭が届くほど。黒い燕尾服、白い手袋。顔はいつも、灯りの届かない高さにあった。
+그리고 그의 발밑에는 그림자가 없었다. #id:d3w004
+@en And there was no shadow at his feet.
+@ja そして彼の足元には、影がなかった。
+char_owner: 어서 오십시오, 앨리스 님. 호텔 아무르의 오너입니다. 전화로만 인사드려 송구했습니다. #id:d3w005
+@en Welcome, Miss Alice. I am the owner of Hotel Amour. Forgive me for greeting you only by telephone until now.
+@ja ようこそ、アリス様。ホテル・アムールのオーナーでございます。これまでお電話でしかご挨拶できず、失礼いたしました。
+char_owner: 이 열쇠를 고르실 줄은 알고 있었습니다. 당신은 늘, 아무도 안 고르는 쪽을 고르셨으니까요. #id:d3w006
+@en I knew you would choose this key. You have always chosen the one no one else picks.
+@ja この鍵をお選びになることは、存じておりました。あなたはいつも、誰も選ばないほうをお選びになる。
+- …늘이요? 저를 아세요? #id:d3w007
+@en …Always? Do you know me?
+@ja ……いつも？私を知ってるんですか。
+	set {reality_anchor} += 3
+	set {affection_owner} += 2
+	char_owner: 잘 압니다. 아마 당신보다도. #id:d3w008
+	@en Very well. Perhaps better than you know yourself.
+	@ja よく存じております。おそらく、あなたご自身よりも。
+- 그림자가… 없으시네요. #id:d3w009
+@en You… don't have a shadow.
+@ja 影が……ないんですね。
+	set {affection_owner} += 5
+	set {encroachment} += 2
+	char_owner: …그 말을 두 번째로 들어 보는군요. 첫 번째도 당신이었습니다. #id:d3w010
+	@en …This is the second time I've heard those words. The first time was also you.
+	@ja ……その言葉を聞くのは、二度目です。一度目も、あなたでした。
+- 담당 손님이 오너님이면, 시급은 더 주세요? #id:d3w011
+@en If my assigned guest is the owner, do I get paid more?
+@ja 担当のお客様がオーナー様なら、時給は上がりますか。
+	set {affection_owner} += 4
+	set {reality_anchor} += 1
+	char_owner: 세 배로 하지요. …당신은 여전히, 무서워해야 할 때 계산을 하시는군요. #id:d3w012
+	@en Triple, then. …You still do arithmetic when you ought to be afraid.
+	@ja 三倍にいたしましょう。……あなたは相変わらず、怖がるべきときに計算をなさる。
+char_owner: 오늘 밤 이 방을 청소해 주십시오. 백 년 동안 아무도 들인 적 없는 방입니다. #id:d3w013
+@en Tonight, please clean this room. No one has been let into it for a hundred years.
+@ja 今夜はこの部屋を掃除してください。百年、誰も入れたことのない部屋です。
+do GameState.advance_time(40)
+창문 하나하나에 먼지가 앉아 있었다. 닦을 때마다, 창 너머의 밤이 또렷해졌다. 그런데 이상했다. 비치는 곳마다 어딘가 익숙했다. 우리 동네 버스 정류장. 다니던 중학교 운동장. 편의점 뒷골목. #id:d3w014
+@en Dust lay on every window. Each time I wiped one, the night beyond grew clearer. But something was strange. Every place I saw was somehow familiar. The bus stop in my neighborhood. The field at my old middle school. The alley behind the convenience store.
+@ja 窓のひとつひとつに埃が積もっていた。拭くたびに、窓の向こうの夜がくっきりしていった。でも、おかしかった。映る場所がどこも見覚えがあった。うちの近所のバス停。通っていた中学校の運動場。コンビニの裏路地。
+가장 오래된 창문 앞에서 손이 멈췄다. 창밖은 비 내리는 놀이터였다. 그리고 유리 안쪽에, 커다란 손바닥 자국이 하나 찍혀 있었다. 오래 대고 있었던 것처럼 또렷하게. #id:d3w015
+@en I stopped at the oldest window. Outside was a playground in the rain. And on the inside of the glass was a large palm print, sharp and clear, as if a hand had rested there a long time.
+@ja いちばん古い窓の前で、手が止まった。窓の外は雨の降る公園だった。そしてガラスの内側に、大きな手のひらの跡がひとつ。長いあいだ押し当てていたように、くっきりと。
+작업 지시서에는, 이번만은 오너가 아니라 내 글씨를 닮은 필체로 적혀 있었다. 놀이터 창문의 얼룩. #id:d3w016
+@en On the work order, this one time, the hand wasn't the owner's—it looked like my own: the stain on the playground window.
+@ja 作業指示書には、このときだけオーナーではなく、私の字に似た筆跡で書かれていた。公園の窓の染み。
+char_owner: …그 창은, 닦지 않으셔도 됩니다. #id:d3w017
+@en …You needn't clean that window.
+@ja ……その窓は、拭かなくてもかまいません。
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 12년 전 밤 11시. 비 그친 놀이터. 그네에 열 살짜리 여자아이가 혼자 앉아 있었다. 오지 않는 아버지를 기다리면서. #id:d3w018
+@en The moment the cloth touched it: 11 p.m., twelve years ago. A playground after rain. A ten-year-old girl sat alone on a swing, waiting for a father who wasn't coming.
+@ja 雑巾が触れた瞬間、十二年前の夜十一時。雨上がりの公園。ブランコに十歳の女の子がひとりで座っていた。来ない父親を待ちながら。
+나였다. #id:d3w019
+@en It was me.
+@ja 私だった。
+가로등 아래에 키 큰 신사가 서 있었다. 아이는 무서워하지 않았다. 그의 발밑을 빤히 보다가 말했다. 아저씨는 그림자가 없네요. 그럼 같이 기다려요. 혼자 기다리면 무서우니까. #id:d3w020
+@en A tall gentleman stood under the streetlight. The child wasn't afraid. She stared at his feet and said: Mister, you don't have a shadow. Then let's wait together. Waiting alone is scary.
+@ja 街灯の下に背の高い紳士が立っていた。子どもは怖がらなかった。彼の足元をじっと見て、こう言った。おじさん、影がないね。じゃあ一緒に待とう。ひとりで待つのは怖いから。
+그는 옆 그네에 앉았다. 그네가 그의 무게에 삐걱거렸다. 둘은 아침이 올 때까지 아무 말 없이 기다렸다. 아버지는 오지 않았다. 해가 뜨기 직전, 그는 사라졌다. #id:d3w021
+@en He sat on the swing beside her. It creaked under his weight. The two of them waited without a word until morning. Her father never came. Just before the sun rose, he vanished.
+@ja 彼は隣のブランコに座った。ブランコが彼の重さにきしんだ。ふたりは朝が来るまで、何も言わずに待った。父親は来なかった。日が昇る直前、彼は消えた。
+그날 밤부터, 그는 이 창으로 그 아이를 보았다. 매일 밤. 12년 동안. #id:d3w022
+@en From that night on, he watched the child through this window. Every night. For twelve years.
+@ja その夜から、彼はこの窓からその子を見ていた。毎晩。十二年間。
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("clocktower", 1.5)
+char_owner: …보셨습니까. 저는 밤에만 존재합니다. 아침이 오면 사라지지요. 그래서 그날 이후로, 밤의 당신만 보아 왔습니다. #id:d3w023
+@en …So you've seen. I exist only at night. When morning comes, I vanish. And so, ever since that night, I have watched only the nighttime you.
+@ja ……ご覧になりましたか。私は夜にしか存在しません。朝が来れば消えるのです。ですからあの夜以来、夜のあなただけを見てまいりました。
+char_owner: 백 년 동안 나를 보고 도망치지 않은 사람은, 열 살의 당신 하나였습니다. #id:d3w024
+@en In a hundred years, the only one who saw me and didn't run was you, at ten.
+@ja 百年のあいだ、私を見て逃げなかったのは、十歳のあなたひとりでした。
+얼룩을 어떻게 할까. #id:d3w025
+@en What to do with the stain?
+@ja 染みをどうしよう。
+- 지운다. #id:d3w026
+@en Wipe it away.
+@ja 拭き取る。
+	set {night3.stain} = 1
+	set {affection_owner} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	손바닥 자국이 걸레에 지워졌다. 창 너머 놀이터가 선명해졌다. 막을 것 하나 없이, 아주 가까이. #id:d3w027
+	@en The palm print wiped away under the cloth. The playground beyond the glass grew vivid. Close, with nothing in between.
+	@ja 手のひらの跡が雑巾で消えた。窓の向こうの公園がくっきりした。遮るものもなく、すぐそこに。
+	char_owner: …이제 유리 한 장 사이도 없군요. 당신과 나 사이에. #id:d3w028
+	@en …Now not even a pane of glass stands between us.
+	@ja ……これでガラス一枚の隔たりもなくなりましたね。あなたと私のあいだに。
+- 돌려준다. 이건 아저씨가 그날 밤 같이 기다려 준 자국이니까. #id:d3w029
+@en Give it back. This is the mark of him waiting with me that night.
+@ja 返す。これはおじさんがあの夜、一緒に待ってくれた跡だから。
+	set {night3.stain} = 2
+	set {true_flags.owner} += 1
+	set {affection_owner} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 거두고, 그 큰 손바닥 자국 옆에 내 손바닥을 대 보았다. 절반 크기였다. 열 살 때는 더 작았겠지. #id:d3w030
+	@en I drew back the cloth and laid my palm beside the big print. Half its size. At ten, it would have been even smaller.
+	@ja 雑巾を下げて、大きな手のひらの跡の隣に自分の手のひらを当ててみた。半分の大きさだった。十歳のときはもっと小さかっただろう。
+	char_owner: ……. #id:d3w031
+	@en ……
+	@ja ……
+	char_owner: 지우지 않으시는군요. 보는 쪽의 흔적을. …보이는 쪽은 보통, 그것부터 지우고 싶어 하는데. #id:d3w032
+	@en You don't erase it. The mark of the one who watches. …The one being watched usually wants that gone first.
+	@ja 消さないのですね。見ていた側の痕跡を。……見られていた側は普通、まずそれを消したがるものですが。
+if {affection_owner} >= 30:
+	char_owner: …나의 앨리스. #id:d3w033
+	@en …My Alice.
+	@ja ……私のアリス。
+	명찰의 이름이었다. 그런데 그 앞에 붙은 한 마디가, 명찰보다 무거웠다. #id:d3w034
+	@en It was the name on my nametag. But the one word in front of it weighed more than the nametag.
+	@ja 名札の名前だった。けれどその前についたひと言が、名札より重かった。
+char_owner: 부탁이 있습니다. 6시까지, 이 창 앞에서 등을 보이지 말아 주십시오. 오늘은 유리 너머가 아니라, 이쪽에서 보고 싶습니다. #id:d3w035
+@en I have a request. Until six, please don't turn your back to this window. Tonight I'd like to watch you from this side, not through the glass.
+@ja お願いがございます。六時まで、この窓の前で背を向けないでください。今夜はガラス越しではなく、こちら側から見ていたいのです。
+- 5시 반까지만요. 그다음엔 가야 해요. #id:d3w036
+@en Until five-thirty. Then I have to go.
+@ja 五時半までです。そのあとは帰らないと。
+	set {reality_anchor} += 4
+	set {affection_owner} += 2
+	char_owner: 5시 반. 당신다운 시각입니다. …12년 동안, 당신은 늘 5시 반에 불을 껐지요. #id:d3w037
+	@en Five-thirty. A very you hour. …For twelve years, you always turned off your light at five-thirty.
+	@ja 五時半。あなたらしい時刻です。……十二年、あなたはいつも五時半に灯りを消していらした。
+- …보는 건 괜찮아요. 오늘은 저도 볼게요. #id:d3w038
+@en …Watching is fine. Tonight I'll watch too.
+@ja ……見るのはかまいません。今夜は私も見ます。
+	set {affection_owner} += 5
+	set {encroachment} += 3
+	char_owner: 당신도, 보신다고요. 나를. #id:d3w039
+	@en You'll watch, too. Me.
+	@ja あなたも、ご覧になると。私を。
+	등불이 닿지 않는 높이에서, 그가 아주 조금 몸을 숙였다. 얼굴이 보일 듯 말 듯했다. #id:d3w040
+	@en From that height the lamplight couldn't reach, he bent down just a little. His face almost came into view.
+	@ja 灯りの届かない高さから、彼がほんの少し身をかがめた。顔が見えそうで、見えなかった。
+- 보는 값은 따로예요. 시간당. #id:d3w041
+@en Watching costs extra. By the hour.
+@ja 見るのは別料金です。時間制で。
+	set {affection_owner} += 4
+	char_owner: 그럼 12년 치를 정산해 드려야겠군요. 호텔을 통째로 드려도 모자라겠습니다. #id:d3w042
+	@en Then I owe you twelve years' worth. Handing over the entire hotel wouldn't cover it.
+	@ja では十二年分を精算せねばなりませんね。ホテルを丸ごと差し上げても足りないでしょう。
+jump stairs_home
+
 label stairs_home
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
 do Sound.bgm("stairs", 1.5)
@@ -730,6 +900,7 @@ do GameState.leave_wonderland()
 — BAD END · 내일을 잃다 #id:d3e024
 @en — BAD END · Tomorrow, Lost
 @ja ——BAD END・明日を失う
+do GameState.record_ending("day3:ending_dawn")
 [end_timeline]
 
 label morning
@@ -744,6 +915,10 @@ if {route} == 2:
 	관객석에 앉아 끝까지 보는 것. 누군가의 공연을, 누군가의 인생을. 그런 생각이 들었다. #id:d3m002
 	@en To sit in a seat and watch to the end. Someone's show. Someone's life. That was the thought that came.
 	@ja 客席に座って、最後まで見ること。誰かの公演を、誰かの人生を。そんなことを思った。
+elif {route} == 4:
+	누군가와 같이 아침을 기다리는 것. 열 살의 그날 밤처럼. 이번엔, 해가 뜰 때까지. #id:d3m009
+	@en Waiting for morning with someone. Like that night when I was ten. Only this time, until the sun comes up.
+	@ja 誰かと一緒に朝を待つこと。十歳のあの夜みたいに。今度は、日が昇るまで。
 elif {route} == 3:
 	끝까지 듣는 것. 미완성인 곡의 다음 소절이 어떤 소리인지. #id:d3m004
 	@en Listening to the end. Hearing what the next bar of an unfinished piece sounds like.
@@ -768,3 +943,5 @@ if {route} == 2:
 	jump day4_jester/
 if {route} == 3:
 	jump day4_phantom/
+if {route} == 4:
+	jump day4_owner/

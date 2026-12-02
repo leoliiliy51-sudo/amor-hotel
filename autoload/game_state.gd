@@ -26,10 +26,11 @@ const AFFECTION_STATS := {
 	&"affection_rabbit": &"char_rabbit",
 	&"affection_jester": &"char_jester",
 	&"affection_arthur": &"char_arthur",
+	&"affection_owner": &"char_owner",
 }
 const TRACKED_STATS: Array[StringName] = [
 	&"current_minute",
-	&"affection_rabbit", &"affection_jester", &"affection_arthur",
+	&"affection_rabbit", &"affection_jester", &"affection_arthur", &"affection_owner",
 	&"encroachment", &"reality_anchor",
 ]
 
@@ -54,6 +55,11 @@ var affection_arthur: int = 0:
 		var old := affection_arthur
 		affection_arthur = clampi(value, STAT_MIN, STAT_MAX)
 		_changed(&"affection_arthur", old, affection_arthur)
+var affection_owner: int = 0:
+	set(value):
+		var old := affection_owner
+		affection_owner = clampi(value, STAT_MIN, STAT_MAX)
+		_changed(&"affection_owner", old, affection_owner)
 ## Wonderland encroachment / madness. Drives vignette, tick-tock SFX, glitches.
 var encroachment: int = 0:
 	set(value):
@@ -223,3 +229,22 @@ func unlock_cg(id: String) -> void:
 	seen.append(id)
 	cfg.set_value("gallery", "unlocked", seen)
 	cfg.save(GALLERY_CFG)
+
+
+## Endings seen (persists across playthroughs, like the gallery). Any ending unlocks the owner's hidden key.
+func record_ending(id: String) -> void:
+	var cfg := ConfigFile.new()
+	cfg.load(GALLERY_CFG)
+	var seen := PackedStringArray(cfg.get_value("endings", "seen", PackedStringArray()))
+	if id in seen:
+		return
+	seen.append(id)
+	cfg.set_value("endings", "seen", seen)
+	cfg.save(GALLERY_CFG)
+
+
+func has_seen_ending() -> bool:
+	var cfg := ConfigFile.new()
+	if cfg.load(GALLERY_CFG) != OK:
+		return false
+	return not PackedStringArray(cfg.get_value("endings", "seen", PackedStringArray())).is_empty()

@@ -1,0 +1,211 @@
+# Day 7 — Owner route (hidden), the last night.
+# Endings: TRUE (true_flags.owner >= 3, affection_owner >= 40; he gains a shadow in the morning) / NORMAL (reality >= 20) /
+# MERRY BAD (affection_owner >= 50) / BAD. {debug_ending} 1..4 jumps straight to an ending.
+do GameState.start_night()
+set {night7.ending} = 0
+if {debug_ending} == 1:
+	jump end_true
+elif {debug_ending} == 2:
+	jump end_normal
+elif {debug_ending} == 3:
+	jump end_merry
+elif {debug_ending} == 4:
+	jump end_bad
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 다섯 시. 일곱 번째 날. 커튼을 전부 열었다. 창마다 내 얼굴만 비쳤다. 그 뒤에는 아무도 없었다. 일주일 만에 처음으로, 그게 조금 쓸쓸했다. #id:d7w001
+do Sound.sfx("phone_buzz")
+〈은행〉 상환이 확인되었습니다. 감사합니다. #id:d7w002
+〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속. #id:d7w003
+- 〈나〉 약속. 전부 말해 줄게. #id:d7w004
+	set {reality_anchor} += 3
+- 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7w005
+	set {reality_anchor} += 2
+	〈앨리〉 너 말이면 믿음. 사진에 안 찍히는 키 큰 아저씨가 있다고 해도 믿음. 이미 봤으니까. #id:d7w006
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (lazy) center [animation="fade in up" length="0.6"]
+char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7w007
+char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7w008
+char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7w009
+- 사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요. #id:d7w010
+	set {reality_anchor} += 3
+	char_manager (surprised): ……. #id:d7w011
+	char_manager (grin): …그래. 그건, 잘했지. #id:d7w012
+- 엄마한테 직접 사과해요. 저 말고. #id:d7w013
+	set {reality_anchor} += 2
+	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7w014
+- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7w015
+	set {affection_owner} += 1
+	set {reality_anchor} += 1
+	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7w016
+leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("phone_ring")
+프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7w017
+char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7w018
+char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 제 곁에. 그리고, 어머님 곁에.[/i] #id:d7w019
+- 엄마를 그림으로 만든 건 당신이죠. #id:d7w020
+	set {reality_anchor} += 3
+	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7w021
+- …생각해 볼게요. #id:d7w022
+	set {encroachment} += 3
+	char_owner: [i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i] #id:d7w023
+- (아무 말 없이 수화기를 내려놓는다.) #id:d7w024
+	set {reality_anchor} += 2
+뚜. 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d7w025
+do ScreenFX.bell(3)
+댕——. 일곱 번째 자정. 마지막 자정. #id:d7w026
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+if {night6.climax} == 1:
+	회전문이 돌았다. 밖에서 안으로. 키 큰 신사가 문을 지나 로비로 들어왔다. 창도 거울도 아닌, 문으로. 한쪽 손에만 장갑을 끼고서. #id:d7w027
+	char_owner: …문으로 왔습니다. 생각보다 어렵더군요. 백 년 동안 한 번도 해 본 적이 없어서. #id:d7w028
+	char_owner: 장갑을 돌려받으러 왔습니다. 핑계입니다만. #id:d7w029
+else:
+	서재의 커튼은 모두 걷혀 있었다. 찢긴 채로. 그는 가장 오래된 창 앞에 등을 돌리고 서 있었다. 얼굴의 창들은, 전부 닫혀 있었다. #id:d7w030
+	char_owner: …오셨군요. 어제 그런 짓을 했는데도. #id:d7w031
+	char_owner: 용서는 구하지 않겠습니다. 저는 그녀에게 한 일을, 당신에게 다시 하려 했습니다. 이번엔 더 다정한 얼굴로. #id:d7w032
+- 괜찮아요. 저 여기 있잖아요. #id:d7w033
+	set {affection_owner} += 5
+	set {encroachment} += 2
+	char_owner: …네. 여기 계십니다. 유리 너머가 아니라, 손이 닿는 곳에. #id:d7w034
+- 오늘은 마지막 날이에요. 그래서 왔어요. #id:d7w035
+	set {reality_anchor} += 3
+	char_owner: 마지막…. 네. 6시가 지나면 계약은 끝나고, 이 호텔의 문은 다시는 당신에게 열리지 않습니다. 그 규칙을 만든 것도, 저였지요. #id:d7w036
+- 오늘은 창 말고, 저만 봐요. 앞에서. #id:d7w037
+	set {affection_owner} += 3
+	set {reality_anchor} += 1
+	char_owner: 앞에서…. 12년 동안 몰래 보던 자에게, 잔인하시군요. #id:d7w038
+	char_owner: …그래도 해 보겠습니다. 처음으로. #id:d7w039
+do GameState.advance_time(60)
+우리는 마지막 청소를 했다. 서재의 서랍을 하나씩 열어, 12년 치 물건들을 꺼내 상자에 담았다. 한 짝뿐인 장갑, 크레용, 버스 카드, 반쯤 탄 편지. 주인에게 돌려줄 것들. #id:d7w040
+char_owner: 그녀의 얘기를, 마저 해 드리겠습니다. 마지막 출근 날, 그녀가 프런트에 대고 이렇게 말했습니다. #id:d7w041
+char_owner: 오너 님도 언젠가 아침을 보세요. 우리 애가 그러는데, 아침에는 그림자가 엄청 길대요. 그림자 없는 분한테는 좀 부럽겠죠. …웃으면서. #id:d7w042
+- 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7w043
+	set {reality_anchor} += 3
+	set {affection_owner} += 2
+- 그거 제가 한 말이에요. 세 살 때. 아침 그림자 밟기 놀이 좋아했거든요. #id:d7w044
+	set {affection_owner} += 5
+	char_owner: 당신이…. 그렇다면 저는 19년 전부터, 당신의 말을 전해 듣고 있었군요. #id:d7w045
+- …엄마는 왜 당신을 무서워하지 않았을까요. #id:d7w046
+	set {encroachment} += 3
+	char_owner: 7시에 일어나는 아이가 있었으니까요. 아침을 아는 사람은, 밤을 무서워하지 않습니다. 언젠가 끝나는 걸 아니까. #id:d7w047
+do GameState.advance_time(60)
+char_owner: {mc_name} 님. 이제 거의 6시입니다. 이번엔 제가 여쭙겠습니다. 12년 동안, 창 너머에서만 묻던 것을. #id:d7w048
+char_owner: 아침이 오면, 당신은 어디에 계시겠습니까. #id:d7w049
+do GameState.advance_time(210)
+do Sound.sfx("heartbeat")
+5시 50분. 마지막 선택. #id:d7w050
+- 아저씨. 같이 아침으로 가요. 엄마 약속, 같이 지켜요. | [if {true_flags.owner} >= 3 and {affection_owner} >= 40] [else="hide"] #id:d7w051
+	set {night7.ending} = 1
+	jump end_true
+- 저는 돌아갈게요. 7시에 기다리는 친구가 있어요. #id:d7w052
+	if {reality_anchor} >= 20:
+		set {night7.ending} = 2
+		jump end_normal
+	set {night7.ending} = 4
+	jump end_bad
+- 여기 남을게요. 당신 곁에. #id:d7w053
+	if {affection_owner} >= 50:
+		set {night7.ending} = 3
+		jump end_merry
+	set {night7.ending} = 4
+	jump end_bad
+
+label end_true
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("clocktower", 1.5)
+char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 그것이 저라는 것의 규칙입니다. #id:d7wt001
+‘머무르고 싶다는 마음이 그림이 된다고 했잖아요. 그럼 머물러 달라는 마음은요? 저는 당신이 아침에도 있었으면 좋겠어요. 그 마음이 뭐가 되는지, 보러 가요.’ #id:d7wt002
+char_owner: ……. #id:d7wt003
+그가 서재의 창을 하나씩 열었다. 마지막 남은 검은 천까지 걷어 냈다. 호텔 전체의 창문이, 동시에 아침 쪽으로 돌아섰다. #id:d7wt004
+char_owner: 계약을 해지합니다. 호텔 아무르의 오너는 오늘부로 퇴근합니다. 그리고 이 호텔의 모든 앨리스께— 좋은 아침입니다. #id:d7wt005
+do ScreenFX.bell(6)
+여섯 번째 종. 직원용 복도의 초상화들이 하나씩 비어 갔다. 앞치마를 두른 여자들이, 액자 밖으로 걸어 나와 아침 쪽으로 사라졌다. #id:d7wt006
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+문을 보는 여인의 액자도 비어 있었다. 정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 프런트 쪽을 향해, 작게 고개를 숙였다. 좋은 아침이에요, 라고 말하는 것처럼. #id:d7wt007
+나는 그의 손을 잡고 회전문을 지났다. 첫 햇빛이 그의 발끝에 닿았다. 그는 사라지지 않았다. #id:d7wt008
+대신 그의 발밑에서, 무언가가 길게 뻗어 나왔다. 검고, 길고, 내 그림자보다 두 배는 긴. #id:d7wt009
+char_owner: …이것이, 그림자입니까. 머물러 달라는 마음은, 이렇게 되는군요. #id:d7wt010
+join char_manager (surprised) center [animation="fade in" length="0.5"]
+char_manager (surprised): …오너가 아침에 서 있다. 그림자까지 달고. 내 평생 처음 보는 광경이다. #id:d7wt011
+char_manager (grin): 가세요. 둘 다. 지각하지 말고. …오너님한테 존댓말 하는 것도, 오늘이 마지막이네. #id:d7wt012
+leave char_manager [animation="fade out" length="0.5"]
+[background arg="" fade="1.2" wait="true"]
+6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 휴대폰을 떨어뜨릴 뻔했다. #id:d7wt013
+char_ally: …그 키 큰 사람! 사진에 안 찍히던! …어? 지금은 찍히네? 그림자도 있고? #id:d7wt014
+‘약속한 거, 전부 말해 줄게. 엄청 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7wt015
+그는 아침 햇빛 속에서 나를 내려다보았다. 처음으로, 등불이 아니라 해가 그의 얼굴에 닿았다. 창이 아니었다. 눈을 가늘게 뜬, 아주 평범하게 다정한 얼굴이었다. #id:d7wt016
+char_owner: 아침의 당신은, 이런 얼굴이었군요. 12년 동안 궁금했습니다. #id:d7wt017
+char_owner: 좋은 아침입니다, {mc_name} 님. 앞에서 말씀드리는 건, 처음입니다. #id:d7wt018
+— TRUE END · 좋은 아침 #id:d7wt019
+do GameState.record_ending("day7_owner:end_true")
+[end_timeline]
+
+label end_normal
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("clocktower", 1.5)
+char_owner: …그렇지요. 7시. 그녀도 그랬습니다. #id:d7wn001
+char_owner: 그럼 이번엔 붙잡지 않겠습니다. 지금 가십시오. 넉넉하게. 그리고 하나만 약속드리지요. 오늘부터, 저는 당신을 보지 않겠습니다. 창으로도, 물로도, 어둠으로도. #id:d7wn002
+‘당신은요?’ #id:d7wn003
+char_owner: 저는 밤이니까요. 이 호텔에 남겠습니다. …내일 뵙겠습니다, 라고는 하지 않겠습니다. 이번엔 거짓말이 되니까. #id:d7wn004
+char_owner: 안녕히 가십시오, {mc_name} 님. 이번엔 정면에서 배웅하겠습니다. #id:d7wn005
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
+계단을 내려가는 동안, 창문마다 그의 모습이 비쳤다. 한 층 내려갈 때마다 하나씩, 창에서 그가 사라졌다. 마지막 창에서, 그는 정면으로 고개를 숙였다. #id:d7wn006
+do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+leave --All-- [animation="fade out" length="0.4"]
+그다음 날 밤, 호텔이 있던 자리에는 공사 가림막이 둘러져 있었다. 주머니에 봉투가 하나 들어 있었다. 수칙서의 마지막 장. #id:d7wn007
+char_owner: [i]수칙 마지막. 이제 아무도 당신을 몰래 보지 않습니다. 앞에서 봐 줄 사람을 찾으십시오. — 오너[/i] #id:d7wn008
+창에 비친 내 뒤에는 이제 아무도 없다. 나는 가끔, 빈 방에 대고 좋은 아침이라고 말한다. 그리고 7시에, 앞에서 봐 주는 친구를 만나러 간다. #id:d7wn009
+— NORMAL END · 마지막 수칙 #id:d7wn010
+do GameState.record_ending("day7_owner:end_normal")
+[end_timeline]
+
+label end_merry
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("clocktower", 1.5)
+char_owner: …남으시겠다고. 제 곁에. #id:d7wm001
+char_owner: 그렇다면 창은 필요 없겠군요. 이제 유리 너머가 아니라, 바로 곁에서 볼 수 있으니까. #id:d7wm002
+그가 서재의 창을 하나씩 닫았다. 마지막 창, 비 내리는 놀이터까지. 아침은 다시는 들어오지 않았다. #id:d7wm003
+do Sound.bgm("bad_end", 2.0)
+서재의 등불은 늘 같은 밝기였다. 그는 늘 나를 보았다. 나는 늘 그 시선 속에 있었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7wm004
+char_owner: 좋은 밤입니다, 나의 앨리스. 오늘도. #id:d7wm005
+아침 인사는 다시 들을 일이 없었다. 그는 매일 밤, 처음처럼 나를 보았다. #id:d7wm006
+〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7wm007
+그 메시지들은, 창이 모두 닫힌 서재에는 영원히 도착하지 않았다. #id:d7wm008
+— MERRY BAD END · 영원한 밤 #id:d7wm009
+do GameState.record_ending("day7_owner:end_merry")
+[end_timeline]
+
+label end_bad
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
+do Sound.bgm("bad_end", 1.5)
+char_owner: {mc_name} 님…? #id:d7wb001
+말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7wb002
+char_owner: 아니. 아니, 이건 제가 바란 것이— 머무르고 싶다는 마음은, 그림이 됩니다. 제가 만든 규칙입니다. 제가 멈출 수 없는. #id:d7wb003
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+서재. 높은 등받이 의자 맞은편에, 초상화 하나가 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 이쪽을 보고 있다. 처음으로, 정면에서. #id:d7wb004
+그는 다시는 앨리스를 고용하지 않았다. 창도 보지 않았다. 매일 밤 의자에 앉아, 정면에서 자신을 보는 유일한 그림만 보았다. #id:d7wb005
+그 그림은, 끝내 좋은 아침이라고 말하지 않았다. #id:d7wb006
+— BAD END · 정면 #id:d7wb007
+do GameState.record_ending("day7_owner:end_bad")
+[end_timeline]
