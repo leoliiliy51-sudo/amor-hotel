@@ -47,7 +47,7 @@ do Sound.bgm("jester", 2.0)
 do GameState.advance_time(20)
 의자는 여전히 하나였다. 그런데 의자 다리마다 색색의 리본이 감겨, 무대 바닥에 단단히 묶여 있었다. #id:d6j018
 join char_jester (grin) center [animation="fade in down" length="0.5"]
-char_jester (grin): 어서 와, 내 관객! 오늘은 특별 공연이야. 「아가씨 웃기기」 최종막. 막은 안 내려. 영영. #id:d6j019
+char_jester (grin): 어서 와, 아가씨! 오늘은 특별 공연이야. 「아가씨 웃기기」 최종막. 막은 안 내려. 영영. #id:d6j019
 그의 분장이 이상했다. 웃는 입은 평소보다 훨씬 크게, 귀밑까지 찢어지듯 그려져 있었다. 그리고 그 위의 눈은, 하나도 웃고 있지 않았다. #id:d6j020
 - 그 의자, 왜 묶어 놨어요? #id:d6j021
 	set {reality_anchor} += 3
@@ -78,7 +78,7 @@ do GameState.advance_time(40)
 	set {encroachment} += 4
 	char_jester (mad_smile): 그렇지. 그쪽은 보지 마. 무대만 봐. 나만 봐. 관객은 원래 그런 거야. #id:d6j039
 do GameState.advance_time(40)
-char_jester (blank): …아가씨. 내 이름, 알려 줘도 돼? 까먹었다고 했던 거, 사실 거짓말이야. 백 년 동안 아무도 안 불러서, 꺼내기가 무서웠던 거지. #id:d6j040
+char_jester (blank): …아가씨. 내 이름, 알려 줘도 돼? 사실 까먹은 적 없어. 백 년 동안 아무도 안 불러서, 꺼내기가 무서웠던 거지. #id:d6j040
 char_jester (gentle): 루카야. 거리에서 데려온 광대. 신년 연회에서 저글링하고, 박수 받고, 혼자 남았던 열아홉 살짜리. #id:d6j041
 - …루카. #id:d6j042
 	set {affection_jester} += 6
@@ -133,7 +133,7 @@ jump morning
 label climax_stay
 do GameState.advance_time(10)
 리본에 묶인 의자에 앉았다. 맨 앞자리. 그가 무대 위에서 깊이 인사했다. 눈꺼풀이 무거워졌다. #id:d6jc010
-char_jester (mad_smile): 그렇지. 그거야. 아무 데도 안 가도 돼, 내 관객. #id:d6jc011
+char_jester (mad_smile): 그렇지. 그거야. 아무 데도 안 가도 돼, 아가씨. #id:d6jc011
 if {reality_anchor} >= 15:
 	jump rescue
 jump ending_dawn

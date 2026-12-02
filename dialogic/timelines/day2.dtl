@@ -14,9 +14,9 @@ set {night2.rescued} = 0
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
 오후 두 시. 반지하 원룸의 창으로 남의 발목들이 지나갔다. #id:d2o001
-어제 받은 시급으로 집세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
+새벽에 받은 시급으로 집세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
 do Sound.sfx("phone_buzz")
-〈앨리〉 오늘도 출근? 너 어제 편의점에서 오이 샌드위치 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
+〈앨리〉 오늘도 출근? 너 아침에 오이 샌드위치 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
 〈앨리〉 근데 진짜 괜찮은 데 맞지? 이상하면 그만둬. 돈은 또 벌면 되잖아. #id:d2o004
 또 벌면 된다. 앨리는 그런 말을 쉽게 한다. 나는 그런 말을 할 자격이 없다고 생각해 왔다. #id:d2o005
 - 〈나〉 걱정해 줘서 고마워. 이상하면 진짜 말할게. #id:d2o006
@@ -47,7 +47,7 @@ char_manager (lazy): …오래된 그림이야. 이 호텔에선 오래된 건 �
 	set {reality_anchor} += 1
 	set {encroachment} += 1
 	char_manager (lazy): 있지. 그림들은 수칙을 아주 잘 지켜. 움직이질 않으니까. #id:d2o023
-char_manager (lazy): 자, 어제 시급. 현금이다. 그리고 수칙서에 한 장 붙었더라. 오너님이 부지런하셔. #id:d2o024
+char_manager (lazy): 자, 마스터키. 그리고 수칙서에 한 장 붙었더라. 오너님이 부지런하셔. #id:d2o024
 leave char_manager [animation="fade out down" length="0.5"]
 do Sound.sfx("page_turn")
 새 장에는 어제와 같은 필체로 한 줄이 적혀 있었다. #id:d2o025
@@ -329,7 +329,7 @@ join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
 do Sound.amb("")
 do Sound.sfx("wings")
-char_manager (harpy_wings): 이틀 연속이냐, 꼬맹이! 손 내밀어! #id:d2e011
+char_manager (harpy_wings): 둘째 날부터 이러냐, 꼬맹이! 손 내밀어! #id:d2e011
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
@@ -355,7 +355,7 @@ leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
 아침. 직원용 복도 끝의 빈 액자가, 더는 비어 있지 않았다. #id:d2e022
-〈앨리〉 이상하면 말한다며. 〈앨리〉 …말해 줘. #id:d2e023
+〈앨리〉 이상하면 그만두랬잖아. 〈앨리〉 …말 좀 해 줘. #id:d2e023
 — BAD END · 내일을 잃다 #id:d2e024
 do GameState.record_ending("day2:ending_dawn")
 [end_timeline]
@@ -368,7 +368,7 @@ leave --All-- [animation="fade out" length="0.6"]
 do Sound.bgm("morning", 2.0)
 첫차에서 앨리에게 문자를 보냈다. #id:d2m003
 〈나〉 오늘 이상한 거 하나 있었어. 그림이 나를 보는 것 같았어. #id:d2m004
-〈앨리〉 오 진짜 말했네. 약속 지키는 사람 멋있다. 그림은 원래 보는 거야 바보야. #id:d2m005
+〈앨리〉 오 웬일로 먼저 말해 주네. 그림은 원래 보는 거야 바보야. #id:d2m005
 나는 휴대폰 화면을 오래 내려다보았다. 원래 보는 거라면, 왜 하필 문을 보고 있었을까. #id:d2m006
 if GameState.leading_route() == "char_jester":
 	주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’ #id:d2m010

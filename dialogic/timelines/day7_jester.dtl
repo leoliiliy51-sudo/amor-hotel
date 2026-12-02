@@ -85,7 +85,7 @@ else:
 	char_jester (surprised): 한 편. 백 년 동안 무한 공연하던 광대한테, 잔인하다. #id:d7j038
 	char_jester (grin): …그래도 좋아. 한 편이면, 끝까지 볼 수 있잖아. 막 내리는 데까지. #id:d7j039
 do GameState.advance_time(60)
-우리는 마지막 청소를 했다. 무대의 색종이를 쓸고, 분장실 거울을 닦고, 무대 뒤 벽에 나란히 꽂힌 두 장의 카드 먼지를 털었다. #id:d7j040
+우리는 마지막 청소를 했다. 무대의 색종이를 쓸고, 분장실 거울을 닦고, 무대 뒤 벽의 먼지를 털었다. #id:d7j040
 char_jester (gentle): 그 사람 얘기, 마저 해 줄게. 마지막 날 밤에, 5시 반에 일어나면서 그 사람이 그랬어. #id:d7j041
 char_jester (laugh): 우리 애는 잘 안 웃어요. 언젠가 광대 씨가 웃겨 줘요. 근데 억지로는 말고. 그 애가 웃고 싶을 때 웃게. …꿀꿀거리면서. #id:d7j042
 - 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7j043
@@ -128,7 +128,7 @@ char_jester (surprised): 막을 내리자고…. 막이 내리면 다들 가. �
 char_jester (gentle): …같은 쪽. 무대 위도 객석도 아니고. #id:d7jt003
 그가 오너의 편지들을 주머니에서 전부 꺼냈다. 검은 봉투와, 끝내 읽지 않은 내 이름이 적힌 종이까지. 그리고 하나씩 찢어, 색종이처럼 객석 위로 뿌렸다. #id:d7jt004
 char_jester (grin): 계약 해지! 거리의 광대 루카, 백 년 만에 퇴장합니다! 눈물값은— 돌려받을게. #id:d7jt005
-그가 마지막 공연을 했다. 화려한 건 하나도 없었다. 저글링 공 세 개. 그중 하나를 일부러 머리에 떨어뜨리고, 아야, 하고 주저앉았다. 첫날 엄마가 배를 잡고 웃었다던, 그 넘어지기. #id:d7jt006
+그가 마지막 공연을 했다. 화려한 건 하나도 없었다. 저글링 공 세 개. 그중 하나를 일부러 머리에 떨어뜨리고, 아야, 하고 주저앉았다. 엄마라면 배를 잡고 웃었을, 그런 넘어지기. #id:d7jt006
 do Sound.sfx("heartbeat")
 웃음이 터졌다. 내 입에서. 참을 수가 없었다. 코에서 꿀꿀, 하는 소리가 났다. 그 소리에 또 웃음이 났다. #id:d7jt007
 char_jester (surprised): ……. #id:d7jt008
@@ -152,7 +152,7 @@ leave char_manager [animation="fade out" length="0.5"]
 분장 없는 얼굴. 한쪽 눈만 청록색인, 눈가가 빨간 청년이 샌드위치 세 개를 받아 들더니, 다짜고짜 저글링을 시작했다. #id:d7jt016
 char_ally: …누구야? 왜 우리 아침을 저글링해? 그리고 너, 지금 웃은 거야? 진짜로? #id:d7jt017
 ‘약속한 거, 전부 말해 줄게. 길어. 그리고 웃겨.’ 샌드위치 하나가 그의 머리에 떨어졌다. 오이였다. 앨리와 내가 동시에 웃음을 터뜨렸다. #id:d7jt018
-char_jester (laugh): 봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
+char_jester (laugh): 봤지? 내가 웃겼어! 아가씨, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
 — TRUE END · 진짜 웃음 #id:d7jt020
 do GameState.record_ending("day7_jester:end_true")
 [end_timeline]
@@ -165,7 +165,7 @@ char_jester (blank): …그렇지. 7시. 그 사람도 그랬어. #id:d7jn001
 char_jester (gentle): 그럼 이번엔 안 붙잡을게. 지금 가. 넉넉하게. 피날레는, 아가씨가 계단 다 올라간 다음에 할게. 아무도 없는 객석에. #id:d7jn002
 ‘광대 씨는요?’ #id:d7jn003
 char_jester (grin): 나는 광대니까. 무대에 남아야지. …내일 봐, 라고는 안 할게. 이번엔 거짓말이 되니까. 그건 웃기지도 않잖아. #id:d7jn004
-char_jester (gentle): 잘 가, {mc_name}. 끝까지 봐 줘서 고마웠어. #id:d7jn005
+char_jester (gentle): 잘 가, 아가씨. 끝까지 봐 줘서 고마웠어. #id:d7jn005
 leave char_jester [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
 계단을 오르는 동안, 등 뒤에서 손풍금이 피날레를 연주했다. 박수 소리는 없었다. 그래도 그는 인사했을 것이다. 끝까지. #id:d7jn006

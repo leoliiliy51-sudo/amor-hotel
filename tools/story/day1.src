@@ -71,7 +71,7 @@ char_manager (grin): 계약서. 이름 적고, 여기 사인. #id:d1o016
 do ScreenFX.ask_name()
 펜을 내려놓자 사장님은 계약서를 읽지도 않고 반으로 접었다. #id:d1o017
 @en When I put the pen down, the boss folded the contract in half without reading it.
-@ja ペンを置くと、社長は契約書を読みもせずに二つ折りにした。
+@ja ペンを置くと、支配人は契約書を読みもせずに二つ折りにした。
 char_manager (serious): 이름은 안 봤다. 이 호텔에선 이름을 아무한테나 보여 주는 거 아니야. 나한테도. #id:d1o018
 @en I didn't look at your name. In this hotel you don't show your name to just anyone. Not even me.
 @ja 名前は見てない。このホテルじゃ、名前を誰にでも見せるもんじゃないんだ。俺にもな。
@@ -892,7 +892,7 @@ join char_manager (worried) center [animation="fade in" length="0.5"]
 	set {reality_anchor} += 1
 	char_manager (sigh): 헛것이었으면 좋았겠지. 너도, 나도. #id:d1e110
 	@en Would've been nice if you were. For both of us.
-	@ja 幻覚だったらよかったんだがな。お前にとっても、俺にとっても。
+	@ja 幻覚だったらよかったんだがな。あんたにとっても、俺にとっても。
 - (떨리는 손으로 그의 코트 자락을 붙잡는다.) #id:d1e111
 @en (Grab the hem of his coat with shaking hands.)
 @ja （震える手で彼のコートの裾をつかむ。）
@@ -928,7 +928,7 @@ do GameState.leave_wonderland()
 아침. 직원용 복도 끝에, 어제는 없던 액자가 하나 늘어 있었다. 앞치마, 무표정. 명패에는 Alice. #id:d1e022
 @en Morning. At the end of the staff corridor hung a frame that hadn't been there yesterday. An apron. A blank expression. The plate read Alice.
 @ja 朝。従業員用の廊下の奥に、昨日はなかった額縁がひとつ増えていた。エプロン、無表情。名札にはAlice。
-〈앨리〉 야 왜 연락이 안 돼? 첫차 끊겼냐? 〈앨리〉 …야. #id:d1e023
+〈앨리〉 야 왜 연락이 안 돼? 첫차 놓쳤냐? 〈앨리〉 …야. #id:d1e023
 @en 〈Ally〉 hey why aren't you answering? miss the first train? 〈Ally〉 …hey.
 @ja 〈アリー〉 ねえ、なんで連絡つかないの？始発逃した？ 〈アリー〉 ……ねえ。
 — BAD END · 내일을 잃다 #id:d1e024
@@ -948,8 +948,8 @@ do Sound.sfx("store_chime")
 편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다. #id:d1m002
 @en When I opened the store door, Ally waved from where she was slumped over the counter.
 @ja コンビニのドアを開けると、アリーがレジに突っ伏したまま手だけ振った。
-char_ally: 살아 왔네. 어땠어? #id:d1m003
-@en You're alive. How was it?
+char_ally: 살아 돌아왔네. 어땠어? #id:d1m003
+@en You made it back alive. How was it?
 @ja 生きて帰ってきたね。どうだった？
 뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 가면 쓴 유령이 오르간을 쳤다고? #id:d1m004
 @en What could I say? That a rabbit offered me tea, a clown juggled, and a masked ghost played the organ?
@@ -970,9 +970,9 @@ elif GameState.leading_route() == "char_arthur":
 	@en Under the store's fluorescent lights, I caught myself humming that melody. Right up to just before the final note.
 	@ja コンビニの蛍光灯の下で、私は知らず知らずあの旋律を口ずさんでいた。最後の一音の直前まで。
 else:
-	휴대폰 시계와 손목시계가 1분 어긋나 있었다. 손목시계 쪽이 늦었다. 고치지 않기로 했다. #id:d1m013
-	@en My phone and my wristwatch were a minute apart. The watch was behind. I decided not to fix it.
-	@ja スマホの時計と腕時計が一分ずれていた。腕時計のほうが遅れている。直さないことにした。
+	휴대폰 시계를 볼 때마다, 세상보다 1분 늦게 가는 그 회중시계 소리가 귓가에 따라붙었다. #id:d1m013
+	@en Every time I checked the clock on my phone, the ticking of that pocket watch—one minute behind the world—followed at my ear.
+	@ja スマホの時計を見るたびに、世界より一分遅れて進むあの懐中時計の音が、耳元についてきた。
 — 첫째 밤, 끝. #id:d1m014
 @en — The first night, end.
 @ja ——一日目の夜、了。

@@ -47,7 +47,7 @@ do ScreenFX.midnight_reveal()
 do Sound.bgm("clocktower", 2.0)
 do GameState.advance_time(20)
 조용했다. 너무 조용했다. 톱니바퀴들이 모두 멈춰 있었다. 째깍거리는 소리가 하나도 없었다. #id:d6r018
-종 아래, 어제 내가 손을 겹쳤던 밧줄이 잘려 있었다. 잘린 끝이 바닥에 뱀처럼 늘어져 있었다. #id:d6r019
+종 아래, 어제의 그 밧줄이 잘려 있었다. 잘린 끝이 바닥에 뱀처럼 늘어져 있었다. #id:d6r019
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 어서 와요, 허니. 오늘은 차를 아주 많이 끓였어요. 아주, 아주 많이. 시간은 충분하니까요. #id:d6r020
 찻상 위에 찻잔이 끝없이 놓여 있었다. 수십 개, 어쩌면 수백 개. 전부 김이 나고 있었다. 전부 각설탕이 세 개씩. #id:d6r021
@@ -65,7 +65,7 @@ char_rabbit (sweet): 어서 와요, 허니. 오늘은 차를 아주 많이 끓�
 do GameState.advance_time(60)
 찻상 한가운데에 검은 봉투가 열린 채 놓여 있었다. 사장님이 말한 그 편지였다. #id:d6r029
 char_owner: [i]토끼 님. 종을 치지 않으시면 됩니다. 그러면 여섯 시는 오지 않고, 앨리스 님은 영원히 토끼 님의 손님이 되실 겁니다.[/i] #id:d6r030
-char_owner: [i]그 어머님께 그러셨듯이, 이번에도 저를 믿어 주십시오.[/i] #id:d6r031
+char_owner: [i]그 어머님 때 그러셨듯이, 이번에도 저를 믿어 주십시오.[/i] #id:d6r031
 char_rabbit (yandere): 그분 때는 정각에 쳐서 잃었어요. 이번엔 안 쳐요. 영영. 그러면 아무도 계단에 서지 않아요. #id:d6r032
 do ScreenFX.glitch(0.5, 0.6)
 그의 눈동자 속에서, 시곗바늘이 거꾸로 돌고 있었다. #id:d6r033
@@ -74,7 +74,7 @@ do GameState.advance_time(40)
 - 토끼 씨. 저 액자, 누구 거예요? #id:d6r035
 	set {reality_anchor} += 4
 	char_rabbit (surprised): 액자…? 그런 건 부탁한 적 없어요. 저는 그냥, 허니가 여기 있었으면 해서…. #id:d6r036
-	그는 처음으로, 오너의 편지를 다시 읽었다. 손이 떨리고 있었다. #id:d6r037
+	그는 오너의 편지를 처음부터 다시 읽었다. 손이 떨리고 있었다. #id:d6r037
 - (못 본 척한다.) #id:d6r038
 	set {encroachment} += 4
 	char_rabbit (sweet): 허니, 차 식어요. 여기 봐요. 저만 봐요. #id:d6r039
@@ -89,7 +89,7 @@ char_rabbit (blush): 엘리엇이에요. 이 호텔의 첫 번째 종지기. 하
 - 토끼 씨는 토끼 씨예요. 저한테는요. #id:d6r045
 	set {affection_rabbit} += 3
 	set {reality_anchor} += 1
-	char_rabbit (pout): …그분이 지어 준 이름이니까요. 그것도, 나쁘지 않아요. #id:d6r046
+	char_rabbit (pout): …‘토끼 씨’는 그분이 처음 불러 준 이름이니까요. 그것도, 나쁘지 않아요. #id:d6r046
 do GameState.advance_time(80)
 do Sound.sfx("heartbeat")
 멈춘 시계탑 안에서도, 내 몸은 시간을 알고 있었다. 새벽이 가까웠다. 창밖 하늘 끝이 아주 조금 묽어지고 있었다. #id:d6r047
@@ -120,7 +120,7 @@ do GameState.advance_time(10)
 char_rabbit (yandere): 놔요. 치면, 허니가 가요. 치면— #id:d6rc002
 ‘가요. 그리고 내일 와요. 같은 시간에. 이번엔 정말로 오는 사람이에요, 저는.’ #id:d6rc003
 char_rabbit (worried): ……. #id:d6rc004
-그가 내 손 위에 자기 손을 겹쳤다. 첫날 태엽을 감을 때처럼. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
+그가 내 손 위에 자기 손을 겹쳤다. 장갑 너머로 떨림이 전해졌다. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
 do ScreenFX.bell(6)
 댕——. 여섯 번. 1분 늦게. 멈춰 있던 톱니바퀴가 일제히 숨을 몰아쉬었다. #id:d6rc006
 do Sound.amb("ticking")
@@ -175,7 +175,7 @@ do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
-직원용 복도의 빈 캔버스에 그림이 채워졌다. 찻잔을 든 여자. 빨간 리본. 제목은 「5시 59분」. #id:d6re021
+시계탑의 빈 캔버스가 직원용 복도에 걸려, 그림으로 채워져 있었다. 찻잔을 든 여자. 빨간 리본. 제목은 「5시 59분」. #id:d6re021
 그림 앞에서, 하얀 토끼 귀의 사환이 하염없이 울고 있었다. 이건 부탁한 적이 없다고. 그런 뜻이 아니었다고. #id:d6re022
 — BAD END · 5시 59분 #id:d6re023
 do GameState.record_ending("day6_rabbit:ending_dawn")

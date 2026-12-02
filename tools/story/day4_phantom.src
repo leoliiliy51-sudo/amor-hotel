@@ -114,7 +114,7 @@ char_arthur (muse): 마지막 마디의 독창자가 필요합니다. 숨 쉬는
 	장갑 낀 손끝이 내 명치 바로 위에 닿을 듯 말 듯 멈췄다. #id:d4p027
 	@en His gloved fingertips stopped just short of the spot below my ribs.
 	@ja 手袋をはめた指先が、私のみぞおちの少し上で、触れるか触れないかのところで止まった。
-- 노래는 자신 없어요. 반주 넘기는 건 도울게요. #id:d4p028
+- 노래는 자신 없어요. 악보 넘기는 건 도울게요. #id:d4p028
 @en I'm not confident singing. I'll help turn the pages instead.
 @ja 歌は自信がありません。譜めくりなら手伝います。
 	set {reality_anchor} += 4
@@ -225,9 +225,9 @@ if {affection_arthur} >= 30:
 	char_arthur (tender): …나의 뮤즈. #id:d4p057
 	@en …My muse.
 	@ja ……私のミューズ。
-	이번엔 확실히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
-	@en This time I heard it clearly. Tenderly, and like a key turning in a lock.
-	@ja 今度ははっきり聞こえた。優しく、そして鍵をかけるように。
+	분명히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
+	@en I heard it clearly. Tenderly, and like a key turning in a lock.
+	@ja はっきり聞こえた。優しく、そして鍵をかけるように。
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -452,9 +452,9 @@ do GameState.leave_wonderland()
 아침. 0번 연회장 로비에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
 @en Morning. A new painting hung in the lobby of Banquet Hall Zero. A woman seated in Row 1, Seat A. Its title: "Finished."
 @ja 朝。第零宴会場のロビーに、新しい絵が掛けられた。一列A席に座る女。題名は「完成」。
-〈앨리〉 완성되면 들려준다며. 〈앨리〉 …야. #id:d4e023
-@en 〈Ally〉 you said you'd play it for me when it's finished. 〈Ally〉 …hey.
-@ja 〈アリー〉 完成したら聴かせてくれるって言ったじゃん。〈アリー〉 ……ねえ。
+〈앨리〉 아침 같이 먹기로 했잖아. 〈앨리〉 …야. #id:d4e023
+@en 〈Ally〉 we said we'd have breakfast together. 〈Ally〉 …hey.
+@ja 〈アリー〉 朝ごはん一緒に食べるって言ったじゃん。〈アリー〉 ……ねえ。
 — BAD END · 내일을 잃다 #id:d4e024
 @en — BAD END · Tomorrow, Lost
 @ja ——BAD END・明日を失う

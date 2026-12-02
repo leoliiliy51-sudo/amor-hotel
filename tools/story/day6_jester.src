@@ -83,9 +83,9 @@ do GameState.advance_time(20)
 @en There was still only one chair. But colored ribbons were wound around each of its legs, tying it fast to the stage floor.
 @ja 椅子は相変わらずひとつだった。けれど椅子の脚ごとに色とりどりのリボンが巻かれ、舞台の床にしっかりと結びつけられていた。
 join char_jester (grin) center [animation="fade in down" length="0.5"]
-char_jester (grin): 어서 와, 내 관객! 오늘은 특별 공연이야. 「아가씨 웃기기」 최종막. 막은 안 내려. 영영. #id:d6j019
-@en Welcome, my audience! Tonight's a special performance. "Make Miss Laugh," the final act. The curtain doesn't come down. Ever.
-@ja いらっしゃい、僕のお客さん！今夜は特別公演だよ。「お嬢さんを笑わせよう」最終幕。幕は下りない。永遠に。
+char_jester (grin): 어서 와, 아가씨! 오늘은 특별 공연이야. 「아가씨 웃기기」 최종막. 막은 안 내려. 영영. #id:d6j019
+@en Welcome, miss! Tonight's a special performance. "Make Miss Laugh," the final act. The curtain doesn't come down. Ever.
+@ja いらっしゃい、お嬢さん！今夜は特別公演だよ。「お嬢さんを笑わせよう」最終幕。幕は下りない。永遠に。
 그의 분장이 이상했다. 웃는 입은 평소보다 훨씬 크게, 귀밑까지 찢어지듯 그려져 있었다. 그리고 그 위의 눈은, 하나도 웃고 있지 않았다. #id:d6j020
 @en His makeup was wrong. The smiling mouth was drawn far bigger than usual, stretching nearly to his ears. And the eyes above it weren't smiling at all.
 @ja 彼のメイクがおかしかった。笑った口がいつもよりずっと大きく、耳の下まで裂けるように描かれていた。そしてその上の目は、少しも笑っていなかった。
@@ -156,9 +156,9 @@ do GameState.advance_time(40)
 	@en That's right. Don't look over there. Look at the stage. Look only at me. That's what an audience does.
 	@ja そうそう。そっちは見ないで。舞台だけ見て。僕だけ見て。お客さんってそういうものでしょ。
 do GameState.advance_time(40)
-char_jester (blank): …아가씨. 내 이름, 알려 줘도 돼? 까먹었다고 했던 거, 사실 거짓말이야. 백 년 동안 아무도 안 불러서, 꺼내기가 무서웠던 거지. #id:d6j040
-@en …Miss. Can I tell you my name? When I said I'd forgotten it—that was a lie. No one had called it in a hundred years, so I was scared to take it out.
-@ja ……お嬢さん。僕の名前、教えてもいい？忘れたって言ったの、ほんとは嘘なんだ。百年誰にも呼ばれなかったから、出すのが怖かっただけ。
+char_jester (blank): …아가씨. 내 이름, 알려 줘도 돼? 사실 까먹은 적 없어. 백 년 동안 아무도 안 불러서, 꺼내기가 무서웠던 거지. #id:d6j040
+@en …Miss. Can I tell you my name? The truth is, I never forgot it. No one had called it in a hundred years, so I was scared to take it out.
+@ja ……お嬢さん。僕の名前、教えてもいい？ほんとは忘れたことなんてないんだ。百年誰にも呼ばれなかったから、出すのが怖かっただけ。
 char_jester (gentle): 루카야. 거리에서 데려온 광대. 신년 연회에서 저글링하고, 박수 받고, 혼자 남았던 열아홉 살짜리. #id:d6j041
 @en Luca. The street clown they brought in. The nineteen-year-old who juggled at the New Year's banquet, got applause, and was left alone.
 @ja ルカだよ。通りから連れてこられた道化。新年の宴でジャグリングして、拍手をもらって、ひとり残された十九歳。
@@ -257,9 +257,9 @@ do GameState.advance_time(10)
 리본에 묶인 의자에 앉았다. 맨 앞자리. 그가 무대 위에서 깊이 인사했다. 눈꺼풀이 무거워졌다. #id:d6jc010
 @en I sat in the ribbon-bound chair. Front row. On stage, he bowed deeply. My eyelids grew heavy.
 @ja リボンで縛られた椅子に座った。いちばん前の席。舞台の上で、彼が深くお辞儀をした。まぶたが重くなった。
-char_jester (mad_smile): 그렇지. 그거야. 아무 데도 안 가도 돼, 내 관객. #id:d6jc011
-@en That's it. That's right. You don't have to go anywhere, my audience.
-@ja そうそう。それでいい。どこにも行かなくていいよ、僕のお客さん。
+char_jester (mad_smile): 그렇지. 그거야. 아무 데도 안 가도 돼, 아가씨. #id:d6jc011
+@en That's it. That's right. You don't have to go anywhere, miss.
+@ja そうそう。それでいい。どこにも行かなくていいよ、お嬢さん。
 if {reality_anchor} >= 15:
 	jump rescue
 jump ending_dawn

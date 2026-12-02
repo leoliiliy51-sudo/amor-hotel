@@ -234,9 +234,9 @@ char_arthur (obsessed): 지우십시오. 그건— 그건 끝이 아닙니다. �
 char_arthur (despair): ……. #id:d6pc005
 @en ……
 @ja ……
-그는 쉼표를 오래 내려다보았다. 그리고 장갑 낀 손으로, 그 기호를 지우지 않고 가만히 덮었다. 첫날 그 악보의 첫 마디를 덮듯이. #id:d6pc006
-@en He looked down at the rest for a long time. Then, with his gloved hand, he covered the mark gently instead of erasing it. The way he'd covered the first bar of that score on the first night.
-@ja 彼は休符を長いあいだ見下ろしていた。そして手袋をはめた手で、その記号を消さずにそっと覆った。初日のあの楽譜の最初の小節を覆ったように。
+그는 쉼표를 오래 내려다보았다. 그리고 장갑 낀 손으로, 그 기호를 지우지 않고 가만히 덮었다. 첫날 그 악보에 쉼표를 그려 넣던 손으로. #id:d6pc006
+@en He looked down at the rest for a long time. Then, with his gloved hand, he covered the mark gently instead of erasing it. With the same hand that had drawn a rest into that score on the first night.
+@ja 彼は休符を長いあいだ見下ろしていた。そして手袋をはめた手で、その記号を消さずにそっと覆った。初日にあの楽譜へ休符を書き入れた、その手で。
 do ScreenFX.bell(6)
 여섯 번째 종. 오르간은 울리지 않았다. 쉼표의 자리였으니까. #id:d6pc007
 @en The sixth bell. The organ stayed silent. It was the rest's turn.

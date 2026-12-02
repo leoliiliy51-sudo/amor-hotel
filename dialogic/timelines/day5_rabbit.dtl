@@ -18,7 +18,7 @@ do Sound.bgm("reality", 2.0)
 	거울 속의 나는 처음 보는 사람처럼 보였다. 이유는 모르겠다. 그냥, 오늘은 꽂고 싶었다. #id:d5r005
 - 주머니에 넣어 간다. #id:d5r006
 	set {reality_anchor} += 3
-	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. #id:d5r007
+	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. 주머니 밖으로 빨간 리본 끝이 조금 삐져나와 있었다. #id:d5r007
 - 상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다. #id:d5r008
 	set {reality_anchor} += 1
 	set {encroachment} += 1
@@ -30,7 +30,7 @@ do Sound.sfx("phone_buzz")
 do Sound.bgm("lobby_night")
 밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5r012
 join char_manager (surprised) center [animation="fade in" length="0.4"]
-사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을. #id:d5r013
+사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 빨간 리본을 보고 있었다. #id:d5r013
 char_manager (serious): …그 리본, 어디서 났냐. #id:d5r014
 - 엄마 거예요. 얼굴도 기억 안 나지만. #id:d5r015
 	set {reality_anchor} += 2
@@ -72,12 +72,12 @@ join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 어서 와요, 스위티. 오늘은 마카롱을— #id:d5r033
 char_rabbit (surprised): ……. #id:d5r034
 접시가 그의 손에서 미끄러졌다. 마카롱이 톱니바퀴 사이로 굴러갔다. 그는 줍지 않았다. 내 리본만 보고 있었다. #id:d5r035
-char_rabbit (worried): …그 리본, 오늘은 빼 주면 안 될까요. 부탁이에요. #id:d5r036
-- 이건 못 빼요. 엄마 거예요. #id:d5r037
+char_rabbit (worried): …그 리본, 오늘은 치워 주면 안 될까요. 부탁이에요. #id:d5r036
+- 이건 못 치워요. 엄마 거예요. #id:d5r037
 	set {reality_anchor} += 3
 	set {affection_rabbit} += 2
 	char_rabbit (worried): …그렇군요. 그렇겠죠. #id:d5r038
-- …알았어요. 주머니에 넣을게요. #id:d5r039
+- …알았어요. 안 보이게 넣어 둘게요. #id:d5r039
 	set {affection_rabbit} += 4
 	set {encroachment} += 2
 	char_rabbit (blush): 고마워요. …미안해요. 이유는, 이따가 말할게요. #id:d5r040
@@ -125,7 +125,7 @@ char_rabbit (worried): 제가 그 1분을 빼앗았어요. 그분이 믿고 있�
 	char_rabbit (surprised): ……. #id:d5r063
 	char_rabbit (blush): 19년 동안, 이 줄을 아무도 못 만지게 했어요. …스위티 손은, 따뜻하네요. #id:d5r064
 do GameState.advance_time(30)
-char_rabbit (sweet): 그분 얘기, 해 드릴까요. 얼굴 기억 안 난다고 했죠. #id:d5r065
+char_rabbit (sweet): 그분 얘기, 해 드릴까요. 스위티는 너무 어려서 기억 못 할 테니까. #id:d5r065
 - 들려주세요. 전부요. #id:d5r066
 	set {affection_rabbit} += 5
 	set {reality_anchor} += 2
@@ -142,7 +142,7 @@ char_rabbit (sweet): 그분 얘기, 해 드릴까요. 얼굴 기억 안 난다�
 	char_rabbit (surprised): 네. 여기 오는 분들은 다 스위티였으니까요. 그런데 그분은, 저를 처음으로 ‘토끼 씨’라고 불러 준 사람이에요. 그 전엔 다들 종지기라고만 했거든요. #id:d5r073
 	char_rabbit (teasing): 스위티 말투가 그분이랑 똑같아서, 처음에 깜짝 놀랐어요. #id:d5r074
 if {affection_rabbit} >= 30:
-	char_rabbit (blush): …그러니까 이제부턴, 허니라고 부를게요. 스위티는 그분도 들었던 이름이니까. 허니는, 허니한테만. #id:d5r075
+	char_rabbit (blush): …앞으로는, 허니라고만 부를게요. 스위티는 그분도 들었던 이름이니까. 허니는, 허니한테만. #id:d5r075
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -166,13 +166,13 @@ char_rabbit (worried): 여기 있어요. 제 옆에. 종이 울릴 때까지, �
 	set {affection_rabbit} += 2
 	do GameState.advance_time(10)
 	char_rabbit (surprised): 종을, 안 기다린다고요. #id:d5r084
-	char_rabbit (sweet): …그분도 그렇게 했으면 좋았을 텐데. 맞아요. 스위티는 스위티 시계로 내려가요. #id:d5r085
+	char_rabbit (sweet): …그분도 그렇게 했으면 좋았을 텐데. 맞아요. 종 말고, 그 손목시계로 내려가요. #id:d5r085
 - 그럼 토끼 씨가 대신 계단까지 바래다줘요. #id:d5r086
 	set {affection_rabbit} += 4
 	set {reality_anchor} += 1
 	do GameState.advance_time(10)
 	char_rabbit (blush): 제가요? …종지기는 탑을 비우면 안 되는데. #id:d5r087
-	char_rabbit (teasing): 그럼 반만요. 계단 반까지. 나머지 반은, 스위티 다리로. #id:d5r088
+	char_rabbit (teasing): 그럼 반만요. 계단 반까지. 나머지 반은, 그 두 다리로. #id:d5r088
 leave char_rabbit [animation="fade out down" length="0.5"]
 jump lobby_home
 
@@ -276,6 +276,6 @@ if {night5.stain} == 2:
 	초상화의 앞치마에 그려진 리본이, 아주 조금 더 선명해진 것 같았다. 기분 탓일 것이다. #id:d5rm004
 else:
 	초상화 속 여자는 여전히 문만 보고 있었다. 내가 아니라, 문을. #id:d5rm005
-6시 59분. 앨리가 내 머리를 보더니 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신 샌드위치를 크게 한 입 베어 물었다. #id:d5rm006
+6시 59분. 벤치에 앉기 전에 핀을 머리에 단단히 꽂았다. 앨리가 그걸 보더니 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신 샌드위치를 크게 한 입 베어 물었다. #id:d5rm006
 — 다섯째 밤, 끝. #id:d5rm007
 jump day6_rabbit/

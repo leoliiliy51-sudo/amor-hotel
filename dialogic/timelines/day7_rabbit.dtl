@@ -90,7 +90,7 @@ else:
 	char_rabbit (teasing): 한 잔. 수백 잔을 끓여 놨던 사람한테, 잔인하네요. #id:d7r038
 	char_rabbit (sweet): …그래도 좋아요. 한 잔이면, 끝까지 따뜻할 테니까. #id:d7r039
 do GameState.advance_time(60)
-우리는 마지막 청소를 했다. 시계 유리를 닦고, 톱니바퀴의 먼지를 털고, 창틀의 찻잔 자국 옆에 세워 둔 엽서를 바로 세웠다. #id:d7r040
+우리는 마지막 청소를 했다. 시계 유리를 닦고, 톱니바퀴의 먼지를 털고, 끊어졌던 종 줄을 단단히 묶었다. #id:d7r040
 char_rabbit (sweet): 그분 얘기, 마저 해 드릴게요. 마지막 날 밤, 그분이 이 창가에서 그랬어요. #id:d7r041
 char_rabbit (blush): 우리 애가 크면, 내일이 무서운 사람이 아니라 내일을 기다리는 사람이 됐으면 좋겠어요. 토끼 씨처럼 말고. …웃으면서요. #id:d7r042
 - 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7r043
@@ -134,9 +134,9 @@ char_rabbit (surprised): 정각에…. 그날 이후로 한 번도 못 했어요
 char_rabbit (blush): …같이. 1분 늦지도, 일찍도 아니고. 정확히, 같이. #id:d7rt003
 그가 오너의 편지들을 조끼 안주머니에서 전부 꺼냈다. 검은 봉투까지. 그리고 하나씩 찢어서 창밖으로 날려 보냈다. #id:d7rt004
 char_rabbit (sweet): 계약 해지예요. 종지기 엘리엇, 백 년 만에 퇴근합니다. #id:d7rt005
-우리는 앞치마 끈이 감긴 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
+우리는 다시 이어진 종 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
 do ScreenFX.bell(6)
-댕——. 정각. 19년 만에, 아니 백 년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
+댕——. 정각. 19년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
 do Sound.sfx("dawn_flash")
 do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_rabbit [animation="fade out" length="0.5"]
@@ -147,7 +147,7 @@ do Sound.bgm("morning", 2.0)
 정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 웃고 있었다. 7시 전에 집에 가야 하는 사람처럼, 서두르면서. #id:d7rt009
 나는 손을 흔들었다. 리본 핀이 머리에서 작게 흔들렸다. #id:d7rt010
 join char_manager (surprised) center [animation="fade in" length="0.5"]
-char_manager (surprised): …정각이었다. 그 녀석 종이. 내 평생 처음 듣는다. #id:d7rt011
+char_manager (surprised): …정각이었다. 그 녀석 종이. 19년 만이다. #id:d7rt011
 char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7rt012
 leave char_manager [animation="fade out" length="0.5"]
 [background arg="" fade="1.2" wait="true"]
@@ -212,7 +212,7 @@ do Sound.bgm("bad_end", 1.5)
 join char_rabbit (worried) center [animation="fade in" length="0.5"]
 char_rabbit (worried): 허니…? #id:d7rb001
 말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7rb002
-char_owner: [i]머무르고 싶다는 마음은, 그림이 됩니다. 말씀드렸지요, 앨리스 님.[/i] #id:d7rb003
+char_owner: [i]머무르고 싶다는 마음은 그림이 됩니다, 앨리스 님. 어머님처럼.[/i] #id:d7rb003
 do Sound.sfx("glitch")
 do ScreenFX.glitch(1.0, 1.4)
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)

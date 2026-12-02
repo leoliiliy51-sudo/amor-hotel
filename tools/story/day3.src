@@ -17,12 +17,12 @@ do Sound.sfx("phone_buzz")
 〈집주인〉 남은 반은 언제쯤 될까요~? #id:d3o002
 @en 〈Landlord〉 When might the other half come in~?
 @ja 〈大家〉 残りの半分はいつ頃になりそうですか〜？
-〈앨리〉 너 요즘 표정이 생겼어. 어제 문자에 ㅋ도 썼잖아. 그 호텔 뭐 있냐? #id:d3o003
-@en 〈Ally〉 you've got expressions lately. you even typed "lol" yesterday. what's up with that hotel?
-@ja 〈アリー〉 最近あんた表情あるよね。昨日のメッセにwまで付けてたし。そのホテル何かあるの？
-〈앨리〉 그리고 질문. 일주일 끝나면 뭐 하고 싶어? 버틴다 이런 거 말고. #id:d3o004
-@en 〈Ally〉 and a question. what do you want to do when the week's over? not "hold out." something you WANT.
-@ja 〈アリー〉 あと質問。一週間終わったら何したい？耐えるとかじゃなくて。
+〈앨리〉 너 요즘 표정이 생겼어. 어제는 문자도 먼저 보냈잖아. 그 호텔 뭐 있냐? #id:d3o003
+@en 〈Ally〉 you've got expressions lately. you even texted me first yesterday. what's up with that hotel?
+@ja 〈アリー〉 最近あんた表情あるよね。昨日なんか自分からメッセ送ってきたし。そのホテル何かあるの？
+〈앨리〉 그리고 숙제. 일주일 끝나면 뭐 하고 싶어? 버틴다 이런 거 말고. #id:d3o004
+@en 〈Ally〉 and homework. what do you want to do when the week's over? not "hold out." something you WANT.
+@ja 〈アリー〉 あと宿題。一週間終わったら何したい？耐えるとかじゃなくて。
 하고 싶은 것. 그런 걸 물어 온 사람은 오랜만이었다. 대답할 자격이 있는지부터 생각하게 됐다. #id:d3o005
 @en Something I want. It had been a long time since anyone asked me that. My first thought was whether I had the right to answer.
 @ja したいこと。そんなことを聞かれたのは久しぶりだった。答える資格があるのか、まずそれを考えてしまった。
@@ -95,9 +95,9 @@ do GameState.advance_time(10)
 @en The old phone at the front desk rang. This time I picked up without hesitating.
 @ja フロントの古い電話が鳴った。今度はためらわずに出た。
 do Sound.sfx("phone_ring")
-char_owner: [i]앨리스 님. 오늘 밤부터는 담당 객실을 정해 드리겠습니다.[/i] #id:d3o023
-@en [i]Miss Alice. From tonight, you will be assigned a guest of your own.[/i]
-@ja [i]アリス様。今夜からは、ご担当のお部屋を決めさせていただきます。[/i]
+char_owner: [i]앨리스 님. 오늘 밤부터는 담당하실 객실을 한 곳 정해 주십시오.[/i] #id:d3o023
+@en [i]Miss Alice. From tonight, please choose one room to be in your charge.[/i]
+@ja [i]アリス様。今夜からは、ご担当のお部屋をひとつお決めください。[/i]
 char_owner: [i]한 분의 손님만, 정성껏 모셔 주십시오. 손님들께서도 그걸 바라십니다.[/i] #id:d3o024
 @en [i]Look after one guest only, and with all your heart. It is what the guests wish as well.[/i]
 @ja [i]お一人のお客様だけを、心を込めてお世話ください。お客様方もそれを望んでおられます。[/i]
@@ -151,9 +151,9 @@ elif {debug_route} == 4:
 @ja 五線紙の鍵・第零宴会場
 	set {route} = 3
 	jump route_phantom
-- 번호 없는 검은 열쇠 · 프런트 뒤 | [if GameState.has_seen_ending()] [else="hide"] #id:d3o041
-@en The black key with no number · Behind the front desk
-@ja 番号のない黒い鍵・フロントの裏
+- 번호 없는 검은 열쇠 · 행선지 없음 | [if GameState.has_seen_ending()] [else="hide"] #id:d3o041
+@en The black key with no number · No destination
+@ja 番号のない黒い鍵・行き先なし
 	set {route} = 4
 	jump route_owner
 
@@ -174,10 +174,10 @@ char_rabbit (blush): 오늘 밤 내내 스위티가 이 방에 있다니. 시계
 @ja 本当に、秒針の音が一拍ずつ遅くなっていた。
 char_rabbit (blush): 첫날, 저보다 1분 일찍 왔잖아요. 저를 기다리게 하지 않은 사람은 스위티가 처음이었어요. #id:d3r101
 @en On the first night, you arrived a minute before me. You're the first person who never made me wait.
-@ja 初日、僕より一分早く来たでしょう。僕を待たせなかった人は、スウィーティが初めてでした。
+@ja 初日、私より一分早く来たでしょう。私を待たせなかった人は、スウィーティが初めてでした。
 char_rabbit (sweet): 그리고 엽서를 버리지 않았어요. 아직 안 지켜졌을 뿐이라고 했죠. 백 년 동안, 그렇게 말해 준 사람은 없었어요. #id:d3r102
 @en And you didn't throw the postcards away. You said they just hadn't been kept yet. In a hundred years, no one ever said that.
-@ja それに、葉書を捨てなかった。まだ守られてないだけだって言った。百年のあいだ、そう言ってくれた人はいなかった。
+@ja それに、葉書を捨てませんでした。まだ守られていないだけだって言ってくれましたね。百年のあいだ、そう言ってくれた人はいませんでした。
 char_rabbit (blush): 회중시계 뚜껑 안쪽에, 그날 시각이 아직 있어요. …그래서예요. #id:d3r103
 @en The time from that night is still inside my watch lid. …That's why.
 @ja 懐中時計の蓋の内側に、あの夜の時刻がまだあるんです。……だからです。
@@ -204,9 +204,9 @@ char_rabbit (blush): 회중시계 뚜껑 안쪽에, 그날 시각이 아직 있�
 @ja オーナーが決めたんです。私は言われた通りにしただけで。
 	set {reality_anchor} += 4
 	do GameState.advance_time(5)
-	char_rabbit (pout): 거짓말. 열쇠는 세 개였는걸요. #id:d3r009
-	@en Liar. There were three keys.
-	@ja うそ。鍵は三本あったでしょう。
+	char_rabbit (pout): 거짓말. 열쇠가 하나뿐이었던 것도 아니잖아요. #id:d3r009
+	@en Liar. It's not as if there was only one key.
+	@ja うそ。鍵が一本しかなかったわけじゃないでしょう。
 do GameState.advance_time(85)
 방 안의 시계를 하나씩 닦았다. 가장 큰 벽시계 앞에서 그가 내 손목을 잡았다. #id:d3r010
 @en I wiped the clocks one by one. In front of the largest wall clock, he caught my wrist.
@@ -263,9 +263,9 @@ char_rabbit (worried): …보셨어요? 그게 제 첫 손님이에요. 그 손�
 	set {affection_rabbit} += 4
 	set {reality_anchor} += 4
 	do GameState.advance_time(10)
-	걸레를 내려놓았다. 손자국 둘레만 닦아 내자, 작은 손바닥이 액자에 넣은 것처럼 또렷해졌다. #id:d3r024
-	@en I set the cloth down and only cleaned around the print. The small palm stood out clearly, as if framed.
-	@ja 雑巾を置いて、手の跡のまわりだけを拭いた。小さな手のひらが、額に入れたようにくっきりと浮かんだ。
+	손자국은 건드리지 않고 그 둘레만 닦아 내자, 작은 손바닥이 액자에 넣은 것처럼 또렷해졌다. #id:d3r024
+	@en I left the print untouched and cleaned only around it. The small palm stood out clearly, as if framed.
+	@ja 手の跡には触れず、そのまわりだけを拭いた。小さな手のひらが、額に入れたようにくっきりと浮かんだ。
 	char_rabbit (worried): …지우라고 시킨 걸 텐데요. #id:d3r025
 	@en …You were told to wipe it, surely.
 	@ja ……消すように言われたはずですよ。
@@ -283,9 +283,9 @@ do GameState.advance_time(85)
 char_rabbit (teasing): 있잖아요. 오늘 6시 종, 제가 조금만 늦게 칠까요? 딱 1분. 아니, 10분쯤. #id:d3r029
 @en Say. Shall I ring the six o'clock bell a little late today? Just one minute. No, ten or so.
 @ja ねえ。今日の六時の鐘、少しだけ遅らせましょうか？一分だけ。いえ、十分くらい。
-농담처럼 웃고 있었지만, 그의 손은 아직 내 손목을 놓지 않았다. #id:d3r030
-@en He was smiling as if joking, but his hand still hadn't let go of my wrist.
-@ja 冗談みたいに笑っていたけれど、彼の手はまだ私の手首を離していなかった。
+농담처럼 웃고 있었지만, 그의 손은 어느새 다시 내 손목을 잡고 있었다. #id:d3r030
+@en He was smiling as if joking, but his hand had found my wrist again.
+@ja 冗談みたいに笑っていたけれど、彼の手はいつの間にかまた私の手首をつかんでいた。
 - 늦지 마요. 내일 봐요. #id:d3r031
 @en Don't be late. See you tomorrow.
 @ja 遅れないで。明日会いましょう。
@@ -445,9 +445,9 @@ char_jester (grin): 다음 막은 아가씨를 위한 거야. 다른 방엔 가�
 @en I decide where I sit.
 @ja 私の席は私が決めます。
 	set {reality_anchor} += 4
-	char_jester (annoyed): …알아. 아가씨는 늘 그렇게 말하지. #id:d3j031
-	@en …I know. You always say that.
-	@ja ……知ってる。お嬢さんはいつもそう言うよね。
+	char_jester (annoyed): …알아. 아가씨라면 그렇게 말할 줄 알았어. #id:d3j031
+	@en …I know. I knew you'd say that.
+	@ja ……知ってる。お嬢さんならそう言うと思った。
 - 앙코르는 6시 전까지만 받아요. #id:d3j032
 @en Encores accepted until six only.
 @ja アンコールは六時までしか受け付けません。
@@ -476,9 +476,9 @@ char_arthur (melancholy): 끝이 아니라, 잠시 쉰다는 표시. 그 곡에 
 char_arthur (tender): …그래서입니다, 아가씨. #id:d3a103
 @en …That is why, miss.
 @ja ……だからです、お嬢さん。
-char_arthur (muse): 분필 표시는 그대로 두었습니다. 어제와 같은 자리에 서 주시겠습니까? #id:d3a002
-@en I left the chalk mark as it was. Would you stand in the same place as yesterday?
-@ja チョークの印はそのままにしてあります。昨日と同じ場所に立っていただけますか？
+char_arthur (muse): 분필 표시는 그대로 두었습니다. 다시 그 표시 위에 서 주시겠습니까? #id:d3a002
+@en I left the chalk mark as it was. Would you stand on it once more?
+@ja チョークの印はそのままにしてあります。もう一度、その印の上に立っていただけますか？
 - 서 있을게요. 청소는 그다음에요. #id:d3a003
 @en I'll stand there. Cleaning comes after.
 @ja 立っています。掃除はそのあとで。
@@ -531,7 +531,7 @@ do ScreenFX.flash(Color({fx.violet}), 0.7, 1.0)
 @ja 客席の灯りがつき、人々がひとり、またひとりと去っていった。彼は夜明けまでオルガンの前に座っていた。終わらせ方を忘れたまま。ペンが手から滑り落ちた。
 do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
 do Sound.bgm("phantom", 1.5)
-char_arthur (melancholy): …보셨습니까. 그 자리는 끝내 아무도 오지 않았습니다. 그래서 저는 끝내지 않기로 했지요. #id:d3a016
+char_arthur (melancholy): …보셨습니까. 그 자리에는 끝내 아무도 오지 않았습니다. 그래서 저는 끝내지 않기로 했지요. #id:d3a016
 @en …You saw. No one ever came to that seat. So I decided never to finish.
 @ja ……ご覧になりましたか。あの席には、ついに誰も来ませんでした。だから私は、終わらせないことにしたのです。
 얼룩을 어떻게 할까. #id:d3a017
@@ -614,9 +614,9 @@ do GameState.advance_time(20)
 문 너머는 서재였다. 천장까지 닿는 책장, 꺼진 벽난로, 그리고 수십 개의 창문. 창문마다 다른 밤 풍경이 비치고 있었다. #id:d3w002
 @en Beyond the door was a study. Bookshelves to the ceiling, a cold fireplace, and dozens of windows. Each window showed a different night.
 @ja 扉の向こうは書斎だった。天井まで届く本棚、火の消えた暖炉、そして何十もの窓。窓ごとに違う夜の景色が映っていた。
-창가의 높은 등받이 의자에서, 누군가 일어섰다. 키가 컸다. 문틀에 머리가 닿을 만큼. 검은 연미복, 흰 장갑. 얼굴은 늘 등불이 닿지 않는 높이에 있었다. #id:d3w003
-@en From a high-backed chair by the window, someone rose. He was tall. Tall enough that his head would brush a doorframe. Black tailcoat, white gloves. His face was always at a height the lamplight couldn't reach.
-@ja 窓辺の背もたれの高い椅子から、誰かが立ち上がった。背が高かった。扉の枠に頭が届くほど。黒い燕尾服、白い手袋。顔はいつも、灯りの届かない高さにあった。
+창가의 높은 등받이 의자에서, 누군가 일어섰다. 키가 컸다. 문틀에 머리가 닿을 만큼. 검은 연미복, 흰 장갑. 얼굴은 등불이 닿지 않는 높이에 있었다. #id:d3w003
+@en From a high-backed chair by the window, someone rose. He was tall. Tall enough that his head would brush a doorframe. Black tailcoat, white gloves. His face was at a height the lamplight couldn't reach.
+@ja 窓辺の背もたれの高い椅子から、誰かが立ち上がった。背が高かった。扉の枠に頭が届くほど。黒い燕尾服、白い手袋。顔は、灯りの届かない高さにあった。
 그리고 그의 발밑에는 그림자가 없었다. #id:d3w004
 @en And there was no shadow at his feet.
 @ja そして彼の足元には、影がなかった。
@@ -688,7 +688,7 @@ do Sound.bgm("clocktower", 1.5)
 char_owner: …보셨습니까. 저는 밤에만 존재합니다. 아침이 오면 사라지지요. 그래서 그날 이후로, 밤의 당신만 보아 왔습니다. #id:d3w023
 @en …So you've seen. I exist only at night. When morning comes, I vanish. And so, ever since that night, I have watched only the nighttime you.
 @ja ……ご覧になりましたか。私は夜にしか存在しません。朝が来れば消えるのです。ですからあの夜以来、夜のあなただけを見てまいりました。
-char_owner: 백 년 동안 나를 보고 도망치지 않은 사람은, 열 살의 당신 하나였습니다. #id:d3w024
+char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 열 살의 당신 하나였습니다. #id:d3w024
 @en In a hundred years, the only one who saw me and didn't run was you, at ten.
 @ja 百年のあいだ、私を見て逃げなかったのは、十歳のあなたひとりでした。
 얼룩을 어떻게 할까. #id:d3w025
@@ -704,12 +704,12 @@ char_owner: 백 년 동안 나를 보고 도망치지 않은 사람은, 열 살�
 	손바닥 자국이 걸레에 지워졌다. 창 너머 놀이터가 선명해졌다. 막을 것 하나 없이, 아주 가까이. #id:d3w027
 	@en The palm print wiped away under the cloth. The playground beyond the glass grew vivid. Close, with nothing in between.
 	@ja 手のひらの跡が雑巾で消えた。窓の向こうの公園がくっきりした。遮るものもなく、すぐそこに。
-	char_owner: …이제 유리 한 장 사이도 없군요. 당신과 나 사이에. #id:d3w028
+	char_owner: …이제 유리 한 장 사이도 없군요. 당신과 저 사이에. #id:d3w028
 	@en …Now not even a pane of glass stands between us.
 	@ja ……これでガラス一枚の隔たりもなくなりましたね。あなたと私のあいだに。
-- 돌려준다. 이건 아저씨가 그날 밤 같이 기다려 준 자국이니까. #id:d3w029
-@en Give it back. This is the mark of him waiting with me that night.
-@ja 返す。これはおじさんがあの夜、一緒に待ってくれた跡だから。
+- 돌려준다. 이건 아저씨가 그날 밤부터 쭉 지켜봐 온 자국이니까. #id:d3w029
+@en Give it back. This is the mark of him watching over me ever since that night.
+@ja 返す。これはおじさんがあの夜からずっと見守ってきた跡だから。
 	set {night3.stain} = 2
 	set {true_flags.owner} += 1
 	set {affection_owner} += 4
@@ -747,7 +747,7 @@ char_owner: 부탁이 있습니다. 6시까지, 이 창 앞에서 등을 보이�
 @ja ……見るのはかまいません。今夜は私も見ます。
 	set {affection_owner} += 5
 	set {encroachment} += 3
-	char_owner: 당신도, 보신다고요. 나를. #id:d3w039
+	char_owner: 당신도, 보신다고요. 저를. #id:d3w039
 	@en You'll watch, too. Me.
 	@ja あなたも、ご覧になると。私を。
 	등불이 닿지 않는 높이에서, 그가 아주 조금 몸을 숙였다. 얼굴이 보일 듯 말 듯했다. #id:d3w040
@@ -766,13 +766,13 @@ label stairs_home
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
 do Sound.bgm("stairs", 1.5)
 do GameState.advance_time(30)
-로비로 내려가는 비상계단. 세 번째 층계참에 손전등 불빛이 서 있었다. #id:d3s001
-@en The emergency stairs down to the lobby. A flashlight beam stood waiting on the third landing.
-@ja ロビーへ下りる非常階段。三つ目の踊り場に、懐中電灯の光が立っていた。
+로비로 이어지는 비상계단. 세 번째 층계참에 손전등 불빛이 서 있었다. #id:d3s001
+@en The emergency stairs leading to the lobby. A flashlight beam stood waiting on the third landing.
+@ja ロビーへ続く非常階段。三つ目の踊り場に、懐中電灯の光が立っていた。
 join char_manager (lazy) center [animation="fade in" length="0.6"]
-char_manager (lazy): 순찰 중이야. 늦지 않게 내려가, 꼬맹이. 여긴 내가 비춰 줄게. #id:d3s002
-@en Doing my rounds. Get down before it's late, kid. I'll light the way.
-@ja 見回り中だ。遅れないうちに下りな、ちび。ここは俺が照らしてやる。
+char_manager (lazy): 순찰 중이야. 늦지 않게 로비로 가, 꼬맹이. 여긴 내가 비춰 줄게. #id:d3s002
+@en Doing my rounds. Get to the lobby before it's late, kid. I'll light the way.
+@ja 見回り中だ。遅れないうちにロビーへ行きな、チビ。ここは俺が照らしてやる。
 불빛이 내 얼굴에 닿았다. 사장님이 그대로 굳었다. 손전등이 흔들려 벽에 날개 같은 그림자가 크게 일렁였다. #id:d3s003
 @en The beam touched my face. The manager froze where he stood. The flashlight wavered, and a shadow like great wings swelled across the wall.
 @ja 光が私の顔に当たった。支配人はそのまま固まった。懐中電灯が揺れ、壁に翼のような影が大きく揺らめいた。
@@ -814,9 +814,9 @@ do ScreenFX.shake(6.0, 0.4)
 		jump rescue
 	else:
 		jump ending_dawn
-- …조금만 더. 그 사람 곁에 있고 싶다. #id:d3h032
-@en …Just a little longer. I want to stay by him.
-@ja ……もう少しだけ。あの人のそばにいたい。
+- …돌아가자. 그 사람 곁에 조금만 더 있고 싶다. #id:d3h032
+@en …I'll go back. I want to stay by him a little longer.
+@ja ……戻ろう。もう少しだけ、あの人のそばにいたい。
 	set {encroachment} += 3
 	jump ending_dawn
 
@@ -864,7 +864,7 @@ leave char_manager [animation="fade out" length="0.3"]
 do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아챘다. 이번엔 사장님의 손이 떨리고 있었다. #id:d3e012
 @en Talons snatched my wrist. This time, the boss's hand was shaking.
-@ja 鉤爪が手首をつかんだ。今度は、社長の手が震えていた。
+@ja 鉤爪が手首をつかんだ。今度は、支配人の手が震えていた。
 do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
@@ -894,9 +894,9 @@ do GameState.leave_wonderland()
 아침. 직원용 복도의 빈 액자가, 더는 비어 있지 않았다. #id:d3e022
 @en Morning. The empty frame in the staff corridor was empty no longer.
 @ja 朝。従業員用の廊下の空の額縁は、もう空っぽではなかった。
-〈앨리〉 아침 먹기로 했잖아. 〈앨리〉 …예약 취소 불가라고 했잖아. #id:d3e023
-@en 〈Ally〉 we said we'd have breakfast. 〈Ally〉 …I said no cancellations.
-@ja 〈アリー〉 朝ごはん食べるって言ったじゃん。〈アリー〉 ……キャンセル不可って言ったじゃん。
+〈앨리〉 7시야. 아침 먹기로 했잖아. 〈앨리〉 …왜 안 와. #id:d3e023
+@en 〈Ally〉 it's 7. we said we'd have breakfast. 〈Ally〉 …why aren't you here.
+@ja 〈アリー〉 7時だよ。朝ごはん食べるって言ったじゃん。〈アリー〉 ……なんで来ないの。
 — BAD END · 내일을 잃다 #id:d3e024
 @en — BAD END · Tomorrow, Lost
 @ja ——BAD END・明日を失う

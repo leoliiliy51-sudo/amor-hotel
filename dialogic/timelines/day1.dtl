@@ -474,7 +474,7 @@ leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
 아침. 직원용 복도 끝에, 어제는 없던 액자가 하나 늘어 있었다. 앞치마, 무표정. 명패에는 Alice. #id:d1e022
-〈앨리〉 야 왜 연락이 안 돼? 첫차 끊겼냐? 〈앨리〉 …야. #id:d1e023
+〈앨리〉 야 왜 연락이 안 돼? 첫차 놓쳤냐? 〈앨리〉 …야. #id:d1e023
 — BAD END · 내일을 잃다 #id:d1e024
 do GameState.record_ending("day1:ending_dawn")
 [end_timeline]
@@ -486,7 +486,7 @@ do Sound.bgm("morning", 2.0)
 첫차는 텅 비어 있었다. 손잡이를 잡은 손에서 아직 걸레 냄새가 났다. #id:d1m001
 do Sound.sfx("store_chime")
 편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다. #id:d1m002
-char_ally: 살아 왔네. 어땠어? #id:d1m003
+char_ally: 살아 돌아왔네. 어땠어? #id:d1m003
 뭐라고 해야 할까. 토끼가 홍차를 권하고, 광대가 저글링을 하고, 가면 쓴 유령이 오르간을 쳤다고? #id:d1m004
 ‘…손님들이 좀 특이해. 시급은 진짜 두 배고.’ 결국 그렇게만 대답했다. #id:d1m005
 앨리는 폐기 샌드위치 두 개를 내밀었다. 하나는 햄치즈, 하나는 내가 싫어하는 오이. 나는 둘 다 받았다. #id:d1m006
@@ -496,6 +496,6 @@ if GameState.leading_route() == "char_jester":
 elif GameState.leading_route() == "char_arthur":
 	편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지. #id:d1m012
 else:
-	휴대폰 시계와 손목시계가 1분 어긋나 있었다. 손목시계 쪽이 늦었다. 고치지 않기로 했다. #id:d1m013
+	휴대폰 시계를 볼 때마다, 세상보다 1분 늦게 가는 그 회중시계 소리가 귓가에 따라붙었다. #id:d1m013
 — 첫째 밤, 끝. #id:d1m014
 jump day2/

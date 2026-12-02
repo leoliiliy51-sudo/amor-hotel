@@ -16,13 +16,13 @@ do Sound.bgm("reality", 2.0)
 오후 두 시. 반지하 원룸의 창으로 남의 발목들이 지나갔다. #id:d2o001
 @en Two in the afternoon. Strangers' ankles passed by the window of my semi-basement studio.
 @ja 午後二時。半地下のワンルームの窓を、他人の足首が通り過ぎていく。
-어제 받은 시급으로 집세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
-@en I sent half the rent with last night's wages. The number left in my account was still small. Bigger than yesterday, though.
-@ja 昨日もらった時給で家賃の半分を送った。口座に残った数字は相変わらず小さい。それでも昨日よりは大きかった。
+새벽에 받은 시급으로 집세 절반을 보냈다. 통장에 남은 숫자는 여전히 작았다. 그래도 어제보다는 컸다. #id:d2o002
+@en I sent half the rent with the wages I'd been paid at dawn. The number left in my account was still small. Bigger than yesterday, though.
+@ja 明け方にもらった時給で家賃の半分を送った。口座に残った数字は相変わらず小さい。それでも昨日よりは大きかった。
 do Sound.sfx("phone_buzz")
-〈앨리〉 오늘도 출근? 너 어제 편의점에서 오이 샌드위치 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
-@en 〈Ally〉 working again tonight? first time I've seen you make a face, when you ate the cucumber sandwich yesterday lol
-@ja 〈アリー〉 今日も出勤？昨日きゅうりサンド食べてたときの顔、初めて見たわw
+〈앨리〉 오늘도 출근? 너 아침에 오이 샌드위치 먹을 때 표정 처음 봄 ㅋㅋ #id:d2o003
+@en 〈Ally〉 working again tonight? first time I've seen you make a face, when you ate the cucumber sandwich this morning lol
+@ja 〈アリー〉 今日も出勤？朝きゅうりサンド食べてたときの顔、初めて見たわw
 〈앨리〉 근데 진짜 괜찮은 데 맞지? 이상하면 그만둬. 돈은 또 벌면 되잖아. #id:d2o004
 @en 〈Ally〉 but it's really an ok place right? if it's weird just quit. you can always make money again.
 @ja 〈アリー〉 でもほんとに大丈夫なとこなんだよね？変だったら辞めなよ。お金はまた稼げばいいじゃん。
@@ -93,9 +93,9 @@ char_manager (lazy): …오래된 그림이야. 이 호텔에선 오래된 건 �
 	char_manager (lazy): 있지. 그림들은 수칙을 아주 잘 지켜. 움직이질 않으니까. #id:d2o023
 	@en Sure do. Paintings keep their rules very well. They never move.
 	@ja あるさ。絵は規則をよーく守る。動かないからな。
-char_manager (lazy): 자, 어제 시급. 현금이다. 그리고 수칙서에 한 장 붙었더라. 오너님이 부지런하셔. #id:d2o024
-@en Here, last night's wages. Cash. And a page got added to the rulebook. The owner's been busy.
-@ja ほら、昨日の時給。現金だ。それと規則書に一枚増えてたぞ。オーナーはまめでね。
+char_manager (lazy): 자, 마스터키. 그리고 수칙서에 한 장 붙었더라. 오너님이 부지런하셔. #id:d2o024
+@en Here, the master key. And a page got added to the rulebook. The owner's been busy.
+@ja ほら、マスターキー。それと規則書に一枚増えてたぞ。オーナーはまめでね。
 leave char_manager [animation="fade out down" length="0.5"]
 do Sound.sfx("page_turn")
 새 장에는 어제와 같은 필체로 한 줄이 적혀 있었다. #id:d2o025
@@ -564,7 +564,7 @@ if {current_minute} >= 330:
 else:
 	괘종시계 아래 소파에서, 날개가 반쯤 접힌 채 사장님이 하품을 했다. #id:d2e002
 	@en On the sofa beneath the grandfather clock, the boss yawned, wings half folded.
-	@ja 柱時計の下のソファで、翼を半分たたんだ社長があくびをした。
+	@ja 柱時計の下のソファで、翼を半分たたんだ支配人があくびをした。
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.amb("")
 do Sound.sfx("wings")
@@ -601,9 +601,9 @@ join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
 do Sound.amb("")
 do Sound.sfx("wings")
-char_manager (harpy_wings): 이틀 연속이냐, 꼬맹이! 손 내밀어! #id:d2e011
-@en Two nights in a row, kiddo?! Give me your hand!
-@ja 二晩連続か、チビ！手を出せ！
+char_manager (harpy_wings): 둘째 날부터 이러냐, 꼬맹이! 손 내밀어! #id:d2e011
+@en Already, on your second night, kiddo?! Give me your hand!
+@ja 二日目からこれか、チビ！手を出せ！
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
@@ -639,9 +639,9 @@ do GameState.leave_wonderland()
 아침. 직원용 복도 끝의 빈 액자가, 더는 비어 있지 않았다. #id:d2e022
 @en Morning. The empty frame at the end of the staff corridor was empty no longer.
 @ja 朝。従業員用の廊下の奥の空の額縁は、もう空っぽではなかった。
-〈앨리〉 이상하면 말한다며. 〈앨리〉 …말해 줘. #id:d2e023
-@en 〈Ally〉 you said you'd tell me if it got weird. 〈Ally〉 …tell me.
-@ja 〈アリー〉 変だったら言うって言ったじゃん。〈アリー〉 ……言ってよ。
+〈앨리〉 이상하면 그만두랬잖아. 〈앨리〉 …말 좀 해 줘. #id:d2e023
+@en 〈Ally〉 I told you to quit if it got weird. 〈Ally〉 …say something.
+@ja 〈アリー〉 変だったら辞めなって言ったじゃん。〈アリー〉 ……なんか言ってよ。
 — BAD END · 내일을 잃다 #id:d2e024
 @en — BAD END · Tomorrow, Lost
 @ja ——BAD END・明日を失う
@@ -664,9 +664,9 @@ do Sound.bgm("morning", 2.0)
 〈나〉 오늘 이상한 거 하나 있었어. 그림이 나를 보는 것 같았어. #id:d2m004
 @en 〈Me〉 one weird thing today. felt like a painting was looking at me.
 @ja 〈私〉 今日、変なことがひとつあった。絵に見られてる気がした。
-〈앨리〉 오 진짜 말했네. 약속 지키는 사람 멋있다. 그림은 원래 보는 거야 바보야. #id:d2m005
-@en 〈Ally〉 whoa you actually told me. people who keep promises are cool. paintings always look at you, dummy.
-@ja 〈アリー〉 お、ほんとに言った。約束守る人かっこいい。絵ってのはもともと見てくるもんだよ、ばか。
+〈앨리〉 오 웬일로 먼저 말해 주네. 그림은 원래 보는 거야 바보야. #id:d2m005
+@en 〈Ally〉 whoa, telling me stuff without being asked? paintings always look at you, dummy.
+@ja 〈アリー〉 お、珍しく自分から言うじゃん。絵ってのはもともと見てくるもんだよ、ばか。
 나는 휴대폰 화면을 오래 내려다보았다. 원래 보는 거라면, 왜 하필 문을 보고 있었을까. #id:d2m006
 @en I stared down at my phone screen for a long time. If paintings always look, why was she looking at the door?
 @ja 私はスマホの画面を長いこと見下ろしていた。もともと見てくるものなら、どうしてあの人は扉を見ていたんだろう。

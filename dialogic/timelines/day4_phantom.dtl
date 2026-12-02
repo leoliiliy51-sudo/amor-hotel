@@ -60,7 +60,7 @@ char_arthur (muse): 마지막 마디의 독창자가 필요합니다. 숨 쉬는
 	오르간 의자는 생각보다 좁았다. 그의 소매에서 오래된 송진과 잉크 냄새가 났다. #id:d4p025
 	char_arthur (tender): 어깨에 힘을 빼십시오. 소리는 목이 아니라, 여기서 시작됩니다. #id:d4p026
 	장갑 낀 손끝이 내 명치 바로 위에 닿을 듯 말 듯 멈췄다. #id:d4p027
-- 노래는 자신 없어요. 반주 넘기는 건 도울게요. #id:d4p028
+- 노래는 자신 없어요. 악보 넘기는 건 도울게요. #id:d4p028
 	set {reality_anchor} += 4
 	set {affection_arthur} += 2
 	do GameState.advance_time(10)
@@ -111,7 +111,7 @@ char_arthur (despair): …보셨군요. 이 가면 아래에는, 그리다 만 �
 	char_arthur (tender): 비워 두지도, 지우지도 않고. 기다리는 쪽에 꽃을 놓아 주는군요. 당신은. #id:d4p056
 if {affection_arthur} >= 30:
 	char_arthur (tender): …나의 뮤즈. #id:d4p057
-	이번엔 확실히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
+	분명히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -246,7 +246,7 @@ leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
 아침. 0번 연회장 로비에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
-〈앨리〉 완성되면 들려준다며. 〈앨리〉 …야. #id:d4e023
+〈앨리〉 아침 같이 먹기로 했잖아. 〈앨리〉 …야. #id:d4e023
 — BAD END · 내일을 잃다 #id:d4e024
 do GameState.record_ending("day4_phantom:ending_dawn")
 [end_timeline]

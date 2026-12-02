@@ -133,16 +133,16 @@ char_owner: …보셨군요. 저는 이렇습니다. 얼굴이 없습니다. 당
 @en …So you've seen. This is what I am. I have no face. Only windows that reflect you. If you disappear, I'm an empty window with nothing to show.
 @ja ……ご覧になりましたね。私はこうなのです。顔がない。あなたを映す窓があるだけです。あなたが消えれば、私は何も映さない空っぽの窓になる。
 do GameState.advance_time(40)
-- 그 창들, 저를 보고 있지 않아요. 아무도 당신을 안 보고 있어요. #id:d6w033
-@en Those windows—none of me in them is looking at you. No one is looking at you.
-@ja その窓たち、私を見てないです。誰もあなたを見てない。
+- 그 창 속의 저는, 아무도 당신을 안 보고 있어요. #id:d6w033
+@en None of the me in those windows is looking at you.
+@ja その窓の中の私は、誰もあなたを見てないです。
 	set {reality_anchor} += 4
 	char_owner: ……. #id:d6w034
 	@en ……
 	@ja ……
-	char_owner: 그렇습니다. 12년 동안, 당신은 한 번도 이쪽을 보지 않았습니다. 그게 당연하지요. 저는 몰래 보았으니까. #id:d6w035
+	char_owner: 그렇습니다. 12년 동안, 당신은 한 번도 이쪽을 보지 않으셨습니다. 그게 당연하지요. 저는 몰래 보았으니까. #id:d6w035
 	@en That's right. In twelve years, you never once looked this way. Naturally. I was watching in secret.
-	@ja そうです。十二年間、あなたは一度もこちらを見なかった。当然です。私は隠れて見ていたのですから。
+	@ja そうです。十二年間、あなたは一度もこちらをご覧にならなかった。当然です。私は隠れて見ていたのですから。
 - (못 본 척 고개를 돌린다.) #id:d6w036
 @en (Look away and pretend not to see.)
 @ja （見なかったふりをして顔を背ける。）
@@ -168,12 +168,12 @@ do GameState.advance_time(40)
 	얼굴의 창들 중 하나에, 처음으로 그를 올려다보는 내가 비쳤다. 지금의 나. 그가 그 창을, 손으로 가렸다. 떨리는 흰 장갑으로. #id:d6w042
 	@en In one of the windows of his face, for the first time, I was reflected looking up at him. The me of now. He covered that window with his hand. With a trembling white glove.
 	@ja 顔の窓のひとつに、初めて彼を見上げる私が映った。今の私が。彼はその窓を手で覆った。震える白い手袋で。
-- 오너 님. 그렇게 부를게요. #id:d6w043
+- 오너님. 그렇게 부를게요. #id:d6w043
 @en Owner. I'll call you that.
 @ja オーナーさん。そう呼びます。
 	set {affection_owner} += 3
 	set {reality_anchor} += 1
-	char_owner: …그녀도 그렇게 불렀습니다. 오너 님. 모녀가 같은 이름으로. 그것도, 나쁘지 않습니다. #id:d6w044
+	char_owner: …그녀도 그렇게 불렀습니다. 오너님. 모녀가 같은 이름으로. 그것도, 나쁘지 않습니다. #id:d6w044
 	@en …She called me that too. Owner. Mother and daughter, the same name. That's not bad either.
 	@ja ……彼女もそう呼びました。オーナーさん。母娘が同じ名で。それも、悪くありません。
 do GameState.advance_time(60)

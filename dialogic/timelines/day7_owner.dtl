@@ -43,11 +43,11 @@ char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을
 leave char_manager [animation="fade out down" length="0.5"]
 do Sound.sfx("phone_ring")
 프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7w017
-char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7w018
+char_owner: [i]{mc_name} 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7w018
 char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 제 곁에. 그리고, 어머님 곁에.[/i] #id:d7w019
 - 엄마를 그림으로 만든 건 당신이죠. #id:d7w020
 	set {reality_anchor} += 3
-	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7w021
+	char_owner: [i]…네, {mc_name} 님. 그날 종을 명한 것은 저였습니다. 다만 저는 아무도 그리지 않습니다. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7w021
 - …생각해 볼게요. #id:d7w022
 	set {encroachment} += 3
 	char_owner: [i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i] #id:d7w023
@@ -83,9 +83,9 @@ else:
 	char_owner: 앞에서…. 12년 동안 몰래 보던 자에게, 잔인하시군요. #id:d7w038
 	char_owner: …그래도 해 보겠습니다. 처음으로. #id:d7w039
 do GameState.advance_time(60)
-우리는 마지막 청소를 했다. 서재의 서랍을 하나씩 열어, 12년 치 물건들을 꺼내 상자에 담았다. 한 짝뿐인 장갑, 크레용, 버스 카드, 반쯤 탄 편지. 주인에게 돌려줄 것들. #id:d7w040
+우리는 마지막 청소를 했다. 서재의 서랍을 하나씩 열어, 12년 치 물건들을 꺼내 상자에 담았다. 크레용, 버스 카드, 끊어진 머리끈. 주인에게 돌려줄 것들. #id:d7w040
 char_owner: 그녀의 얘기를, 마저 해 드리겠습니다. 마지막 출근 날, 그녀가 프런트에 대고 이렇게 말했습니다. #id:d7w041
-char_owner: 오너 님도 언젠가 아침을 보세요. 우리 애가 그러는데, 아침에는 그림자가 엄청 길대요. 그림자 없는 분한테는 좀 부럽겠죠. …웃으면서. #id:d7w042
+char_owner: 오너님도 언젠가 아침을 보세요. 우리 애가 그러는데, 아침에는 그림자가 엄청 길대요. 그림자 없는 분한테는 좀 부럽겠죠. …웃으면서. #id:d7w042
 - 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7w043
 	set {reality_anchor} += 3
 	set {affection_owner} += 2
@@ -96,7 +96,7 @@ char_owner: 오너 님도 언젠가 아침을 보세요. 우리 애가 그러는
 	set {encroachment} += 3
 	char_owner: 7시에 일어나는 아이가 있었으니까요. 아침을 아는 사람은, 밤을 무서워하지 않습니다. 언젠가 끝나는 걸 아니까. #id:d7w047
 do GameState.advance_time(60)
-char_owner: {mc_name} 님. 이제 거의 6시입니다. 이번엔 제가 여쭙겠습니다. 12년 동안, 창 너머에서만 묻던 것을. #id:d7w048
+char_owner: {mc_name} 님. 마지막 밤도, 어느새 깊어졌습니다. 이번엔 제가 여쭙겠습니다. 12년 동안, 창 너머에서만 묻던 것을. #id:d7w048
 char_owner: 아침이 오면, 당신은 어디에 계시겠습니까. #id:d7w049
 do GameState.advance_time(210)
 do Sound.sfx("heartbeat")
@@ -120,7 +120,7 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
 do Sound.bgm("clocktower", 1.5)
-char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 그것이 저라는 것의 규칙입니다. #id:d7wt001
+char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 머무르고 싶다는 마음이 그림이 되듯이, 그것이 저라는 것의 규칙입니다. #id:d7wt001
 ‘머무르고 싶다는 마음이 그림이 된다고 했잖아요. 그럼 머물러 달라는 마음은요? 저는 당신이 아침에도 있었으면 좋겠어요. 그 마음이 뭐가 되는지, 보러 가요.’ #id:d7wt002
 char_owner: ……. #id:d7wt003
 그가 서재의 창을 하나씩 열었다. 마지막 남은 검은 천까지 걷어 냈다. 호텔 전체의 창문이, 동시에 아침 쪽으로 돌아섰다. #id:d7wt004

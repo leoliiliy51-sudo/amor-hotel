@@ -163,9 +163,9 @@ else:
 	@en …But that's fine. With just one, I can listen to the very end.
 	@ja ……それでも、いいのです。一曲なら、最後まで聴けますから。
 do GameState.advance_time(60)
-우리는 마지막 청소를 했다. 객석의 그을음을 닦고, 1열 A석의 장미를 갈고, 마지막 건반 위의 먼지를 털었다. #id:d7p040
-@en We did the last cleaning. We wiped the soot from the seats, changed the rose on Row 1, Seat A, and dusted the final key.
-@ja 私たちは最後の掃除をした。客席の煤を拭き、一列A席の薔薇を替え、最後の鍵盤の埃を払った。
+우리는 마지막 청소를 했다. 객석을 닦고, 1열 A석에 새 장미를 놓고, 마지막 건반 위의 먼지를 털었다. #id:d7p040
+@en We did the last cleaning. We wiped down the seats, laid a fresh rose on Row 1, Seat A, and dusted the final key.
+@ja 私たちは最後の掃除をした。客席を拭き、一列A席に新しい薔薇を置き、最後の鍵盤の埃を払った。
 char_arthur (melancholy): 그분 이야기를, 마저 해 드리겠습니다. 마지막 날 밤, 그분이 이 건반 앞에서 이렇게 말했습니다. #id:d7p041
 @en Let me finish telling you about her. On her last night, she said this, here at these keys.
 @ja あの方の話を、最後までいたしましょう。最後の夜、あの方はこの鍵盤の前でこうおっしゃいました。

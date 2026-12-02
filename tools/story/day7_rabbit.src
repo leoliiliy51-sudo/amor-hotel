@@ -168,9 +168,9 @@ else:
 	@en …That's fine, though. With just one, it'll stay warm to the end.
 	@ja ……でも、いいですよ。一杯なら、最後まで温かいから。
 do GameState.advance_time(60)
-우리는 마지막 청소를 했다. 시계 유리를 닦고, 톱니바퀴의 먼지를 털고, 창틀의 찻잔 자국 옆에 세워 둔 엽서를 바로 세웠다. #id:d7r040
-@en We did the last cleaning. We wiped the clock glass, dusted the gears, and straightened the postcard standing beside the tea ring on the sill.
-@ja 私たちは最後の掃除をした。時計のガラスを拭き、歯車の埃を払い、窓枠のカップの跡の隣に立てた葉書をまっすぐにした。
+우리는 마지막 청소를 했다. 시계 유리를 닦고, 톱니바퀴의 먼지를 털고, 끊어졌던 종 줄을 단단히 묶었다. #id:d7r040
+@en We did the last cleaning. We wiped the clock glass, dusted the gears, and tied the once-severed bell rope firmly together.
+@ja 私たちは最後の掃除をした。時計のガラスを拭き、歯車の埃を払い、一度切れた鐘の綱をしっかりと結んだ。
 char_rabbit (sweet): 그분 얘기, 마저 해 드릴게요. 마지막 날 밤, 그분이 이 창가에서 그랬어요. #id:d7r041
 @en Let me finish telling you about her. On her last night, she said this, right here at the window.
 @ja あの方の話、最後までしますね。最後の夜、あの方はこの窓辺でこう言ったんです。
@@ -250,13 +250,13 @@ char_rabbit (blush): …같이. 1분 늦지도, 일찍도 아니고. 정확히, 
 char_rabbit (sweet): 계약 해지예요. 종지기 엘리엇, 백 년 만에 퇴근합니다. #id:d7rt005
 @en Contract terminated. Elliot the bell-ringer, clocking out after a hundred years.
 @ja 契約解除です。鐘つきのエリオット、百年ぶりに退勤します。
-우리는 앞치마 끈이 감긴 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
-@en Together we gripped the rope wound with my apron strings. The second hand on his pocket watch crept toward twelve. 5:59 and 58 seconds. 59.
-@ja 私たちはエプロンの紐が巻かれた綱を一緒に握った。彼の懐中時計の秒針が十二に向かっていった。五時五十九分五十八秒。五十九秒。
+우리는 다시 이어진 종 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
+@en Together we gripped the mended bell rope. The second hand on his pocket watch crept toward twelve. 5:59 and 58 seconds. 59.
+@ja 私たちは、また繋がった鐘の綱を一緒に握った。彼の懐中時計の秒針が十二に向かっていった。五時五十九分五十八秒。五十九秒。
 do ScreenFX.bell(6)
-댕——. 정각. 19년 만에, 아니 백 년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
-@en Dong——. On the hour. For the first time in nineteen years—no, in a hundred—the bell rang right on time, and the sound spread into every corner of the hotel.
-@ja ゴーン——。定刻。十九年ぶりに、いや百年ぶりに初めて時間どおりに鳴った鐘の音が、ホテルの隅々まで広がった。
+댕——. 정각. 19년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
+@en Dong——. On the hour. For the first time in nineteen years, the bell rang right on time, and the sound spread into every corner of the hotel.
+@ja ゴーン——。定刻。十九年ぶりに時間どおりに鳴った鐘の音が、ホテルの隅々まで広がった。
 do Sound.sfx("dawn_flash")
 do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_rabbit [animation="fade out" length="0.5"]
@@ -273,9 +273,9 @@ do Sound.bgm("morning", 2.0)
 @en I waved. The ribbon pin swayed a little in my hair.
 @ja 私は手を振った。リボンのピンが髪で小さく揺れた。
 join char_manager (surprised) center [animation="fade in" length="0.5"]
-char_manager (surprised): …정각이었다. 그 녀석 종이. 내 평생 처음 듣는다. #id:d7rt011
-@en …It was on the hour. His bell. First time I've heard it in my life.
-@ja ……定刻だった。あいつの鐘が。生まれて初めて聞いた。
+char_manager (surprised): …정각이었다. 그 녀석 종이. 19년 만이다. #id:d7rt011
+@en …It was on the hour. His bell. First time in nineteen years.
+@ja ……定刻だった。あいつの鐘が。十九年ぶりだ。
 char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7rt012
 @en Go. Both of you. Don't be late.
 @ja 行け。ふたりとも。遅刻するなよ。
@@ -398,9 +398,9 @@ char_rabbit (worried): 허니…? #id:d7rb001
 말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7rb002
 @en I tried to speak, but no voice came. My fingertips began to smell of paint. The wish to stay was just a little heavier than the wish to leave.
 @ja 何か言おうとしたのに、声が出なかった。指先から絵の具の匂いがした。残りたいという気持ちが、去りたいという気持ちより、ほんの少しだけ重かった。
-char_owner: [i]머무르고 싶다는 마음은, 그림이 됩니다. 말씀드렸지요, 앨리스 님.[/i] #id:d7rb003
-@en [i]The wish to stay becomes a painting. I did tell you, Miss Alice.[/i]
-@ja [i]留まりたいという心は、絵になります。申し上げましたでしょう、アリス様。[/i]
+char_owner: [i]머무르고 싶다는 마음은 그림이 됩니다, 앨리스 님. 어머님처럼.[/i] #id:d7rb003
+@en [i]The wish to stay becomes a painting, Miss Alice. Just like your mother.[/i]
+@ja [i]留まりたいという心は、絵になるのです、アリス様。母君と同じように。[/i]
 do Sound.sfx("glitch")
 do ScreenFX.glitch(1.0, 1.4)
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)

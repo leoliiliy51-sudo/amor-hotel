@@ -124,7 +124,7 @@ char_jester (grin): 부탁이 하나 있어. 아가씨 얼굴에 분장 좀 해 
 	do GameState.advance_time(10)
 	차가운 붓끝이 입꼬리를 따라 올라갔다. 그가 숨을 참고 있는 게 느껴졌다. 거울 속의 나는, 웃고 있었다. 내가 웃은 게 아닌데. #id:d4j063
 	char_jester (gentle): …예쁘다. 영원히 이 얼굴이면 좋겠다. #id:d4j064
-- 제 얼굴은 제가 정해요. 그건 첫날부터 그랬잖아요. #id:d4j065
+- 제 얼굴은 제가 정해요. 그건 처음부터 그랬잖아요. #id:d4j065
 	set {reality_anchor} += 4
 	set {affection_jester} += 2
 	do GameState.advance_time(5)
@@ -192,7 +192,7 @@ label ending_return
 do Sound.bgm("lobby_night")
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
-char_manager (harpy_wings): 왔냐. 얼굴에 분장 자국이 남았네. …웃었냐? #id:d4je001
+char_manager (harpy_wings): 왔냐. 입꼬리가 올라가 있네. …웃었냐? #id:d4je001
 char_manager (serious): 그 녀석이 네 이름을 궁금해하기 시작했으면, 하나만 지켜. 여기서 이름을 묻는 놈한테는, 명찰을 보여 줘. #id:d4je002
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
@@ -231,7 +231,7 @@ do ScreenFX.bell(5)
 다섯 번째 종을, 객석의 단 하나뿐인 의자에서 들었다. 여섯 번째 종은 박수 소리에 묻혀 들리지 않았다. #id:d4je020
 do Sound.sfx("glitch")
 do ScreenFX.glitch(1.0, 1.4)
-무대 위에서 그가 인사했다. 나는 웃는 분장을 한 채로, 일어서지 못했다. 막은 내려가지 않았다. #id:d4je021
+무대 위에서 그가 인사했다. 나는 어느새 웃는 분장을 한 채로, 일어서지 못했다. 막은 내려가지 않았다. #id:d4je021
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
@@ -246,12 +246,12 @@ label morning
 leave --All-- [animation="fade out" length="0.6"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
-첫차 창문에 비친 얼굴에, 입꼬리를 따라 붉은 분장 자국이 아주 조금 남아 있었다. 손등으로 문질렀다. 잘 지워지지 않았다. #id:d4jm001
+첫차 창문에 비친 얼굴을 한참 봤다. 입꼬리가 아주 조금 올라가 있었다. 손등으로 눌러 보았다. 잘 내려가지 않았다. #id:d4jm001
 if {night4.stain} == 2:
 	주머니에 립스틱이 들어 있었다. 뚜껑에 크레용으로 적혀 있었다. ‘눈물 그리는 용. 아가씨 거.’ #id:d4jm002
 else:
 	주머니에 조커 카드가 한 장 더 들어 있었다. 뒷면에 크레용으로. ‘이름 후보 4번, 5번, 6번 탈락! 내일 또!’ #id:d4jm003
 〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시. #id:d4jm004
-편의점 앞 벤치. 앨리가 샌드위치를 내밀다 말고 내 얼굴을 빤히 봤다. ‘너 입가에 뭐 묻었어. 립스틱? 웃는 모양으로?’ 나는 대답 대신, 아주 조금 입꼬리를 올려 보았다. 내가 정한 만큼만. #id:d4jm005
+편의점 앞 벤치. 앨리가 샌드위치를 내밀다 말고 내 얼굴을 빤히 봤다. ‘너 입꼬리 왜 그래. 웃는 것도 아니고, 안 웃는 것도 아니고.’ 나는 대답 대신, 아주 조금 입꼬리를 올려 보았다. 내가 정한 만큼만. #id:d4jm005
 — 넷째 밤, 끝. #id:d4jm006
 jump day5_jester/

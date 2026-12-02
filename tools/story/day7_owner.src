@@ -77,9 +77,9 @@ do Sound.sfx("phone_ring")
 프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7w017
 @en The old phone at the front desk rang. I knew who it was before I picked up.
 @ja フロントの古い電話が鳴った。取る前から誰だかわかった。
-char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7w018
-@en [i]Miss Alice. It is the last night. Thank you for your hard work this week.[/i]
-@ja [i]アリス様。最後の夜でございます。一週間、お疲れさまでした。[/i]
+char_owner: [i]{mc_name} 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7w018
+@en [i]Miss {mc_name}. It is the last night. Thank you for your hard work this week.[/i]
+@ja [i]{mc_name}様。最後の夜でございます。一週間、お疲れさまでした。[/i]
 char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 제 곁에. 그리고, 어머님 곁에.[/i] #id:d7w019
 @en [i]If you wish, you may stay past six. Beside me. And beside your mother.[/i]
 @ja [i]お望みでしたら、六時を過ぎてもお留まりいただけます。私のそばに。そして、母君のおそばに。[/i]
@@ -87,9 +87,9 @@ char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 
 @en You're the one who turned my mother into a painting.
 @ja 母を絵にしたのは、あなたですよね。
 	set {reality_anchor} += 3
-	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7w021
-	@en [i]I paint no one, Miss Alice. The wish to stay simply becomes a painting.[/i]
-	@ja [i]私は誰も描きません、アリス様。留まりたいという心が、絵になるだけです。[/i]
+	char_owner: [i]…네, {mc_name} 님. 그날 종을 명한 것은 저였습니다. 다만 저는 아무도 그리지 않습니다. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7w021
+	@en [i]…Yes, Miss {mc_name}. It was I who ordered the bell that day. But I paint no one. The wish to stay simply becomes a painting.[/i]
+	@ja [i]……はい、{mc_name}様。あの日の鐘を命じたのは私です。ただ、私は誰も描きません。留まりたいという心が、絵になるだけです。[/i]
 - …생각해 볼게요. #id:d7w022
 @en …I'll think about it.
 @ja ……考えておきます。
@@ -161,13 +161,13 @@ else:
 	@en …But I'll try. For the first time.
 	@ja ……それでも、やってみましょう。初めて。
 do GameState.advance_time(60)
-우리는 마지막 청소를 했다. 서재의 서랍을 하나씩 열어, 12년 치 물건들을 꺼내 상자에 담았다. 한 짝뿐인 장갑, 크레용, 버스 카드, 반쯤 탄 편지. 주인에게 돌려줄 것들. #id:d7w040
-@en We did the last cleaning. We opened the study's drawers one by one and packed twelve years of things into a box. A single mitten, a crayon, a bus card, a half-burned letter. Things to return to their owner.
-@ja 私たちは最後の掃除をした。書斎の引き出しをひとつずつ開け、十二年分の品々を箱に詰めた。片方だけの手袋、クレヨン、バスのカード、半分焼けた手紙。持ち主に返すものたち。
+우리는 마지막 청소를 했다. 서재의 서랍을 하나씩 열어, 12년 치 물건들을 꺼내 상자에 담았다. 크레용, 버스 카드, 끊어진 머리끈. 주인에게 돌려줄 것들. #id:d7w040
+@en We did the last cleaning. We opened the study's drawers one by one and packed twelve years of things into a box. A crayon, a bus card, a snapped hair tie. Things to return to their owner.
+@ja 私たちは最後の掃除をした。書斎の引き出しをひとつずつ開け、十二年分の品々を箱に詰めた。クレヨン、バスのカード、切れた髪ゴム。持ち主に返すものたち。
 char_owner: 그녀의 얘기를, 마저 해 드리겠습니다. 마지막 출근 날, 그녀가 프런트에 대고 이렇게 말했습니다. #id:d7w041
 @en Let me finish telling you about her. On her last day of work, she said this to the front desk.
 @ja 彼女のお話を、最後までいたしましょう。最後の出勤の日、彼女はフロントに向かってこう言いました。
-char_owner: 오너 님도 언젠가 아침을 보세요. 우리 애가 그러는데, 아침에는 그림자가 엄청 길대요. 그림자 없는 분한테는 좀 부럽겠죠. …웃으면서. #id:d7w042
+char_owner: 오너님도 언젠가 아침을 보세요. 우리 애가 그러는데, 아침에는 그림자가 엄청 길대요. 그림자 없는 분한테는 좀 부럽겠죠. …웃으면서. #id:d7w042
 @en Someday you should see the morning too, Owner. My kid says shadows get really long in the morning. Must make someone without a shadow a little jealous. …She said it laughing.
 @ja オーナーさんもいつか朝を見てくださいね。うちの子が言うには、朝は影がすごく長いんですって。影のない方にはちょっとうらやましいかしら。……笑いながら。
 - 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7w043
@@ -190,9 +190,9 @@ char_owner: 오너 님도 언젠가 아침을 보세요. 우리 애가 그러는
 	@en Because there was a child who woke at seven. People who know the morning aren't afraid of the night. They know it will end someday.
 	@ja 七時に起きる子がいたからです。朝を知る人は、夜を怖がりません。いつか終わると知っているから。
 do GameState.advance_time(60)
-char_owner: {mc_name} 님. 이제 거의 6시입니다. 이번엔 제가 여쭙겠습니다. 12년 동안, 창 너머에서만 묻던 것을. #id:d7w048
-@en Miss {mc_name}. It's almost six. This time I'll ask. Something I've only ever asked from beyond the glass, for twelve years.
-@ja {mc_name}様。もうすぐ六時です。今度は私がお尋ねします。十二年、窓の向こうからしか尋ねられなかったことを。
+char_owner: {mc_name} 님. 마지막 밤도, 어느새 깊어졌습니다. 이번엔 제가 여쭙겠습니다. 12년 동안, 창 너머에서만 묻던 것을. #id:d7w048
+@en Miss {mc_name}. The last night has already grown deep. This time I'll ask. Something I've only ever asked from beyond the glass, for twelve years.
+@ja {mc_name}様。最後の夜も、いつの間にか更けてまいりました。今度は私がお尋ねします。十二年、窓の向こうからしか尋ねられなかったことを。
 char_owner: 아침이 오면, 당신은 어디에 계시겠습니까. #id:d7w049
 @en When morning comes, where will you be?
 @ja 朝が来たら、あなたはどこにいらっしゃいますか。
@@ -226,9 +226,9 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
 do Sound.bgm("clocktower", 1.5)
-char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 그것이 저라는 것의 규칙입니다. #id:d7wt001
-@en Into the morning, together…. When morning comes, I vanish. That is the rule of what I am.
-@ja 一緒に、朝へ……。朝が来れば、私は消えます。それが私というものの規則です。
+char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 머무르고 싶다는 마음이 그림이 되듯이, 그것이 저라는 것의 규칙입니다. #id:d7wt001
+@en Into the morning, together…. When morning comes, I vanish. Just as the wish to stay becomes a painting, that is the rule of what I am.
+@ja 一緒に、朝へ……。朝が来れば、私は消えます。留まりたいという心が絵になるように、それが私というものの規則です。
 ‘머무르고 싶다는 마음이 그림이 된다고 했잖아요. 그럼 머물러 달라는 마음은요? 저는 당신이 아침에도 있었으면 좋겠어요. 그 마음이 뭐가 되는지, 보러 가요.’ #id:d7wt002
 @en "You said the wish to stay becomes a painting. Then what about the wish for someone to stay? I want you to be there in the morning too. Let's go see what that wish becomes."
 @ja 「留まりたいという心が絵になるって言いましたよね。じゃあ、留まってほしいという心は？私は、あなたに朝にもいてほしい。その心が何になるのか、見に行きましょう」

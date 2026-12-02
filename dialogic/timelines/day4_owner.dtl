@@ -15,10 +15,10 @@ do Sound.bgm("reality", 2.0)
 do Sound.sfx("phone_buzz")
 〈은행〉 상환일이 이틀 남았습니다. #id:d4w003
 〈앨리〉 야 아까 편의점 앞에서 너 봤는데 뒤에 엄청 키 큰 사람 있었지? 일행이야? 사진 찍었는데 너밖에 안 나와. 뭐임 #id:d4w004
-- 〈나〉 …일하는 곳 사장님일 거야. 아마. #id:d4w005
+- 〈나〉 …일하는 곳 오너일 거야. 아마. #id:d4w005
 	set {affection_owner} += 2
 	set {encroachment} += 1
-	〈앨리〉 사장님이 낮에 직원을 따라다녀? 그거 신고해야 되는 거 아님? 〈앨리〉 …농담 아니고 조심해. #id:d4w006
+	〈앨리〉 오너가 낮에 직원을 따라다녀? 그거 신고해야 되는 거 아님? 〈앨리〉 …농담 아니고 조심해. #id:d4w006
 - 〈나〉 아무도 없었어. 잘못 봤겠지. #id:d4w007
 	set {reality_anchor} += 2
 	〈앨리〉 그래? 그럼 다행이고. 무슨 일 있으면 바로 전화해. 진짜로. #id:d4w008
@@ -29,7 +29,7 @@ do Sound.sfx("phone_buzz")
 do Sound.bgm("lobby_night")
 join char_manager (surprised) center [animation="fade in up" length="0.6"]
 char_manager (surprised): …너, 어제 검은 열쇠 골랐냐. #id:d4w011
-char_manager (serious): 그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일한 동안, 그 방에 들어간 앨리스는 하나도 없었다. #id:d4w012
+char_manager (serious): 그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일해 온 동안, 그 방에 들어간 앨리스는 하나도 없었다. #id:d4w012
 char_manager (worried): 그 사람이 왜 널 이 호텔로 불렀는지, 이제 알겠다. 시급 두 배짜리 구인 광고, 네 집 우편함에만 들어갔었지. #id:d4w013
 - …저를 일부러 부른 거예요? #id:d4w014
 	set {reality_anchor} += 3
@@ -74,7 +74,7 @@ char_owner: [i]수칙 3. 손님이 권하는 음식은 한 입까지만. — 그
 char_owner: [i]수칙 1. 6시 종이 울리기 전에 반드시 로비로. — 그 아이는 아침에 혼자 남겨지는 걸 제일 무서워한다.[/i] #id:d4w035
 수칙서는 처음부터, 나 하나를 위해 쓰여 있었다. #id:d4w036
 do GameState.advance_time(40)
-맨 위 서랍. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다. #id:d4w037
+위쪽 서랍 하나. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다. #id:d4w037
 ‘…누가 나 좀 봐 줬으면 좋겠다.’ 그 뒤는 타서 없었다. #id:d4w038
 작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 열일곱 서랍의 얼룩. #id:d4w039
 char_owner: …그 서랍은, 열지 않으셨으면 했습니다. #id:d4w040
@@ -86,7 +86,7 @@ do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
 do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
 do Sound.bgm("clocktower", 1.5)
 char_owner: …보셨습니까. 당신이 봐 달라고 하셨습니다. 그래서 보았습니다. 그것뿐입니다. #id:d4w044
-char_owner: 그 편지는 아무에게도 부치지 않았지요. 그래서 제가 받기로 했습니다. 수신인 없는 편지는, 보는 사람이 받는 것이니까. #id:d4w045
+char_owner: 그 편지는 아무에게도 부치지 않으셨지요. 그래서 제가 받기로 했습니다. 수신인 없는 편지는, 보는 사람이 받는 것이니까. #id:d4w045
 얼룩을 어떻게 할까. #id:d4w046
 - 지운다. #id:d4w047
 	set {night4.stain} = 1
@@ -118,7 +118,7 @@ if {encroachment} >= 30:
 	do Sound.bgm("clocktower", 1.5)
 	그가 서랍 하나를 조용히 닫았다. 평소와 똑같이 정중한 몸짓으로. 방금 그 목소리가 서랍 닫히는 소리였던 것처럼. #id:d4w061
 do GameState.advance_time(40)
-char_owner: 제안이 하나 있습니다. 당신의 대출, 제가 전부 갚아 드리지요. 아버지께서 남기신 것까지. #id:d4w062
+char_owner: 제안이 하나 있습니다. 당신의 빚, 제가 전부 갚아 드리지요. 아버지께서 남기고 떠나신 그 대출 말입니다. #id:d4w062
 char_owner: 대신, 이 호텔에 머무르십시오. 바깥의 아침은 당신에게 빚만 남겼습니다. 여기에는 빚이 없습니다. 아침도 없지만. #id:d4w063
 - 거절할게요. 제 빚은 제가 갚아요. #id:d4w064
 	set {reality_anchor} += 5

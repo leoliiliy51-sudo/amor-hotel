@@ -23,12 +23,12 @@ do Sound.sfx("phone_buzz")
 〈앨리〉 야 아까 편의점 앞에서 너 봤는데 뒤에 엄청 키 큰 사람 있었지? 일행이야? 사진 찍었는데 너밖에 안 나와. 뭐임 #id:d4w004
 @en 〈Ally〉 hey I saw you outside the store earlier, there was a super tall guy behind you right? is he with you? I took a pic but only you showed up. wtf
 @ja 〈アリー〉 ねえさっきコンビニの前であんた見たけど、後ろにめっちゃ背の高い人いたよね？連れ？写真撮ったらあんたしか写ってない。なにこれ
-- 〈나〉 …일하는 곳 사장님일 거야. 아마. #id:d4w005
+- 〈나〉 …일하는 곳 오너일 거야. 아마. #id:d4w005
 @en 〈Me〉 …probably the owner from work. I think.
 @ja 〈私〉 ……たぶん職場のオーナーだと思う。たぶん。
 	set {affection_owner} += 2
 	set {encroachment} += 1
-	〈앨리〉 사장님이 낮에 직원을 따라다녀? 그거 신고해야 되는 거 아님? 〈앨리〉 …농담 아니고 조심해. #id:d4w006
+	〈앨리〉 오너가 낮에 직원을 따라다녀? 그거 신고해야 되는 거 아님? 〈앨리〉 …농담 아니고 조심해. #id:d4w006
 	@en 〈Ally〉 the owner follows his employees around in the daytime? isn't that report-to-the-police territory? 〈Ally〉 …not joking. be careful.
 	@ja 〈アリー〉 オーナーが昼間に従業員つけ回してんの？それ通報案件じゃない？ 〈アリー〉 ……冗談じゃなくて、気をつけて。
 - 〈나〉 아무도 없었어. 잘못 봤겠지. #id:d4w007
@@ -51,7 +51,7 @@ join char_manager (surprised) center [animation="fade in up" length="0.6"]
 char_manager (surprised): …너, 어제 검은 열쇠 골랐냐. #id:d4w011
 @en …You picked the black key yesterday, didn't you.
 @ja ……お前、昨日黒い鍵を選んだのか。
-char_manager (serious): 그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일한 동안, 그 방에 들어간 앨리스는 하나도 없었다. #id:d4w012
+char_manager (serious): 그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일해 온 동안, 그 방에 들어간 앨리스는 하나도 없었다. #id:d4w012
 @en That's not a key. It's an invitation. The owner isn't a guest. He's the hotel itself. In all my years here, not one Alice has ever gone into that room.
 @ja あれは鍵じゃない、招待状だ。オーナーは客じゃない。このホテルそのものだ。俺がここで働いてきたあいだ、あの部屋に入ったアリスはひとりもいなかった。
 char_manager (worried): 그 사람이 왜 널 이 호텔로 불렀는지, 이제 알겠다. 시급 두 배짜리 구인 광고, 네 집 우편함에만 들어갔었지. #id:d4w013
@@ -146,9 +146,9 @@ char_owner: [i]수칙 1. 6시 종이 울리기 전에 반드시 로비로. — �
 @en The rulebook had been written, from the very start, for me alone.
 @ja 規則書は最初から、私ひとりのために書かれていた。
 do GameState.advance_time(40)
-맨 위 서랍. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다. #id:d4w037
-@en The top drawer. Age 17. When I opened it, the bottom of the drawer was black. Soot. On top of it, a half-burned sheet of paper. In my handwriting at seventeen.
-@ja いちばん上の引き出し。十七歳。開けると、引き出しの底が真っ黒だった。煤。その上に半分焼けた紙が一枚。十七歳の私の字だった。
+위쪽 서랍 하나. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다. #id:d4w037
+@en A drawer near the top. Age 17. When I opened it, the bottom of the drawer was black. Soot. On top of it, a half-burned sheet of paper. In my handwriting at seventeen.
+@ja 上のほうの引き出しのひとつ。十七歳。開けると、引き出しの底が真っ黒だった。煤。その上に半分焼けた紙が一枚。十七歳の私の字だった。
 ‘…누가 나 좀 봐 줬으면 좋겠다.’ 그 뒤는 타서 없었다. #id:d4w038
 @en "…I wish someone would look at me." The rest had burned away.
 @ja 「……誰か、私を見てくれたらいいのに」その先は焼けてなかった。
@@ -174,9 +174,9 @@ do Sound.bgm("clocktower", 1.5)
 char_owner: …보셨습니까. 당신이 봐 달라고 하셨습니다. 그래서 보았습니다. 그것뿐입니다. #id:d4w044
 @en …So you've seen. You asked for someone to look at you. So I looked. That is all.
 @ja ……ご覧になりましたか。あなたが、見てほしいとおっしゃった。ですから見ました。それだけです。
-char_owner: 그 편지는 아무에게도 부치지 않았지요. 그래서 제가 받기로 했습니다. 수신인 없는 편지는, 보는 사람이 받는 것이니까. #id:d4w045
+char_owner: 그 편지는 아무에게도 부치지 않으셨지요. 그래서 제가 받기로 했습니다. 수신인 없는 편지는, 보는 사람이 받는 것이니까. #id:d4w045
 @en You never sent that letter to anyone. So I decided to receive it. A letter with no addressee belongs to whoever is watching.
-@ja あの手紙は、誰にも出さなかった。ですから私が受け取ることにしたのです。宛名のない手紙は、見ている者が受け取るものですから。
+@ja あの手紙は、誰にもお出しにならなかった。ですから私が受け取ることにしたのです。宛名のない手紙は、見ている者が受け取るものですから。
 얼룩을 어떻게 할까. #id:d4w046
 @en What to do with the stain?
 @ja 染みをどうしよう。
@@ -240,9 +240,9 @@ if {encroachment} >= 30:
 	@en He quietly closed a drawer, with his usual courteous movement. As if that voice had only been the sound of a drawer closing.
 	@ja 彼が引き出しをひとつ静かに閉めた。いつもと同じ丁寧な所作で。今の声が、引き出しの閉まる音だったかのように。
 do GameState.advance_time(40)
-char_owner: 제안이 하나 있습니다. 당신의 대출, 제가 전부 갚아 드리지요. 아버지께서 남기신 것까지. #id:d4w062
-@en I have a proposal. Your loan—I'll pay all of it off. Even what your father left you.
-@ja ひとつご提案がございます。あなたのローン、私がすべてお返しいたしましょう。お父上が残されたものまで。
+char_owner: 제안이 하나 있습니다. 당신의 빚, 제가 전부 갚아 드리지요. 아버지께서 남기고 떠나신 그 대출 말입니다. #id:d4w062
+@en I have a proposal. Your debt—I'll pay all of it off. The loan your father left behind when he went away.
+@ja ひとつご提案がございます。あなたの借金、私がすべてお返しいたしましょう。お父上が残していかれた、あのローンを。
 char_owner: 대신, 이 호텔에 머무르십시오. 바깥의 아침은 당신에게 빚만 남겼습니다. 여기에는 빚이 없습니다. 아침도 없지만. #id:d4w063
 @en In exchange, stay in this hotel. The mornings outside have left you nothing but debt. There is no debt here. No morning, either.
 @ja その代わり、このホテルにお留まりください。外の朝は、あなたに借金しか残さなかった。ここには借金はございません。朝もございませんが。
@@ -396,7 +396,7 @@ do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)
 char_manager (harpy_wings): 창 보지 말고 손 내밀어, 꼬맹이! #id:d4we011
 @en Don't look at the window, give me your hand, kid!
-@ja 窓を見るな、手を出せ、ちび！
+@ja 窓を見るな、手を出せ、チビ！
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")

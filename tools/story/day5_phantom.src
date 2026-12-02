@@ -29,9 +29,9 @@ do Sound.bgm("reality", 2.0)
 @en Put it in my pocket.
 @ja ポケットに入れていく。
 	set {reality_anchor} += 3
-	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. #id:d5p007
-	@en Inside my apron pocket, the pin clicked softly with every step.
-	@ja ピンはエプロンのポケットの中で、歩くたびに小さくカチリと鳴った。
+	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. 주머니 밖으로 빨간 리본 끝이 조금 삐져나와 있었다. #id:d5p007
+	@en Inside my apron pocket, the pin clicked softly with every step. The tip of the red ribbon peeked out of the pocket.
+	@ja ピンはエプロンのポケットの中で、歩くたびに小さくカチリと鳴った。ポケットの口から、赤いリボンの端が少しのぞいていた。
 - 상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다. #id:d5p008
 @en Close the box and put it back. …Then take it out after all.
 @ja 箱を閉じてしまい込む。……けれど結局、取り出す。
@@ -53,9 +53,9 @@ do Sound.bgm("lobby_night")
 @en 11:40 p.m. As I was about to pass the Woman Who Watches the Door, I heard something drop behind me.
 @ja 夜十一時四十分。扉を見る女の前を通り過ぎようとしたとき、背後で何かが落ちる音がした。
 join char_manager (surprised) center [animation="fade in" length="0.4"]
-사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을. #id:d5p013
-@en The manager had dropped his ring of keys and was staring at the pin—in my hair, or in my hand if I'd pocketed it.
-@ja 支配人が鍵の束を取り落としたまま、私の髪のピンを見ていた。ポケットに入れてきたのなら、手に握ったそれを。
+사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 빨간 리본을 보고 있었다. #id:d5p013
+@en The manager had dropped his ring of keys and was staring at my red ribbon.
+@ja 支配人が鍵の束を取り落としたまま、私の赤いリボンを見ていた。
 char_manager (serious): …그 리본, 어디서 났냐. #id:d5p014
 @en …Where'd you get that ribbon?
 @ja ……そのリボン、どこで手に入れた。
@@ -134,9 +134,9 @@ do GameState.advance_time(20)
 @en Banquet Hall Zero was dark. Not a single candle—only the small lamp at the organ, lighting his back.
 @ja 〇番宴会場は暗かった。蝋燭ひとつなく、オルガンの前の小さな灯りだけが彼の背中を照らしていた。
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
-char_arthur (grace): 오셨군요, 나의— #id:d5p034
-@en You've come, my—
-@ja いらっしゃいましたか、私の——
+char_arthur (grace): 오셨군요, 아가— #id:d5p034
+@en You've come, my la—
+@ja いらっしゃいましたか、お嬢——
 char_arthur (surprised): ……. #id:d5p035
 @en ……
 @ja ……
@@ -170,9 +170,9 @@ char_arthur (despair): …그 리본을, 이 홀에서 다시 보게 될 줄은 
 	char_arthur (surprised): …예리하시군요. 네. 첫날 밤부터, 당신의 옆얼굴을 그릴 때마다 손이 이미 아는 선이었습니다. #id:d5p043
 	@en …Sharp of you. Yes. From the very first night, every time I drew your profile, my hand already knew the lines.
 	@ja ……鋭いですね。ええ。初日の夜から、あなたの横顔を描くたびに、手がもう知っている線でした。
-char_arthur (melancholy): 첫날, 당신이 불러 준 자장가. 기억하십니까. 저는 그 음을 19년 전에 들었습니다. #id:d5p044
-@en On the first night, the lullaby you hummed for me. Do you remember? I heard those notes nineteen years ago.
-@ja 初日、あなたが歌ってくれた子守唄。覚えていますか。私はその音を十九年前に聴いていたのです。
+char_arthur (melancholy): 당신이 이 홀에서 흥얼거리던 자장가. 저는 그 음을 19년 전에 들었습니다. #id:d5p044
+@en The lullaby you've hummed in this hall. I heard those notes nineteen years ago.
+@ja あなたがこのホールで口ずさんでいた子守唄。私はその音を十九年前に聴いていたのです。
 그 자장가를 어디서 배웠는지, 나는 몰랐다. 그냥 입에 붙어 있던 노래였다. 아주 어릴 때부터. #id:d5p045
 @en I didn't know where I'd learned that lullaby. It had just always been on my lips. Since I was very small.
 @ja あの子守唄をどこで覚えたのか、私は知らなかった。ただ、口に馴染んでいた歌だった。ずっと幼い頃から。
@@ -289,9 +289,9 @@ char_arthur (melancholy): 그분의 자장가, 끝까지 아십니까. 저는 �
 	@en …Yes. Always a half step flat. Which made that lullaby a pitch that existed nowhere else in the world. Like you.
 	@ja ……ええ。いつも半音ずつ低かった。だからあの子守唄は、世界にひとつだけの音程でした。あなたのように。
 if {affection_arthur} >= 30:
-	char_arthur (tender): 나의 뮤즈. …아니, 오늘은 이름으로 부르고 싶군요. 그분의 딸이 아니라, 당신으로. #id:d5p076
-	@en My muse. …No, tonight I want to call you by your name. Not as her daughter. As you.
-	@ja 私のミューズ。……いえ、今夜は名前で呼びたい。あの方の娘としてではなく、あなたとして。
+	char_arthur (tender): 나의 뮤즈. …아니, 오늘은 오너의 편지로만 알던 이름으로 부르고 싶군요. 그분의 딸이 아니라, 당신으로. #id:d5p076
+	@en My muse. …No, tonight I want to call you by the name I'd only known from the owner's letters. Not as her daughter. As you.
+	@ja 私のミューズ。……いえ、今夜はオーナーの手紙でしか知らなかった名前で呼びたい。あの方の娘としてではなく、あなたとして。
 	char_arthur (tender): {mc_name}. #id:d5p077
 	@en {mc_name}.
 	@ja {mc_name}。
@@ -388,9 +388,9 @@ do Sound.sfx("wings")
 char_manager (harpy_wings): …왔냐. 계단에서 안 멈췄지. #id:d5pe001
 @en …You made it. You didn't stop on the stairs.
 @ja ……来たか。階段で止まらなかったな。
-char_manager (worried): 그날 아침, 그 사람은 2분 늦게 계단에 나타났다. 나는 1분만 기다리면 되는 줄 알았지. …오늘은 네가 1분 일찍 왔다. #id:d5pe002
-@en That morning, she showed up on the stairs two minutes late. I thought I only had to wait one. …Today you came a minute early.
-@ja あの朝、あの人は二分遅れて階段に現れた。俺は一分待てばいいと思ってた。……今日はお前が一分早く来た。
+char_manager (worried): 그날 아침, 그 사람은 2분 늦게 계단에 나타났다. 나는 1분만 기다리면 되는 줄 알았지. …오늘은 네가 일찍 왔다. #id:d5pe002
+@en That morning, she showed up on the stairs two minutes late. I thought I only had to wait one. …Today you came early.
+@ja あの朝、あの人は二分遅れて階段に現れた。俺は一分待てばいいと思ってた。……今日はお前が早く来た。
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 지하에서, 자장가의 마지막 음이 종소리에 겹쳐 아주 작게 울렸다. #id:d5pe003
@@ -476,9 +476,9 @@ else:
 	그림 속 여자는 여전히 문만 보고 있었다. 노래는 문에 닿지 않았다. #id:d5pm004
 	@en The woman in the painting was still only watching the door. The song didn't reach it.
 	@ja 絵の中の女は、相変わらず扉だけを見ていた。歌は扉に届かなかった。
-6시 59분. 앨리가 내 머리의 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 오늘은 그 자장가를 끝까지 흥얼거렸다. #id:d5pm005
-@en 6:59. Ally gave the pin in my hair a little tap. "Cute. It suits you." Instead of answering, today I hummed that lullaby all the way to the end.
-@ja 六時五十九分。アリーが私の髪のピンを指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、今日はあの子守唄を最後まで口ずさんだ。
+6시 59분. 앨리가 내 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 오늘은 그 자장가를 끝까지 흥얼거렸다. #id:d5pm005
+@en 6:59. Ally gave my pin a little tap. "Cute. It suits you." Instead of answering, today I hummed that lullaby all the way to the end.
+@ja 六時五十九分。アリーが私のピンを指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、今日はあの子守唄を最後まで口ずさんだ。
 — 다섯째 밤, 끝. #id:d5pm006
 @en — The fifth night, end.
 @ja ——五日目の夜、了。

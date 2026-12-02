@@ -30,9 +30,9 @@ do Sound.bgm("reality", 2.0)
 @en Put it in my pocket.
 @ja ポケットに入れていく。
 	set {reality_anchor} += 3
-	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. #id:d5r007
-	@en Inside my apron pocket, the pin clicked softly with every step.
-	@ja ピンはエプロンのポケットの中で、歩くたびに小さくカチリと鳴った。
+	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. 주머니 밖으로 빨간 리본 끝이 조금 삐져나와 있었다. #id:d5r007
+	@en Inside my apron pocket, the pin clicked softly with every step. The tip of the red ribbon peeked out of the pocket.
+	@ja ピンはエプロンのポケットの中で、歩くたびに小さくカチリと鳴った。ポケットの口から、赤いリボンの端が少しのぞいていた。
 - 상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다. #id:d5r008
 @en Close the box and put it back. …Then take it out after all.
 @ja 箱を閉じてしまい込む。……けれど結局、取り出す。
@@ -54,9 +54,9 @@ do Sound.bgm("lobby_night")
 @en 11:40 p.m. As I was about to pass the Woman Who Watches the Door, I heard something drop behind me.
 @ja 夜十一時四十分。扉を見る女の前を通り過ぎようとしたとき、背後で何かが落ちる音がした。
 join char_manager (surprised) center [animation="fade in" length="0.4"]
-사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을. #id:d5r013
-@en The manager had dropped his ring of keys and was staring at the pin—in my hair, or in my hand if I'd pocketed it.
-@ja 支配人が鍵の束を取り落としたまま、私の髪のピンを見ていた。ポケットに入れてきたのなら、手に握ったそれを。
+사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 빨간 리본을 보고 있었다. #id:d5r013
+@en The manager had dropped his ring of keys and was staring at my red ribbon.
+@ja 支配人が鍵の束を取り落としたまま、私の赤いリボンを見ていた。
 char_manager (serious): …그 리본, 어디서 났냐. #id:d5r014
 @en …Where'd you get that ribbon?
 @ja ……そのリボン、どこで手に入れた。
@@ -142,20 +142,20 @@ char_rabbit (surprised): ……. #id:d5r034
 접시가 그의 손에서 미끄러졌다. 마카롱이 톱니바퀴 사이로 굴러갔다. 그는 줍지 않았다. 내 리본만 보고 있었다. #id:d5r035
 @en The plate slipped from his hands. Macarons rolled between the gears. He didn't pick them up. He was only looking at my ribbon.
 @ja 皿が彼の手から滑り落ちた。マカロンが歯車のあいだへ転がっていった。彼は拾わなかった。私のリボンだけを見ていた。
-char_rabbit (worried): …그 리본, 오늘은 빼 주면 안 될까요. 부탁이에요. #id:d5r036
-@en …Could you take that ribbon off tonight? Please.
-@ja ……そのリボン、今夜は外してもらえませんか。お願いです。
-- 이건 못 빼요. 엄마 거예요. #id:d5r037
+char_rabbit (worried): …그 리본, 오늘은 치워 주면 안 될까요. 부탁이에요. #id:d5r036
+@en …Could you put that ribbon away tonight? Please.
+@ja ……そのリボン、今夜はしまってもらえませんか。お願いです。
+- 이건 못 치워요. 엄마 거예요. #id:d5r037
 @en I can't. It was my mother's.
-@ja これは外せません。母のものなんです。
+@ja これはしまえません。母のものなんです。
 	set {reality_anchor} += 3
 	set {affection_rabbit} += 2
 	char_rabbit (worried): …그렇군요. 그렇겠죠. #id:d5r038
 	@en …I see. Of course.
 	@ja ……そうですか。そうですよね。
-- …알았어요. 주머니에 넣을게요. #id:d5r039
-@en …All right. I'll put it in my pocket.
-@ja ……わかりました。ポケットに入れます。
+- …알았어요. 안 보이게 넣어 둘게요. #id:d5r039
+@en …All right. I'll put it out of sight.
+@ja ……わかりました。見えないようにしまっておきます。
 	set {affection_rabbit} += 4
 	set {encroachment} += 2
 	char_rabbit (blush): 고마워요. …미안해요. 이유는, 이따가 말할게요. #id:d5r040
@@ -253,9 +253,9 @@ char_rabbit (worried): 제가 그 1분을 빼앗았어요. 그분이 믿고 있�
 	@en For nineteen years I let no one touch this rope. …Your hands are warm, Sweetie.
 	@ja 十九年、この綱には誰にも触らせませんでした。……スウィーティの手は、温かいですね。
 do GameState.advance_time(30)
-char_rabbit (sweet): 그분 얘기, 해 드릴까요. 얼굴 기억 안 난다고 했죠. #id:d5r065
-@en Shall I tell you about her? You said you don't remember her face.
-@ja あの方の話、しましょうか。顔を覚えていないって言っていましたよね。
+char_rabbit (sweet): 그분 얘기, 해 드릴까요. 스위티는 너무 어려서 기억 못 할 테니까. #id:d5r065
+@en Shall I tell you about her? You'd have been too little to remember.
+@ja あの方の話、しましょうか。スウィーティは小さすぎて、覚えていないでしょうから。
 - 들려주세요. 전부요. #id:d5r066
 @en Tell me. Everything.
 @ja 聞かせてください。全部。
@@ -290,9 +290,9 @@ char_rabbit (sweet): 그분 얘기, 해 드릴까요. 얼굴 기억 안 난다�
 	@en You talk just like her, Sweetie. It startled me the first time.
 	@ja スウィーティの話し方があの方にそっくりで、最初はびっくりしました。
 if {affection_rabbit} >= 30:
-	char_rabbit (blush): …그러니까 이제부턴, 허니라고 부를게요. 스위티는 그분도 들었던 이름이니까. 허니는, 허니한테만. #id:d5r075
-	@en …So from now on, I'll call you Honey. She heard "Sweetie" too. "Honey" is only for you.
-	@ja ……だからこれからは、ハニーって呼びますね。スウィーティはあの方も聞いていた名前だから。ハニーは、ハニーにだけ。
+	char_rabbit (blush): …앞으로는, 허니라고만 부를게요. 스위티는 그분도 들었던 이름이니까. 허니는, 허니한테만. #id:d5r075
+	@en …From now on, I'll call you only Honey. She heard "Sweetie" too. "Honey" is only for you.
+	@ja ……これからは、ハニーとだけ呼びますね。スウィーティはあの方も聞いていた名前だから。ハニーは、ハニーにだけ。
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -336,9 +336,9 @@ char_rabbit (worried): 여기 있어요. 제 옆에. 종이 울릴 때까지, �
 	char_rabbit (surprised): 종을, 안 기다린다고요. #id:d5r084
 	@en You won't wait for the bell.
 	@ja 鐘を、待たないって。
-	char_rabbit (sweet): …그분도 그렇게 했으면 좋았을 텐데. 맞아요. 스위티는 스위티 시계로 내려가요. #id:d5r085
-	@en …I wish she had done the same. Yes. You go down by your own watch.
-	@ja ……あの方もそうしてくれていたら。そうですね。スウィーティは、スウィーティの時計で下りてください。
+	char_rabbit (sweet): …그분도 그렇게 했으면 좋았을 텐데. 맞아요. 종 말고, 그 손목시계로 내려가요. #id:d5r085
+	@en …I wish she had done the same. Yes. Not by the bell—go down by that watch of yours.
+	@ja ……あの方もそうしてくれていたら。そうですね。鐘じゃなく、その腕時計で下りてください。
 - 그럼 토끼 씨가 대신 계단까지 바래다줘요. #id:d5r086
 @en Then walk me to the stairs instead.
 @ja じゃあ代わりに、ウサギさんが階段まで送ってください。
@@ -348,9 +348,9 @@ char_rabbit (worried): 여기 있어요. 제 옆에. 종이 울릴 때까지, �
 	char_rabbit (blush): 제가요? …종지기는 탑을 비우면 안 되는데. #id:d5r087
 	@en Me? …The bell-ringer isn't supposed to leave the tower.
 	@ja 僕が？……鐘つきは塔を空けちゃいけないのに。
-	char_rabbit (teasing): 그럼 반만요. 계단 반까지. 나머지 반은, 스위티 다리로. #id:d5r088
+	char_rabbit (teasing): 그럼 반만요. 계단 반까지. 나머지 반은, 그 두 다리로. #id:d5r088
 	@en Then halfway. Halfway down the stairs. The other half on your own two feet.
-	@ja じゃあ半分だけ。階段の半分まで。残りの半分は、スウィーティの足で。
+	@ja じゃあ半分だけ。階段の半分まで。残りの半分は、その足で。
 leave char_rabbit [animation="fade out down" length="0.5"]
 jump lobby_home
 
@@ -498,9 +498,9 @@ else:
 	초상화 속 여자는 여전히 문만 보고 있었다. 내가 아니라, 문을. #id:d5rm005
 	@en The woman in the portrait was still only watching the door. Not me. The door.
 	@ja 肖像画の女は、相変わらず扉だけを見ていた。私ではなく、扉を。
-6시 59분. 앨리가 내 머리를 보더니 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신 샌드위치를 크게 한 입 베어 물었다. #id:d5rm006
-@en 6:59. Ally looked at my hair and gave the pin a little tap. "Cute. It suits you." Instead of answering, I took a big bite of my sandwich.
-@ja 六時五十九分。アリーが私の髪を見て、ピンを指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、サンドイッチを大きくひとくちかじった。
+6시 59분. 벤치에 앉기 전에 핀을 머리에 단단히 꽂았다. 앨리가 그걸 보더니 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신 샌드위치를 크게 한 입 베어 물었다. #id:d5rm006
+@en 6:59. Before sitting down on the bench, I pinned it firmly in my hair. Ally saw it and gave it a little tap. "Cute. It suits you." Instead of answering, I took a big bite of my sandwich.
+@ja 六時五十九分。ベンチに座る前に、ピンを髪にしっかり留めた。アリーがそれを見て、指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、サンドイッチを大きくひとくちかじった。
 — 다섯째 밤, 끝. #id:d5rm007
 @en — The fifth night, end.
 @ja ——五日目の夜、了。

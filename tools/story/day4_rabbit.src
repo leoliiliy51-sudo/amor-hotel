@@ -63,7 +63,7 @@ char_manager (lazy): 6시 종은 그 녀석이 쳐. 종이 늦으면, 네 아침
 	set {affection_rabbit} += 2
 	char_manager (sigh): …그 1분이 백 년 쌓인 거다, 꼬맹이. #id:d4r015
 	@en …Those minutes have been piling up for a hundred years, kid.
-	@ja ……その一分が百年積もってるんだよ、ちび。
+	@ja ……その一分が百年積もってるんだよ、チビ。
 - 알겠어요. 제 시계는 제가 볼게요. #id:d4r016
 @en Got it. I'll keep an eye on my own watch.
 @ja わかりました。自分の時計は自分で見ます。
@@ -102,9 +102,9 @@ char_rabbit (teasing): 이 탑이 호텔의 모든 시간을 쥐고 있어요. �
 @en This tower holds all of the hotel's time. And I hold this tower's key. I'm showing you as a special favor.
 @ja この塔がホテルのすべての時間を握っているんです。そして僕は、この塔の鍵を握っている。特別にお見せするんですよ。
 if {night3.stain} == 2:
-	찻상 위에 작은 액자가 하나 놓여 있었다. 어제 내가 남겨 둔 손바닥 자국을, 그가 유리째 떼어 와 액자에 넣은 것이었다. #id:d4r024
-	@en A small frame sat on the tea table. He had taken the pane with the handprint I'd left yesterday and framed it.
-	@ja お茶の席に小さな額がひとつ置かれていた。昨日私が残した手のひらの跡を、彼がガラスごと外して額に入れたものだった。
+	찻상 위에 작은 액자가 하나 놓여 있었다. 어제 내가 지우지 않고 남겨 둔 손바닥 자국을, 그가 유리째 떼어 와 액자에 넣은 것이었다. #id:d4r024
+	@en A small frame sat on the tea table. He had taken the pane with the handprint I'd left unwiped yesterday and framed it.
+	@ja お茶の席に小さな額がひとつ置かれていた。昨日私が拭かずに残した手のひらの跡を、彼がガラスごと外して額に入れたものだった。
 else:
 	찻상 위의 찻잔 하나에만 금테가 둘러져 있었다. 어제 닦아 낸 큰 시계의 유리처럼 반짝였다. #id:d4r025
 	@en Only one of the teacups on the table had a gold rim. It gleamed like the glass of the big clock I'd wiped clean yesterday.
@@ -237,9 +237,9 @@ if {affection_rabbit} >= 30:
 	char_rabbit (blush): …허니. #id:d4r059
 	@en …Honey.
 	@ja ……ハニー。
-	이번엔 확실히 들었다. 다정하게, 그리고 태엽을 감듯이 천천히. #id:d4r060
-	@en This time I heard it clearly. Sweetly, and slowly, like winding a spring.
-	@ja 今度ははっきり聞こえた。優しく、そしてゼンマイを巻くようにゆっくりと。
+	또렷하게 들렸다. 다정하게, 그리고 태엽을 감듯이 천천히. #id:d4r060
+	@en I heard it clearly. Sweetly, and slowly, like winding a spring.
+	@ja はっきり聞こえた。優しく、そしてゼンマイを巻くようにゆっくりと。
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -358,9 +358,9 @@ do GameState.advance_time(15)
 계단을 내려가는데, 머리 위에서 톱니바퀴 소리가 따라왔다. 째깍, 째깍. 손목시계와 탑의 시계가 한 박자로 울렸다. #id:d4r090
 @en As I went down the stairs, the grinding of gears followed from overhead. Tick, tick. My watch and the tower clock sounded as one.
 @ja 階段を下りていくと、頭上から歯車の音がついてきた。チクタク、チクタク。腕時計と塔の時計が、ひとつの拍子で鳴っていた。
-시계를 믿지 말 것. 종소리를 셀 것. 어디선가 사장님 목소리가 들리는 것 같았다. #id:d4r091
-@en Don't trust the watch. Count the bells. Somewhere, I seemed to hear the manager's voice.
-@ja 時計を信じないこと。鐘の音を数えること。どこかで支配人の声が聞こえた気がした。
+종이 늦으면, 네 아침도 늦어진다. 사장님 목소리가 머릿속에서 다시 울렸다. #id:d4r091
+@en If the bell's late, so is your morning. The manager's voice echoed in my head again.
+@ja 鐘が遅れりゃ、お前の朝も遅れる。支配人の声が、頭の中でもう一度響いた。
 do GameState.advance_time(15)
 if {current_minute} >= 360:
 	if {reality_anchor} >= 8:
@@ -386,9 +386,9 @@ do ScreenFX.shake(6.0, 0.4)
 		jump rescue
 	else:
 		jump ending_dawn
-- …손목시계를 믿는다. 아직 1분 남았다. #id:d4rh032
-@en …Trust the watch. There's still a minute left.
-@ja ……腕時計を信じる。まだ一分ある。
+- …손목시계를 믿는다. 아직 시간은 있다. #id:d4rh032
+@en …Trust the watch. There's still time.
+@ja ……腕時計を信じる。まだ時間はある。
 	set {encroachment} += 3
 	jump ending_dawn
 
@@ -427,7 +427,7 @@ do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)
 char_manager (harpy_wings): 종 기다리지 말고 손 내밀어, 꼬맹이! #id:d4re011
 @en Stop waiting for the bell and give me your hand, kid!
-@ja 鐘なんか待ってないで手を出せ、ちび！
+@ja 鐘なんか待ってないで手を出せ、チビ！
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
@@ -482,9 +482,9 @@ do Sound.bgm("morning", 2.0)
 @en On the first train I set my watch to my phone. As I pressed the crown, there was sugar dust on my fingertips.
 @ja 始発で腕時計をスマホの時計に合わせた。竜頭を押すと、指先に角砂糖の粉がついていた。
 if {night4.stain} == 2:
-	주머니에 빈 엽서가 한 장 더 들어 있었다. 뒷면에 단정한 글씨로 적혀 있었다. ‘내일, 같은 시간에. 이번엔 제가 기다릴게요.’ #id:d4rm002
-	@en There was one more blank postcard in my pocket. On the back, in neat handwriting: "Tomorrow, same time. This time, I'll be the one waiting."
-	@ja ポケットに白紙の葉書がもう一枚入っていた。裏に几帳面な字で書かれていた。「明日、同じ時間に。今度は僕が待っています。」
+	주머니에 엽서가 한 장 들어 있었다. 뒷면에 단정한 글씨로 적혀 있었다. ‘내일, 같은 시간에. 이번엔 제가 기다릴게요.’ #id:d4rm002
+	@en There was a postcard in my pocket. On the back, in neat handwriting: "Tomorrow, same time. This time, I'll be the one waiting."
+	@ja ポケットに葉書が一枚入っていた。裏に几帳面な字で書かれていた。「明日、同じ時間に。今度は僕が待っています。」
 else:
 	주머니에 금테 두른 찻잔 받침이 들어 있었다. 언제 넣었는지 기억나지 않았다. 돌려주려면, 오늘 밤 또 가야 했다. #id:d4rm003
 	@en A gold-rimmed saucer was in my pocket. I couldn't remember putting it there. To give it back, I'd have to go again tonight.
@@ -495,9 +495,9 @@ else:
 6시 59분, 편의점 앞 벤치. 앨리가 햄치즈 샌드위치를 두 개 내밀며 시계를 봤다. ‘와, 진짜 1분 일찍 왔네.’ 하고 싶은 것 하나를, 오늘 처음으로 했다. #id:d4rm005
 @en 6:59, the bench outside the store. Ally held out two ham-and-cheese sandwiches and checked the time. "Whoa, you're actually a minute early." Today, for the first time, I did one thing I wanted to do.
 @ja 六時五十九分、コンビニ前のベンチ。アリーがハムチーズサンドをふたつ差し出しながら時計を見た。「うわ、ほんとに一分早く来た」。したいことをひとつ、今日初めてやった。
-기다리는 쪽에게 1분은 길다고 했다. 그래서 1분 일찍 왔다. 그 말을 해 준 사람은, 오늘 밤에도 탑 위에서 정문을 내려다보고 있을 것이다. #id:d4rm006
-@en He'd said that for the one who waits, a minute is long. So I came a minute early. The one who told me that would be looking down at the gate from the tower again tonight.
-@ja 待つ側には一分だって長いと、彼は言った。だから一分早く来た。そう教えてくれた人は、今夜も塔の上から正門を見下ろしているのだろう。
+기다리는 쪽에게 1분이 얼마나 긴지, 어젯밤 그 창가에서 보았다. 그래서 1분 일찍 왔다. 그 1분을 백 년 동안 기다린 사람은, 오늘 밤에도 탑 위에서 정문을 내려다보고 있을 것이다. #id:d4rm006
+@en Last night, at that window, I saw how long a minute is for the one who waits. So I came a minute early. The one who has waited on that minute for a hundred years would be looking down at the gate from the tower again tonight.
+@ja 待つ側にとって一分がどれほど長いか、昨夜あの窓辺で見た。だから一分早く来た。その一分を百年待ち続けた人は、今夜も塔の上から正門を見下ろしているのだろう。
 — 넷째 밤, 끝. #id:d4rm007
 @en — The fourth night, end.
 @ja ——四日目の夜、了。

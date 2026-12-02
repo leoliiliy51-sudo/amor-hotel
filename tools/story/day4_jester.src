@@ -60,7 +60,7 @@ char_manager (lazy): 그리고 수칙 2. 그 녀석한테는 특히 지켜라. �
 	set {affection_jester} += 2
 	char_manager (sigh): …여기선 이름이 목줄이다, 꼬맹이. #id:d4j014
 	@en …Here, a name is a leash, kid.
-	@ja ……ここじゃ名前は首輪なんだよ、ちび。
+	@ja ……ここじゃ名前は首輪なんだよ、チビ。
 - 알겠어요. 저는 여기선 앨리스예요. #id:d4j015
 @en Got it. Here, I'm Alice.
 @ja わかりました。ここでは私はアリスです。
@@ -252,9 +252,9 @@ char_jester (grin): 부탁이 하나 있어. 아가씨 얼굴에 분장 좀 해 
 	char_jester (gentle): …예쁘다. 영원히 이 얼굴이면 좋겠다. #id:d4j064
 	@en …Pretty. I wish you'd keep this face forever.
 	@ja ……かわいい。永遠にこの顔ならいいのに。
-- 제 얼굴은 제가 정해요. 그건 첫날부터 그랬잖아요. #id:d4j065
-@en I decide what my face does. That's been true since the first night.
-@ja 私の顔は私が決めます。初日からそうだったでしょう。
+- 제 얼굴은 제가 정해요. 그건 처음부터 그랬잖아요. #id:d4j065
+@en I decide what my face does. That's been true from the start.
+@ja 私の顔は私が決めます。最初からそうだったでしょう。
 	set {reality_anchor} += 4
 	set {affection_jester} += 2
 	do GameState.advance_time(5)
@@ -364,9 +364,9 @@ label ending_return
 do Sound.bgm("lobby_night")
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
-char_manager (harpy_wings): 왔냐. 얼굴에 분장 자국이 남았네. …웃었냐? #id:d4je001
-@en You made it. There's makeup left on your face. …Did you laugh?
-@ja 来たか。顔にメイクの跡が残ってるぞ。……笑ったのか？
+char_manager (harpy_wings): 왔냐. 입꼬리가 올라가 있네. …웃었냐? #id:d4je001
+@en You made it. The corners of your mouth are turned up. …Did you laugh?
+@ja 来たか。口角が上がってるぞ。……笑ったのか？
 char_manager (serious): 그 녀석이 네 이름을 궁금해하기 시작했으면, 하나만 지켜. 여기서 이름을 묻는 놈한테는, 명찰을 보여 줘. #id:d4je002
 @en If he's started wanting your name, keep one rule. Anyone who asks your name here—show them your nametag.
 @ja あいつがお前の名前を知りたがり始めたなら、ひとつだけ守れ。ここで名前を聞くやつには、名札を見せろ。
@@ -394,7 +394,7 @@ do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)
 char_manager (harpy_wings): 앙코르 기다리지 말고 손 내밀어, 꼬맹이! #id:d4je011
 @en Stop waiting for an encore and give me your hand, kid!
-@ja アンコールなんか待ってないで手を出せ、ちび！
+@ja アンコールなんか待ってないで手を出せ、チビ！
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
@@ -419,9 +419,9 @@ do ScreenFX.bell(5)
 @ja 五つ目の鐘を、客席にひとつだけの椅子で聞いた。六つ目の鐘は拍手にかき消されて聞こえなかった。
 do Sound.sfx("glitch")
 do ScreenFX.glitch(1.0, 1.4)
-무대 위에서 그가 인사했다. 나는 웃는 분장을 한 채로, 일어서지 못했다. 막은 내려가지 않았다. #id:d4je021
-@en On stage, he took a bow. With a painted smile on my face, I couldn't stand up. The curtain never came down.
-@ja 舞台の上で彼がお辞儀をした。私は笑ったメイクをしたまま、立ち上がれなかった。幕は下りなかった。
+무대 위에서 그가 인사했다. 나는 어느새 웃는 분장을 한 채로, 일어서지 못했다. 막은 내려가지 않았다. #id:d4je021
+@en On stage, he took a bow. With a smile painted on my face before I knew it, I couldn't stand up. The curtain never came down.
+@ja 舞台の上で彼がお辞儀をした。私はいつのまにか笑ったメイクをされたまま、立ち上がれなかった。幕は下りなかった。
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
@@ -442,9 +442,9 @@ label morning
 leave --All-- [animation="fade out" length="0.6"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
-첫차 창문에 비친 얼굴에, 입꼬리를 따라 붉은 분장 자국이 아주 조금 남아 있었다. 손등으로 문질렀다. 잘 지워지지 않았다. #id:d4jm001
-@en In my face reflected in the first train's window, a faint red trace of makeup still followed the corners of my mouth. I rubbed it with the back of my hand. It didn't come off easily.
-@ja 始発の窓に映る顔に、口角に沿って赤いメイクの跡がほんの少し残っていた。手の甲でこすった。なかなか落ちなかった。
+첫차 창문에 비친 얼굴을 한참 봤다. 입꼬리가 아주 조금 올라가 있었다. 손등으로 눌러 보았다. 잘 내려가지 않았다. #id:d4jm001
+@en I stared at my face in the first train's window for a long while. The corners of my mouth were turned up, just slightly. I pressed them with the back of my hand. They didn't come down easily.
+@ja 始発の窓に映る顔をしばらく見つめた。口角がほんの少し上がっていた。手の甲で押さえてみた。なかなか下がらなかった。
 if {night4.stain} == 2:
 	주머니에 립스틱이 들어 있었다. 뚜껑에 크레용으로 적혀 있었다. ‘눈물 그리는 용. 아가씨 거.’ #id:d4jm002
 	@en There was a lipstick in my pocket. Written on the cap in crayon: "For drawing tears. Miss's."
@@ -456,9 +456,9 @@ else:
 〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시. #id:d4jm004
 @en 〈Ally〉 still on for breakfast, right? 〈Me〉 yeah. 7.
 @ja 〈アリー〉 今日朝ごはん食べるんだよね？ 〈私〉 うん。七時。
-편의점 앞 벤치. 앨리가 샌드위치를 내밀다 말고 내 얼굴을 빤히 봤다. ‘너 입가에 뭐 묻었어. 립스틱? 웃는 모양으로?’ 나는 대답 대신, 아주 조금 입꼬리를 올려 보았다. 내가 정한 만큼만. #id:d4jm005
-@en The bench outside the store. Ally started to hand me a sandwich, then stared at my face. "You've got something by your mouth. Lipstick? In a smile shape?" Instead of answering, I lifted the corners of my mouth, just a little. Only as much as I decided.
-@ja コンビニ前のベンチ。アリーはサンドイッチを差し出しかけて、私の顔をじっと見た。「口のとこ、何かついてるよ。口紅？笑った形に？」私は返事の代わりに、ほんの少しだけ口角を上げてみた。自分で決めた分だけ。
+편의점 앞 벤치. 앨리가 샌드위치를 내밀다 말고 내 얼굴을 빤히 봤다. ‘너 입꼬리 왜 그래. 웃는 것도 아니고, 안 웃는 것도 아니고.’ 나는 대답 대신, 아주 조금 입꼬리를 올려 보았다. 내가 정한 만큼만. #id:d4jm005
+@en The bench outside the store. Ally started to hand me a sandwich, then stared at my face. "What's with your mouth? You're not smiling, but you're not not smiling either." Instead of answering, I lifted the corners of my mouth, just a little. Only as much as I decided.
+@ja コンビニ前のベンチ。アリーはサンドイッチを差し出しかけて、私の顔をじっと見た。「口元どうしたの。笑ってるような、笑ってないような」私は返事の代わりに、ほんの少しだけ口角を上げてみた。自分で決めた分だけ。
 — 넷째 밤, 끝. #id:d4jm006
 @en — The fourth night, end.
 @ja ——四日目の夜、了。

@@ -83,9 +83,9 @@ do GameState.advance_time(20)
 조용했다. 너무 조용했다. 톱니바퀴들이 모두 멈춰 있었다. 째깍거리는 소리가 하나도 없었다. #id:d6r018
 @en It was quiet. Too quiet. Every gear had stopped. Not a single tick.
 @ja 静かだった。静かすぎた。歯車がすべて止まっていた。チクタクという音がひとつもなかった。
-종 아래, 어제 내가 손을 겹쳤던 밧줄이 잘려 있었다. 잘린 끝이 바닥에 뱀처럼 늘어져 있었다. #id:d6r019
-@en Beneath the bell, the rope I'd held yesterday had been cut. The severed end lay on the floor like a snake.
-@ja 鐘の下、昨日私が手を重ねた綱が切られていた。切れた端が蛇のように床に垂れていた。
+종 아래, 어제의 그 밧줄이 잘려 있었다. 잘린 끝이 바닥에 뱀처럼 늘어져 있었다. #id:d6r019
+@en Beneath the bell, yesterday's rope had been cut. The severed end lay on the floor like a snake.
+@ja 鐘の下、昨日のあの綱が切られていた。切れた端が蛇のように床に垂れていた。
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 어서 와요, 허니. 오늘은 차를 아주 많이 끓였어요. 아주, 아주 많이. 시간은 충분하니까요. #id:d6r020
 @en Welcome, Honey. I made a lot of tea tonight. A lot, a lot. There's plenty of time.
@@ -125,8 +125,8 @@ do GameState.advance_time(60)
 char_owner: [i]토끼 님. 종을 치지 않으시면 됩니다. 그러면 여섯 시는 오지 않고, 앨리스 님은 영원히 토끼 님의 손님이 되실 겁니다.[/i] #id:d6r030
 @en [i]Master Rabbit. You need only not ring the bell. Then six o'clock will never come, and Miss Alice will be your guest forever.[/i]
 @ja [i]ウサギ様。鐘を鳴らさなければよいのです。そうすれば六時は来ず、アリス様は永遠にウサギ様のお客様となられるでしょう。[/i]
-char_owner: [i]그 어머님께 그러셨듯이, 이번에도 저를 믿어 주십시오.[/i] #id:d6r031
-@en [i]As you did with her mother, trust me once more.[/i]
+char_owner: [i]그 어머님 때 그러셨듯이, 이번에도 저를 믿어 주십시오.[/i] #id:d6r031
+@en [i]As you did in her mother's time, trust me once more.[/i]
 @ja [i]あの母君のときと同じように、今度も私を信じてください。[/i]
 char_rabbit (yandere): 그분 때는 정각에 쳐서 잃었어요. 이번엔 안 쳐요. 영영. 그러면 아무도 계단에 서지 않아요. #id:d6r032
 @en With her, I rang it on time and lost her. This time I won't ring it. Ever. Then no one will ever stand on those stairs.
@@ -146,9 +146,9 @@ do GameState.advance_time(40)
 	char_rabbit (surprised): 액자…? 그런 건 부탁한 적 없어요. 저는 그냥, 허니가 여기 있었으면 해서…. #id:d6r036
 	@en A frame…? I never asked for that. I only wanted you to stay here…
 	@ja 額……？そんなものは頼んでいません。僕はただ、ハニーにここにいてほしくて……。
-	그는 처음으로, 오너의 편지를 다시 읽었다. 손이 떨리고 있었다. #id:d6r037
-	@en For the first time, he read the owner's letter again. His hands were shaking.
-	@ja 彼は初めて、オーナーの手紙を読み返した。手が震えていた。
+	그는 오너의 편지를 처음부터 다시 읽었다. 손이 떨리고 있었다. #id:d6r037
+	@en He read the owner's letter again from the start. His hands were shaking.
+	@ja 彼はオーナーの手紙を最初から読み返した。手が震えていた。
 - (못 본 척한다.) #id:d6r038
 @en (Pretend not to see it.)
 @ja （見なかったふりをする。）
@@ -179,9 +179,9 @@ char_rabbit (blush): 엘리엇이에요. 이 호텔의 첫 번째 종지기. 하
 @ja ウサギさんはウサギさんです。私にとっては。
 	set {affection_rabbit} += 3
 	set {reality_anchor} += 1
-	char_rabbit (pout): …그분이 지어 준 이름이니까요. 그것도, 나쁘지 않아요. #id:d6r046
-	@en …It's the name she gave me. That's not bad either.
-	@ja ……あの方がくれた名前ですもんね。それも、悪くないです。
+	char_rabbit (pout): …‘토끼 씨’는 그분이 처음 불러 준 이름이니까요. 그것도, 나쁘지 않아요. #id:d6r046
+	@en …"Mr. Rabbit" is what she first called me. That's not bad either.
+	@ja ……「ウサギさん」は、あの方が最初に呼んでくれた名前ですから。それも、悪くないです。
 do GameState.advance_time(80)
 do Sound.sfx("heartbeat")
 멈춘 시계탑 안에서도, 내 몸은 시간을 알고 있었다. 새벽이 가까웠다. 창밖 하늘 끝이 아주 조금 묽어지고 있었다. #id:d6r047
@@ -234,9 +234,9 @@ char_rabbit (yandere): 놔요. 치면, 허니가 가요. 치면— #id:d6rc002
 char_rabbit (worried): ……. #id:d6rc004
 @en ……
 @ja ……
-그가 내 손 위에 자기 손을 겹쳤다. 첫날 태엽을 감을 때처럼. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
-@en He laid his hand over mine, the way he had when we wound the spring. Then he counted the minute. Out loud, very slowly.
-@ja 彼が私の手の上に自分の手を重ねた。ゼンマイを巻いたときのように。そして一分を数えた。声に出して、とてもゆっくりと。
+그가 내 손 위에 자기 손을 겹쳤다. 장갑 너머로 떨림이 전해졌다. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
+@en He laid his hand over mine. I could feel it trembling through the glove. Then he counted the minute. Out loud, very slowly.
+@ja 彼が私の手の上に自分の手を重ねた。手袋越しに震えが伝わってきた。そして一分を数えた。声に出して、とてもゆっくりと。
 do ScreenFX.bell(6)
 댕——. 여섯 번. 1분 늦게. 멈춰 있던 톱니바퀴가 일제히 숨을 몰아쉬었다. #id:d6rc006
 @en Dong——. Six times. A minute late. The stopped gears all drew breath at once.
@@ -313,9 +313,9 @@ do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
-직원용 복도의 빈 캔버스에 그림이 채워졌다. 찻잔을 든 여자. 빨간 리본. 제목은 「5시 59분」. #id:d6re021
-@en The blank canvas in the staff corridor was filled in. A woman holding a teacup. A red ribbon. The title: "5:59."
-@ja 従業員用廊下の白いキャンバスに、絵が描き込まれた。カップを持つ女。赤いリボン。題名は「五時五十九分」。
+시계탑의 빈 캔버스가 직원용 복도에 걸려, 그림으로 채워져 있었다. 찻잔을 든 여자. 빨간 리본. 제목은 「5시 59분」. #id:d6re021
+@en The blank canvas from the clock tower now hung in the staff corridor, filled in. A woman holding a teacup. A red ribbon. The title: "5:59."
+@ja 時計塔の白いキャンバスが従業員用廊下に掛けられ、絵で埋まっていた。カップを持つ女。赤いリボン。題名は「五時五十九分」。
 그림 앞에서, 하얀 토끼 귀의 사환이 하염없이 울고 있었다. 이건 부탁한 적이 없다고. 그런 뜻이 아니었다고. #id:d6re022
 @en In front of the painting, an errand boy with white rabbit ears was weeping and weeping. He never asked for this, he said. That wasn't what he meant.
 @ja その絵の前で、白いウサギの耳の使い走りがいつまでも泣いていた。こんなことは頼んでいない、と。そういうつもりじゃなかった、と。

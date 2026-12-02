@@ -17,7 +17,7 @@ do Sound.bgm("reality", 2.0)
 	거울 속의 나는 처음 보는 사람처럼 보였다. 이유는 모르겠다. 그냥, 오늘은 꽂고 싶었다. #id:d5p005
 - 주머니에 넣어 간다. #id:d5p006
 	set {reality_anchor} += 3
-	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. #id:d5p007
+	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. 주머니 밖으로 빨간 리본 끝이 조금 삐져나와 있었다. #id:d5p007
 - 상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다. #id:d5p008
 	set {reality_anchor} += 1
 	set {encroachment} += 1
@@ -29,7 +29,7 @@ do Sound.sfx("phone_buzz")
 do Sound.bgm("lobby_night")
 밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5p012
 join char_manager (surprised) center [animation="fade in" length="0.4"]
-사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을. #id:d5p013
+사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 빨간 리본을 보고 있었다. #id:d5p013
 char_manager (serious): …그 리본, 어디서 났냐. #id:d5p014
 - 엄마 거예요. 얼굴도 기억 안 나지만. #id:d5p015
 	set {reality_anchor} += 2
@@ -68,7 +68,7 @@ do Sound.bgm("phantom", 2.0)
 do GameState.advance_time(20)
 0번 연회장은 어두웠다. 촛불 하나 없이, 오르간 앞의 작은 등불만이 그의 등을 비추고 있었다. #id:d5p033
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
-char_arthur (grace): 오셨군요, 나의— #id:d5p034
+char_arthur (grace): 오셨군요, 아가— #id:d5p034
 char_arthur (surprised): ……. #id:d5p035
 악보가 그의 손에서 미끄러져 객석으로 흩어졌다. 그는 줍지 않았다. 내 리본만 보고 있었다. #id:d5p036
 char_arthur (despair): …그 리본을, 이 홀에서 다시 보게 될 줄은 몰랐습니다. #id:d5p037
@@ -84,7 +84,7 @@ char_arthur (despair): …그 리본을, 이 홀에서 다시 보게 될 줄은 
 	set {reality_anchor} += 2
 	set {affection_arthur} += 2
 	char_arthur (surprised): …예리하시군요. 네. 첫날 밤부터, 당신의 옆얼굴을 그릴 때마다 손이 이미 아는 선이었습니다. #id:d5p043
-char_arthur (melancholy): 첫날, 당신이 불러 준 자장가. 기억하십니까. 저는 그 음을 19년 전에 들었습니다. #id:d5p044
+char_arthur (melancholy): 당신이 이 홀에서 흥얼거리던 자장가. 저는 그 음을 19년 전에 들었습니다. #id:d5p044
 그 자장가를 어디서 배웠는지, 나는 몰랐다. 그냥 입에 붙어 있던 노래였다. 아주 어릴 때부터. #id:d5p045
 do GameState.advance_time(40)
 오르간 앞에 앉자, 건반 하나가 눈에 걸렸다. 마지막 음의 건반. 그 위에 하얀 촛농이 손가락 모양으로 굳어 있었다. 다섯 손가락이 건반을 누르려다 만 자국. #id:d5p046
@@ -139,7 +139,7 @@ char_arthur (melancholy): 그분의 자장가, 끝까지 아십니까. 저는 �
 	char_arthur (surprised): 음치…. 아니, 그분은— #id:d5p074
 	char_arthur (muse): …네. 반음씩 늘 낮았습니다. 그래서 그 자장가는, 세상에 하나뿐인 음정이었지요. 당신처럼. #id:d5p075
 if {affection_arthur} >= 30:
-	char_arthur (tender): 나의 뮤즈. …아니, 오늘은 이름으로 부르고 싶군요. 그분의 딸이 아니라, 당신으로. #id:d5p076
+	char_arthur (tender): 나의 뮤즈. …아니, 오늘은 오너의 편지로만 알던 이름으로 부르고 싶군요. 그분의 딸이 아니라, 당신으로. #id:d5p076
 	char_arthur (tender): {mc_name}. #id:d5p077
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
@@ -202,7 +202,7 @@ do Sound.bgm("lobby_night")
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): …왔냐. 계단에서 안 멈췄지. #id:d5pe001
-char_manager (worried): 그날 아침, 그 사람은 2분 늦게 계단에 나타났다. 나는 1분만 기다리면 되는 줄 알았지. …오늘은 네가 1분 일찍 왔다. #id:d5pe002
+char_manager (worried): 그날 아침, 그 사람은 2분 늦게 계단에 나타났다. 나는 1분만 기다리면 되는 줄 알았지. …오늘은 네가 일찍 왔다. #id:d5pe002
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 지하에서, 자장가의 마지막 음이 종소리에 겹쳐 아주 작게 울렸다. #id:d5pe003
@@ -260,6 +260,6 @@ if {night5.stain} == 2:
 	마지막 소절에서, 그림 속 여자의 입술이 아주 조금 움직인 것 같았다. 기분 탓일 것이다. #id:d5pm003
 else:
 	그림 속 여자는 여전히 문만 보고 있었다. 노래는 문에 닿지 않았다. #id:d5pm004
-6시 59분. 앨리가 내 머리의 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 오늘은 그 자장가를 끝까지 흥얼거렸다. #id:d5pm005
+6시 59분. 앨리가 내 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 오늘은 그 자장가를 끝까지 흥얼거렸다. #id:d5pm005
 — 다섯째 밤, 끝. #id:d5pm006
 jump day6_phantom/

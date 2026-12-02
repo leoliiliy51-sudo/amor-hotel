@@ -163,9 +163,9 @@ else:
 	@en …That's fine, though. With just one, you can watch to the end. All the way to the curtain.
 	@ja ……でも、いいや。一本なら、最後まで見られるでしょ。幕が下りるところまで。
 do GameState.advance_time(60)
-우리는 마지막 청소를 했다. 무대의 색종이를 쓸고, 분장실 거울을 닦고, 무대 뒤 벽에 나란히 꽂힌 두 장의 카드 먼지를 털었다. #id:d7j040
-@en We did the last cleaning. We swept the confetti from the stage, wiped the dressing-room mirror, and dusted the two cards tacked side by side on the backstage wall.
-@ja 私たちは最後の掃除をした。舞台の紙吹雪を掃き、楽屋の鏡を拭き、舞台裏の壁に並んで留められた二枚のカードの埃を払った。
+우리는 마지막 청소를 했다. 무대의 색종이를 쓸고, 분장실 거울을 닦고, 무대 뒤 벽의 먼지를 털었다. #id:d7j040
+@en We did the last cleaning. We swept the confetti from the stage, wiped the dressing-room mirror, and dusted the backstage wall.
+@ja 私たちは最後の掃除をした。舞台の紙吹雪を掃き、楽屋の鏡を拭き、舞台裏の壁の埃を払った。
 char_jester (gentle): 그 사람 얘기, 마저 해 줄게. 마지막 날 밤에, 5시 반에 일어나면서 그 사람이 그랬어. #id:d7j041
 @en Let me finish telling you about her. On her last night, when she got up at five-thirty, she said this.
 @ja あの人の話、最後までするね。最後の夜、五時半に立ち上がりながら、あの人がこう言ったんだ。
@@ -244,9 +244,9 @@ char_jester (gentle): …같은 쪽. 무대 위도 객석도 아니고. #id:d7jt
 char_jester (grin): 계약 해지! 거리의 광대 루카, 백 년 만에 퇴장합니다! 눈물값은— 돌려받을게. #id:d7jt005
 @en Contract terminated! Luca the street clown, exiting after a hundred years! As for the price of my tears—I'm taking them back.
 @ja 契約解除！通りの道化ルカ、百年ぶりに退場します！涙の代金は——返してもらうよ。
-그가 마지막 공연을 했다. 화려한 건 하나도 없었다. 저글링 공 세 개. 그중 하나를 일부러 머리에 떨어뜨리고, 아야, 하고 주저앉았다. 첫날 엄마가 배를 잡고 웃었다던, 그 넘어지기. #id:d7jt006
-@en He gave his last performance. Nothing flashy. Three juggling balls. He dropped one on his own head on purpose, said "ow," and plopped down. The pratfall my mother supposedly laughed herself sick over on the first night.
-@ja 彼が最後の公演をした。派手なものはひとつもなかった。ジャグリングのボールが三つ。そのひとつをわざと頭に落として、いてっ、と座り込んだ。初日、母がお腹を抱えて笑ったという、あの転び方。
+그가 마지막 공연을 했다. 화려한 건 하나도 없었다. 저글링 공 세 개. 그중 하나를 일부러 머리에 떨어뜨리고, 아야, 하고 주저앉았다. 엄마라면 배를 잡고 웃었을, 그런 넘어지기. #id:d7jt006
+@en He gave his last performance. Nothing flashy. Three juggling balls. He dropped one on his own head on purpose, said "ow," and plopped down. The kind of pratfall my mother would have clutched her stomach laughing at.
+@ja 彼が最後の公演をした。派手なものはひとつもなかった。ジャグリングのボールが三つ。そのひとつをわざと頭に落として、いてっ、と座り込んだ。母ならお腹を抱えて笑っただろう、そんな転び方。
 do Sound.sfx("heartbeat")
 웃음이 터졌다. 내 입에서. 참을 수가 없었다. 코에서 꿀꿀, 하는 소리가 났다. 그 소리에 또 웃음이 났다. #id:d7jt007
 @en Laughter burst out. From me. I couldn't hold it in. A snort came out of my nose. And that made me laugh even more.
@@ -276,7 +276,7 @@ do Sound.bgm("morning", 2.0)
 join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …웃었냐, 꼬맹이. 그리고 그 녀석은 울고. 내 평생 처음 보는 광경이다. #id:d7jt013
 @en …You laughed, kid. And he's crying. First time in my life I've seen that.
-@ja ……笑ったのか、ちび。で、あいつは泣いてる。生まれて初めて見る光景だ。
+@ja ……笑ったのか、チビ。で、あいつは泣いてる。生まれて初めて見る光景だ。
 char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7jt014
 @en Go. Both of you. Don't be late.
 @ja 行け。ふたりとも。遅刻するなよ。
@@ -294,9 +294,9 @@ char_ally: …누구야? 왜 우리 아침을 저글링해? 그리고 너, 지�
 ‘약속한 거, 전부 말해 줄게. 길어. 그리고 웃겨.’ 샌드위치 하나가 그의 머리에 떨어졌다. 오이였다. 앨리와 내가 동시에 웃음을 터뜨렸다. #id:d7jt018
 @en "I'll tell you everything, like I promised. It's long. And funny." One of the sandwiches landed on his head. It was the cucumber. Ally and I burst out laughing at the same time.
 @ja 「約束どおり、全部話すね。長いよ。それに笑える」サンドイッチのひとつが彼の頭に落ちた。きゅうりだった。アリーと私は同時に吹き出した。
-char_jester (laugh): 봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
-@en See? I made you laugh! {mc_name}, I'll make you laugh again tomorrow. And the day after that. No curtain.
-@ja 見た？笑わせたよ！{mc_name}、明日もまた笑わせてあげる。明日も、その次の日も。幕なしで。
+char_jester (laugh): 봤지? 내가 웃겼어! 아가씨, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
+@en See? I made you laugh! Miss, I'll make you laugh again tomorrow. And the day after that. No curtain.
+@ja 見た？笑わせたよ！お嬢さん、明日もまた笑わせてあげる。明日も、その次の日も。幕なしで。
 — TRUE END · 진짜 웃음 #id:d7jt020
 @en — TRUE END · A Real Laugh
 @ja ——TRUE END・本当の笑顔
@@ -319,9 +319,9 @@ char_jester (gentle): 그럼 이번엔 안 붙잡을게. 지금 가. 넉넉하�
 char_jester (grin): 나는 광대니까. 무대에 남아야지. …내일 봐, 라고는 안 할게. 이번엔 거짓말이 되니까. 그건 웃기지도 않잖아. #id:d7jn004
 @en I'm a clown. I have to stay on stage. …I won't say "see you tomorrow." This time it'd be a lie. And that's not even funny.
 @ja 僕は道化だから。舞台に残らなきゃ。……また明日、とは言わないよ。今度は嘘になっちゃうから。それって全然笑えないでしょ。
-char_jester (gentle): 잘 가, {mc_name}. 끝까지 봐 줘서 고마웠어. #id:d7jn005
-@en Bye, {mc_name}. Thanks for watching to the end.
-@ja じゃあね、{mc_name}。最後まで見てくれて、ありがとう。
+char_jester (gentle): 잘 가, 아가씨. 끝까지 봐 줘서 고마웠어. #id:d7jn005
+@en Bye, miss. Thanks for watching to the end.
+@ja じゃあね、お嬢さん。最後まで見てくれて、ありがとう。
 leave char_jester [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
 계단을 오르는 동안, 등 뒤에서 손풍금이 피날레를 연주했다. 박수 소리는 없었다. 그래도 그는 인사했을 것이다. 끝까지. #id:d7jn006
