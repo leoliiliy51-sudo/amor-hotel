@@ -32,6 +32,9 @@ func _ready() -> void:
 	# tests only: --route=N (1 rabbit, 2 jester, 3 phantom) picks the night-3 key
 	if args.has("route"):
 		Dialogic.VAR.set_variable("debug_route", int(args.get("route", 0)))
+	# tests only: --ending=N (1 TRUE, 2 NORMAL, 3 MERRY BAD, 4 BAD) jumps straight to that night-7 ending
+	if args.has("ending"):
+		Dialogic.VAR.set_variable("debug_ending", int(args.get("ending", 0)))
 
 	if _autoplay:
 		add_child(load("res://scenes/tests/font_guard.gd").new())

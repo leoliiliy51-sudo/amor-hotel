@@ -56,10 +56,11 @@ jobs:
         run: |
           set -e
           # choice index 0..2 = route card 1..3 on night 3 (rabbit, jester, phantom); ko runs all three
-          # "C" or "C:R": choice index, plus a forced night-3 route R for the written day-4 routes
-          CHOICES="0 1 0:3 1:1"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 0:3 1:3 2:3 0:1 1:1 2:1"
+          # "C", "C:R" or "C:R:E": choice index, a forced night-3 route R, and a forced night-7 ending E (1 TRUE .. 4 BAD)
+          CHOICES="0 1 0:3 1:1 2:1:1 2:1:3"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 0:3 1:3 2:3 0:1 1:1 2:1 2:1:1 2:1:2 2:1:3 2:1:4"
           for CR in $CHOICES; do
-            C="${CR%%:*}"; R=""; [ "$CR" != "$C" ] && R="--route=${CR##*:}"
+            IFS=: read -r C RR EE <<< "$CR"
+            R=""; [ -n "$RR" ] && R="--route=$RR"; [ -n "$EE" ] && R="$R --ending=$EE"
             echo "::group::locale=${{ matrix.locale }} choice=$C $R"
             timeout 900 godot --headless --path . -- --autoplay --locale=${{ matrix.locale }} --choice=$C $R | tee run.log
             grep -q "\[autoplay\] END" run.log

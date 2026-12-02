@@ -48,7 +48,10 @@ directories/dtl_directory={
 "day2": "res://dialogic/timelines/day2.dtl",
 "day3": "res://dialogic/timelines/day3.dtl",
 "day4_phantom": "res://dialogic/timelines/day4_phantom.dtl",
-"day4_rabbit": "res://dialogic/timelines/day4_rabbit.dtl"
+"day4_rabbit": "res://dialogic/timelines/day4_rabbit.dtl",
+"day5_rabbit": "res://dialogic/timelines/day5_rabbit.dtl",
+"day6_rabbit": "res://dialogic/timelines/day6_rabbit.dtl",
+"day7_rabbit": "res://dialogic/timelines/day7_rabbit.dtl"
 }
 variables={
 "affection_arthur": 0,
@@ -57,6 +60,7 @@ variables={
 "audio_amb": "",
 "audio_bgm": "",
 "current_minute": 0,
+"debug_ending": 0,
 "debug_route": 0,
 "encroachment": 0,
 "fx": {
@@ -79,6 +83,17 @@ variables={
 "night4": {
 "rescued": 0,
 "stain": 0
+},
+"night5": {
+"rescued": 0,
+"stain": 0
+},
+"night6": {
+"climax": 0,
+"rescued": 0
+},
+"night7": {
+"ending": 0
 },
 "night3": {
 "rescued": 0,

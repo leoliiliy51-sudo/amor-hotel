@@ -1,0 +1,501 @@
+# Day 5 — White Rabbit route. Generated from tools/story/day5_rabbit.src.
+# Public schedule (day 5): the Woman Who Watches the Door is the heroine's mother (19 years ago, an Alice who missed 6:00;
+# the manager lost her hand on the emergency stairs). Keepsake: a red ribbon hairpin.
+# Rabbit's link: that one morning the owner ordered the bell rung ON TIME; she was counting on his late minute.
+# Third stain: the bell rope. Still no madness expressions (day 6). Monologue at encroachment >= 30.
+do GameState.start_night()
+set {night5.stain} = 0
+set {night5.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다. #id:d5r001
+@en Two in the afternoon. I took the tin box out from the very back of the drawer. This box is all I have of my mother.
+@ja 午後二時。引き出しのいちばん奥からブリキの箱を取り出した。母について私が持っているのは、この箱ひとつだけだ。
+안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5r002
+@en Inside, a single hairpin with a red ribbon. I was told she pinned it in my hair when I was three, before she left for her night shift. She didn't come back that day.
+@ja 中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に留めてくれたのだと聞いた。その日、母は帰ってこなかった。
+아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다. #id:d5r003
+@en My father said she ran away. I grew up neither believing nor disbelieving him.
+@ja 父は、母は逃げたのだと言った。私はその言葉を信じるでもなく、信じないでもなく育った。
+- 오늘은 핀을 꽂고 나간다. #id:d5r004
+@en Wear the pin today.
+@ja 今日はピンを留めて出かける。
+	set {reality_anchor} += 2
+	set {affection_rabbit} += 1
+	거울 속의 나는 처음 보는 사람처럼 보였다. 이유는 모르겠다. 그냥, 오늘은 꽂고 싶었다. #id:d5r005
+	@en The me in the mirror looked like a stranger. I don't know why. I just wanted to wear it today.
+	@ja 鏡の中の私は、初めて見る人のようだった。理由はわからない。ただ、今日は留めたかった。
+- 주머니에 넣어 간다. #id:d5r006
+@en Put it in my pocket.
+@ja ポケットに入れていく。
+	set {reality_anchor} += 3
+	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. #id:d5r007
+	@en Inside my apron pocket, the pin clicked softly with every step.
+	@ja ピンはエプロンのポケットの中で、歩くたびに小さくカチリと鳴った。
+- 상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다. #id:d5r008
+@en Close the box and put it back. …Then take it out after all.
+@ja 箱を閉じてしまい込む。……けれど結局、取り出す。
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	서랍을 닫았다가 다시 열었다. 호텔이 나를 부르는 것 같은 기분이었다. 핀을 머리에 꽂았다. #id:d5r009
+	@en I shut the drawer, then opened it again. It felt like the hotel was calling me. I put the pin in my hair.
+	@ja 引き出しを閉めて、また開けた。ホテルに呼ばれているような気がした。ピンを髪に留めた。
+do Sound.sfx("phone_buzz")
+〈앨리〉 내일 7시 맞지? 이번 주 아침 연속 출석이다 너. 상 줘야 됨. #id:d5r010
+@en 〈Ally〉 7 tomorrow right? perfect breakfast attendance this week. you deserve a prize.
+@ja 〈アリー〉 明日7時でいいよね？今週の朝ごはん皆勤じゃん。賞あげなきゃ。
+〈나〉 상은 햄치즈로 줘. #id:d5r011
+@en 〈Me〉 make the prize ham and cheese.
+@ja 〈私〉 賞はハムチーズでお願い。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5r012
+@en 11:40 p.m. As I was about to pass the Woman Who Watches the Door, I heard something drop behind me.
+@ja 夜十一時四十分。扉を見る女の前を通り過ぎようとしたとき、背後で何かが落ちる音がした。
+join char_manager (surprised) center [animation="fade in" length="0.4"]
+사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을. #id:d5r013
+@en The manager had dropped his ring of keys and was staring at the pin—in my hair, or in my hand if I'd pocketed it.
+@ja 支配人が鍵の束を取り落としたまま、私の髪のピンを見ていた。ポケットに入れてきたのなら、手に握ったそれを。
+char_manager (serious): …그 리본, 어디서 났냐. #id:d5r014
+@en …Where'd you get that ribbon?
+@ja ……そのリボン、どこで手に入れた。
+- 엄마 거예요. 얼굴도 기억 안 나지만. #id:d5r015
+@en It was my mother's. I don't even remember her face.
+@ja 母のものです。顔も覚えていませんけど。
+	set {reality_anchor} += 2
+- 왜요? 사장님이 아는 물건이에요? #id:d5r016
+@en Why? Do you know it?
+@ja どうしてですか。支配人が知ってるものなんですか。
+	set {reality_anchor} += 2
+- …그냥 싸구려 핀이에요. #id:d5r017
+@en …It's just a cheap pin.
+@ja ……ただの安物のピンです。
+	set {encroachment} += 1
+char_manager (sigh): …19년 전에도, 이 호텔에 앨리스가 하나 있었다. 빨간 리본 핀을 늘 앞치마에 꽂고 다녔지. #id:d5r018
+@en …Nineteen years ago, this hotel had an Alice too. She always wore a red ribbon pin on her apron.
+@ja ……十九年前にも、このホテルにはアリスがひとりいた。赤いリボンのピンを、いつもエプロンに留めていた。
+char_manager (lazy): 입만 열면 딸 얘기였다. 우리 애는 아침 7시에 일어나요, 그 전에 가야 해요. 매일 그 소리. #id:d5r019
+@en Every time she opened her mouth it was about her daughter. My kid wakes up at seven, I have to be home before then. Every single day.
+@ja 口を開けば娘の話だった。うちの子は朝七時に起きるんです、その前に帰らなきゃ。毎日そればかり。
+char_manager (serious): 마지막 날 아침, 비상계단에서. …내가 그 손을 놓쳤다. #id:d5r020
+@en On her last morning, on the emergency stairs. …I lost my grip on her hand.
+@ja 最後の朝、非常階段で。……俺が、その手を離した。
+그의 시선이 내 어깨 너머로 옮겨 갔다. 돌아보지 않아도 알았다. 문을 보는 여인. #id:d5r021
+@en His gaze moved past my shoulder. I didn't need to turn around to know. The Woman Who Watches the Door.
+@ja 彼の視線が私の肩越しに移った。振り返らなくてもわかった。扉を見る女。
+돌아보았다. 초상화 속 여자의 앞치마 가슴께에, 빨간 리본 끝이 아주 작게 그려져 있었다. 그리고 그 얼굴은— #id:d5r022
+@en I turned. On the chest of the woman's apron, the tip of a red ribbon was painted, very small. And her face—
+@ja 振り返った。肖像画の女のエプロンの胸元に、赤いリボンの端がとても小さく描かれていた。そしてその顔は——
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(5.0, 0.4)
+매일 아침 거울에서 보던 얼굴이었다. #id:d5r023
+@en —was the face I saw in the mirror every morning.
+@ja ——毎朝、鏡で見ていた顔だった。
+- …엄마? #id:d5r024
+@en …Mom?
+@ja ……お母さん？
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	목소리가 내 것 같지 않았다. 그림은 대답하지 않았다. 문만 보고 있었다. 7시 전에 돌아가야 하는 사람처럼. #id:d5r025
+	@en My voice didn't sound like mine. The painting didn't answer. It only watched the door, like someone who had to be home before seven.
+	@ja 声が自分のものじゃないみたいだった。絵は答えなかった。扉だけを見ていた。七時前に帰らなければならない人のように。
+- 사장님. 왜 지금까지 말 안 했어요. #id:d5r026
+@en Boss. Why didn't you tell me until now?
+@ja 支配人。どうして今まで黙ってたんですか。
+	set {reality_anchor} += 3
+	char_manager (worried): 첫날 네 얼굴 보고 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5r027
+	@en I knew the first night I saw your face. That's exactly why I couldn't say it. …Cowardly of me.
+	@ja 初日にお前の顔を見てわかった。だから余計に言えなかった。……卑怯だったな。
+- (아무 말 없이 초상화 앞에 선다.) #id:d5r028
+@en (Stand before the portrait without a word.)
+@ja （何も言わずに肖像画の前に立つ。）
+	set {encroachment} += 2
+	수칙 6. 로비의 초상화 앞에서 걸음을 멈추지 말 것. 나는 멈췄다. 오너가 왜 그 수칙을 하필 둘째 날 만들었는지, 이제 알 것 같았다. #id:d5r029
+	@en Rule 6. Don't stop walking in front of the lobby portrait. I stopped. I thought I finally understood why the owner made that rule on the second day, of all days.
+	@ja 規則六。ロビーの肖像画の前で足を止めないこと。私は止まった。オーナーがなぜよりによって二日目にその規則を作ったのか、今ならわかる気がした。
+char_manager (serious): 그 녀석한테 가지 말라고 하고 싶다만, 넌 갈 거지. #id:d5r030
+@en I'd like to tell you not to go to him, but you're going anyway, aren't you.
+@ja あいつのところへ行くなと言いたいが、お前は行くんだろう。
+char_manager (worried): 하나만. 6시 종이 울릴 때, 절대로 계단에 있지 마라. #id:d5r031
+@en Just one thing. When the six o'clock bell rings, don't you dare be on the stairs.
+@ja ひとつだけ。六時の鐘が鳴るとき、絶対に階段にいるな。
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 다섯 번째 자정. 엘리베이터는 말없이 시계탑까지 올라갔다. #id:d5r032
+@en Dong——. The fifth midnight. The elevator rose to the clock tower without a word.
+@ja ゴーン——。五度目の真夜中。エレベーターは黙って時計塔まで昇っていった。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("rabbit", 2.0)
+do Sound.amb("ticking")
+do GameState.advance_time(20)
+join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
+char_rabbit (sweet): 어서 와요, 스위티. 오늘은 마카롱을— #id:d5r033
+@en Welcome, Sweetie. Tonight I made macarons—
+@ja いらっしゃい、スウィーティ。今夜はマカロンを——
+char_rabbit (surprised): ……. #id:d5r034
+@en ……
+@ja ……
+접시가 그의 손에서 미끄러졌다. 마카롱이 톱니바퀴 사이로 굴러갔다. 그는 줍지 않았다. 내 리본만 보고 있었다. #id:d5r035
+@en The plate slipped from his hands. Macarons rolled between the gears. He didn't pick them up. He was only looking at my ribbon.
+@ja 皿が彼の手から滑り落ちた。マカロンが歯車のあいだへ転がっていった。彼は拾わなかった。私のリボンだけを見ていた。
+char_rabbit (worried): …그 리본, 오늘은 빼 주면 안 될까요. 부탁이에요. #id:d5r036
+@en …Could you take that ribbon off tonight? Please.
+@ja ……そのリボン、今夜は外してもらえませんか。お願いです。
+- 이건 못 빼요. 엄마 거예요. #id:d5r037
+@en I can't. It was my mother's.
+@ja これは外せません。母のものなんです。
+	set {reality_anchor} += 3
+	set {affection_rabbit} += 2
+	char_rabbit (worried): …그렇군요. 그렇겠죠. #id:d5r038
+	@en …I see. Of course.
+	@ja ……そうですか。そうですよね。
+- …알았어요. 주머니에 넣을게요. #id:d5r039
+@en …All right. I'll put it in my pocket.
+@ja ……わかりました。ポケットに入れます。
+	set {affection_rabbit} += 4
+	set {encroachment} += 2
+	char_rabbit (blush): 고마워요. …미안해요. 이유는, 이따가 말할게요. #id:d5r040
+	@en Thank you. …I'm sorry. I'll tell you why later.
+	@ja ありがとう。……ごめんなさい。理由は、あとで話します。
+- 왜요? 토끼 씨가 아는 리본이에요? #id:d5r041
+@en Why? Do you know this ribbon?
+@ja どうしてですか。ウサギさんが知ってるリボンなんですか。
+	set {reality_anchor} += 2
+	set {affection_rabbit} += 2
+	char_rabbit (cold): …청소부터 해요. 오늘 얼룩은, 종 줄이에요. #id:d5r042
+	@en …Let's clean first. Tonight's stain is on the bell rope.
+	@ja ……先にお掃除しましょう。今夜の染みは、鐘の綱です。
+do GameState.advance_time(40)
+종 아래로 늘어진 굵은 밧줄. 사람 키 높이쯤에 검붉은 자국이 띠처럼 감겨 있었다. 누군가 맨손으로, 너무 세게 쥐었던 자리. #id:d5r043
+@en A thick rope hung from the bell. At about head height, a dark red mark was wound around it like a band. Where someone had gripped it bare-handed, far too hard.
+@ja 鐘から垂れ下がる太い綱。人の背丈ほどの高さに、赤黒い跡が帯のように巻きついていた。誰かが素手で、強く握りしめすぎた場所。
+작업 지시서에는 오너의 글씨로 적혀 있었다. 종 줄의 얼룩. #id:d5r044
+@en On the work order, in the owner's hand: the stain on the bell rope.
+@ja 作業指示書には、オーナーの字で書かれていた。鐘の綱の染み。
+char_rabbit (worried): 스위티. 그건… 제가 닦을게요. 아니, 닦지 말아요. 아니— #id:d5r045
+@en Sweetie. That's… I'll wipe it. No, don't wipe it. No—
+@ja スウィーティ。それは……僕が拭きます。いや、拭かないで。いや——
+do Sound.bgm("", 1.5)
+do Sound.amb("")
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 19년 전 새벽 다섯 시 오십구 분. 종 줄 아래 찻상에, 편지가 한 장 놓여 있었다. #id:d5r046
+@en The moment the cloth touched it: 5:59 a.m., nineteen years ago. On the tea table beneath the rope lay a single letter.
+@ja 雑巾が触れた瞬間、十九年前の明け方五時五十九分。綱の下のお茶の席に、手紙が一通置かれていた。
+char_owner: [i]이번 아침만은 정각에 치십시오, 토끼 님. 단 한 번만.[/i] #id:d5r047
+@en [i]Just this once, ring it on the hour, Master Rabbit. Only this once.[/i]
+@ja [i]今朝だけは、定刻に鳴らしてください、ウサギ様。ただ一度だけ。[/i]
+그는 망설였다. 어젯밤 이 찻상에서 홍차를 마신 앨리스가 웃으며 했던 말이 귀에 남아 있었다. 토끼 씨 종은 늘 1분 늦으니까, 저는 그 1분에 계단을 다 내려가요. #id:d5r048
+@en He hesitated. Words from the Alice who'd had tea at this table last night still rang in his ears, said with a laugh: Your bell's always a minute late, so I get down the stairs in that minute.
+@ja 彼はためらった。昨夜このお茶の席で紅茶を飲んだアリスが、笑いながら言った言葉が耳に残っていた。ウサギさんの鐘はいつも一分遅れるから、私はその一分で階段を下りきるんです。
+그 앨리스는 찻잔에 각설탕을 세 개 넣었다. 앞치마에는 빨간 리본 핀. #id:d5r049
+@en That Alice put three sugar cubes in her tea. On her apron, a red ribbon pin.
+@ja そのアリスは、紅茶に角砂糖を三つ入れた。エプロンには、赤いリボンのピン。
+오너의 명령이었다. 단 한 번뿐이라고 했다. 그는 정각에 줄을 당겼다. 여섯 번. #id:d5r050
+@en It was the owner's order. Just this once, it said. He pulled the rope on the hour. Six times.
+@ja オーナーの命令だった。ただ一度だけだと書いてあった。彼は定刻に綱を引いた。六回。
+do ScreenFX.bell(6)
+여섯 번째 종이 끝나기도 전에, 탑 아래 비상계단에서 날개 소리와 비명이 함께 올라왔다. 그는 줄을 놓지 못했다. 손바닥이 터질 때까지. #id:d5r051
+@en Before the sixth toll had faded, the sound of wings and a scream rose together from the emergency stairs below. He couldn't let go of the rope. Not until his palms split.
+@ja 六つ目の鐘が鳴り終わる前に、塔の下の非常階段から羽音と悲鳴が一緒に昇ってきた。彼は綱を離せなかった。手のひらが裂けるまで。
+다음 날 아침, 로비에 초상화가 하나 걸렸다. 그날부터 그의 종은 다시는 정각에 울리지 않았다. #id:d5r052
+@en The next morning, a portrait was hung in the lobby. From that day on, his bell never again rang on the hour.
+@ja 翌朝、ロビーに肖像画が一枚掛けられた。その日から、彼の鐘は二度と定刻には鳴らなかった。
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("rabbit", 1.5)
+do Sound.amb("ticking")
+char_rabbit (worried): …스위티는, 그분 딸이죠. 처음 왔을 때부터 어디선가 본 얼굴이라고 생각했어요. 각설탕도, 세 개였고. #id:d5r053
+@en …You're her daughter, aren't you. From the first night, I thought I'd seen your face somewhere. And the sugar cubes. Three.
+@ja ……スウィーティは、あの方の娘さんですよね。初めて来たときから、どこかで見た顔だと思っていました。角砂糖も、三つだった。
+char_rabbit (worried): 제가 그 1분을 빼앗았어요. 그분이 믿고 있던 1분을. #id:d5r054
+@en I took that minute from her. The minute she was counting on.
+@ja 僕がその一分を奪ったんです。あの方が信じていた一分を。
+얼룩을 어떻게 할까. #id:d5r055
+@en What to do with the stain?
+@ja 染みをどうしよう。
+- 지운다. #id:d5r056
+@en Wipe it away.
+@ja 拭き取る。
+	set {night5.stain} = 1
+	set {affection_rabbit} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	검붉은 띠가 걸레에 스며들었다. 밧줄은 새것처럼 밝은 색이 되었다. 그날 아침 같은 건 처음부터 없었던 것처럼. #id:d5r057
+	@en The dark red band soaked into the cloth. The rope turned bright as new, as if that morning had never happened.
+	@ja 赤黒い帯は雑巾に染み込んだ。綱は新品のように明るい色になった。あの朝なんて、最初からなかったみたいに。
+	char_rabbit (surprised): …지워 주는군요. 스위티가. 그분 딸이. #id:d5r058
+	@en …You'd wipe it away. You, Sweetie. Her daughter.
+	@ja ……拭いてくれるんですね。スウィーティが。あの方の娘さんが。
+	char_rabbit (blush): 그럼 이제, 제가 갚을게요. 이번엔 1분이 아니라, 스위티가 원하는 만큼. #id:d5r059
+	@en Then now I'll repay it. Not a minute this time. As much time as you want.
+	@ja じゃあ今度は、僕が返します。今度は一分じゃなく、スウィーティが望むだけ。
+- 돌려준다. 이건 토끼 씨가 엄마를 붙잡으려던 자국이니까. #id:d5r060
+@en Give it back. This is the mark of him trying to hold on to my mother.
+@ja 返す。これはウサギさんが母を引き留めようとした跡だから。
+	set {night5.stain} = 2
+	set {true_flags.rabbit} += 1
+	set {affection_rabbit} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 내리고, 대신 그 자국 위를 두 손으로 쥐었다. 그의 손바닥이 닿았던 자리에, 내 손바닥을 겹쳤다. #id:d5r061
+	@en I lowered the cloth and gripped the rope over the mark with both hands instead. Where his palms had been, I laid mine.
+	@ja 雑巾を下ろし、代わりにその跡の上を両手で握った。彼の手のひらが触れた場所に、私の手のひらを重ねた。
+	‘놓지 않으려고 이렇게 세게 잡았잖아요. 엄마를 놓친 건 토끼 씨가 아니에요.’ #id:d5r062
+	@en "You held on this hard so you wouldn't let go. You're not the one who lost my mother."
+	@ja 「離さないように、こんなに強く握ってたんでしょう。母を離したのは、ウサギさんじゃありません」
+	char_rabbit (surprised): ……. #id:d5r063
+	@en ……
+	@ja ……
+	char_rabbit (blush): 19년 동안, 이 줄을 아무도 못 만지게 했어요. …스위티 손은, 따뜻하네요. #id:d5r064
+	@en For nineteen years I let no one touch this rope. …Your hands are warm, Sweetie.
+	@ja 十九年、この綱には誰にも触らせませんでした。……スウィーティの手は、温かいですね。
+do GameState.advance_time(30)
+char_rabbit (sweet): 그분 얘기, 해 드릴까요. 얼굴 기억 안 난다고 했죠. #id:d5r065
+@en Shall I tell you about her? You said you don't remember her face.
+@ja あの方の話、しましょうか。顔を覚えていないって言っていましたよね。
+- 들려주세요. 전부요. #id:d5r066
+@en Tell me. Everything.
+@ja 聞かせてください。全部。
+	set {affection_rabbit} += 5
+	set {reality_anchor} += 2
+	do GameState.advance_time(20)
+	char_rabbit (sweet): 홍차는 늘 너무 달게 마셨어요. 마카롱은 하나만 먹고, 하나는 손수건에 싸 갔어요. 집에 있는 애 준다고. #id:d5r067
+	@en She always drank her tea far too sweet. She'd eat one macaron and wrap the other in a handkerchief. For the little one at home, she said.
+	@ja 紅茶はいつも甘すぎるくらいにして飲みました。マカロンはひとつだけ食べて、もうひとつはハンカチに包んで持って帰った。家にいる子にあげるんだって。
+	char_rabbit (blush): 스위티는 그 마카롱을 먹었을 거예요. 기억은 안 나도. #id:d5r068
+	@en You must have eaten those macarons, Sweetie. Even if you don't remember.
+	@ja スウィーティは、そのマカロンを食べていたはずです。覚えていなくても。
+	입안에, 기억나지 않는 단맛이 맴도는 것 같았다. #id:d5r069
+	@en A sweetness I couldn't remember seemed to linger in my mouth.
+	@ja 口の中に、覚えていない甘さが残っているような気がした。
+- 지금은 못 듣겠어요. 다음에요. #id:d5r070
+@en I can't hear it right now. Another time.
+@ja 今は聞けません。また今度。
+	set {reality_anchor} += 3
+	char_rabbit (worried): …네. 다음에. 다음이 있다면요. #id:d5r071
+	@en …Yes. Another time. If there is one.
+	@ja ……はい。また今度。今度があるのなら。
+- 엄마도 토끼 씨를 스위티라고 불렀어요? #id:d5r072
+@en Did my mother call you "Sweetie" too?
+@ja 母もウサギさんのことをスウィーティって呼んでたんですか。
+	set {affection_rabbit} += 4
+	do GameState.advance_time(10)
+	char_rabbit (surprised): 반대예요. 그분이 저를 처음 ‘토끼 씨’라고 불렀어요. 그 전엔 다들, 종지기라고만 했거든요. #id:d5r073
+	@en The other way around. She was the first to call me "Mr. Rabbit." Before that, everyone just called me the bell-ringer.
+	@ja 逆です。あの方が初めて僕を「ウサギさん」と呼んだんです。それまでは皆、ただの鐘つきと呼んでいました。
+	char_rabbit (teasing): 스위티 말투가 그분이랑 똑같아서, 처음에 깜짝 놀랐어요. #id:d5r074
+	@en You talk just like her, Sweetie. It startled me the first time.
+	@ja スウィーティの話し方があの方にそっくりで、最初はびっくりしました。
+if {affection_rabbit} >= 30:
+	char_rabbit (blush): …허니. 오늘은 그렇게 부르게 해 줘요. 스위티는, 그분을 부르던 이름 같아서. #id:d5r075
+	@en …Honey. Let me call you that tonight. "Sweetie" feels like what I called her.
+	@ja ……ハニー。今夜はそう呼ばせてください。スウィーティは、あの方を呼んでいた名前みたいで。
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 초침 소리 사이로 또 그 목소리. 그는 웃는 얼굴로 홍차를 따르고 있었다. #id:d5r076
+	@en — That voice again, between the ticks. He was pouring tea with a smile.
+	@ja ——秒針の音のあいだから、またあの声。彼は笑顔で紅茶を注いでいた。
+	char_rabbit: [i]정각에 치면, 사람을 잃는다. 늦게 치면, 사람이 떠난다.[/i] #id:d5r077
+	@en [i]Ring on time, and you lose someone. Ring late, and they leave.[/i]
+	@ja [i]定刻に鳴らせば、人を失う。遅れて鳴らせば、人は去っていく。[/i]
+	char_rabbit: [i]그럼 치지 않으면. 아예, 치지 않으면.[/i] #id:d5r078
+	@en [i]Then what if I don't ring it. What if I never ring it at all.[/i]
+	@ja [i]なら、鳴らさなければ。いっそ、鳴らさなければ。[/i]
+	do Sound.bgm("rabbit", 1.5)
+do GameState.advance_time(30)
+char_rabbit (worried): 허니. 아니, 스위티. 부탁이 있어요. 6시에는 계단에 있지 말아요. #id:d5r079
+@en Honey. No—Sweetie. I have a favor to ask. Don't be on the stairs at six.
+@ja ハニー。いや、スウィーティ。お願いがあります。六時には、階段にいないで。
+char_rabbit (worried): 여기 있어요. 제 옆에. 종이 울릴 때까지, 제가 보이는 곳에. #id:d5r080
+@en Stay here. Beside me. Until the bell rings, somewhere I can see you.
+@ja ここにいて。僕の隣に。鐘が鳴るまで、僕に見えるところに。
+- 그럴게요. 오늘은 토끼 씨 옆에 있을게요. #id:d5r081
+@en All right. Tonight I'll stay beside you.
+@ja そうします。今夜はウサギさんの隣にいます。
+	set {affection_rabbit} += 5
+	set {encroachment} += 4
+	do GameState.advance_time(15)
+	그는 내 손목을 잡았다. 맥박을 세듯이. 놓아 주지 않았다. #id:d5r082
+	@en He took my wrist, as if counting my pulse. He didn't let go.
+	@ja 彼は私の手首をつかんだ。脈を数えるように。離してくれなかった。
+- 6시 전에 내려갈게요. 종 기다리지 않고요. #id:d5r083
+@en I'll be down before six. I won't wait for the bell.
+@ja 六時前に下ります。鐘を待たずに。
+	set {reality_anchor} += 5
+	set {affection_rabbit} += 2
+	do GameState.advance_time(10)
+	char_rabbit (surprised): 종을, 안 기다린다고요. #id:d5r084
+	@en You won't wait for the bell.
+	@ja 鐘を、待たないって。
+	char_rabbit (sweet): …그분도 그렇게 했으면 좋았을 텐데. 맞아요. 스위티는 스위티 시계로 내려가요. #id:d5r085
+	@en …I wish she had done the same. Yes. You go down by your own watch.
+	@ja ……あの方もそうしてくれていたら。そうですね。スウィーティは、スウィーティの時計で下りてください。
+- 그럼 토끼 씨가 대신 계단까지 바래다줘요. #id:d5r086
+@en Then walk me to the stairs instead.
+@ja じゃあ代わりに、ウサギさんが階段まで送ってください。
+	set {affection_rabbit} += 4
+	set {reality_anchor} += 1
+	do GameState.advance_time(10)
+	char_rabbit (blush): 제가요? …종지기는 탑을 비우면 안 되는데. #id:d5r087
+	@en Me? …The bell-ringer isn't supposed to leave the tower.
+	@ja 僕が？……鐘つきは塔を空けちゃいけないのに。
+	char_rabbit (teasing): 그럼 반만요. 계단 반까지. 나머지 반은, 스위티 다리로. #id:d5r088
+	@en Then halfway. Halfway down the stairs. The other half on your own two feet.
+	@ja じゃあ半分だけ。階段の半分まで。残りの半分は、スウィーティの足で。
+leave char_rabbit [animation="fade out down" length="0.5"]
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("stairs", 1.5)
+do Sound.amb("")
+do GameState.advance_time(15)
+비상계단. 엄마가 마지막으로 서 있던 계단. 한 칸 한 칸이, 오늘따라 길었다. #id:d5r089
+@en The emergency stairs. The stairs where my mother last stood. Tonight every step felt long.
+@ja 非常階段。母が最後に立っていた階段。今夜は一段一段が長かった。
+세 번째 층계참에 손전등 불빛은 없었다. 대신 난간 한쪽이, 누가 오래 붙잡고 있었던 것처럼 반들반들 닳아 있었다. #id:d5r090
+@en There was no flashlight on the third landing tonight. Instead one part of the railing was worn smooth and shiny, as if someone had held on to it for a very long time.
+@ja 三つ目の踊り場に懐中電灯の光はなかった。代わりに手すりの一か所が、誰かが長いあいだ握りしめていたみたいに、つるつるにすり減っていた。
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 엄마도 이 시간에, 이 계단에 있었다. 머리 위에서 종이 숨을 고르는 소리가 들렸다. #id:d5rh030
+@en It was past five-thirty. My mother had been on these stairs at this hour too. Overhead I could hear the bell drawing breath.
+@ja 五時半を過ぎていた。母もこの時間に、この階段にいた。頭上で、鐘が息を整える音がした。
+- 뛴다. 종을 기다리지 않는다. #id:d5rh031
+@en Run. Don't wait for the bell.
+@ja 走る。鐘を待たない。
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …1분은 남아 있을 거다. 그의 종은 늘 늦으니까. #id:d5rh032
+@en …There'll be a minute left. His bell is always late.
+@ja ……一分は残っているはずだ。彼の鐘はいつも遅れるから。
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): …왔냐. 계단에서 안 멈췄지. #id:d5re001
+@en …You made it. You didn't stop on the stairs.
+@ja ……来たか。階段で止まらなかったな。
+char_manager (worried): 19년 동안 매일 아침 그 계단을 내려다봤다. 오늘은 거기 아무도 없어서, 처음으로 숨을 쉬었다. #id:d5re002
+@en For nineteen years I've looked down those stairs every morning. Today there was no one there, and I breathed for the first time.
+@ja 十九年、毎朝あの階段を見下ろしてきた。今日はそこに誰もいなくて、初めて息ができた。
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 1분 늦게. 그래도, 계단에는 아무도 없었다. #id:d5re003
+@en The sixth bell. A minute late. And still, no one was on the stairs.
+@ja 六つ目の鐘。一分遅れて。それでも、階段には誰もいなかった。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night5.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(5)
+다섯 번째 종이 울렸을 때, 나는 아직 계단 위에 있었다. 19년 전의 엄마처럼. #id:d5re010
+@en When the fifth bell rang, I was still on the stairs. Like my mother, nineteen years ago.
+@ja 五つ目の鐘が鳴ったとき、私はまだ階段の上にいた。十九年前の母のように。
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 이번엔 안 놓친다! #id:d5re011
+@en Not this time! I'm not letting go!
+@ja 今度は離さない！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 내 손목을 감쌌다. 여섯 번째 종이 울리는 동안, 그 손은 한 번도 미끄러지지 않았다. #id:d5re012
+@en Talons closed around my wrist. All through the sixth bell, that grip never once slipped.
+@ja 鉤爪が私の手首を包んだ。六つ目の鐘が鳴るあいだ、その手は一度も滑らなかった。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …잡았다. 이번엔, 잡았어. #id:d5re013
+@en …Got you. This time, I got you.
+@ja ……つかんだ。今度は、つかんだぞ。
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.amb("ticking")
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(5)
+다섯 번째 종에서, 계단의 불이 꺼졌다. 1분을 기다렸다. 그의 종은 늘 늦으니까. #id:d5re020
+@en At the fifth bell, the lights on the stairs went out. I waited for a minute. His bell is always late.
+@ja 五つ目の鐘で、階段の明かりが消えた。一分待った。彼の鐘はいつも遅れるから。
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+그런데 오늘, 여섯 번째 종은 정각에 울렸다. 누군가 탑 위에서 비명을 질렀다. #id:d5re021
+@en But today the sixth bell rang right on the hour. Someone screamed up in the tower.
+@ja けれど今日、六つ目の鐘は定刻に鳴った。誰かが塔の上で悲鳴を上げた。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+do Sound.amb("")
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 로비의 초상화가 하나 늘었다. 문을 보는 여인 옆에, 문을 보는 또 한 사람. 빨간 리본 핀. #id:d5re022
+@en Morning. There was one more portrait in the lobby. Beside the Woman Who Watches the Door, another one watching the door. A red ribbon pin.
+@ja 朝。ロビーの肖像画がひとつ増えた。扉を見る女の隣に、扉を見るもうひとり。赤いリボンのピン。
+〈앨리〉 7시. 〈앨리〉 …야. 이번 주 개근상 줘야 된다니까. #id:d5re023
+@en 〈Ally〉 seven. 〈Ally〉 …hey. I said I owe you a perfect-attendance prize.
+@ja 〈アリー〉 七時。 〈アリー〉 ……ねえ。皆勤賞あげるって言ったじゃん。
+— BAD END · 같은 계단 #id:d5re024
+@en — BAD END · The Same Stairs
+@ja ——BAD END・同じ階段
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+do Sound.amb("")
+do Sound.bgm("morning", 2.0)
+로비를 나서다가, 이번에는 일부러 걸음을 멈췄다. 수칙 6 같은 건 알 바 아니었다. #id:d5rm001
+@en On my way out of the lobby, this time I stopped on purpose. Rule 6 could go hang.
+@ja ロビーを出るとき、今度はわざと足を止めた。規則六なんて知ったことじゃなかった。
+문을 보는 여인. 엄마. 7시 전에 돌아가야 했던 사람. #id:d5rm002
+@en The Woman Who Watches the Door. Mom. Someone who had to be home before seven.
+@ja 扉を見る女。お母さん。七時前に帰らなければならなかった人。
+‘…나 7시에 일어나는 거, 아직도 그래.’ 그림에 대고 작게 말했다. 아무도 듣지 않았다. 그래도 말하고 싶었다. #id:d5rm003
+@en "…I still wake up at seven, you know." I said it quietly to the painting. No one heard. I wanted to say it anyway.
+@ja 「……私、まだ七時に起きてるよ」絵に向かって小さく言った。誰も聞いていなかった。それでも言いたかった。
+if {night5.stain} == 2:
+	초상화의 앞치마에 그려진 리본이, 아주 조금 더 선명해진 것 같았다. 기분 탓일 것이다. #id:d5rm004
+	@en The ribbon painted on the portrait's apron seemed just a little brighter. Probably my imagination.
+	@ja 肖像画のエプロンに描かれたリボンが、ほんの少し鮮やかになった気がした。気のせいだろう。
+else:
+	초상화 속 여자는 여전히 문만 보고 있었다. 내가 아니라, 문을. #id:d5rm005
+	@en The woman in the portrait was still only watching the door. Not me. The door.
+	@ja 肖像画の女は、相変わらず扉だけを見ていた。私ではなく、扉を。
+6시 59분. 앨리가 내 머리를 보더니 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신 샌드위치를 크게 한 입 베어 물었다. #id:d5rm006
+@en 6:59. Ally looked at my hair and gave the pin a little tap. "Cute. It suits you." Instead of answering, I took a big bite of my sandwich.
+@ja 六時五十九分。アリーが私の髪を見て、ピンを指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、サンドイッチを大きくひとくちかじった。
+— 다섯째 밤, 끝. #id:d5rm007
+@en — The fifth night, end.
+@ja ——五日目の夜、了。
+jump day6_rabbit/

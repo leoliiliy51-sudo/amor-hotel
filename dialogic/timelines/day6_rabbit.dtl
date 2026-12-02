@@ -1,0 +1,195 @@
+# Day 6 — White Rabbit route. Generated from tools/story/day6_rabbit.src.
+# Public schedule (day 6): madness expressions unlocked. The owner offers the lead "to keep her forever";
+# the rabbit decides never to ring the six o'clock bell. His real name: Elliot.
+# Climax {night6.climax}: 1 ring it together (true flag), 2 stay for tea, 3 throw the manager's feather.
+do GameState.start_night()
+set {night6.climax} = 0
+set {night6.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 네 시. 낮잠에서 깨니 손목시계가 멈춰 있었다. 5시 59분. 흔들어도, 용두를 눌러도 움직이지 않았다. #id:d6r001
+do Sound.sfx("phone_buzz")
+〈앨리〉 내일이 마지막 출근이지? 7일 계약이랬잖아. 〈앨리〉 끝나면 7시에 축하 파티. 샌드위치 세 개 산다. #id:d6r002
+- 〈나〉 응. 1분도 안 늦을게. #id:d6r003
+	set {reality_anchor} += 3
+- 〈나〉 …시계가 멈췄어. 이상하지. #id:d6r004
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	〈앨리〉 건전지 갈아. 아님 내가 새로 사 줌. 축하 선물로. #id:d6r005
+- 〈나〉 세 개면 하나는 오이 아니지? #id:d6r006
+	set {reality_anchor} += 2
+	set {affection_rabbit} += 1
+	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6r007
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 오늘 밤, 오너가 그 녀석한테 편지를 보냈다. 봉투가 검은색이더군. 좋은 소식일 리 없지. #id:d6r008
+char_manager (worried): 이거 가져가. 내 깃털이다. 무슨 일이 있으면 던져. 어디서든, 내가 간다. #id:d6r009
+검고 큰 깃털. 손바닥에 올려놓으니 아직 따뜻했다. #id:d6r010
+- 고마워요. 꼭 가지고 있을게요. #id:d6r011
+	set {reality_anchor} += 3
+	char_manager (grin): 그래. 19년 만에 처음으로, 누가 내 깃털을 받아 주네. #id:d6r012
+- 토끼 씨는 나쁜 사람 아니에요. 이건 필요 없을 거예요. #id:d6r013
+	set {affection_rabbit} += 3
+	set {encroachment} += 1
+	char_manager (sigh): 나쁜 놈이라서 무서운 게 아니야. 너무 좋아해서 무서운 거지. …그래도 가져가. #id:d6r014
+- 이걸로 베개 만들면 잘 자겠다. #id:d6r015
+	set {reality_anchor} += 2
+	char_manager (lazy): 하나로 베개 만들 생각 말고, 무사히 돌아와서 더 달라고 해. #id:d6r016
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 여섯 번째 자정. 엘리베이터 숫자판의 바늘이, 시계탑을 지나 계속 올라갔다. #id:d6r017
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do GameState.advance_time(20)
+조용했다. 너무 조용했다. 톱니바퀴들이 모두 멈춰 있었다. 째깍거리는 소리가 하나도 없었다. #id:d6r018
+종 아래, 어제 내가 손을 겹쳤던 밧줄이 잘려 있었다. 잘린 끝이 바닥에 뱀처럼 늘어져 있었다. #id:d6r019
+join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
+char_rabbit (sweet): 어서 와요, 허니. 오늘은 차를 아주 많이 끓였어요. 아주, 아주 많이. 시간은 충분하니까요. #id:d6r020
+찻상 위에 찻잔이 끝없이 놓여 있었다. 수십 개, 어쩌면 수백 개. 전부 김이 나고 있었다. 전부 각설탕이 세 개씩. #id:d6r021
+- 토끼 씨, 종 줄은 왜 잘랐어요? #id:d6r022
+	set {reality_anchor} += 3
+	char_rabbit (teasing): 종을 치지 않기로 했거든요. 치지 않는 종에 줄은 필요 없잖아요? #id:d6r023
+- …찻잔이 왜 이렇게 많아요? #id:d6r024
+	set {encroachment} += 2
+	char_rabbit (sweet): 하루에 한 잔씩이에요. 앞으로 허니가 여기서 마실 모든 아침의 몫. #id:d6r025
+- 이거 다 마시면 화장실은 어디예요? #id:d6r026
+	set {reality_anchor} += 2
+	set {affection_rabbit} += 2
+	char_rabbit (surprised): 화장실…. #id:d6r027
+	char_rabbit (pout): 허니는 이럴 때도 진짜 허니네요. 조금은 무서워해 줘요. #id:d6r028
+do GameState.advance_time(60)
+찻상 한가운데에 검은 봉투가 열린 채 놓여 있었다. 사장님이 말한 그 편지였다. #id:d6r029
+char_owner: [i]토끼 님. 종을 치지 않으시면 됩니다. 그러면 여섯 시는 오지 않고, 앨리스 님은 영원히 토끼 님의 손님이 되실 겁니다.[/i] #id:d6r030
+char_owner: [i]그 어머님께 그러셨듯이, 이번에도 저를 믿어 주십시오.[/i] #id:d6r031
+char_rabbit (yandere): 그분 때는 정각에 쳐서 잃었어요. 이번엔 안 쳐요. 영영. 그러면 아무도 계단에 서지 않아요. #id:d6r032
+do ScreenFX.glitch(0.5, 0.6)
+그의 눈동자 속에서, 시곗바늘이 거꾸로 돌고 있었다. #id:d6r033
+do GameState.advance_time(40)
+복도 쪽 벽에, 액자 하나가 새로 걸려 있었다. 아직 아무것도 그려지지 않은 빈 캔버스. 앞치마 모양의 밑그림만 연필로. #id:d6r034
+- 토끼 씨. 저 액자, 누구 거예요? #id:d6r035
+	set {reality_anchor} += 4
+	char_rabbit (surprised): 액자…? 그런 건 부탁한 적 없어요. 저는 그냥, 허니가 여기 있었으면 해서…. #id:d6r036
+	그는 처음으로, 오너의 편지를 다시 읽었다. 손이 떨리고 있었다. #id:d6r037
+- (못 본 척한다.) #id:d6r038
+	set {encroachment} += 4
+	char_rabbit (sweet): 허니, 차 식어요. 여기 봐요. 저만 봐요. #id:d6r039
+do GameState.advance_time(40)
+char_rabbit (worried): …허니. 제 이름, 알려 드려도 돼요? 토끼가 되기 전 이름. 백 년 동안 아무도 안 불러 준 이름. #id:d6r040
+char_rabbit (blush): 엘리엇이에요. 이 호텔의 첫 번째 종지기. 하얀 원피스의 아이한테 ‘또 올게요’라는 말을 들었던, 열여섯 살 사환. #id:d6r041
+- …엘리엇. #id:d6r042
+	set {affection_rabbit} += 6
+	set {true_flags.rabbit} += 1
+	char_rabbit (surprised): ……. #id:d6r043
+	그의 귀가 아주 천천히 내려앉았다. 처음으로 이름을 불린 사람처럼, 그는 한동안 숨도 쉬지 않았다. #id:d6r044
+- 토끼 씨는 토끼 씨예요. 저한테는요. #id:d6r045
+	set {affection_rabbit} += 3
+	set {reality_anchor} += 1
+	char_rabbit (pout): …그분이 지어 준 이름이니까요. 그것도, 나쁘지 않아요. #id:d6r046
+do GameState.advance_time(80)
+do Sound.sfx("heartbeat")
+멈춘 시계탑 안에서도, 내 몸은 시간을 알고 있었다. 새벽이 가까웠다. 창밖 하늘 끝이 아주 조금 묽어지고 있었다. #id:d6r047
+char_rabbit (yandere): 괜찮아요. 종이 안 울리면, 저 하늘도 거기서 멈춰요. 영원히 5시 59분. 영원히, 허니가 제 옆에 있는 1분. #id:d6r048
+char_rabbit (yandere): 그러니까 아무 데도 가지 마요. 이번엔, 아무도 놓치지 않을 거예요. #id:d6r049
+do GameState.advance_time(100)
+주머니 속 깃털이 뜨거워졌다. 손목의 시계는 여전히 5시 59분. 어떻게 할까. #id:d6r050
+- 잘린 줄을 묶는다. ‘같이 쳐요. 1분 늦게. 이번만.’ #id:d6r051
+	set {night6.climax} = 1
+	set {true_flags.rabbit} += 1
+	set {reality_anchor} += 4
+	set {affection_rabbit} += 4
+	jump climax_ring
+- 찻잔을 든다. 조금만 더 있자. #id:d6r052
+	set {night6.climax} = 2
+	set {encroachment} += 8
+	set {affection_rabbit} += 6
+	jump climax_stay
+- 깃털을 던진다. #id:d6r053
+	set {night6.climax} = 3
+	set {reality_anchor} += 5
+	set {affection_rabbit} -= 3
+	jump climax_feather
+
+label climax_ring
+do GameState.advance_time(10)
+잘린 두 끝을 맞대고, 앞치마 끈을 풀어 칭칭 감았다. 엉성한 매듭이었다. 그래도 줄은 다시 종까지 이어졌다. #id:d6rc001
+char_rabbit (yandere): 놔요. 치면, 허니가 가요. 치면— #id:d6rc002
+‘가요. 그리고 내일 와요. 같은 시간에. 이번엔 정말로 오는 사람이에요, 저는.’ #id:d6rc003
+char_rabbit (worried): ……. #id:d6rc004
+그가 내 손 위에 자기 손을 겹쳤다. 첫날 태엽을 감을 때처럼. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
+do ScreenFX.bell(6)
+댕——. 여섯 번. 1분 늦게. 멈춰 있던 톱니바퀴가 일제히 숨을 몰아쉬었다. #id:d6rc006
+do Sound.amb("ticking")
+char_rabbit (worried): …내일 와요. 같은 시간에. 오지 않으면, 이번엔 제가 찾으러 갈 거예요. 탑을 비우고서라도. #id:d6rc007
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label climax_stay
+do GameState.advance_time(10)
+홍차를 한 모금 마셨다. 각설탕 세 개. 엄마가 마시던 단맛. 눈꺼풀이 무거워졌다. #id:d6rc010
+char_rabbit (yandere): 그래요. 그거예요. 아무 데도 안 가도 돼요, 허니. #id:d6rc011
+if {reality_anchor} >= 15:
+	jump rescue
+jump ending_dawn
+
+label climax_feather
+do GameState.advance_time(5)
+깃털을 허공에 던졌다. 검은 깃털이 멈춘 공기 속에서 불꽃처럼 타올랐다. #id:d6rc020
+char_rabbit (yandere): 안 돼, 안 돼요, 가지 마— #id:d6rc021
+set {night6.rescued} = 1
+jump rescue
+
+label rescue
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+시계탑 유리창이 안쪽으로 터지며, 검은 날개가 쏟아져 들어왔다. #id:d6re010
+char_manager (harpy_wings): 토끼! 종을 쳐! 네가 안 치면 내가 친다! #id:d6re011
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+사장님은 잘린 줄 대신 종 자체를 날개로 후려쳤다. 찢어지는 듯한 종소리. 여섯 번째. 발톱이 내 손목을 낚아챘다. #id:d6re012
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+set {night6.rescued} = 1
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): 그 녀석, 탑에서 울고 있더라. 종소리보다 크게. …내일이 마지막 밤이다. 오고 싶지 않으면, 안 와도 돼. #id:d6re013
+jump morning
+
+label ending_dawn
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+종은 울리지 않았다. 창밖의 하늘은 묽어지다 만 채로 멈췄다. 손목시계는 5시 59분. 찻잔은 끝없이 남아 있었다. #id:d6re020
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+직원용 복도의 빈 캔버스에 그림이 채워졌다. 찻잔을 든 여자. 빨간 리본. 제목은 「5시 59분」. #id:d6re021
+그림 앞에서, 하얀 토끼 귀의 사환이 하염없이 울고 있었다. 이건 부탁한 적이 없다고. 그런 뜻이 아니었다고. #id:d6re022
+— BAD END · 5시 59분 #id:d6re023
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+do Sound.amb("")
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창밖으로 해가 떴다. 손목시계의 초침이 다시 움직이고 있었다. 째깍, 째깍. #id:d6rm001
+if {night6.climax} == 1:
+	앞치마 끈이 없어서 앞치마가 자꾸 흘러내렸다. 끈은 시계탑의 종 줄에 감겨 있을 것이다. 내일 밤까지. #id:d6rm002
+else:
+	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 장갑 낀 손가락 자국도. 두 사람이 동시에 나를 붙잡은 흔적. #id:d6rm003
+〈앨리〉 내일 7시. 마지막 날. 파티. 잊지 마라. 〈나〉 안 잊어. #id:d6rm004
+— 여섯째 밤, 끝. #id:d6rm005
+jump day7_rabbit/

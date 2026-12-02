@@ -17,6 +17,9 @@ ui/ledger/chapter/day2,둘째 밤,The Second Night,二日目の夜
 ui/ledger/chapter/day3,셋째 밤,The Third Night,三日目の夜
 ui/ledger/chapter/day4_phantom,넷째 밤 · 팬텀,The Fourth Night · Phantom,四日目の夜・ファントム
 ui/ledger/chapter/day4_rabbit,넷째 밤 · 시계토끼,The Fourth Night · White Rabbit,四日目の夜・時計ウサギ
+ui/ledger/chapter/day5_rabbit,다섯째 밤 · 시계토끼,The Fifth Night · White Rabbit,五日目の夜・時計ウサギ
+ui/ledger/chapter/day6_rabbit,여섯째 밤 · 시계토끼,The Sixth Night · White Rabbit,六日目の夜・時計ウサギ
+ui/ledger/chapter/day7_rabbit,마지막 밤 · 시계토끼,The Last Night · White Rabbit,最後の夜・時計ウサギ
 ui/ledger/wonderland,원더랜드,Wonderland,ワンダーランド
 ui/ledger/reality,현실,Reality,現実
 ui/ledger/log_title,청소 일지,Cleaning Log,清掃日誌

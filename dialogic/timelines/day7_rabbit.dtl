@@ -1,0 +1,224 @@
+# Day 7 — White Rabbit route, the last night. Generated from tools/story/day7_rabbit.src.
+# The owner's last call. Endings (final choice + stats; see docs/PLAN.md):
+#   TRUE  · 내일 봐요        — option shown only if true_flags.rabbit >= 3 and affection_rabbit >= 40
+#   NORMAL · 여섯 번째 종    — "I'll go back" with reality_anchor >= 20
+#   MERRY BAD · 영원한 오늘  — "I'll stay" with affection_rabbit >= 50
+#   BAD · 초상화             — anything else
+# Tests: {debug_ending} 1..4 jumps straight to an ending.
+do GameState.start_night()
+set {night7.ending} = 0
+if {debug_ending} == 1:
+	jump end_true
+elif {debug_ending} == 2:
+	jump end_normal
+elif {debug_ending} == 3:
+	jump end_merry
+elif {debug_ending} == 4:
+	jump end_bad
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 다섯 시. 일곱 번째 날. 손목시계는 휴대폰과 정확히 같은 시각을 가리키고 있었다. 일주일 만에 처음이었다. #id:d7r001
+do Sound.sfx("phone_buzz")
+〈은행〉 상환이 확인되었습니다. 감사합니다. #id:d7r002
+〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속. #id:d7r003
+- 〈나〉 약속. 전부 말해 줄게. #id:d7r004
+	set {reality_anchor} += 3
+- 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7r005
+	set {reality_anchor} += 2
+	〈앨리〉 너 말이면 믿음. 토끼가 홍차 줬다고 해도 믿음. #id:d7r006
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (lazy) center [animation="fade in up" length="0.6"]
+char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7r007
+char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7r008
+char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7r009
+- 사장님은 어제 제 손을 놓지 않았잖아요. 그걸로 됐어요. #id:d7r010
+	set {reality_anchor} += 3
+	char_manager (surprised): ……. #id:d7r011
+	char_manager (grin): …그래. 그건, 잘했지. #id:d7r012
+- 엄마한테 직접 사과해요. 저 말고. #id:d7r013
+	set {reality_anchor} += 2
+	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7r014
+- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7r015
+	set {affection_rabbit} += 1
+	set {reality_anchor} += 1
+	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7r016
+leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("phone_ring")
+프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7r017
+char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7r018
+char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 토끼 님 곁에. 그리고, 어머님 곁에.[/i] #id:d7r019
+- 엄마를 그림으로 만든 건 당신이죠. #id:d7r020
+	set {reality_anchor} += 3
+	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7r021
+- …생각해 볼게요. #id:d7r022
+	set {encroachment} += 3
+	char_owner: [i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i] #id:d7r023
+- (아무 말 없이 수화기를 내려놓는다.) #id:d7r024
+	set {reality_anchor} += 2
+뚜. 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d7r025
+do ScreenFX.bell(3)
+댕——. 일곱 번째 자정. 마지막 자정. #id:d7r026
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do Sound.amb("ticking")
+do GameState.advance_time(20)
+if {night6.climax} == 1:
+	톱니바퀴가 돌고 있었다. 종 줄에는 내 앞치마 끈이 그대로 감겨 있었다. 둥근 창가에 찻잔 두 개. 그가 창이 아니라 엘리베이터 문을 보고 있었다. #id:d7r027
+	join char_rabbit (surprised) center [animation="fade in up" length="0.5"]
+	char_rabbit (surprised): 왔다. …정말 왔어요. 같은 시간에. #id:d7r028
+	char_rabbit (blush): 백 년 만이에요. 기다린 사람이, 정말로 온 건. #id:d7r029
+else:
+	톱니바퀴는 다시 돌고 있었지만, 종 줄은 잘린 그대로였다. 깨진 창으로 새벽 바람이 들어왔다. 그는 종 아래 바닥에 앉아 있었다. #id:d7r030
+	join char_rabbit (worried) center [animation="fade in up" length="0.5"]
+	char_rabbit (worried): …와 줬네요. 어제 그렇게 했는데도. #id:d7r031
+	char_rabbit (worried): 미안해요. 무서웠어요. 또 계단에서 누군가를 잃을까 봐. 그래서 제가 허니를 계단보다 더 나쁜 곳에 가두려고 했어요. #id:d7r032
+- 괜찮아요. 저 여기 있잖아요. #id:d7r033
+	set {affection_rabbit} += 5
+	set {encroachment} += 2
+	char_rabbit (blush): …네. 여기 있어요. 제 눈앞에. #id:d7r034
+- 오늘은 마지막 날이에요. 그래서 왔어요. #id:d7r035
+	set {reality_anchor} += 3
+	char_rabbit (worried): 마지막…. 네. 지배인한테 들었어요. 6시가 지나면, 이 문은 다시는 허니한테 열리지 않는다고. #id:d7r036
+- 오늘은 홍차 한 잔만 줘요. 딱 한 잔. #id:d7r037
+	set {affection_rabbit} += 3
+	set {reality_anchor} += 1
+	char_rabbit (teasing): 한 잔. 수백 잔을 끓여 놨던 사람한테, 잔인하네요. #id:d7r038
+	char_rabbit (sweet): …그래도 좋아요. 한 잔이면, 끝까지 따뜻할 테니까. #id:d7r039
+do GameState.advance_time(60)
+우리는 마지막 청소를 했다. 시계 유리를 닦고, 톱니바퀴의 먼지를 털고, 창틀의 찻잔 자국 옆에 세워 둔 엽서를 바로 세웠다. #id:d7r040
+char_rabbit (sweet): 그분 얘기, 마저 해 드릴게요. 마지막 날 밤, 그분이 이 창가에서 그랬어요. #id:d7r041
+char_rabbit (blush): 우리 애가 크면, 내일이 무서운 사람이 아니라 내일을 기다리는 사람이 됐으면 좋겠어요. 토끼 씨처럼 말고. …웃으면서요. #id:d7r042
+- 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7r043
+	set {reality_anchor} += 3
+	set {affection_rabbit} += 2
+- 저는 지금, 내일을 기다리고 있어요. 토끼 씨 때문에. #id:d7r044
+	set {affection_rabbit} += 5
+	char_rabbit (surprised): 저, 때문에…. #id:d7r045
+- …엄마는 왜 남지 않았을까요. 토끼 씨 곁에. #id:d7r046
+	set {encroachment} += 3
+	char_rabbit (worried): 7시에 일어나는 아이가 있었으니까요. 그분한테 내일은, 처음부터 바깥에 있었어요. #id:d7r047
+do GameState.advance_time(60)
+do Sound.bgm("rabbit", 1.5)
+char_rabbit (worried): 허니. 이제 거의 6시예요. 이번엔 제가 물어볼게요. 백 년 동안, 아무한테도 못 물어본 걸. #id:d7r048
+char_rabbit (worried): 6시가 지나면, 허니는 어디에 있을 거예요? #id:d7r049
+do GameState.advance_time(210)
+do Sound.sfx("heartbeat")
+5시 50분. 마지막 선택. #id:d7r050
+- 엘리엇. 정각에 쳐요. 그리고 같이 내려가요. 내일로. | [if {true_flags.rabbit} >= 3 and {affection_rabbit} >= 40] [else="hide"] #id:d7r051
+	set {night7.ending} = 1
+	jump end_true
+- 저는 돌아갈게요. 7시에 기다리는 친구가 있어요. #id:d7r052
+	if {reality_anchor} >= 20:
+		set {night7.ending} = 2
+		jump end_normal
+	set {night7.ending} = 4
+	jump end_bad
+- 여기 남을게요. 토끼 씨 곁에. #id:d7r053
+	if {affection_rabbit} >= 50:
+		set {night7.ending} = 3
+		jump end_merry
+	set {night7.ending} = 4
+	jump end_bad
+
+label end_true
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.bgm("rabbit", 1.5)
+join char_rabbit (surprised) center [animation="fade in" length="0.5"]
+char_rabbit (surprised): 정각에…. 그날 이후로 한 번도 못 했어요. 정각에 치면, 누군가 계단에 남을 것 같아서. #id:d7rt001
+‘아무도 안 남아요. 저는 토끼 씨 옆에 있고, 1분을 믿고 뛰어가는 사람도 없어요. 우리 같이 갈 거니까.’ #id:d7rt002
+char_rabbit (blush): …같이. 1분 늦지도, 일찍도 아니고. 정확히, 같이. #id:d7rt003
+그가 오너의 편지들을 조끼 안주머니에서 전부 꺼냈다. 검은 봉투까지. 그리고 하나씩 찢어서 창밖으로 날려 보냈다. #id:d7rt004
+char_rabbit (sweet): 계약 해지예요. 종지기 엘리엇, 백 년 만에 퇴근합니다. #id:d7rt005
+우리는 앞치마 끈이 감긴 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
+do ScreenFX.bell(6)
+댕——. 정각. 19년 만에, 아니 백 년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
+leave char_rabbit [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+로비로 내려왔을 때, 문을 보는 여인의 액자는 비어 있었다. 벽지의 덩굴무늬만 남은 빈 액자. #id:d7rt008
+정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 웃고 있었다. 7시 전에 집에 가야 하는 사람처럼, 서두르면서. #id:d7rt009
+나는 손을 흔들었다. 리본 핀이 머리에서 작게 흔들렸다. #id:d7rt010
+join char_manager (surprised) center [animation="fade in" length="0.5"]
+char_manager (surprised): …정각이었다. 그 녀석 종이. 내 평생 처음 듣는다. #id:d7rt011
+char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7rt012
+leave char_manager [animation="fade out" length="0.5"]
+[background arg="" fade="1.2" wait="true"]
+6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7rt013
+낡은 사환 제복. 토끼 귀는 없었다. 하얀 머리칼의 청년이, 처음 보는 아침 햇빛에 눈을 가늘게 뜨고 있었다. #id:d7rt014
+char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #id:d7rt015
+‘약속한 거, 전부 말해 줄게. 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7rt016
+char_rabbit (sweet): …홍차랑 잘 어울리겠네요. #id:d7rt017
+char_rabbit (blush): 내일 봐요, 허니. 같은 시간에. …이번엔, 진짜 내일. #id:d7rt018
+— TRUE END · 내일 봐요 #id:d7rt019
+[end_timeline]
+
+label end_normal
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.bgm("rabbit", 1.5)
+join char_rabbit (worried) center [animation="fade in" length="0.5"]
+char_rabbit (worried): …그렇죠. 7시. 그분도 그랬어요. #id:d7rn001
+char_rabbit (sweet): 그럼 이번엔 정각에 칠게요. 허니는 1분을 믿고 뛰지 않아도 돼요. 지금 내려가요. 넉넉하게. #id:d7rn002
+‘토끼 씨는요?’ #id:d7rn003
+char_rabbit (blush): 저는 종지기니까요. 종 옆에 있을게요. …내일 봐요, 라고는 안 할게요. 이번엔 거짓말이 되니까. #id:d7rn004
+char_rabbit (sweet): 잘 가요, 허니. 1분 일찍. #id:d7rn005
+leave char_rabbit [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
+계단을 내려가는 동안, 등 뒤에서 종이 울렸다. 정확히 6시. 한 번도 흔들리지 않는 소리였다. #id:d7rn006
+do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+leave --All-- [animation="fade out" length="0.4"]
+그다음 날 밤, 호텔이 있던 자리에는 공사 가림막이 둘러져 있었다. 회전문도, 로비도, 시계탑도 보이지 않았다. #id:d7rn007
+그래도 매일 아침 6시, 어디선가 종소리가 들렸다. 정각에. 한 번도 늦지 않고. #id:d7rn008
+나는 그 소리를 듣고 일어나, 7시에 앨리를 만나러 간다. 1분 일찍. 기다리는 쪽에게 1분은 길다는 걸, 이제는 아니까. #id:d7rn009
+— NORMAL END · 여섯 번째 종 #id:d7rn010
+[end_timeline]
+
+label end_merry
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.bgm("rabbit", 1.5)
+join char_rabbit (surprised) center [animation="fade in" length="0.5"]
+char_rabbit (surprised): …남는다고요. 제 곁에. #id:d7rm001
+char_rabbit (yandere): 그럼 종은 안 쳐도 되겠네요. 영영. 허니가 여기 있는데, 아침이 무슨 소용이에요. #id:d7rm002
+그가 내 손목시계를 풀어 자기 회중시계 옆에 나란히 놓았다. 두 시계가 동시에 멈췄다. 5시 59분. #id:d7rm003
+do Sound.amb("")
+do Sound.bgm("bad_end", 2.0)
+찻잔은 늘 따뜻했다. 각설탕은 늘 세 개. 창밖 하늘은 늘 밝아지기 직전이었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7rm004
+char_rabbit (sweet): 허니. 오늘도 와 줬네요. 같은 시간에. #id:d7rm005
+매일이 오늘이었다. 그는 매일, 처음처럼 기뻐했다. #id:d7rm006
+〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7rm007
+그 메시지들은, 5시 59분의 탑에는 영원히 도착하지 않았다. #id:d7rm008
+— MERRY BAD END · 영원한 오늘 #id:d7rm009
+[end_timeline]
+
+label end_bad
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
+join char_rabbit (worried) center [animation="fade in" length="0.5"]
+char_rabbit (worried): 허니…? #id:d7rb001
+말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7rb002
+char_owner: [i]머무르고 싶다는 마음은, 그림이 됩니다. 말씀드렸지요, 앨리스 님.[/i] #id:d7rb003
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+로비. 문을 보는 여인의 옆에, 초상화가 하나 더 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 시계탑 쪽을 올려다보고 있다. #id:d7rb004
+다음 주, 새 앨리스가 출근했다. 시계탑의 종지기는 그녀에게 홍차를 따르며 말했다. #id:d7rb005
+char_rabbit (sweet): 어서 와요, 스위티. 각설탕은 몇 개 넣어 드릴까요? #id:d7rb006
+그의 종은 다시, 1분씩 늦게 울렸다. #id:d7rb007
+— BAD END · 초상화 #id:d7rb008
+[end_timeline]

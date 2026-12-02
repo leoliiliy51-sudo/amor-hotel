@@ -1,0 +1,422 @@
+# Day 7 — White Rabbit route, the last night. Generated from tools/story/day7_rabbit.src.
+# The owner's last call. Endings (final choice + stats; see docs/PLAN.md):
+#   TRUE  · 내일 봐요        — option shown only if true_flags.rabbit >= 3 and affection_rabbit >= 40
+#   NORMAL · 여섯 번째 종    — "I'll go back" with reality_anchor >= 20
+#   MERRY BAD · 영원한 오늘  — "I'll stay" with affection_rabbit >= 50
+#   BAD · 초상화             — anything else
+# Tests: {debug_ending} 1..4 jumps straight to an ending.
+do GameState.start_night()
+set {night7.ending} = 0
+if {debug_ending} == 1:
+	jump end_true
+elif {debug_ending} == 2:
+	jump end_normal
+elif {debug_ending} == 3:
+	jump end_merry
+elif {debug_ending} == 4:
+	jump end_bad
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 다섯 시. 일곱 번째 날. 손목시계는 휴대폰과 정확히 같은 시각을 가리키고 있었다. 일주일 만에 처음이었다. #id:d7r001
+@en Five in the afternoon. The seventh day. My watch showed exactly the same time as my phone. For the first time in a week.
+@ja 午後五時。七日目。腕時計はスマホとぴったり同じ時刻を指していた。一週間ぶりのことだった。
+do Sound.sfx("phone_buzz")
+〈은행〉 상환이 확인되었습니다. 감사합니다. #id:d7r002
+@en 〈Bank〉 Your repayment has been confirmed. Thank you.
+@ja 〈銀行〉 ご返済を確認いたしました。ありがとうございます。
+〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속. #id:d7r003
+@en 〈Ally〉 good luck on the last day. 7. three sandwiches. one's cucumber. 〈Ally〉 when it's over you're telling me EVERYTHING that happened there. promise.
+@ja 〈アリー〉 最終日がんばれ。七時。サンドイッチ三つ。ひとつはきゅうり。 〈アリー〉 終わったら、そこであったこと全部話してもらうからね。約束。
+- 〈나〉 약속. 전부 말해 줄게. #id:d7r004
+@en 〈Me〉 promise. I'll tell you everything.
+@ja 〈私〉 約束。全部話す。
+	set {reality_anchor} += 3
+- 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7r005
+@en 〈Me〉 …not sure you'll believe it though.
+@ja 〈私〉 ……信じてもらえるかわからないけど。
+	set {reality_anchor} += 2
+	〈앨리〉 너 말이면 믿음. 토끼가 홍차 줬다고 해도 믿음. #id:d7r006
+	@en 〈Ally〉 if you say it I believe it. even if a rabbit gave you tea.
+	@ja 〈アリー〉 あんたが言うなら信じる。ウサギに紅茶もらったって言われても信じる。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (lazy) center [animation="fade in up" length="0.6"]
+char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7r007
+@en Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
+@ja 最終日だ。一週間分の時給、先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
+char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7r008
+@en …And one more thing. There's something I've wanted to say for nineteen years.
+@ja ……それと、ひとつ。十九年、言いたかったことがある。
+char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7r009
+@en I'm sorry. For letting go of your mother's hand. For taking your mornings from you.
+@ja すまなかった。お前の母親の手を離して。お前の朝を奪って。
+- 사장님은 어제 제 손을 놓지 않았잖아요. 그걸로 됐어요. #id:d7r010
+@en Yesterday you didn't let go of mine. That's enough.
+@ja 支配人は昨日、私の手を離さなかったじゃないですか。それで十分です。
+	set {reality_anchor} += 3
+	char_manager (surprised): ……. #id:d7r011
+	@en ……
+	@ja ……
+	char_manager (grin): …그래. 그건, 잘했지. #id:d7r012
+	@en …Yeah. That one I did right.
+	@ja ……ああ。あれは、よくやった。
+- 엄마한테 직접 사과해요. 저 말고. #id:d7r013
+@en Apologize to my mother yourself. Not to me.
+@ja 母に直接謝ってください。私じゃなくて。
+	set {reality_anchor} += 2
+	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7r014
+	@en …I do, every morning. In front of that painting. She's never once answered.
+	@ja ……毎朝やってる。あの絵の前で。返事は一度もなかったがな。
+- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7r015
+@en (Silently smooth down a feather at the tip of his wing.)
+@ja （黙って、彼の翼の先の羽根を一枚整えてやる。）
+	set {affection_rabbit} += 1
+	set {reality_anchor} += 1
+	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7r016
+	@en …A cleaner to the very end.
+	@ja ……最後まで掃除屋だな。
+leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("phone_ring")
+프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7r017
+@en The old phone at the front desk rang. I knew who it was before I picked up.
+@ja フロントの古い電話が鳴った。取る前から誰だかわかった。
+char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7r018
+@en [i]Miss Alice. It is the last night. Thank you for your hard work this week.[/i]
+@ja [i]アリス様。最後の夜でございます。一週間、お疲れさまでした。[/i]
+char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 토끼 님 곁에. 그리고, 어머님 곁에.[/i] #id:d7r019
+@en [i]If you wish, you may stay past six. Beside Master Rabbit. And beside your mother.[/i]
+@ja [i]お望みでしたら、六時を過ぎてもお留まりいただけます。ウサギ様のおそばに。そして、母君のおそばに。[/i]
+- 엄마를 그림으로 만든 건 당신이죠. #id:d7r020
+@en You're the one who turned my mother into a painting.
+@ja 母を絵にしたのは、あなたですよね。
+	set {reality_anchor} += 3
+	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7r021
+	@en [i]I paint no one, Miss Alice. The wish to stay simply becomes a painting.[/i]
+	@ja [i]私は誰も描きません、アリス様。留まりたいという心が、絵になるだけです。[/i]
+- …생각해 볼게요. #id:d7r022
+@en …I'll think about it.
+@ja ……考えておきます。
+	set {encroachment} += 3
+	char_owner: [i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i] #id:d7r023
+	@en [i]Take your time. In this hotel, there is always enough time.[/i]
+	@ja [i]ごゆっくりお考えください。このホテルでは、時間はいつでも十分にございますから。[/i]
+- (아무 말 없이 수화기를 내려놓는다.) #id:d7r024
+@en (Hang up without a word.)
+@ja （何も言わずに受話器を置く。）
+	set {reality_anchor} += 2
+뚜. 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d7r025
+@en Click. In the caller display, instead of a room number, a single 0.
+@ja プツッ。発信表示には客室番号の代わりに、0がひとつ浮かんでいた。
+do ScreenFX.bell(3)
+댕——. 일곱 번째 자정. 마지막 자정. #id:d7r026
+@en Dong——. The seventh midnight. The last midnight.
+@ja ゴーン——。七度目の真夜中。最後の真夜中。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("clocktower", 2.0)
+do Sound.amb("ticking")
+do GameState.advance_time(20)
+if {night6.climax} == 1:
+	톱니바퀴가 돌고 있었다. 종 줄에는 내 앞치마 끈이 그대로 감겨 있었다. 둥근 창가에 찻잔 두 개. 그가 창이 아니라 엘리베이터 문을 보고 있었다. #id:d7r027
+	@en The gears were turning. My apron strings were still wound around the bell rope. Two cups at the round window. He wasn't watching the window. He was watching the elevator door.
+	@ja 歯車が回っていた。鐘の綱には私のエプロンの紐が巻かれたままだった。丸窓のそばにカップがふたつ。彼は窓ではなく、エレベーターの扉を見ていた。
+	join char_rabbit (surprised) center [animation="fade in up" length="0.5"]
+	char_rabbit (surprised): 왔다. …정말 왔어요. 같은 시간에. #id:d7r028
+	@en You came. …You really came. Same time.
+	@ja 来た。……本当に来た。同じ時間に。
+	char_rabbit (blush): 백 년 만이에요. 기다린 사람이, 정말로 온 건. #id:d7r029
+	@en A hundred years. The first time the one I waited for actually came.
+	@ja 百年ぶりです。待っていた人が、本当に来たのは。
+else:
+	톱니바퀴는 다시 돌고 있었지만, 종 줄은 잘린 그대로였다. 깨진 창으로 새벽 바람이 들어왔다. 그는 종 아래 바닥에 앉아 있었다. #id:d7r030
+	@en The gears were turning again, but the rope was still cut. Dawn wind blew in through the broken window. He was sitting on the floor beneath the bell.
+	@ja 歯車はまた回っていたが、鐘の綱は切れたままだった。割れた窓から明け方の風が吹き込んでいた。彼は鐘の下の床に座っていた。
+	join char_rabbit (worried) center [animation="fade in up" length="0.5"]
+	char_rabbit (worried): …와 줬네요. 어제 그렇게 했는데도. #id:d7r031
+	@en …You came. Even after what I did yesterday.
+	@ja ……来てくれたんですね。昨日あんなことをしたのに。
+	char_rabbit (worried): 미안해요. 무서웠어요. 또 계단에서 누군가를 잃을까 봐. 그래서 제가 허니를 계단보다 더 나쁜 곳에 가두려고 했어요. #id:d7r032
+	@en I'm sorry. I was scared. Scared of losing someone on the stairs again. So I tried to lock you somewhere worse than the stairs.
+	@ja ごめんなさい。怖かったんです。また階段で誰かを失うのが。だから僕は、ハニーを階段よりもっとひどい場所に閉じ込めようとした。
+- 괜찮아요. 저 여기 있잖아요. #id:d7r033
+@en It's okay. I'm here, aren't I?
+@ja 大丈夫です。私、ここにいるじゃないですか。
+	set {affection_rabbit} += 5
+	set {encroachment} += 2
+	char_rabbit (blush): …네. 여기 있어요. 제 눈앞에. #id:d7r034
+	@en …Yes. You're here. Right in front of me.
+	@ja ……はい。ここにいます。僕の目の前に。
+- 오늘은 마지막 날이에요. 그래서 왔어요. #id:d7r035
+@en It's the last day. That's why I came.
+@ja 今日は最後の日です。だから来ました。
+	set {reality_anchor} += 3
+	char_rabbit (worried): 마지막…. 네. 지배인한테 들었어요. 6시가 지나면, 이 문은 다시는 허니한테 열리지 않는다고. #id:d7r036
+	@en The last… Yes. The manager told me. After six, this door will never open for you again.
+	@ja 最後……。はい。支配人から聞きました。六時を過ぎたら、この扉は二度とハニーには開かないって。
+- 오늘은 홍차 한 잔만 줘요. 딱 한 잔. #id:d7r037
+@en Just one cup of tea tonight. Just one.
+@ja 今夜は紅茶を一杯だけください。一杯だけ。
+	set {affection_rabbit} += 3
+	set {reality_anchor} += 1
+	char_rabbit (teasing): 한 잔. 수백 잔을 끓여 놨던 사람한테, 잔인하네요. #id:d7r038
+	@en One cup. Cruel, to someone who brewed hundreds.
+	@ja 一杯。何百杯も淹れた人に、残酷ですね。
+	char_rabbit (sweet): …그래도 좋아요. 한 잔이면, 끝까지 따뜻할 테니까. #id:d7r039
+	@en …That's fine, though. With just one, it'll stay warm to the end.
+	@ja ……でも、いいですよ。一杯なら、最後まで温かいから。
+do GameState.advance_time(60)
+우리는 마지막 청소를 했다. 시계 유리를 닦고, 톱니바퀴의 먼지를 털고, 창틀의 찻잔 자국 옆에 세워 둔 엽서를 바로 세웠다. #id:d7r040
+@en We did the last cleaning. We wiped the clock glass, dusted the gears, and straightened the postcard standing beside the tea ring on the sill.
+@ja 私たちは最後の掃除をした。時計のガラスを拭き、歯車の埃を払い、窓枠のカップの跡の隣に立てた葉書をまっすぐにした。
+char_rabbit (sweet): 그분 얘기, 마저 해 드릴게요. 마지막 날 밤, 그분이 이 창가에서 그랬어요. #id:d7r041
+@en Let me finish telling you about her. On her last night, she said this, right here at the window.
+@ja あの方の話、最後までしますね。最後の夜、あの方はこの窓辺でこう言ったんです。
+char_rabbit (blush): 우리 애가 크면, 내일이 무서운 사람이 아니라 내일을 기다리는 사람이 됐으면 좋겠어요. 토끼 씨처럼 말고. …웃으면서요. #id:d7r042
+@en When my kid grows up, I hope she won't be someone afraid of tomorrow, but someone who looks forward to it. Not like you, Mr. Rabbit. …She said it laughing.
+@ja うちの子が大きくなったら、明日が怖い人じゃなくて、明日を待つ人になってほしいんです。ウサギさんみたいじゃなくて。……笑いながら。
+- 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7r043
+@en That sounds like her. I don't remember, but I think I know.
+@ja 母らしい言葉ですね。覚えてないけど、わかる気がします。
+	set {reality_anchor} += 3
+	set {affection_rabbit} += 2
+- 저는 지금, 내일을 기다리고 있어요. 토끼 씨 때문에. #id:d7r044
+@en I'm looking forward to tomorrow now. Because of you.
+@ja 私、今は明日を待ってます。ウサギさんのおかげで。
+	set {affection_rabbit} += 5
+	char_rabbit (surprised): 저, 때문에…. #id:d7r045
+	@en Because of me…
+	@ja 僕の、おかげで……。
+- …엄마는 왜 남지 않았을까요. 토끼 씨 곁에. #id:d7r046
+@en …Why didn't my mother stay? Beside you?
+@ja ……母はどうして残らなかったんでしょう。ウサギさんのそばに。
+	set {encroachment} += 3
+	char_rabbit (worried): 7시에 일어나는 아이가 있었으니까요. 그분한테 내일은, 처음부터 바깥에 있었어요. #id:d7r047
+	@en Because there was a child who woke up at seven. For her, tomorrow was always outside.
+	@ja 七時に起きる子がいたからです。あの方にとって明日は、最初から外にあったんです。
+do GameState.advance_time(60)
+do Sound.bgm("rabbit", 1.5)
+char_rabbit (worried): 허니. 이제 거의 6시예요. 이번엔 제가 물어볼게요. 백 년 동안, 아무한테도 못 물어본 걸. #id:d7r048
+@en Honey. It's almost six. This time I'll ask. Something I couldn't ask anyone in a hundred years.
+@ja ハニー。もうすぐ六時です。今度は僕が聞きます。百年、誰にも聞けなかったことを。
+char_rabbit (worried): 6시가 지나면, 허니는 어디에 있을 거예요? #id:d7r049
+@en When six o'clock passes, where will you be?
+@ja 六時が過ぎたら、ハニーはどこにいますか。
+do GameState.advance_time(210)
+do Sound.sfx("heartbeat")
+5시 50분. 마지막 선택. #id:d7r050
+@en 5:50. The last choice.
+@ja 五時五十分。最後の選択。
+- 엘리엇. 정각에 쳐요. 그리고 같이 내려가요. 내일로. | [if {true_flags.rabbit} >= 3 and {affection_rabbit} >= 40] [else="hide"] #id:d7r051
+@en Elliot. Ring it on the hour. Then let's go down together. Into tomorrow.
+@ja エリオット。定刻に鳴らして。それから一緒に下りましょう。明日へ。
+	set {night7.ending} = 1
+	jump end_true
+- 저는 돌아갈게요. 7시에 기다리는 친구가 있어요. #id:d7r052
+@en I'm going back. A friend is waiting for me at seven.
+@ja 私は帰ります。七時に待ってる友達がいるんです。
+	if {reality_anchor} >= 20:
+		set {night7.ending} = 2
+		jump end_normal
+	set {night7.ending} = 4
+	jump end_bad
+- 여기 남을게요. 토끼 씨 곁에. #id:d7r053
+@en I'll stay here. Beside you.
+@ja ここに残ります。ウサギさんのそばに。
+	if {affection_rabbit} >= 50:
+		set {night7.ending} = 3
+		jump end_merry
+	set {night7.ending} = 4
+	jump end_bad
+
+label end_true
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.bgm("rabbit", 1.5)
+join char_rabbit (surprised) center [animation="fade in" length="0.5"]
+char_rabbit (surprised): 정각에…. 그날 이후로 한 번도 못 했어요. 정각에 치면, 누군가 계단에 남을 것 같아서. #id:d7rt001
+@en On the hour… I haven't done it once since that day. I always felt that if I rang on time, someone would be left on the stairs.
+@ja 定刻に……。あの日から一度もできなかったんです。定刻に鳴らしたら、誰かが階段に取り残される気がして。
+‘아무도 안 남아요. 저는 토끼 씨 옆에 있고, 1분을 믿고 뛰어가는 사람도 없어요. 우리 같이 갈 거니까.’ #id:d7rt002
+@en "No one will be left. I'm beside you, and no one is counting on a late minute to run for it. Because we're going together."
+@ja 「誰も残りません。私はウサギさんの隣にいて、一分を信じて走る人もいない。一緒に行くんだから」
+char_rabbit (blush): …같이. 1분 늦지도, 일찍도 아니고. 정확히, 같이. #id:d7rt003
+@en …Together. Not a minute late, not early. Exactly, together.
+@ja ……一緒に。一分遅れでも、早くもなく。ぴったり、一緒に。
+그가 오너의 편지들을 조끼 안주머니에서 전부 꺼냈다. 검은 봉투까지. 그리고 하나씩 찢어서 창밖으로 날려 보냈다. #id:d7rt004
+@en He took every one of the owner's letters out of his waistcoat pocket. Even the black envelope. Then he tore them one by one and let them fly out the window.
+@ja 彼はオーナーの手紙をベストの内ポケットから全部取り出した。黒い封筒まで。そして一通ずつ破り、窓の外へ飛ばした。
+char_rabbit (sweet): 계약 해지예요. 종지기 엘리엇, 백 년 만에 퇴근합니다. #id:d7rt005
+@en Contract terminated. Elliot the bell-ringer, clocking out after a hundred years.
+@ja 契約解除です。鐘つきのエリオット、百年ぶりに退勤します。
+우리는 앞치마 끈이 감긴 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
+@en Together we gripped the rope wound with my apron strings. The second hand on his pocket watch crept toward twelve. 5:59 and 58 seconds. 59.
+@ja 私たちはエプロンの紐が巻かれた綱を一緒に握った。彼の懐中時計の秒針が十二に向かっていった。五時五十九分五十八秒。五十九秒。
+do ScreenFX.bell(6)
+댕——. 정각. 19년 만에, 아니 백 년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
+@en Dong——. On the hour. For the first time in nineteen years—no, in a hundred—the bell rang right on time, and the sound spread into every corner of the hotel.
+@ja ゴーン——。定刻。十九年ぶりに、いや百年ぶりに初めて時間どおりに鳴った鐘の音が、ホテルの隅々まで広がった。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
+leave char_rabbit [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+로비로 내려왔을 때, 문을 보는 여인의 액자는 비어 있었다. 벽지의 덩굴무늬만 남은 빈 액자. #id:d7rt008
+@en When we came down to the lobby, the frame of the Woman Who Watches the Door was empty. Just the vine pattern of the wallpaper inside an empty frame.
+@ja ロビーに下りてきたとき、扉を見る女の額は空っぽだった。壁紙の蔓模様だけが残る空の額。
+정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 웃고 있었다. 7시 전에 집에 가야 하는 사람처럼, 서두르면서. #id:d7rt009
+@en Beyond the front gate, a woman in an apron was walking into the dawn light. She looked back once. She was smiling. Hurrying, like someone who had to be home before seven.
+@ja 正門の向こう、明け方の光の中をエプロン姿の女が歩いていた。一度だけ振り返った。笑っていた。七時前に家に帰らなければならない人のように、急ぎながら。
+나는 손을 흔들었다. 리본 핀이 머리에서 작게 흔들렸다. #id:d7rt010
+@en I waved. The ribbon pin swayed a little in my hair.
+@ja 私は手を振った。リボンのピンが髪で小さく揺れた。
+join char_manager (surprised) center [animation="fade in" length="0.5"]
+char_manager (surprised): …정각이었다. 그 녀석 종이. 내 평생 처음 듣는다. #id:d7rt011
+@en …It was on the hour. His bell. First time I've heard it in my life.
+@ja ……定刻だった。あいつの鐘が。生まれて初めて聞いた。
+char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7rt012
+@en Go. Both of you. Don't be late.
+@ja 行け。ふたりとも。遅刻するなよ。
+leave char_manager [animation="fade out" length="0.5"]
+[background arg="" fade="1.2" wait="true"]
+6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7rt013
+@en 6:59. The bench outside the store. Ally was standing with three sandwiches, and when she saw who was beside me, her mouth fell open.
+@ja 六時五十九分。コンビニ前のベンチ。サンドイッチを三つ持って立っていたアリーが、私の隣の人を見て口をぽかんと開けた。
+낡은 사환 제복. 토끼 귀는 없었다. 하얀 머리칼의 청년이, 처음 보는 아침 햇빛에 눈을 가늘게 뜨고 있었다. #id:d7rt014
+@en An old errand boy's uniform. No rabbit ears. A young man with white hair, squinting at a morning sun he had never seen.
+@ja 古びた使い走りの制服。ウサギの耳はなかった。白い髪の青年が、初めて見る朝の日差しに目を細めていた。
+char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #id:d7rt015
+@en …Who's that? Why are you a minute early? And why are there two of you?
+@ja ……誰？なんで一分早いの？それになんでふたりなの？
+‘약속한 거, 전부 말해 줄게. 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7rt016
+@en "I'll tell you everything, like I promised. It's a long story." I handed him one of the sandwiches. It was the cucumber.
+@ja 「約束どおり、全部話すね。長いよ」私はサンドイッチをひとつ彼に渡した。きゅうりだった。
+char_rabbit (sweet): …홍차랑 잘 어울리겠네요. #id:d7rt017
+@en …This would go well with tea.
+@ja ……紅茶に合いそうですね。
+char_rabbit (blush): 내일 봐요, 허니. 같은 시간에. …이번엔, 진짜 내일. #id:d7rt018
+@en See you tomorrow, Honey. Same time. …This time, a real tomorrow.
+@ja 明日会いましょう、ハニー。同じ時間に。……今度は、本当の明日。
+— TRUE END · 내일 봐요 #id:d7rt019
+@en — TRUE END · See You Tomorrow
+@ja ——TRUE END・明日会いましょう
+[end_timeline]
+
+label end_normal
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.bgm("rabbit", 1.5)
+join char_rabbit (worried) center [animation="fade in" length="0.5"]
+char_rabbit (worried): …그렇죠. 7시. 그분도 그랬어요. #id:d7rn001
+@en …Of course. Seven. She was the same.
+@ja ……そうですよね。七時。あの方もそうでした。
+char_rabbit (sweet): 그럼 이번엔 정각에 칠게요. 허니는 1분을 믿고 뛰지 않아도 돼요. 지금 내려가요. 넉넉하게. #id:d7rn002
+@en Then this time I'll ring it on the hour. You don't have to run counting on a minute. Go down now. With time to spare.
+@ja じゃあ今度は、定刻に鳴らします。ハニーは一分を信じて走らなくていい。今、下りてください。余裕をもって。
+‘토끼 씨는요?’ #id:d7rn003
+@en "What about you?"
+@ja 「ウサギさんは？」
+char_rabbit (blush): 저는 종지기니까요. 종 옆에 있을게요. …내일 봐요, 라고는 안 할게요. 이번엔 거짓말이 되니까. #id:d7rn004
+@en I'm the bell-ringer. I'll stay by the bell. …I won't say "see you tomorrow." This time it'd be a lie.
+@ja 僕は鐘つきですから。鐘のそばにいます。……明日会いましょう、とは言いません。今度は嘘になるから。
+char_rabbit (sweet): 잘 가요, 허니. 1분 일찍. #id:d7rn005
+@en Goodbye, Honey. A minute early.
+@ja さようなら、ハニー。一分早く。
+leave char_rabbit [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
+계단을 내려가는 동안, 등 뒤에서 종이 울렸다. 정확히 6시. 한 번도 흔들리지 않는 소리였다. #id:d7rn006
+@en As I went down the stairs, the bell rang behind me. Exactly six. A sound that never once wavered.
+@ja 階段を下りていくあいだ、背後で鐘が鳴った。ぴったり六時。一度も揺らがない音だった。
+do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+leave --All-- [animation="fade out" length="0.4"]
+그다음 날 밤, 호텔이 있던 자리에는 공사 가림막이 둘러져 있었다. 회전문도, 로비도, 시계탑도 보이지 않았다. #id:d7rn007
+@en The next night, construction hoardings surrounded the place where the hotel had stood. No revolving door, no lobby, no clock tower.
+@ja 次の夜、ホテルがあった場所には工事の囲いが巡らされていた。回転扉も、ロビーも、時計塔も見えなかった。
+그래도 매일 아침 6시, 어디선가 종소리가 들렸다. 정각에. 한 번도 늦지 않고. #id:d7rn008
+@en Still, every morning at six, I heard a bell from somewhere. On the hour. Never once late.
+@ja それでも毎朝六時、どこからか鐘の音が聞こえた。定刻に。一度も遅れずに。
+나는 그 소리를 듣고 일어나, 7시에 앨리를 만나러 간다. 1분 일찍. 기다리는 쪽에게 1분은 길다는 걸, 이제는 아니까. #id:d7rn009
+@en I wake to that sound and go to meet Ally at seven. A minute early. Because now I know that for the one who waits, a minute is long.
+@ja 私はその音で目を覚まし、七時にアリーに会いに行く。一分早く。待つ側には一分だって長いと、今は知っているから。
+— NORMAL END · 여섯 번째 종 #id:d7rn010
+@en — NORMAL END · The Sixth Bell
+@ja ——NORMAL END・六つ目の鐘
+[end_timeline]
+
+label end_merry
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.bgm("rabbit", 1.5)
+join char_rabbit (surprised) center [animation="fade in" length="0.5"]
+char_rabbit (surprised): …남는다고요. 제 곁에. #id:d7rm001
+@en …You'll stay? Beside me?
+@ja ……残るって。僕のそばに。
+char_rabbit (yandere): 그럼 종은 안 쳐도 되겠네요. 영영. 허니가 여기 있는데, 아침이 무슨 소용이에요. #id:d7rm002
+@en Then I don't need to ring the bell. Ever. You're here, so what use is morning?
+@ja じゃあ鐘は鳴らさなくていいですね。永遠に。ハニーがここにいるのに、朝なんて何の役に立つんですか。
+그가 내 손목시계를 풀어 자기 회중시계 옆에 나란히 놓았다. 두 시계가 동시에 멈췄다. 5시 59분. #id:d7rm003
+@en He unclasped my watch and laid it beside his pocket watch. Both stopped at the same moment. 5:59.
+@ja 彼は私の腕時計を外し、自分の懐中時計の隣に並べた。ふたつの時計が同時に止まった。五時五十九分。
+do Sound.amb("")
+do Sound.bgm("bad_end", 2.0)
+찻잔은 늘 따뜻했다. 각설탕은 늘 세 개. 창밖 하늘은 늘 밝아지기 직전이었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7rm004
+@en The tea was always warm. Always three sugar cubes. The sky outside was always just about to lighten. Nothing ended, and nothing began.
+@ja 紅茶はいつも温かかった。角砂糖はいつも三つ。窓の外の空は、いつも明るくなる直前だった。何も終わらず、何も始まらなかった。
+char_rabbit (sweet): 허니. 오늘도 와 줬네요. 같은 시간에. #id:d7rm005
+@en Honey. You came again today. Same time.
+@ja ハニー。今日も来てくれましたね。同じ時間に。
+매일이 오늘이었다. 그는 매일, 처음처럼 기뻐했다. #id:d7rm006
+@en Every day was today. And every day, he was as happy as the first time.
+@ja 毎日が今日だった。彼は毎日、初めてのように喜んだ。
+〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7rm007
+@en 〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.
+@ja 〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
+그 메시지들은, 5시 59분의 탑에는 영원히 도착하지 않았다. #id:d7rm008
+@en Those messages never reached the tower at 5:59. Not ever.
+@ja そのメッセージは、五時五十九分の塔には永遠に届かなかった。
+— MERRY BAD END · 영원한 오늘 #id:d7rm009
+@en — MERRY BAD END · An Eternal Today
+@ja ——MERRY BAD END・永遠の今日
+[end_timeline]
+
+label end_bad
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
+do Sound.amb("")
+do Sound.bgm("bad_end", 1.5)
+join char_rabbit (worried) center [animation="fade in" length="0.5"]
+char_rabbit (worried): 허니…? #id:d7rb001
+@en Honey…?
+@ja ハニー……？
+말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7rb002
+@en I tried to speak, but no voice came. My fingertips began to smell of paint. The wish to stay was just a little heavier than the wish to leave.
+@ja 何か言おうとしたのに、声が出なかった。指先から絵の具の匂いがした。残りたいという気持ちが、去りたいという気持ちより、ほんの少しだけ重かった。
+char_owner: [i]머무르고 싶다는 마음은, 그림이 됩니다. 말씀드렸지요, 앨리스 님.[/i] #id:d7rb003
+@en [i]The wish to stay becomes a painting. I did tell you, Miss Alice.[/i]
+@ja [i]留まりたいという心は、絵になります。申し上げましたでしょう、アリス様。[/i]
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+로비. 문을 보는 여인의 옆에, 초상화가 하나 더 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 시계탑 쪽을 올려다보고 있다. #id:d7rb004
+@en The lobby. Beside the Woman Who Watches the Door, another portrait was hung. A young Alice with a red ribbon pin, looking up toward the clock tower.
+@ja ロビー。扉を見る女の隣に、肖像画がもう一枚掛けられた。赤いリボンのピンを留めた若いアリス。時計塔のほうを見上げている。
+다음 주, 새 앨리스가 출근했다. 시계탑의 종지기는 그녀에게 홍차를 따르며 말했다. #id:d7rb005
+@en The next week, a new Alice started work. The bell-ringer of the clock tower poured her tea and said:
+@ja 翌週、新しいアリスが出勤した。時計塔の鐘つきは、彼女に紅茶を注ぎながら言った。
+char_rabbit (sweet): 어서 와요, 스위티. 각설탕은 몇 개 넣어 드릴까요? #id:d7rb006
+@en Welcome, Sweetie. How many sugar cubes would you like?
+@ja いらっしゃい、スウィーティ。角砂糖はいくつお入れしましょうか。
+그의 종은 다시, 1분씩 늦게 울렸다. #id:d7rb007
+@en And his bell went back to ringing one minute late.
+@ja 彼の鐘はまた、一分ずつ遅れて鳴るようになった。
+— BAD END · 초상화 #id:d7rb008
+@en — BAD END · The Portrait
+@ja ——BAD END・肖像画
+[end_timeline]
