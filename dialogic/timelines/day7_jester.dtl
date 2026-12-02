@@ -1,0 +1,218 @@
+# Day 7 — Jester route, the last night. Generated from tools/story/day7_jester.src.
+# Endings: TRUE (true_flags.jester >= 3, affection_jester >= 40; she laughs, he cries) / NORMAL (reality >= 20) /
+# MERRY BAD (affection_jester >= 50) / BAD. {debug_ending} 1..4 jumps straight to an ending.
+do GameState.start_night()
+set {night7.ending} = 0
+if {debug_ending} == 1:
+	jump end_true
+elif {debug_ending} == 2:
+	jump end_normal
+elif {debug_ending} == 3:
+	jump end_merry
+elif {debug_ending} == 4:
+	jump end_bad
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 다섯 시. 일곱 번째 날. 거울 속 내 입꼬리는 아무 데도 끌려 올라가 있지 않았다. 일주일 만에 처음으로, 내 얼굴이 내 것 같았다. #id:d7j001
+do Sound.sfx("phone_buzz")
+〈은행〉 상환이 확인되었습니다. 감사합니다. #id:d7j002
+〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속. #id:d7j003
+- 〈나〉 약속. 전부 말해 줄게. #id:d7j004
+	set {reality_anchor} += 3
+- 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7j005
+	set {reality_anchor} += 2
+	〈앨리〉 너 말이면 믿음. 광대가 네 이름 맞히려고 백 번 틀렸다고 해도 믿음. #id:d7j006
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (lazy) center [animation="fade in up" length="0.6"]
+char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7j007
+char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7j008
+char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7j009
+- 사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요. #id:d7j010
+	set {reality_anchor} += 3
+	char_manager (surprised): ……. #id:d7j011
+	char_manager (grin): …그래. 그건, 잘했지. #id:d7j012
+- 엄마한테 직접 사과해요. 저 말고. #id:d7j013
+	set {reality_anchor} += 2
+	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7j014
+- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7j015
+	set {affection_jester} += 1
+	set {reality_anchor} += 1
+	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7j016
+leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("phone_ring")
+프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7j017
+char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7j018
+char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 광대 님 곁에. 그리고, 어머님 곁에.[/i] #id:d7j019
+- 엄마를 그림으로 만든 건 당신이죠. #id:d7j020
+	set {reality_anchor} += 3
+	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7j021
+- …생각해 볼게요. #id:d7j022
+	set {encroachment} += 3
+	char_owner: [i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i] #id:d7j023
+- (아무 말 없이 수화기를 내려놓는다.) #id:d7j024
+	set {reality_anchor} += 2
+뚜. 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d7j025
+do ScreenFX.bell(3)
+댕——. 일곱 번째 자정. 마지막 자정. #id:d7j026
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("jester", 2.0)
+do GameState.advance_time(20)
+if {night6.climax} == 1:
+	의자의 리본은 모두 풀려 있었다. 의자는 하나가 아니라 두 개였다. 무대 위에 하나, 무대 아래에 하나. 그는 분장을 하지 않은 맨얼굴로, 홀의 문을 보고 있었다. #id:d7j027
+	join char_jester (surprised) center [animation="fade in down" length="0.5"]
+	char_jester (surprised): 왔다. …진짜 왔네, {mc_name}. 이름 부르니까 진짜 와. 이상하다. #id:d7j028
+	char_jester (gentle): 백 년 동안, 부르면 오는 사람은 처음이야. 다들 부르기 전에 가 버렸거든. #id:d7j029
+else:
+	무대 위에 저글링 공이 흩어져 있었다. 그는 묶였던 의자 옆 바닥에 앉아, 번진 분장을 지우지도 않은 채 무릎을 끌어안고 있었다. #id:d7j030
+	join char_jester (blank) center [animation="fade in down" length="0.5"]
+	char_jester (blank): …와 줬네. 어제 그런 짓을 했는데도. #id:d7j031
+	char_jester (blank): 미안해. 웃기려고 한 게 아니야. 이번 건 진짜로 미안해. 또 늦을까 봐 무서워서, 아가씨를 계단보다 더 나쁜 데 묶으려고 했어. #id:d7j032
+- 괜찮아요. 저 여기 있잖아요. #id:d7j033
+	set {affection_jester} += 5
+	set {encroachment} += 2
+	char_jester (gentle): …응. 여기 있어. 맨 앞자리 말고, 내 옆에. #id:d7j034
+- 오늘은 마지막 날이에요. 그래서 왔어요. #id:d7j035
+	set {reality_anchor} += 3
+	char_jester (blank): 마지막…. 응. 지배인 아저씨한테 들었어. 6시가 지나면, 이 홀 문은 다시는 아가씨한테 안 열린대. #id:d7j036
+- 오늘은 공연 한 편만 봐요. 딱 한 편. #id:d7j037
+	set {affection_jester} += 3
+	set {reality_anchor} += 1
+	char_jester (surprised): 한 편. 백 년 동안 무한 공연하던 광대한테, 잔인하다. #id:d7j038
+	char_jester (grin): …그래도 좋아. 한 편이면, 끝까지 볼 수 있잖아. 막 내리는 데까지. #id:d7j039
+do GameState.advance_time(60)
+우리는 마지막 청소를 했다. 무대의 색종이를 쓸고, 분장실 거울을 닦고, 무대 뒤 벽에 나란히 꽂힌 두 장의 카드 먼지를 털었다. #id:d7j040
+char_jester (gentle): 그 사람 얘기, 마저 해 줄게. 마지막 날 밤에, 5시 반에 일어나면서 그 사람이 그랬어. #id:d7j041
+char_jester (laugh): 우리 애는 잘 안 웃어요. 언젠가 광대 씨가 웃겨 줘요. 근데 억지로는 말고. 그 애가 웃고 싶을 때 웃게. …꿀꿀거리면서. #id:d7j042
+- 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7j043
+	set {reality_anchor} += 3
+	set {affection_jester} += 2
+- 저는 안 웃은 게 아니라, 웃고 싶을 때를 기다렸던 거예요. #id:d7j044
+	set {affection_jester} += 5
+	char_jester (surprised): 기다렸던 거야…? 내가 못 웃긴 게 아니라? #id:d7j045
+- …엄마는 왜 한 번도 끝까지 안 봤을까요. #id:d7j046
+	set {encroachment} += 3
+	char_jester (blank): 7시에 일어나는 애가 있었으니까. 그 사람한테 피날레는, 늘 바깥에 있었어. 아침 식탁에. #id:d7j047
+do GameState.advance_time(60)
+char_jester (blank): …있잖아. 이제 거의 6시야. 이번엔 내가 물어볼게. 백 년 동안, 아무한테도 못 물어본 거. #id:d7j048
+char_jester (blank): 막이 내리면, 아가씨는 어디에 있을 거야? #id:d7j049
+do GameState.advance_time(210)
+do Sound.sfx("heartbeat")
+5시 50분. 마지막 선택. #id:d7j050
+- 루카. 막을 내려요. 그리고 같이 나가요. 앙코르는 바깥에서 해요. | [if {true_flags.jester} >= 3 and {affection_jester} >= 40] [else="hide"] #id:d7j051
+	set {night7.ending} = 1
+	jump end_true
+- 저는 돌아갈게요. 7시에 기다리는 친구가 있어요. #id:d7j052
+	if {reality_anchor} >= 20:
+		set {night7.ending} = 2
+		jump end_normal
+	set {night7.ending} = 4
+	jump end_bad
+- 여기 남을게요. 맨 앞자리에. #id:d7j053
+	if {affection_jester} >= 50:
+		set {night7.ending} = 3
+		jump end_merry
+	set {night7.ending} = 4
+	jump end_bad
+
+label end_true
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("jester", 1.5)
+join char_jester (surprised) center [animation="fade in" length="0.5"]
+char_jester (surprised): 막을 내리자고…. 막이 내리면 다들 가. 백 년 동안 한 번도 안 그런 적이 없어. #id:d7jt001
+‘저도 가요. 그런데 같이 가요. 그럼 막이 내려도, 관객이랑 광대가 같은 쪽에 있는 거잖아요.’ #id:d7jt002
+char_jester (gentle): …같은 쪽. 무대 위도 객석도 아니고. #id:d7jt003
+그가 오너의 편지들을 주머니에서 전부 꺼냈다. 검은 봉투와, 끝내 읽지 않은 내 이름이 적힌 종이까지. 그리고 하나씩 찢어, 색종이처럼 객석 위로 뿌렸다. #id:d7jt004
+char_jester (grin): 계약 해지! 거리의 광대 루카, 백 년 만에 퇴장합니다! 눈물값은— 돌려받을게. #id:d7jt005
+그가 마지막 공연을 했다. 화려한 건 하나도 없었다. 저글링 공 세 개. 그중 하나를 일부러 머리에 떨어뜨리고, 아야, 하고 주저앉았다. 첫날 엄마가 배를 잡고 웃었다던, 그 넘어지기. #id:d7jt006
+do Sound.sfx("heartbeat")
+웃음이 터졌다. 내 입에서. 참을 수가 없었다. 코에서 꿀꿀, 하는 소리가 났다. 그 소리에 또 웃음이 났다. #id:d7jt007
+char_jester (surprised): ……. #id:d7jt008
+그의 뺨 위로, 그려진 것이 아닌 눈물이 한 줄기 흘러내렸다. 백 년 만에. 그는 울면서 웃었다. 둘 다 있어야 얼굴이라고 했던가. #id:d7jt009
+do ScreenFX.bell(6)
+막이 내렸다. 여섯 번째 종과 함께. 객석에는 아무도 없었고, 무대 위에도 아무도 없었다. 우리는 둘 다, 막 앞에 서 있었다. #id:d7jt010
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
+leave char_jester [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+로비로 나왔을 때, 문을 보는 여인의 액자는 비어 있었다. 벽지의 덩굴무늬만 남은 빈 액자. #id:d7jt011
+정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 우리 둘을 보더니, 코를 꿀꿀거리며 웃었다. #id:d7jt012
+join char_manager (surprised) center [animation="fade in" length="0.5"]
+char_manager (surprised): …웃었냐, 꼬맹이. 그리고 그 녀석은 울고. 내 평생 처음 보는 광경이다. #id:d7jt013
+char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7jt014
+leave char_manager [animation="fade out" length="0.5"]
+[background arg="" fade="1.2" wait="true"]
+6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7jt015
+분장 없는 얼굴. 한쪽 눈만 청록색인, 눈가가 빨간 청년이 샌드위치 세 개를 받아 들더니, 다짜고짜 저글링을 시작했다. #id:d7jt016
+char_ally: …누구야? 왜 우리 아침을 저글링해? 그리고 너, 지금 웃은 거야? 진짜로? #id:d7jt017
+‘약속한 거, 전부 말해 줄게. 길어. 그리고 웃겨.’ 샌드위치 하나가 그의 머리에 떨어졌다. 오이였다. 앨리와 내가 동시에 웃음을 터뜨렸다. #id:d7jt018
+char_jester (laugh): 봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
+— TRUE END · 진짜 웃음 #id:d7jt020
+[end_timeline]
+
+label end_normal
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("jester", 1.5)
+join char_jester (blank) center [animation="fade in" length="0.5"]
+char_jester (blank): …그렇지. 7시. 그 사람도 그랬어. #id:d7jn001
+char_jester (gentle): 그럼 이번엔 안 붙잡을게. 지금 가. 넉넉하게. 피날레는, 아가씨가 계단 다 올라간 다음에 할게. 아무도 없는 객석에. #id:d7jn002
+‘광대 씨는요?’ #id:d7jn003
+char_jester (grin): 나는 광대니까. 무대에 남아야지. …내일 봐, 라고는 안 할게. 이번엔 거짓말이 되니까. 그건 웃기지도 않잖아. #id:d7jn004
+char_jester (gentle): 잘 가, {mc_name}. 끝까지 봐 줘서 고마웠어. #id:d7jn005
+leave char_jester [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
+계단을 오르는 동안, 등 뒤에서 손풍금이 피날레를 연주했다. 박수 소리는 없었다. 그래도 그는 인사했을 것이다. 끝까지. #id:d7jn006
+do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+leave --All-- [animation="fade out" length="0.4"]
+그다음 날 밤, 호텔이 있던 자리에는 공사 가림막이 둘러져 있었다. 회전문도, 로비도, 카니발 홀도 보이지 않았다. #id:d7jn007
+그래도 가끔, 역 앞 광장에서 저글링하는 거리의 광대를 본다. 얼굴은 매번 다른데, 한쪽 눈만은 늘 청록색이다. 나는 끝까지 보고, 박수를 친다. #id:d7jn008
+그리고 7시에 앨리를 만나러 간다. 웃고 싶을 때 웃으면서. #id:d7jn009
+— NORMAL END · 커튼콜 #id:d7jn010
+[end_timeline]
+
+label end_merry
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("jester", 1.5)
+join char_jester (surprised) center [animation="fade in" length="0.5"]
+char_jester (surprised): …남는다고. 맨 앞자리에. #id:d7jm001
+char_jester (mad_smile): 그럼 막은 안 내려. 영영. 아가씨가 거기 있는데, 피날레가 무슨 소용이야. #id:d7jm002
+의자에 리본이 다시 감겼다. 이번엔 내가 직접 맸다. 그가 무대 위에서 깊이 인사했다. #id:d7jm003
+do Sound.bgm("bad_end", 2.0)
+공연은 늘 1막이었다. 저글링 공은 늘 일곱 개. 객석은 늘 하나. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7jm004
+char_jester (grin): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, {mc_name}. #id:d7jm005
+매일이 첫 공연이었다. 그는 매일, 처음처럼 기뻐했다. 나는 매일, 웃지 않았다. 웃으면 끝날 것 같아서. #id:d7jm006
+〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7jm007
+그 메시지들은, 막이 내리지 않는 홀에는 영원히 도착하지 않았다. #id:d7jm008
+— MERRY BAD END · 영원한 객석 #id:d7jm009
+[end_timeline]
+
+label end_bad
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("bad_end", 1.5)
+join char_jester (blank) center [animation="fade in" length="0.5"]
+char_jester (blank): 아가씨…? #id:d7jb001
+말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7jb002
+char_owner: [i]머무르고 싶다는 마음은, 그림이 됩니다. 말씀드렸지요, 앨리스 님.[/i] #id:d7jb003
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+로비. 문을 보는 여인의 옆에, 초상화가 하나 더 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 웃지도 울지도 않는 얼굴로, 카니발 홀 쪽을 보고 있다. #id:d7jb004
+다음 주, 새 앨리스가 출근했다. 카니발 홀의 광대는 색종이를 눈보라처럼 뿌리며 그녀를 맞았다. #id:d7jb005
+char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. 이름이 뭐야? 맞혀 볼까? #id:d7jb006
+그의 그려진 눈물은, 다시 한 줄로 돌아가 있었다. #id:d7jb007
+— BAD END · 초상화 #id:d7jb008
+[end_timeline]

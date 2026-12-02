@@ -1,0 +1,192 @@
+# Day 6 — Jester route. Generated from tools/story/day6_jester.src.
+# Madness unlocked. The owner encloses her true name: call it at six and she'll never stand up again. Real name: Luca.
+# Climax {night6.climax}: 1 say her own name first (true flag), 2 sit in the bound chair, 3 throw the manager's feather.
+do GameState.start_night()
+set {night6.climax} = 0
+set {night6.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 네 시. 낮잠에서 깨니 거울 속 내 입꼬리가 또 올라가 있었다. 손가락으로 끌어내려도, 놓으면 다시 웃는 모양으로 돌아갔다. #id:d6j001
+do Sound.sfx("phone_buzz")
+〈앨리〉 내일이 마지막 출근이지? 7일 계약이랬잖아. 〈앨리〉 끝나면 7시에 축하 파티. 샌드위치 세 개 산다. #id:d6j002
+- 〈나〉 응. 1분도 안 늦을게. #id:d6j003
+	set {reality_anchor} += 3
+- 〈나〉 …웃고 싶지도 않은데 자꾸 웃는 얼굴이 돼. 이상하지. #id:d6j004
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	〈앨리〉 그건 행복한 거야 바보야. 아님 내가 마스크팩 사 줌. 축하 선물로. #id:d6j005
+- 〈나〉 세 개면 하나는 오이 아니지? #id:d6j006
+	set {reality_anchor} += 2
+	set {affection_jester} += 1
+	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6j007
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 오늘 밤, 오너가 광대 녀석한테 편지를 보냈다. 봉투가 검은색이더군. 좋은 소식일 리 없지. #id:d6j008
+char_manager (worried): 이거 가져가. 내 깃털이다. 무슨 일이 있으면 던져. 어디서든, 내가 간다. #id:d6j009
+검고 큰 깃털. 손바닥에 올려놓으니 아직 따뜻했다. #id:d6j010
+- 고마워요. 꼭 가지고 있을게요. #id:d6j011
+	set {reality_anchor} += 3
+	char_manager (grin): 그래. 19년 만에 처음으로, 누가 내 깃털을 받아 주네. #id:d6j012
+- 광대 씨는 나쁜 사람 아니에요. 이건 필요 없을 거예요. #id:d6j013
+	set {affection_jester} += 3
+	set {encroachment} += 1
+	char_manager (sigh): 나쁜 놈이라서 무서운 게 아니야. 너무 좋아해서 무서운 거지. …그래도 가져가. #id:d6j014
+- 이걸로 베개 만들면 잘 자겠다. #id:d6j015
+	set {reality_anchor} += 2
+	char_manager (lazy): 하나로 베개 만들 생각 말고, 무사히 돌아와서 더 달라고 해. #id:d6j016
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 여섯 번째 자정. 카니발 홀의 문에, 크레용 대신 검은 잉크로 적혀 있었다. ‘마지막 공연. 퇴장 불가.’ #id:d6j017
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("jester", 2.0)
+do GameState.advance_time(20)
+의자는 여전히 하나였다. 그런데 의자 다리마다 색색의 리본이 감겨, 무대 바닥에 단단히 묶여 있었다. #id:d6j018
+join char_jester (grin) center [animation="fade in down" length="0.5"]
+char_jester (grin): 어서 와, 내 관객! 오늘은 특별 공연이야. 「아가씨 웃기기」 최종막. 막은 안 내려. 영영. #id:d6j019
+그의 분장이 이상했다. 웃는 입은 평소보다 훨씬 크게, 귀밑까지 찢어지듯 그려져 있었다. 그리고 그 위의 눈은, 하나도 웃고 있지 않았다. #id:d6j020
+- 그 의자, 왜 묶어 놨어요? #id:d6j021
+	set {reality_anchor} += 3
+	char_jester (laugh): 관객이 도망 못 가게! 아하하! …농담 아니야. #id:d6j022
+- 분장이… 평소랑 달라요. #id:d6j023
+	set {encroachment} += 2
+	char_jester (grin): 오늘은 웃는 입을 크게 그렸어. 아가씨가 웃을 때까지, 내 몫까지 웃어 두려고. #id:d6j024
+- 오늘 공연은 입장료 받아요? #id:d6j025
+	set {affection_jester} += 2
+	set {reality_anchor} += 2
+	char_jester (surprised): 입장료…. #id:d6j026
+	char_jester (sulk): …아가씨는 이런 밤에도 아가씨네. 조금은 무서워해 줘. 오늘은 진짜로 무서운 공연이란 말이야. #id:d6j027
+do GameState.advance_time(60)
+무대 한가운데 저글링 공들 사이에, 검은 봉투가 열린 채 놓여 있었다. #id:d6j028
+char_owner: [i]광대 님. 앨리스 님의 진짜 이름을 동봉합니다. 6시 종이 울릴 때 그 이름을 부르십시오. 그러면 앨리스 님은 영원히 일어서지 않는 관객이 되실 겁니다.[/i] #id:d6j029
+char_owner: [i]그 어머님 때는 늦으셨지요. 이번에는 처음부터 곁에 두십시오.[/i] #id:d6j030
+그의 손에, 작게 접힌 종이가 한 장 쥐여 있었다. 내 이름이 적혀 있을 종이. #id:d6j031
+char_jester (mad_smile): 그 사람 때는 늦었어. 이번엔 안 늦어. 길 잃을 일도 없어. 이름 한 번이면 돼. 아가씨는 영원히 맨 앞자리야. #id:d6j032
+do ScreenFX.glitch(0.5, 0.6)
+웃는 입은 그대로인데, 그려진 눈물 분장이 한 줄 더 늘어 있었다. 흘러내리지 않는 눈물. #id:d6j033
+do GameState.advance_time(40)
+객석 뒤편 벽에, 액자 하나가 새로 걸려 있었다. 아직 아무것도 그려지지 않은 빈 캔버스. 무대 앞 의자에 앉은 사람의 윤곽만 연필로. #id:d6j034
+- 저 액자, 누구 거예요? #id:d6j035
+	set {reality_anchor} += 4
+	char_jester (surprised): 액자…? 그런 건 부탁 안 했는데. 나는 그냥, 아가씨가 객석에 있었으면 해서…. #id:d6j036
+	그는 오너의 편지를 다시 읽었다. 웃는 분장 아래에서, 입술이 떨리고 있었다. #id:d6j037
+- (못 본 척한다.) #id:d6j038
+	set {encroachment} += 4
+	char_jester (mad_smile): 그렇지. 그쪽은 보지 마. 무대만 봐. 나만 봐. 관객은 원래 그런 거야. #id:d6j039
+do GameState.advance_time(40)
+char_jester (blank): …아가씨. 내 이름, 알려 줘도 돼? 까먹었다고 했던 거, 사실 거짓말이야. 백 년 동안 아무도 안 불러서, 꺼내기가 무서웠던 거지. #id:d6j040
+char_jester (gentle): 루카야. 거리에서 데려온 광대. 신년 연회에서 저글링하고, 박수 받고, 혼자 남았던 열아홉 살짜리. #id:d6j041
+- …루카. #id:d6j042
+	set {affection_jester} += 6
+	set {true_flags.jester} += 1
+	char_jester (surprised): ……. #id:d6j043
+	그려진 눈물 아래로, 무언가가 반짝였다. 흘러내리지는 않았다. 아직은. #id:d6j044
+- 저한테는 광대 씨예요. 첫날부터. #id:d6j045
+	set {affection_jester} += 3
+	set {reality_anchor} += 1
+	char_jester (sulk): …그 사람도 백 번 틀리고 결국 광대 씨라고 불렀어. 모녀가 똑같네. 그것도, 나쁘지 않아. #id:d6j046
+do GameState.advance_time(80)
+do Sound.sfx("heartbeat")
+그가 접힌 종이를 펼쳤다. 내 이름이 적힌 쪽을 내 쪽으로 보이지 않게. 새벽이 가까웠다. 객석의 촛불이 일제히 흔들렸다. #id:d6j047
+char_jester (mad_smile): 종이 울리면, 이걸 읽을 거야. 그럼 아가씨는 일어서지 못해. 영원히 내 공연을 봐. 웃을 때까지. 아니, 웃어도. #id:d6j048
+char_jester (mad_smile): 이번엔, 아무도 늦지 않아. 아무도 길을 잃지 않아. #id:d6j049
+do GameState.advance_time(100)
+주머니 속 깃털이 뜨거워졌다. 그 옆의 조커 카드도. 그의 입술이 내 이름의 첫 글자 모양으로 벌어지려 하고 있었다. 어떻게 할까. #id:d6j050
+- 그보다 먼저, 내 이름을 내가 말한다. #id:d6j051
+	set {night6.climax} = 1
+	set {true_flags.jester} += 1
+	set {reality_anchor} += 4
+	set {affection_jester} += 4
+	jump climax_name
+- 묶인 의자에 앉는다. #id:d6j052
+	set {night6.climax} = 2
+	set {encroachment} += 8
+	set {affection_jester} += 6
+	jump climax_stay
+- 깃털을 던진다. #id:d6j053
+	set {night6.climax} = 3
+	set {reality_anchor} += 5
+	set {affection_jester} -= 3
+	jump climax_feather
+
+label climax_name
+do GameState.advance_time(10)
+‘{mc_name}.’ #id:d6jc001
+그가 굳었다. 종이를 쥔 손이 공중에서 멈췄다. #id:d6jc002
+‘제 이름이에요. 수칙 2번은 어겼지만, 붙잡으라고 주는 거 아니에요. 내일도 부르라고 주는 거예요. 맞히기 게임은, 제가 져 줄게요.’ #id:d6jc003
+char_jester (mad_smile): 아니, 그럼 안 돼. 내가 맞혀야 돼. 내가 불러야 묶이는 건데, 아가씨가 먼저 말해 버리면— #id:d6jc004
+char_jester (blank): ……. #id:d6jc005
+그의 손에서 오너의 종이가 미끄러져 떨어졌다. 받은 이름은, 빼앗은 이름처럼 사람을 묶지 못했다. #id:d6jc006
+do ScreenFX.bell(6)
+여섯 번째 종. 의자에 감긴 리본이 저절로 풀렸다. #id:d6jc007
+char_jester (gentle): …{mc_name}. 내일 봐. 안 오면, 이번엔 공연이고 뭐고 내가 찾으러 갈 거야. 무대를 비우고서라도. #id:d6jc008
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label climax_stay
+do GameState.advance_time(10)
+리본에 묶인 의자에 앉았다. 맨 앞자리. 그가 무대 위에서 깊이 인사했다. 눈꺼풀이 무거워졌다. #id:d6jc010
+char_jester (mad_smile): 그렇지. 그거야. 아무 데도 안 가도 돼, 내 관객. #id:d6jc011
+if {reality_anchor} >= 15:
+	jump rescue
+jump ending_dawn
+
+label climax_feather
+do GameState.advance_time(5)
+깃털을 허공에 던졌다. 검은 깃털이 색종이 사이에서 불꽃처럼 타올랐다. #id:d6jc020
+char_jester (mad_smile): 안 돼, 아직 막이 안 내려갔어, 가지 마— #id:d6jc021
+set {night6.rescued} = 1
+jump rescue
+
+label rescue
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+카니발 홀의 천장 유리가 깨지며, 검은 날개가 쏟아져 들어왔다. #id:d6je010
+char_manager (harpy_wings): 광대! 그 종이 내려놔! 이번엔 늦는 게 아니라, 네가 그 사람을 계단에 세우는 거야! #id:d6je011
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+날개가 의자에 감긴 리본을 끊었다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 접힌 종이는 끝내 읽히지 않았다. #id:d6je012
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+set {night6.rescued} = 1
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): 그 녀석, 빈 객석에 대고 인사만 하고 있더라. 몇 번이고. 그려진 웃는 입이 다 번질 때까지. …내일이 마지막 밤이다. 오고 싶지 않으면, 안 와도 돼. #id:d6je013
+jump morning
+
+label ending_dawn
+do Sound.bgm("bad_end", 1.5)
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+종이 울렸다. 그가 종이를 펼치고, 내 이름을 불렀다. 다정하게. 정확하게. 백 번째의 정답처럼. 나는 일어설 수 없었다. #id:d6je020
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+객석 뒤편의 빈 캔버스에 그림이 채워졌다. 무대 앞 의자에 앉은 여자. 빨간 리본. 웃지도 울지도 않는 얼굴. 제목은 내 이름이었다. #id:d6je021
+그림 앞에서, 웃는 분장이 다 번진 광대가 공연을 계속하고 있었다. 이 관객은 끝까지 안 웃는다고. 끝까지 안 간다고. 그런데 왜 하나도 기쁘지 않으냐고. #id:d6je022
+— BAD END · 이름 #id:d6je023
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 비친 얼굴. 입꼬리는 내 마음대로 움직였다. 올리고 싶을 때만. #id:d6jm001
+if {night6.climax} == 1:
+	주머니의 조커 카드 뒷면에, 크레용 글씨가 새로 적혀 있었다. ‘정답: {mc_name}. 아가씨가 알려 줌. 내가 짐. 근데 이긴 것 같음.’ #id:d6jm002
+else:
+	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 리본에 쓸린 자국도. 두 가지가 동시에 나를 붙잡은 흔적. #id:d6jm003
+〈앨리〉 내일 7시. 마지막 날. 파티. 잊지 마라. 〈나〉 안 잊어. #id:d6jm004
+— 여섯째 밤, 끝. #id:d6jm005
+jump day7_jester/

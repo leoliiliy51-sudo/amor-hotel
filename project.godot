@@ -54,7 +54,11 @@ directories/dtl_directory={
 "day7_rabbit": "res://dialogic/timelines/day7_rabbit.dtl",
 "day5_phantom": "res://dialogic/timelines/day5_phantom.dtl",
 "day6_phantom": "res://dialogic/timelines/day6_phantom.dtl",
-"day7_phantom": "res://dialogic/timelines/day7_phantom.dtl"
+"day7_phantom": "res://dialogic/timelines/day7_phantom.dtl",
+"day4_jester": "res://dialogic/timelines/day4_jester.dtl",
+"day5_jester": "res://dialogic/timelines/day5_jester.dtl",
+"day6_jester": "res://dialogic/timelines/day6_jester.dtl",
+"day7_jester": "res://dialogic/timelines/day7_jester.dtl"
 }
 variables={
 "affection_arthur": 0,

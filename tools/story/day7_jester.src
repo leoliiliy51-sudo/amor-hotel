@@ -1,0 +1,418 @@
+# Day 7 — Jester route, the last night. Generated from tools/story/day7_jester.src.
+# Endings: TRUE (true_flags.jester >= 3, affection_jester >= 40; she laughs, he cries) / NORMAL (reality >= 20) /
+# MERRY BAD (affection_jester >= 50) / BAD. {debug_ending} 1..4 jumps straight to an ending.
+do GameState.start_night()
+set {night7.ending} = 0
+if {debug_ending} == 1:
+	jump end_true
+elif {debug_ending} == 2:
+	jump end_normal
+elif {debug_ending} == 3:
+	jump end_merry
+elif {debug_ending} == 4:
+	jump end_bad
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 다섯 시. 일곱 번째 날. 거울 속 내 입꼬리는 아무 데도 끌려 올라가 있지 않았다. 일주일 만에 처음으로, 내 얼굴이 내 것 같았다. #id:d7j001
+@en Five in the afternoon. The seventh day. The corners of my mouth in the mirror weren't pulled up by anything. For the first time in a week, my face felt like mine.
+@ja 午後五時。七日目。鏡の中の口角は、どこにも引っぱり上げられていなかった。一週間ぶりに初めて、自分の顔が自分のものに思えた。
+do Sound.sfx("phone_buzz")
+〈은행〉 상환이 확인되었습니다. 감사합니다. #id:d7j002
+@en 〈Bank〉 Your repayment has been confirmed. Thank you.
+@ja 〈銀行〉 ご返済を確認いたしました。ありがとうございます。
+〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속. #id:d7j003
+@en 〈Ally〉 good luck on the last day. 7. three sandwiches. one's cucumber. 〈Ally〉 when it's over you're telling me EVERYTHING that happened there. promise.
+@ja 〈アリー〉 最終日がんばれ。七時。サンドイッチ三つ。ひとつはきゅうり。 〈アリー〉 終わったら、そこであったこと全部話してもらうからね。約束。
+- 〈나〉 약속. 전부 말해 줄게. #id:d7j004
+@en 〈Me〉 promise. I'll tell you everything.
+@ja 〈私〉 約束。全部話す。
+	set {reality_anchor} += 3
+- 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7j005
+@en 〈Me〉 …not sure you'll believe it though.
+@ja 〈私〉 ……信じてもらえるかわからないけど。
+	set {reality_anchor} += 2
+	〈앨리〉 너 말이면 믿음. 광대가 네 이름 맞히려고 백 번 틀렸다고 해도 믿음. #id:d7j006
+	@en 〈Ally〉 if you say it I believe it. even if a clown guessed your name wrong a hundred times.
+	@ja 〈アリー〉 あんたが言うなら信じる。道化があんたの名前を百回はずしたって言われても信じる。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (lazy) center [animation="fade in up" length="0.6"]
+char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7j007
+@en Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
+@ja 最終日だ。一週間分の時給、先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
+char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7j008
+@en …And one more thing. There's something I've wanted to say for nineteen years.
+@ja ……それと、ひとつ。十九年、言いたかったことがある。
+char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7j009
+@en I'm sorry. For letting go of your mother's hand. For taking your mornings from you.
+@ja すまなかった。お前の母親の手を離して。お前の朝を奪って。
+- 사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요. #id:d7j010
+@en All week you never let go of mine. You even gave me a feather. That's enough.
+@ja 支配人は今週ずっと、私の手を離さなかったじゃないですか。羽根までくれて。それで十分です。
+	set {reality_anchor} += 3
+	char_manager (surprised): ……. #id:d7j011
+	@en ……
+	@ja ……
+	char_manager (grin): …그래. 그건, 잘했지. #id:d7j012
+	@en …Yeah. That one I did right.
+	@ja ……ああ。あれは、よくやった。
+- 엄마한테 직접 사과해요. 저 말고. #id:d7j013
+@en Apologize to my mother yourself. Not to me.
+@ja 母に直接謝ってください。私じゃなくて。
+	set {reality_anchor} += 2
+	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7j014
+	@en …I do, every morning. In front of that painting. She's never once answered.
+	@ja ……毎朝やってる。あの絵の前で。返事は一度もなかったがな。
+- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7j015
+@en (Silently smooth down a feather at the tip of his wing.)
+@ja （黙って、彼の翼の先の羽根を一枚整えてやる。）
+	set {affection_jester} += 1
+	set {reality_anchor} += 1
+	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7j016
+	@en …A cleaner to the very end.
+	@ja ……最後まで掃除屋だな。
+leave char_manager [animation="fade out down" length="0.5"]
+do Sound.sfx("phone_ring")
+프런트의 낡은 전화가 울렸다. 받기 전부터 누구인지 알았다. #id:d7j017
+@en The old phone at the front desk rang. I knew who it was before I picked up.
+@ja フロントの古い電話が鳴った。取る前から誰だかわかった。
+char_owner: [i]앨리스 님. 마지막 밤입니다. 일주일 동안 수고 많으셨습니다.[/i] #id:d7j018
+@en [i]Miss Alice. It is the last night. Thank you for your hard work this week.[/i]
+@ja [i]アリス様。最後の夜でございます。一週間、お疲れさまでした。[/i]
+char_owner: [i]원하신다면 6시가 지나도 머무르실 수 있습니다. 광대 님 곁에. 그리고, 어머님 곁에.[/i] #id:d7j019
+@en [i]If you wish, you may stay past six. Beside Master Jester. And beside your mother.[/i]
+@ja [i]お望みでしたら、六時を過ぎてもお留まりいただけます。道化様のおそばに。そして、母君のおそばに。[/i]
+- 엄마를 그림으로 만든 건 당신이죠. #id:d7j020
+@en You're the one who turned my mother into a painting.
+@ja 母を絵にしたのは、あなたですよね。
+	set {reality_anchor} += 3
+	char_owner: [i]저는 아무도 그리지 않습니다, 앨리스 님. 머무르고 싶다는 마음이 그림이 될 뿐입니다.[/i] #id:d7j021
+	@en [i]I paint no one, Miss Alice. The wish to stay simply becomes a painting.[/i]
+	@ja [i]私は誰も描きません、アリス様。留まりたいという心が、絵になるだけです。[/i]
+- …생각해 볼게요. #id:d7j022
+@en …I'll think about it.
+@ja ……考えておきます。
+	set {encroachment} += 3
+	char_owner: [i]천천히 생각하십시오. 이 호텔에서 시간은, 언제나 충분하니까요.[/i] #id:d7j023
+	@en [i]Take your time. In this hotel, there is always enough time.[/i]
+	@ja [i]ごゆっくりお考えください。このホテルでは、時間はいつでも十分にございますから。[/i]
+- (아무 말 없이 수화기를 내려놓는다.) #id:d7j024
+@en (Hang up without a word.)
+@ja （何も言わずに受話器を置く。）
+	set {reality_anchor} += 2
+뚜. 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d7j025
+@en Click. In the caller display, instead of a room number, a single 0.
+@ja プツッ。発信表示には客室番号の代わりに、0がひとつ浮かんでいた。
+do ScreenFX.bell(3)
+댕——. 일곱 번째 자정. 마지막 자정. #id:d7j026
+@en Dong——. The seventh midnight. The last midnight.
+@ja ゴーン——。七度目の真夜中。最後の真夜中。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("jester", 2.0)
+do GameState.advance_time(20)
+if {night6.climax} == 1:
+	의자의 리본은 모두 풀려 있었다. 의자는 하나가 아니라 두 개였다. 무대 위에 하나, 무대 아래에 하나. 그는 분장을 하지 않은 맨얼굴로, 홀의 문을 보고 있었다. #id:d7j027
+	@en The ribbons on the chair had all been untied. There weren't one but two chairs now. One on stage, one below it. Without any makeup, bare-faced, he was watching the door to the hall.
+	@ja 椅子のリボンはすべてほどかれていた。椅子はひとつではなく、ふたつだった。舞台の上にひとつ、舞台の下にひとつ。彼はメイクをしていない素顔で、ホールの扉を見ていた。
+	join char_jester (surprised) center [animation="fade in down" length="0.5"]
+	char_jester (surprised): 왔다. …진짜 왔네, {mc_name}. 이름 부르니까 진짜 와. 이상하다. #id:d7j028
+	@en You came. …You really came, {mc_name}. I call your name and you actually come. Weird.
+	@ja 来た。……ほんとに来たね、{mc_name}。名前を呼んだら、ほんとに来る。不思議。
+	char_jester (gentle): 백 년 동안, 부르면 오는 사람은 처음이야. 다들 부르기 전에 가 버렸거든. #id:d7j029
+	@en In a hundred years, you're the first person who comes when I call. Everyone else left before I could.
+	@ja 百年のあいだで、呼んだら来てくれる人は初めてだよ。みんな、呼ぶ前に帰っちゃったから。
+else:
+	무대 위에 저글링 공이 흩어져 있었다. 그는 묶였던 의자 옆 바닥에 앉아, 번진 분장을 지우지도 않은 채 무릎을 끌어안고 있었다. #id:d7j030
+	@en Juggling balls lay scattered across the stage. He sat on the floor beside the chair that had been tied down, hugging his knees, his smeared makeup still on.
+	@ja 舞台の上にジャグリングのボールが散らばっていた。彼は縛られていた椅子のそばの床に座り、にじんだメイクも落とさずに膝を抱えていた。
+	join char_jester (blank) center [animation="fade in down" length="0.5"]
+	char_jester (blank): …와 줬네. 어제 그런 짓을 했는데도. #id:d7j031
+	@en …You came. Even after what I did yesterday.
+	@ja ……来てくれたんだ。昨日あんなことしたのに。
+	char_jester (blank): 미안해. 웃기려고 한 게 아니야. 이번 건 진짜로 미안해. 또 늦을까 봐 무서워서, 아가씨를 계단보다 더 나쁜 데 묶으려고 했어. #id:d7j032
+	@en I'm sorry. I'm not trying to be funny. This time I really am sorry. I was so scared of being late again that I tried to tie you somewhere worse than the stairs.
+	@ja ごめん。笑わせようとしてるんじゃない。今度のはほんとにごめん。また遅れるのが怖くて、お嬢さんを階段よりもっとひどい場所に縛ろうとした。
+- 괜찮아요. 저 여기 있잖아요. #id:d7j033
+@en It's okay. I'm here, aren't I?
+@ja 大丈夫です。私、ここにいるじゃないですか。
+	set {affection_jester} += 5
+	set {encroachment} += 2
+	char_jester (gentle): …응. 여기 있어. 맨 앞자리 말고, 내 옆에. #id:d7j034
+	@en …Yeah. You're here. Not in the front row. Beside me.
+	@ja ……うん。ここにいる。いちばん前の席じゃなくて、僕の隣に。
+- 오늘은 마지막 날이에요. 그래서 왔어요. #id:d7j035
+@en It's the last day. That's why I came.
+@ja 今日は最後の日です。だから来ました。
+	set {reality_anchor} += 3
+	char_jester (blank): 마지막…. 응. 지배인 아저씨한테 들었어. 6시가 지나면, 이 홀 문은 다시는 아가씨한테 안 열린대. #id:d7j036
+	@en The last…. Yeah. The boss told me. After six, the doors to this hall will never open for you again.
+	@ja 最後……。うん。支配人のおじさんに聞いた。六時を過ぎたら、このホールの扉はもう二度とお嬢さんには開かないって。
+- 오늘은 공연 한 편만 봐요. 딱 한 편. #id:d7j037
+@en Just one show tonight. Only one.
+@ja 今夜は公演を一本だけ見ます。一本だけ。
+	set {affection_jester} += 3
+	set {reality_anchor} += 1
+	char_jester (surprised): 한 편. 백 년 동안 무한 공연하던 광대한테, 잔인하다. #id:d7j038
+	@en One show. Cruel, to a clown who's been performing nonstop for a hundred years.
+	@ja 一本。百年ずっと公演しっぱなしの道化に、残酷だなあ。
+	char_jester (grin): …그래도 좋아. 한 편이면, 끝까지 볼 수 있잖아. 막 내리는 데까지. #id:d7j039
+	@en …That's fine, though. With just one, you can watch to the end. All the way to the curtain.
+	@ja ……でも、いいや。一本なら、最後まで見られるでしょ。幕が下りるところまで。
+do GameState.advance_time(60)
+우리는 마지막 청소를 했다. 무대의 색종이를 쓸고, 분장실 거울을 닦고, 무대 뒤 벽에 나란히 꽂힌 두 장의 카드 먼지를 털었다. #id:d7j040
+@en We did the last cleaning. We swept the confetti from the stage, wiped the dressing-room mirror, and dusted the two cards tacked side by side on the backstage wall.
+@ja 私たちは最後の掃除をした。舞台の紙吹雪を掃き、楽屋の鏡を拭き、舞台裏の壁に並んで留められた二枚のカードの埃を払った。
+char_jester (gentle): 그 사람 얘기, 마저 해 줄게. 마지막 날 밤에, 5시 반에 일어나면서 그 사람이 그랬어. #id:d7j041
+@en Let me finish telling you about her. On her last night, when she got up at five-thirty, she said this.
+@ja あの人の話、最後までするね。最後の夜、五時半に立ち上がりながら、あの人がこう言ったんだ。
+char_jester (laugh): 우리 애는 잘 안 웃어요. 언젠가 광대 씨가 웃겨 줘요. 근데 억지로는 말고. 그 애가 웃고 싶을 때 웃게. …꿀꿀거리면서. #id:d7j042
+@en My kid doesn't laugh much. Someday, make her laugh for me, Mr. Jester. But not by force. Let her laugh when she wants to. …Snorting the whole time.
+@ja うちの子、あんまり笑わないんです。いつか道化さんが笑わせてあげて。でも無理やりはだめ。あの子が笑いたいときに笑えるように。……鼻を鳴らしながら。
+- 엄마다운 말이네요. 기억은 안 나도, 알 것 같아요. #id:d7j043
+@en That sounds like her. I don't remember, but I think I know.
+@ja 母らしい言葉ですね。覚えてないけど、わかる気がします。
+	set {reality_anchor} += 3
+	set {affection_jester} += 2
+- 저는 안 웃은 게 아니라, 웃고 싶을 때를 기다렸던 거예요. #id:d7j044
+@en I wasn't refusing to laugh. I was waiting for when I wanted to.
+@ja 私、笑わなかったんじゃなくて、笑いたいときを待ってたんです。
+	set {affection_jester} += 5
+	char_jester (surprised): 기다렸던 거야…? 내가 못 웃긴 게 아니라? #id:d7j045
+	@en You were waiting…? It's not that I couldn't make you laugh?
+	@ja 待ってたの……？僕が笑わせられなかったんじゃなくて？
+- …엄마는 왜 한 번도 끝까지 안 봤을까요. #id:d7j046
+@en …Why didn't my mother ever stay to the end?
+@ja ……母はどうして一度も最後まで見なかったんでしょう。
+	set {encroachment} += 3
+	char_jester (blank): 7시에 일어나는 애가 있었으니까. 그 사람한테 피날레는, 늘 바깥에 있었어. 아침 식탁에. #id:d7j047
+	@en Because there was a kid who woke up at seven. For her, the finale was always outside. At the breakfast table.
+	@ja 七時に起きる子がいたから。あの人にとってフィナーレは、いつも外にあったんだ。朝ごはんの食卓に。
+do GameState.advance_time(60)
+char_jester (blank): …있잖아. 이제 거의 6시야. 이번엔 내가 물어볼게. 백 년 동안, 아무한테도 못 물어본 거. #id:d7j048
+@en …Hey. It's almost six. This time I'll ask. Something I couldn't ask anyone in a hundred years.
+@ja ……ねえ。もうすぐ六時だよ。今度は僕が聞く。百年、誰にも聞けなかったこと。
+char_jester (blank): 막이 내리면, 아가씨는 어디에 있을 거야? #id:d7j049
+@en When the curtain comes down, where will you be?
+@ja 幕が下りたら、お嬢さんはどこにいる？
+do GameState.advance_time(210)
+do Sound.sfx("heartbeat")
+5시 50분. 마지막 선택. #id:d7j050
+@en 5:50. The last choice.
+@ja 五時五十分。最後の選択。
+- 루카. 막을 내려요. 그리고 같이 나가요. 앙코르는 바깥에서 해요. | [if {true_flags.jester} >= 3 and {affection_jester} >= 40] [else="hide"] #id:d7j051
+@en Luca. Bring down the curtain. Then let's go out together. The encore can happen outside.
+@ja ルカ。幕を下ろしましょう。それから一緒に出ましょう。アンコールは外でやりましょう。
+	set {night7.ending} = 1
+	jump end_true
+- 저는 돌아갈게요. 7시에 기다리는 친구가 있어요. #id:d7j052
+@en I'm going back. A friend is waiting for me at seven.
+@ja 私は帰ります。七時に待ってる友達がいるんです。
+	if {reality_anchor} >= 20:
+		set {night7.ending} = 2
+		jump end_normal
+	set {night7.ending} = 4
+	jump end_bad
+- 여기 남을게요. 맨 앞자리에. #id:d7j053
+@en I'll stay here. In the front row.
+@ja ここに残ります。いちばん前の席に。
+	if {affection_jester} >= 50:
+		set {night7.ending} = 3
+		jump end_merry
+	set {night7.ending} = 4
+	jump end_bad
+
+label end_true
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("jester", 1.5)
+join char_jester (surprised) center [animation="fade in" length="0.5"]
+char_jester (surprised): 막을 내리자고…. 막이 내리면 다들 가. 백 년 동안 한 번도 안 그런 적이 없어. #id:d7jt001
+@en Bring the curtain down…. When the curtain comes down, everyone leaves. In a hundred years, it's never once been different.
+@ja 幕を下ろそうって……。幕が下りたら、みんな帰っちゃう。百年、一度だってそうじゃなかったことはない。
+‘저도 가요. 그런데 같이 가요. 그럼 막이 내려도, 관객이랑 광대가 같은 쪽에 있는 거잖아요.’ #id:d7jt002
+@en "I'm leaving too. But together. Then even when the curtain falls, the audience and the clown are on the same side."
+@ja 「私も帰ります。でも一緒に帰るんです。そしたら幕が下りても、お客さんと道化が同じ側にいるでしょう」
+char_jester (gentle): …같은 쪽. 무대 위도 객석도 아니고. #id:d7jt003
+@en …The same side. Not on stage, not in the seats.
+@ja ……同じ側。舞台の上でも、客席でもなくて。
+그가 오너의 편지들을 주머니에서 전부 꺼냈다. 검은 봉투와, 끝내 읽지 않은 내 이름이 적힌 종이까지. 그리고 하나씩 찢어, 색종이처럼 객석 위로 뿌렸다. #id:d7jt004
+@en He took every one of the owner's letters out of his pockets. Even the black envelope, and the paper with my name on it that he never read. Then he tore them up one by one and scattered them over the seats like confetti.
+@ja 彼はオーナーの手紙をポケットから全部取り出した。黒い封筒と、とうとう読まなかった私の名前が書かれた紙まで。そして一枚ずつ破いて、紙吹雪のように客席に撒いた。
+char_jester (grin): 계약 해지! 거리의 광대 루카, 백 년 만에 퇴장합니다! 눈물값은— 돌려받을게. #id:d7jt005
+@en Contract terminated! Luca the street clown, exiting after a hundred years! As for the price of my tears—I'm taking them back.
+@ja 契約解除！通りの道化ルカ、百年ぶりに退場します！涙の代金は——返してもらうよ。
+그가 마지막 공연을 했다. 화려한 건 하나도 없었다. 저글링 공 세 개. 그중 하나를 일부러 머리에 떨어뜨리고, 아야, 하고 주저앉았다. 첫날 엄마가 배를 잡고 웃었다던, 그 넘어지기. #id:d7jt006
+@en He gave his last performance. Nothing flashy. Three juggling balls. He dropped one on his own head on purpose, said "ow," and plopped down. The pratfall my mother supposedly laughed herself sick over on the first night.
+@ja 彼が最後の公演をした。派手なものはひとつもなかった。ジャグリングのボールが三つ。そのひとつをわざと頭に落として、いてっ、と座り込んだ。初日、母がお腹を抱えて笑ったという、あの転び方。
+do Sound.sfx("heartbeat")
+웃음이 터졌다. 내 입에서. 참을 수가 없었다. 코에서 꿀꿀, 하는 소리가 났다. 그 소리에 또 웃음이 났다. #id:d7jt007
+@en Laughter burst out. From me. I couldn't hold it in. A snort came out of my nose. And that made me laugh even more.
+@ja 笑いがはじけた。私の口から。こらえられなかった。鼻からぶうっと音が出た。その音に、また笑いがこみ上げた。
+char_jester (surprised): ……. #id:d7jt008
+@en ……
+@ja ……
+그의 뺨 위로, 그려진 것이 아닌 눈물이 한 줄기 흘러내렸다. 백 년 만에. 그는 울면서 웃었다. 둘 다 있어야 얼굴이라고 했던가. #id:d7jt009
+@en Down his cheek ran a tear that wasn't painted on. For the first time in a hundred years. He laughed while he cried. A face needs both, didn't someone say that?
+@ja 彼の頬を、描かれたものではない涙がひと筋流れ落ちた。百年ぶりに。彼は泣きながら笑った。両方あって顔なんだって、誰かが言ってたっけ。
+do ScreenFX.bell(6)
+막이 내렸다. 여섯 번째 종과 함께. 객석에는 아무도 없었고, 무대 위에도 아무도 없었다. 우리는 둘 다, 막 앞에 서 있었다. #id:d7jt010
+@en The curtain fell. Along with the sixth bell. There was no one in the seats, and no one on stage. We were both standing in front of the curtain.
+@ja 幕が下りた。六つ目の鐘とともに。客席には誰もいなくて、舞台の上にも誰もいなかった。私たちはふたりとも、幕の前に立っていた。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
+leave char_jester [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+로비로 나왔을 때, 문을 보는 여인의 액자는 비어 있었다. 벽지의 덩굴무늬만 남은 빈 액자. #id:d7jt011
+@en When we came out into the lobby, the frame of the Woman Who Watches the Door was empty. Just the vine pattern of the wallpaper inside an empty frame.
+@ja ロビーに出てきたとき、扉を見る女の額は空っぽだった。壁紙の蔓模様だけが残る空の額。
+정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 우리 둘을 보더니, 코를 꿀꿀거리며 웃었다. #id:d7jt012
+@en Beyond the front gate, a woman in an apron was walking into the dawn light. She looked back once. Seeing the two of us, she laughed, snorting through her nose.
+@ja 正門の向こう、明け方の光の中をエプロン姿の女が歩いていた。一度だけ振り返った。私たちふたりを見て、鼻を鳴らして笑った。
+join char_manager (surprised) center [animation="fade in" length="0.5"]
+char_manager (surprised): …웃었냐, 꼬맹이. 그리고 그 녀석은 울고. 내 평생 처음 보는 광경이다. #id:d7jt013
+@en …You laughed, kid. And he's crying. First time in my life I've seen that.
+@ja ……笑ったのか、ちび。で、あいつは泣いてる。生まれて初めて見る光景だ。
+char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7jt014
+@en Go. Both of you. Don't be late.
+@ja 行け。ふたりとも。遅刻するなよ。
+leave char_manager [animation="fade out" length="0.5"]
+[background arg="" fade="1.2" wait="true"]
+6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7jt015
+@en 6:59. The bench outside the store. Ally was standing with three sandwiches, and when she saw who was beside me, her mouth fell open.
+@ja 六時五十九分。コンビニ前のベンチ。サンドイッチを三つ持って立っていたアリーが、私の隣の人を見て口をぽかんと開けた。
+분장 없는 얼굴. 한쪽 눈만 청록색인, 눈가가 빨간 청년이 샌드위치 세 개를 받아 들더니, 다짜고짜 저글링을 시작했다. #id:d7jt016
+@en A face without makeup. A young man with one teal eye and red-rimmed eyes took the three sandwiches and, without a word, started juggling them.
+@ja メイクのない顔。片目だけ青緑色の、目元を赤くした青年が、サンドイッチを三つ受け取るなり、いきなりジャグリングを始めた。
+char_ally: …누구야? 왜 우리 아침을 저글링해? 그리고 너, 지금 웃은 거야? 진짜로? #id:d7jt017
+@en …Who's that? Why is he juggling our breakfast? And you—did you just laugh? For real?
+@ja ……誰？なんで朝ごはんをジャグリングしてるの？それにあんた、今笑った？ほんとに？
+‘약속한 거, 전부 말해 줄게. 길어. 그리고 웃겨.’ 샌드위치 하나가 그의 머리에 떨어졌다. 오이였다. 앨리와 내가 동시에 웃음을 터뜨렸다. #id:d7jt018
+@en "I'll tell you everything, like I promised. It's long. And funny." One of the sandwiches landed on his head. It was the cucumber. Ally and I burst out laughing at the same time.
+@ja 「約束どおり、全部話すね。長いよ。それに笑える」サンドイッチのひとつが彼の頭に落ちた。きゅうりだった。アリーと私は同時に吹き出した。
+char_jester (laugh): 봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
+@en See? I made you laugh! {mc_name}, I'll make you laugh again tomorrow. And the day after that. No curtain.
+@ja 見た？笑わせたよ！{mc_name}、明日もまた笑わせてあげる。明日も、その次の日も。幕なしで。
+— TRUE END · 진짜 웃음 #id:d7jt020
+@en — TRUE END · A Real Laugh
+@ja ——TRUE END・本当の笑顔
+[end_timeline]
+
+label end_normal
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("jester", 1.5)
+join char_jester (blank) center [animation="fade in" length="0.5"]
+char_jester (blank): …그렇지. 7시. 그 사람도 그랬어. #id:d7jn001
+@en …Right. Seven. She was the same.
+@ja ……そうだよね。七時。あの人もそうだった。
+char_jester (gentle): 그럼 이번엔 안 붙잡을게. 지금 가. 넉넉하게. 피날레는, 아가씨가 계단 다 올라간 다음에 할게. 아무도 없는 객석에. #id:d7jn002
+@en Then this time I won't hold you. Go now. With time to spare. I'll do the finale after you've reached the top of the stairs. To an empty house.
+@ja じゃあ今度は引き留めない。今行って。余裕をもって。フィナーレは、お嬢さんが階段を上りきってからやるよ。誰もいない客席に。
+‘광대 씨는요?’ #id:d7jn003
+@en "What about you?"
+@ja 「道化さんは？」
+char_jester (grin): 나는 광대니까. 무대에 남아야지. …내일 봐, 라고는 안 할게. 이번엔 거짓말이 되니까. 그건 웃기지도 않잖아. #id:d7jn004
+@en I'm a clown. I have to stay on stage. …I won't say "see you tomorrow." This time it'd be a lie. And that's not even funny.
+@ja 僕は道化だから。舞台に残らなきゃ。……また明日、とは言わないよ。今度は嘘になっちゃうから。それって全然笑えないでしょ。
+char_jester (gentle): 잘 가, {mc_name}. 끝까지 봐 줘서 고마웠어. #id:d7jn005
+@en Bye, {mc_name}. Thanks for watching to the end.
+@ja じゃあね、{mc_name}。最後まで見てくれて、ありがとう。
+leave char_jester [animation="fade out" length="0.5"]
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
+계단을 오르는 동안, 등 뒤에서 손풍금이 피날레를 연주했다. 박수 소리는 없었다. 그래도 그는 인사했을 것이다. 끝까지. #id:d7jn006
+@en As I climbed the stairs, the barrel organ played the finale behind me. There was no applause. Still, he must have taken his bow. All the way to the end.
+@ja 階段を上るあいだ、背後で手回しオルガンがフィナーレを奏でた。拍手はなかった。それでも彼はお辞儀をしたはずだ。最後まで。
+do ScreenFX.bell(6)
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+do Sound.bgm("morning", 2.0)
+leave --All-- [animation="fade out" length="0.4"]
+그다음 날 밤, 호텔이 있던 자리에는 공사 가림막이 둘러져 있었다. 회전문도, 로비도, 카니발 홀도 보이지 않았다. #id:d7jn007
+@en The next night, construction hoardings surrounded the place where the hotel had stood. No revolving door, no lobby, no Carnival Hall.
+@ja 次の夜、ホテルがあった場所には工事の囲いが巡らされていた。回転扉も、ロビーも、カーニバルホールも見えなかった。
+그래도 가끔, 역 앞 광장에서 저글링하는 거리의 광대를 본다. 얼굴은 매번 다른데, 한쪽 눈만은 늘 청록색이다. 나는 끝까지 보고, 박수를 친다. #id:d7jn008
+@en Still, now and then, I see a street clown juggling in the square outside the station. The face is different every time, but one eye is always teal. I watch to the end, and I clap.
+@ja それでも時々、駅前の広場でジャグリングする大道芸の道化を見かける。顔は毎回違うのに、片目だけはいつも青緑色だ。私は最後まで見て、拍手をする。
+그리고 7시에 앨리를 만나러 간다. 웃고 싶을 때 웃으면서. #id:d7jn009
+@en Then I go meet Ally at seven. Laughing when I feel like it.
+@ja そして七時にアリーに会いに行く。笑いたいときに笑いながら。
+— NORMAL END · 커튼콜 #id:d7jn010
+@en — NORMAL END · Curtain Call
+@ja ——NORMAL END・カーテンコール
+[end_timeline]
+
+label end_merry
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("jester", 1.5)
+join char_jester (surprised) center [animation="fade in" length="0.5"]
+char_jester (surprised): …남는다고. 맨 앞자리에. #id:d7jm001
+@en …You'll stay? In the front row?
+@ja ……残るって。いちばん前の席に。
+char_jester (mad_smile): 그럼 막은 안 내려. 영영. 아가씨가 거기 있는데, 피날레가 무슨 소용이야. #id:d7jm002
+@en Then the curtain never comes down. Ever. You're right there, so what's the point of a finale?
+@ja じゃあ幕は下ろさない。永遠に。お嬢さんがそこにいるのに、フィナーレなんて何の意味があるの。
+의자에 리본이 다시 감겼다. 이번엔 내가 직접 맸다. 그가 무대 위에서 깊이 인사했다. #id:d7jm003
+@en Ribbons wound around the chair again. This time I tied them myself. On stage, he bowed deeply.
+@ja 椅子にまたリボンが巻かれた。今度は私が自分で結んだ。舞台の上で、彼が深くお辞儀をした。
+do Sound.bgm("bad_end", 2.0)
+공연은 늘 1막이었다. 저글링 공은 늘 일곱 개. 객석은 늘 하나. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7jm004
+@en The show was always Act One. Always seven juggling balls. Always one seat. Nothing ended, and nothing began.
+@ja 公演はいつも第一幕だった。ジャグリングのボールはいつも七つ。客席はいつもひとつ。何も終わらず、何も始まらなかった。
+char_jester (grin): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, {mc_name}. #id:d7jm005
+@en Ta-da! Tonight's first audience member, entering~! Welcome, {mc_name}.
+@ja じゃじゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、{mc_name}。
+매일이 첫 공연이었다. 그는 매일, 처음처럼 기뻐했다. 나는 매일, 웃지 않았다. 웃으면 끝날 것 같아서. #id:d7jm006
+@en Every night was opening night. And every night, he was as happy as the first time. And every night, I didn't laugh. Because I felt that if I laughed, it would end.
+@ja 毎晩が初演だった。彼は毎晩、初めてのように喜んだ。私は毎晩、笑わなかった。笑ったら終わってしまう気がして。
+〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7jm007
+@en 〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.
+@ja 〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
+그 메시지들은, 막이 내리지 않는 홀에는 영원히 도착하지 않았다. #id:d7jm008
+@en Those messages never reached the hall where the curtain never falls. Not ever.
+@ja そのメッセージは、幕の下りないホールには永遠に届かなかった。
+— MERRY BAD END · 영원한 객석 #id:d7jm009
+@en — MERRY BAD END · An Eternal Audience
+@ja ——MERRY BAD END・永遠の客席
+[end_timeline]
+
+label end_bad
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.6" wait="true"]
+do Sound.bgm("bad_end", 1.5)
+join char_jester (blank) center [animation="fade in" length="0.5"]
+char_jester (blank): 아가씨…? #id:d7jb001
+@en Miss…?
+@ja お嬢さん……？
+말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7jb002
+@en I tried to speak, but no voice came. My fingertips began to smell of paint. The wish to stay was just a little heavier than the wish to leave.
+@ja 何か言おうとしたのに、声が出なかった。指先から絵の具の匂いがした。残りたいという気持ちが、去りたいという気持ちより、ほんの少しだけ重かった。
+char_owner: [i]머무르고 싶다는 마음은, 그림이 됩니다. 말씀드렸지요, 앨리스 님.[/i] #id:d7jb003
+@en [i]The wish to stay becomes a painting. I did tell you, Miss Alice.[/i]
+@ja [i]留まりたいという心は、絵になります。申し上げましたでしょう、アリス様。[/i]
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+로비. 문을 보는 여인의 옆에, 초상화가 하나 더 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 웃지도 울지도 않는 얼굴로, 카니발 홀 쪽을 보고 있다. #id:d7jb004
+@en The lobby. Beside the Woman Who Watches the Door, another portrait was hung. A young Alice with a red ribbon pin, looking toward the Carnival Hall with a face neither laughing nor crying.
+@ja ロビー。扉を見る女の隣に、肖像画がもう一枚掛けられた。赤いリボンのピンを留めた若いアリス。笑いも泣きもしない顔で、カーニバルホールのほうを見ている。
+다음 주, 새 앨리스가 출근했다. 카니발 홀의 광대는 색종이를 눈보라처럼 뿌리며 그녀를 맞았다. #id:d7jb005
+@en The next week, a new Alice started work. The clown of the Carnival Hall greeted her with confetti like a blizzard.
+@ja 翌週、新しいアリスが出勤した。カーニバルホールの道化は、紙吹雪を吹雪のように撒いて彼女を迎えた。
+char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. 이름이 뭐야? 맞혀 볼까? #id:d7jb006
+@en Ta-da! Tonight's first audience member, entering~! Welcome, cleaning lady. What's your name? Want me to guess?
+@ja じゃじゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、お掃除のお嬢さん。名前は何？当ててみようか？
+그의 그려진 눈물은, 다시 한 줄로 돌아가 있었다. #id:d7jb007
+@en His painted tear was back to a single line.
+@ja 彼の描かれた涙は、また一筋に戻っていた。
+— BAD END · 초상화 #id:d7jb008
+@en — BAD END · The Portrait
+@ja ——BAD END・肖像画
+[end_timeline]

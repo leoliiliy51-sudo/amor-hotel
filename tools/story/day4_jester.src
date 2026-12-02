@@ -1,0 +1,464 @@
+# Day 4 — Jester route. Generated from tools/story/day4_jester.src.
+# Public schedule (day 3–4): the lead's past through stains. No mother / 19-years-ago yet (day 5).
+# Day 4–5: if encroachment >= 30, the lead's inner monologue (yandere seed) appears. No madness expressions before day 6.
+# Jester: wound = everyone laughs and leaves; sold his tears to the owner for "an eternal audience";
+# wants an audience that never leaves; obsession = learning her real name (names hold people) to keep her in the seat.
+# Address: "청소부 아가씨" -> "아가씨" (day 3) -> "내 관객" (affection >= 30, an obsession signal).
+do GameState.start_night()
+set {night4.stain} = 0
+set {night4.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 세 시. 세수를 하다가 거울 속 내 입꼬리가 올라가 있는 걸 봤다. 웃긴 일도 없는데. 누가 손가락으로 끌어올린 것처럼. #id:d4j001
+@en Three in the afternoon. Washing my face, I noticed the corners of my mouth in the mirror were turned up. Nothing was funny. As if someone had pulled them up with a finger.
+@ja 午後三時。顔を洗っていて、鏡の中の口角が上がっているのに気づいた。おかしいことなんて何もないのに。誰かが指で引き上げたみたいに。
+do Sound.sfx("phone_buzz")
+〈은행〉 상환일이 이틀 남았습니다. #id:d4j002
+@en 〈Bank〉 Your repayment is due in two days.
+@ja 〈銀行〉 ご返済日まであと二日です。
+〈앨리〉 야 너 요즘 표정 좋아졌다? 무슨 일 있음? 남자? #id:d4j003
+@en 〈Ally〉 hey your face looks happier lately? something going on? a guy?
+@ja 〈アリー〉 ねえ最近いい顔してない？なんかあった？男？
+- 〈나〉 일하는 곳에 엄청 시끄러운 손님이 있어. 하루 종일 웃기려고 해. #id:d4j004
+@en 〈Me〉 there's a super noisy guest at work. tries to make me laugh all night.
+@ja 〈私〉 職場にめちゃくちゃうるさいお客さんがいるの。一晩中笑わせようとしてくる。
+	set {affection_jester} += 2
+	set {reality_anchor} += 2
+	〈앨리〉 ㅋㅋ 너를? 그 사람 장기전 각오해야겠네. #id:d4j005
+	@en 〈Ally〉 lol YOU? he better be ready for a long game.
+	@ja 〈アリー〉 www あんたを？長期戦の覚悟が要るね。
+- 〈나〉 아무 일 없어. 잠을 좀 잤나 봐. #id:d4j006
+@en 〈Me〉 nothing. guess I finally slept.
+@ja 〈私〉 何もないよ。ちょっと寝られたのかも。
+	set {reality_anchor} += 3
+	〈앨리〉 그래? 근데 웃는 거 처음 봤는데. 사진 찍어 둘걸. #id:d4j007
+	@en 〈Ally〉 really? but that's the first time I've seen you smile. should've taken a pic.
+	@ja 〈アリー〉 そう？でも笑ってるの初めて見たかも。写真撮っとけばよかった。
+- 〈나〉 웃는 연습 중이야. 7시에 너한테 써먹으려고. #id:d4j008
+@en 〈Me〉 practicing smiling. gonna use it on you at 7.
+@ja 〈私〉 笑う練習中。七時にあんたに使おうと思って。
+	set {reality_anchor} += 4
+	〈앨리〉 …갑자기 무섭다. 7시에 봐. 웃어 봐 꼭. #id:d4j009
+	@en 〈Ally〉 …suddenly scary. see you at 7. you better smile.
+	@ja 〈アリー〉 ……急に怖い。七時にね。絶対笑ってよ。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 어제 카니발 홀 열쇠 골랐지. 옷에 색종이가 붙어 있다. #id:d4j010
+@en You picked the Carnival Hall key yesterday. There's confetti stuck to your clothes.
+@ja 昨日カーニバルホールの鍵を選んだな。服に紙吹雪がついてる。
+char_manager (sigh): 그 광대, 나쁜 놈은 아니야. 근데 하나만 기억해. 그 녀석은 웃음으로 붙잡는다. 웃는 동안엔 시계를 안 보게 되거든. #id:d4j011
+@en That clown's not a bad sort. But remember one thing. He holds people with laughter. While you're laughing, you don't look at the clock.
+@ja あの道化、悪いやつじゃない。だがひとつだけ覚えとけ。あいつは笑いで引き留める。笑ってるあいだは、時計を見なくなるからな。
+char_manager (lazy): 그리고 수칙 2. 그 녀석한테는 특히 지켜라. 진짜 이름은 절대 알려 주지 마. #id:d4j012
+@en And Rule 2. Keep that one especially with him. Never tell him your real name.
+@ja それと規則二。あいつには特に守れ。本当の名前は絶対に教えるな。
+- 이름 하나 알려 주는 게 뭐가 어때서요. #id:d4j013
+@en What's the harm in telling someone a name?
+@ja 名前ひとつ教えるくらい、何が悪いんですか。
+	set {affection_jester} += 2
+	char_manager (sigh): …여기선 이름이 목줄이다, 꼬맹이. #id:d4j014
+	@en …Here, a name is a leash, kid.
+	@ja ……ここじゃ名前は首輪なんだよ、ちび。
+- 알겠어요. 저는 여기선 앨리스예요. #id:d4j015
+@en Got it. Here, I'm Alice.
+@ja わかりました。ここでは私はアリスです。
+	set {reality_anchor} += 4
+	char_manager (grin): 그래. 그 말 믿는다. #id:d4j016
+	@en Good. I'm holding you to that.
+	@ja ああ。その言葉、信じるぞ。
+- 걱정 마세요. 저 원래 잘 안 웃어요. #id:d4j017
+@en Don't worry. I don't laugh much anyway.
+@ja 心配いりません。私、もともとあまり笑わないので。
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	char_manager (lazy): …그게 그 녀석한텐 제일 위험한 거다. 못 웃긴 관객은, 절대 안 놓아주거든. #id:d4j018
+	@en …That's the most dangerous thing of all, with him. An audience he can't make laugh, he never lets go.
+	@ja ……それがあいつには一番危ないんだ。笑わせられない客は、絶対に手放さないからな。
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 네 번째 자정. 엘리베이터가 1층에서 멈추기도 전에, 문틈으로 손풍금 소리가 새어 들어왔다. #id:d4j019
+@en Dong——. The fourth midnight. Before the elevator had even stopped at the first floor, barrel-organ music was leaking in through the door.
+@ja ゴーン——。四度目の真夜中。エレベーターが一階に止まるより先に、扉の隙間から手回しオルガンの音が漏れてきた。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("jester", 2.0)
+do GameState.advance_time(20)
+카니발 홀의 객석이 전부 치워져 있었다. 무대 앞에 의자 딱 하나. 등받이에 크레용으로 적혀 있었다. ‘아가씨 전용. 영구 지정석.’ #id:d4j020
+@en Every seat in the Carnival Hall had been cleared away. A single chair stood before the stage. Written on its back in crayon: "Reserved for Miss. Permanently."
+@ja カーニバルホールの客席がすべて片付けられていた。舞台の前に椅子がひとつだけ。背もたれにクレヨンで書かれていた。「お嬢さん専用。永久指定席」
+join char_jester (laugh) center [animation="fade in down" length="0.5"]
+char_jester (laugh): 왔다! 오늘의 공연, 「아가씨 웃기기」 제4막! 청소는 휴무. 지배인 아저씨한테는 말해 뒀어! #id:d4j021
+@en You're here! Tonight's show: "Make Miss Laugh," Act Four! Cleaning's off tonight. I already told the boss!
+@ja 来た！今夜の公演、「お嬢さんを笑わせよう」第四幕！掃除はお休み。支配人のおじさんには言っといた！
+char_jester (grin): 그리고 오늘도 이름 맞히기! 하나, 클로이. 둘, 에바. 셋, 비비안! #id:d4j022
+@en And the name game again tonight! One: Chloe. Two: Eva. Three: Vivian!
+@ja それと今日も名前当て！いち、クロエ。に、エヴァ。さん、ヴィヴィアン！
+- 다 틀렸어요. 힌트도 없어요. #id:d4j023
+@en All wrong. And no hints.
+@ja 全部はずれ。ヒントもなし。
+	set {reality_anchor} += 3
+	set {affection_jester} += 2
+	char_jester (sulk): 칫. 수칙서보다 아가씨가 더 지독하다니까. #id:d4j024
+	@en Tch. You're stricter than the rulebook, I swear.
+	@ja ちぇっ。お嬢さんのほうが規則書よりよっぽど手ごわいよ。
+- …세 번째, 조금 비슷했어요. #id:d4j025
+@en …The third one was a little close.
+@ja ……三つ目、ちょっと惜しかったです。
+	set {affection_jester} += 5
+	set {encroachment} += 2
+	char_jester (surprised): 진짜? 비비안? 비? 비로 시작해? 아니, 말하지 마! 내가 맞힐 거야! #id:d4j026
+	@en Really? Vivian? Vi? Starts with V? No, don't tell me! I'm gonna get it!
+	@ja ほんと？ヴィヴィアン？ヴィ？ヴィで始まる？いや、言わないで！自分で当てる！
+	그는 신이 나서 무대를 한 바퀴 돌았다. 정말로 비슷한지는, 나도 몰랐다. #id:d4j027
+	@en He ran a lap around the stage in delight. Whether it really was close, I didn't know myself.
+	@ja 彼は大喜びで舞台を一周した。本当に惜しかったのかどうかは、私にもわからなかった。
+- 제 이름 맞히면, 광대 씨 이름도 알려 줘야 해요. #id:d4j028
+@en If you guess mine, you have to tell me yours.
+@ja 私の名前を当てたら、道化さんの名前も教えてくださいね。
+	set {affection_jester} += 4
+	char_jester (blank): 내 이름…? #id:d4j029
+	@en My name…?
+	@ja 僕の名前……？
+	char_jester (grin): …그건 좀 어려운데. 나도 까먹었거든. 아하하. 농담. 반쯤만. #id:d4j030
+	@en …That's a tough one. I forgot it myself. Ahaha. Kidding. Half kidding.
+	@ja ……それはちょっと難しいな。自分でも忘れちゃったんだ。あはは。冗談。半分だけ。
+do GameState.advance_time(40)
+공연이 시작됐다. 불붙은 곤봉 저글링, 의자 열두 개 쌓기, 모자에서 비둘기 대신 마카롱 꺼내기. 나는 끝까지 봤다. 웃지는 않았다. #id:d4j031
+@en The show began. Juggling flaming clubs, stacking twelve chairs, pulling macarons instead of doves out of a hat. I watched to the end. I didn't laugh.
+@ja 公演が始まった。火のついたクラブのジャグリング、椅子を十二脚積み上げ、帽子から鳩の代わりにマカロンを出す。私は最後まで見た。笑いはしなかった。
+char_jester (annoyed): 진짜 너무하다. 이 정도면 백 년 전 관객들은 의자에서 굴러떨어졌다고! #id:d4j032
+@en You're seriously too much. With an act like that, audiences a hundred years ago would've fallen out of their chairs!
+@ja ほんとひどい。これくらいやれば、百年前の客は椅子から転げ落ちてたんだから！
+무대 옆 기둥에 봉투가 하나 꽂혀 있었다. 오너의 필체였다. #id:d4j033
+@en An envelope was pinned to the pillar beside the stage. The owner's handwriting.
+@ja 舞台の横の柱に、封筒が一通差してあった。オーナーの筆跡だった。
+char_owner: [i]이번 시즌의 관객은 떠나지 않을 겁니다, 광대 님. 이름만 아신다면.[/i] #id:d4j034
+@en [i]This season's audience will not leave, Master Jester. If only you learn her name.[/i]
+@ja [i]今シーズンの観客は去りませんよ、道化様。名前さえお分かりになれば。[/i]
+그는 봉투를 읽고, 저글링 공 사이에 섞어 공중으로 던졌다가, 받아서 주머니에 넣었다. 버리지 않았다. #id:d4j035
+@en He read it, tossed it into the air among his juggling balls, caught it, and put it in his pocket. He didn't throw it away.
+@ja 彼は封筒を読み、ジャグリングのボールに混ぜて宙に放り、受け止めてポケットにしまった。捨てなかった。
+do GameState.advance_time(40)
+무대 뒤 분장실. 화장대 거울 앞을 닦다가 손이 멈췄다. 거울 한가운데에 빨간 립스틱으로 커다란 웃는 입이 그려져 있었다. 사람 얼굴이 비칠 바로 그 높이에. #id:d4j036
+@en The dressing room behind the stage. Wiping the vanity, my hand stopped. In the middle of the mirror, a huge smiling mouth had been drawn in red lipstick. Right at the height where a face would be reflected.
+@ja 舞台裏の楽屋。化粧台の鏡を拭いていて、手が止まった。鏡の真ん中に、赤い口紅で大きな笑った口が描かれていた。ちょうど人の顔が映る高さに。
+char_jester (blank): 아, 그건 닦지 마. 연습용이야. #id:d4j037
+@en Oh, don't wipe that. It's for practice.
+@ja あ、それは拭かないで。練習用なんだ。
+작업 지시서에는 오너의 글씨로 적혀 있었다. 분장실 거울의 얼룩. #id:d4j038
+@en On the work order, in the owner's hand: the stain on the dressing-room mirror.
+@ja 作業指示書には、オーナーの字で書かれていた。楽屋の鏡の染み。
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 신년 연회 다음 날 밤. 막 안쪽에서 울던 그 젊은 광대가, 이 거울 앞에 앉아 있었다. #id:d4j039
+@en The moment the cloth touched it: the night after the New Year's banquet. The young clown who'd wept inside the curtain was sitting before this mirror.
+@ja 雑巾が触れた瞬間、新年の宴の翌晩。幕の内側で泣いていたあの若い道化が、この鏡の前に座っていた。
+발코니의 그 목소리와 계약한 뒤였다. 대가는 눈물. 그날부터 그의 객석은 한 번도 비지 않았다. 그리고 그는 다시는 울 수 없었다. #id:d4j040
+@en It was after he'd made his contract with the voice on the balcony. The price was his tears. From that day on, his seats were never once empty. And he could never cry again.
+@ja バルコニーのあの声と契約したあとだった。代価は涙。その日から、彼の客席は一度も空にならなかった。そして彼は二度と泣けなくなった。
+울 수 없게 되자, 웃는 법도 헷갈리기 시작했다. 그는 립스틱으로 거울에 웃는 입을 그려 놓고, 매일 밤 그 선에 자기 입을 맞췄다. 웃는 얼굴이 어떤 건지 잊지 않으려고. #id:d4j041
+@en Once he couldn't cry, he began to lose track of how to laugh. He drew a smiling mouth on the mirror in lipstick and, every night, lined his own mouth up with it. So he wouldn't forget what a smiling face looked like.
+@ja 泣けなくなると、笑い方もわからなくなっていった。彼は口紅で鏡に笑った口を描き、毎晩その線に自分の口を合わせた。笑顔がどんなものか忘れないように。
+객석은 늘 꽉 찼다. 다들 웃었다. 하지만 아무도 그의 얼굴을 보지 않았다. 거울에 그려진 입만 보고 웃었다. #id:d4j042
+@en The seats were always full. Everyone laughed. But no one ever looked at his face. They only laughed at the mouth drawn on the mirror.
+@ja 客席はいつも満員だった。みんな笑った。でも誰も彼の顔は見なかった。鏡に描かれた口だけを見て笑っていた。
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("jester", 1.5)
+char_jester (grin): …봤어? 웃기지? 눈물을 팔았더니 객석이 생겼어. 근데 웃는 법을 까먹었지 뭐야. 아하하. #id:d4j043
+@en …You saw? Funny, right? I sold my tears and got an audience. And then I forgot how to laugh. Ahaha.
+@ja ……見た？笑えるでしょ？涙を売ったら客席ができた。でも笑い方を忘れちゃってさ。あはは。
+char_jester (blank): 그래서 아가씨가 좋아. 아가씨는 내 얼굴을 봐. 거울 말고. 웃지도 않고. #id:d4j044
+@en That's why I like you, miss. You look at my face. Not the mirror. And you don't even laugh.
+@ja だからお嬢さんが好きなんだ。お嬢さんは僕の顔を見る。鏡じゃなくて。笑いもしないで。
+얼룩을 어떻게 할까. #id:d4j045
+@en What to do with the stain?
+@ja 染みをどうしよう。
+- 지운다. #id:d4j046
+@en Wipe it away.
+@ja 拭き取る。
+	set {night4.stain} = 1
+	set {affection_jester} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	빨간 선이 걸레에 번져 사라졌다. 거울에는 그의 얼굴만 남았다. 웃지도 울지도 않는, 맨얼굴. #id:d4j047
+	@en The red lines smeared onto the cloth and vanished. Only his face was left in the mirror. Neither laughing nor crying. Bare.
+	@ja 赤い線は雑巾ににじんで消えた。鏡には彼の顔だけが残った。笑いも泣きもしない、素顔。
+	char_jester (surprised): …지웠어? 그거 없으면, 나 웃는 법 진짜 까먹는데. #id:d4j048
+	@en …You wiped it? Without that, I'll really forget how to smile.
+	@ja ……拭いちゃった？あれがないと、僕ほんとに笑い方忘れちゃうのに。
+	char_jester (grin): …괜찮아. 이제 연습은 아가씨 얼굴 보면서 할 거니까. 매일 밤. 영원히. #id:d4j049
+	@en …It's fine. From now on I'll practice looking at your face instead. Every night. Forever.
+	@ja ……いいや。これからは練習するとき、お嬢さんの顔を見るから。毎晩。永遠に。
+- 돌려준다. 이건 광대 씨가 웃음을 지키려던 흔적이니까. #id:d4j050
+@en Give it back. This is the trace of him trying to keep his smile.
+@ja 返す。これは道化さんが笑顔を守ろうとした跡だから。
+	set {night4.stain} = 2
+	set {true_flags.jester} += 1
+	set {affection_jester} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 거두고, 화장대 위의 립스틱을 집었다. 그려진 웃는 입 바로 옆에, 작은 선 하나를 그었다. 눈물 한 방울. #id:d4j051
+	@en I put the cloth away and picked up the lipstick from the vanity. Right beside the drawn smile, I added one small stroke. A single tear.
+	@ja 雑巾を下げ、化粧台の口紅を手に取った。描かれた笑った口のすぐ横に、小さな線を一本引いた。涙をひと粒。
+	‘웃는 얼굴만 연습하니까 헷갈리는 거예요. 둘 다 있어야 얼굴이죠.’ #id:d4j052
+	@en "You get confused because you only practice the smile. A face needs both."
+	@ja 「笑顔ばかり練習するから、わからなくなるんですよ。両方あって、顔なんです」
+	char_jester (surprised): ……. #id:d4j053
+	@en ……
+	@ja ……
+	char_jester (gentle): …백 년 동안, 이 거울에 눈물을 그려 준 사람은 없었어. 다들 웃는 입만 보고 갔거든. #id:d4j054
+	@en …In a hundred years, no one ever drew a tear on this mirror. Everyone just looked at the smile and left.
+	@ja ……百年のあいだ、この鏡に涙を描いてくれた人なんていなかった。みんな笑った口だけ見て、帰っていったから。
+if {affection_jester} >= 30:
+	char_jester (gentle): …내 관객. #id:d4j055
+	@en …My audience.
+	@ja ……僕のお客さん。
+	아가씨도, 청소부도 아니었다. 다정한 말인데, 어쩐지 객석에 못 박히는 기분이 들었다. #id:d4j056
+	@en Not "miss," not "cleaner." It was a tender word, yet somehow it felt like being nailed to a seat.
+	@ja お嬢さんでも、掃除屋でもなかった。優しい言葉なのに、なぜか客席に釘付けにされるような気がした。
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 그 순간, 손풍금 소리 사이로 목소리가 들렸다. 그의 입은 웃는 모양 그대로 움직이지 않았다. #id:d4j057
+	@en — In that moment, a voice slipped through the barrel-organ music. His mouth didn't move; it stayed in the shape of a smile.
+	@ja ——その瞬間、手回しオルガンの音のあいだから声が聞こえた。彼の口は、笑った形のまま動かなかった。
+	char_jester: [i]이름을 알면, 붙잡을 수 있다. 이름을 부르면, 일어서지 못한다.[/i] #id:d4j058
+	@en [i]Know her name, and you can hold her. Call her name, and she can't stand up.[/i]
+	@ja [i]名前を知れば、引き留められる。名前を呼べば、立ち上がれない。[/i]
+	char_jester: [i]…아니. 그건 관객이 아니라 인질이다. 그런데 왜, 이렇게 웃음이 나는가.[/i] #id:d4j059
+	@en [i]…No. That isn't an audience, it's a hostage. So why does it make me want to laugh?[/i]
+	@ja [i]……いや。それは観客じゃない、人質だ。なのに、どうしてこんなに笑えてくるんだろう。[/i]
+	do Sound.bgm("jester", 1.5)
+	그가 저글링 공을 하나 던져 주었다. 평소처럼 장난스러운 얼굴로. 방금 그 목소리가 손풍금 소리였던 것처럼. #id:d4j060
+	@en He tossed me a juggling ball, with his usual playful face. As if that voice had only been the barrel organ.
+	@ja 彼がジャグリングのボールをひとつ投げてよこした。いつものいたずらっぽい顔で。今の声が手回しオルガンの音だったみたいに。
+do GameState.advance_time(40)
+char_jester (grin): 부탁이 하나 있어. 아가씨 얼굴에 분장 좀 해 봐도 돼? 웃는 입 하나만. 그럼 아가씨도 웃는 걸로 쳐 줄게. #id:d4j061
+@en I've got a favor to ask. Can I put some makeup on your face? Just one smiling mouth. Then I'll count it as you laughing.
+@ja お願いがあるんだ。お嬢さんの顔にメイクしてもいい？笑った口をひとつだけ。そしたらお嬢さんも笑ったことにしてあげる。
+- 그려 주세요. 오늘만요. #id:d4j062
+@en Go ahead. Just for tonight.
+@ja 描いてください。今夜だけ。
+	set {affection_jester} += 5
+	set {encroachment} += 3
+	do GameState.advance_time(10)
+	차가운 붓끝이 입꼬리를 따라 올라갔다. 그가 숨을 참고 있는 게 느껴졌다. 거울 속의 나는, 웃고 있었다. 내가 웃은 게 아닌데. #id:d4j063
+	@en A cold brush tip traced up from the corners of my mouth. I could feel him holding his breath. The me in the mirror was smiling. Though I hadn't.
+	@ja 冷たい筆先が口角に沿って上がっていった。彼が息を止めているのがわかった。鏡の中の私は、笑っていた。私が笑ったわけじゃないのに。
+	char_jester (gentle): …예쁘다. 영원히 이 얼굴이면 좋겠다. #id:d4j064
+	@en …Pretty. I wish you'd keep this face forever.
+	@ja ……かわいい。永遠にこの顔ならいいのに。
+- 제 얼굴은 제가 정해요. 그건 첫날부터 그랬잖아요. #id:d4j065
+@en I decide what my face does. That's been true since the first night.
+@ja 私の顔は私が決めます。初日からそうだったでしょう。
+	set {reality_anchor} += 4
+	set {affection_jester} += 2
+	do GameState.advance_time(5)
+	char_jester (annoyed): …알아. 아가씨는 늘 그렇게 말하지. #id:d4j066
+	@en …I know. You always say that.
+	@ja ……知ってる。お嬢さんはいつもそう言う。
+	char_jester (gentle): 그래서 좋은 거지만. 그 얼굴이 웃으면, 그건 진짜라는 거니까. #id:d4j067
+	@en Which is why I like it. If that face ever laughs, it'll be real.
+	@ja だから好きなんだけどね。その顔が笑ったら、それは本物ってことだから。
+- 그럼 저도 광대 씨 얼굴에 그릴래요. 화난 눈썹으로. #id:d4j068
+@en Then I'm drawing on your face too. Angry eyebrows.
+@ja じゃあ私も道化さんの顔に描きます。怒った眉毛で。
+	set {affection_jester} += 3
+	set {reality_anchor} += 1
+	do GameState.advance_time(5)
+	char_jester (surprised): 화난 눈썹…. #id:d4j069
+	@en Angry eyebrows….
+	@ja 怒った眉毛……。
+	그는 얌전히 눈을 감고 얼굴을 내밀었다. 다 그리고 나서 거울을 본 그는, 한참 동안 아무 말도 하지 않았다. 웃는 분장 위에 화난 눈썹. 엉망인 얼굴이었다. 처음 보는 표정이었다. #id:d4j070
+	@en He obediently closed his eyes and held out his face. When I was done and he looked in the mirror, he didn't say anything for a long time. Angry brows over a smiling face. A mess. An expression I'd never seen.
+	@ja 彼はおとなしく目を閉じて顔を差し出した。描き終えて鏡を見た彼は、しばらく何も言わなかった。笑ったメイクの上に怒った眉。めちゃくちゃな顔だった。初めて見る表情だった。
+do GameState.advance_time(35)
+char_jester (blank): 아가씨, 하나만 물어봐도 돼? #id:d4j071
+@en Miss, can I ask you just one thing?
+@ja お嬢さん、ひとつだけ聞いてもいい？
+char_jester (blank): 6시 종이 울리면 아가씨는 바깥으로 가잖아. 바깥에서는 누가 아가씨를 웃게 해? 나보다 웃긴 사람 있어? #id:d4j072
+@en When the six o'clock bell rings, you go outside. Out there, who makes you laugh? Is there anyone funnier than me?
+@ja 六時の鐘が鳴ったら、お嬢さんは外に行っちゃうでしょ。外では誰がお嬢さんを笑わせるの？僕より面白い人、いる？
+- 7시에 아침 먹는 친구요. 웃기려고 안 해도 웃겨요. #id:d4j073
+@en The friend I have breakfast with at seven. She's funny without even trying.
+@ja 七時に朝ごはんを食べる友達です。笑わせようとしなくても面白いんです。
+	set {reality_anchor} += 4
+	char_jester (surprised): 웃기려고 안 해도…. #id:d4j074
+	@en Without even trying….
+	@ja 笑わせようとしなくても……。
+	char_jester (gentle): …부럽다. 그런 거, 나는 백 년 동안 한 번도 못 해 봤는데. #id:d4j075
+	@en …I'm jealous. I've never once managed that in a hundred years.
+	@ja ……うらやましいな。そういうの、僕は百年で一度もできたことないのに。
+- 아무도 없어요. 여기가 더 시끄러워서 좋아요. #id:d4j076
+@en No one. I like it better here—it's louder.
+@ja 誰もいません。ここのほうがうるさくて好きです。
+	set {affection_jester} += 4
+	set {encroachment} += 3
+	char_jester (grin): …그럼 계속 여기 있어. 공연은 안 끝나. 막도 안 내려. 아가씨가 일어서지만 않으면. #id:d4j077
+	@en …Then stay here. The show won't end. The curtain won't come down. As long as you don't stand up.
+	@ja ……じゃあずっとここにいなよ。公演は終わらない。幕も下ろさない。お嬢さんが立ち上がりさえしなければ。
+	그 말이 이상하게 달았다. 솜사탕처럼, 입에 넣으면 사라지는 단맛. #id:d4j078
+	@en The words were strangely sweet. Like cotton candy—a sweetness that vanishes the moment it's in your mouth.
+	@ja その言葉は妙に甘かった。綿菓子みたいに、口に入れたら消えてしまう甘さ。
+- 은행이요. 상환 독촉 문자가 제일 웃겨요. #id:d4j079
+@en The bank. Their repayment reminders are the funniest thing I know.
+@ja 銀行です。返済の督促メールがいちばん笑えます。
+	set {affection_jester} += 3
+	set {reality_anchor} += 2
+	char_jester (laugh): 아하하! 은행! 아가씨 진짜 최고다! 본인은 하나도 안 웃으면서! #id:d4j080
+	@en Ahaha! The bank! You're the best, miss! And you're not even laughing!
+	@ja あはは！銀行！お嬢さんほんと最高！自分はちっとも笑わないくせに！
+	char_jester (gentle): …언젠가 그 은행 문자 앞에서 같이 웃어 보고 싶다. 바깥에서. 그런 날이 온다면. #id:d4j081
+	@en …Someday I'd like to laugh at those bank texts with you. Outside. If that day ever comes.
+	@ja ……いつか、その銀行のメールの前で一緒に笑ってみたいな。外で。そんな日が来るなら。
+leave char_jester [animation="fade out up" length="0.5"]
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("stairs", 1.5)
+do GameState.advance_time(15)
+계단을 오르는데, 등 뒤에서 박수 소리가 따라왔다. 한 사람의 박수. 내가 무대에 선 것도 아닌데. #id:d4j082
+@en As I climbed the stairs, applause followed behind me. One person's applause. Though I'd never been on stage.
+@ja 階段を上っていると、背後から拍手がついてきた。ひとり分の拍手。私が舞台に立ったわけでもないのに。
+웃는 동안엔 시계를 안 보게 된다. 사장님의 말이 떠올라 손목시계를 확인했다. #id:d4j083
+@en While you're laughing, you don't look at the clock. Remembering the manager's words, I checked my watch.
+@ja 笑っているあいだは時計を見なくなる。支配人の言葉を思い出して、腕時計を確かめた。
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 등 뒤의 박수가 앙코르를 청하고 있었다. 한 번만 더. 딱 한 번만. #id:d4jh030
+@en It was past five-thirty. The applause behind me was calling for an encore. Just once more. Just one more time.
+@ja 五時半を過ぎていた。背後の拍手がアンコールを求めていた。もう一度だけ。あと一回だけ。
+- 돌아보지 않고 로비로 달린다. #id:d4jh031
+@en Run for the lobby without looking back.
+@ja 振り返らずにロビーへ走る。
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …앙코르 한 번만 보고 간다. #id:d4jh032
+@en …Watch just one encore, then go.
+@ja ……アンコールを一度だけ見てから行く。
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): 왔냐. 얼굴에 분장 자국이 남았네. …웃었냐? #id:d4je001
+@en You made it. There's makeup left on your face. …Did you laugh?
+@ja 来たか。顔にメイクの跡が残ってるぞ。……笑ったのか？
+char_manager (serious): 그 녀석이 네 이름을 궁금해하기 시작했으면, 하나만 지켜. 여기서 이름을 묻는 놈한테는, 명찰을 보여 줘. #id:d4je002
+@en If he's started wanting your name, keep one rule. Anyone who asks your name here—show them your nametag.
+@ja あいつがお前の名前を知りたがり始めたなら、ひとつだけ守れ。ここで名前を聞くやつには、名札を見せろ。
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 등 뒤의 박수 소리가 종소리 속으로 잦아들었다. #id:d4je003
+@en The sixth bell. The applause behind me faded into the ringing.
+@ja 六つ目の鐘。背後の拍手が鐘の音の中へ消えていった。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night4.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(5)
+다섯 번째 종에서, 박수 소리가 내 발목을 붙잡았다. 계단이 객석처럼 기울어졌다. #id:d4je010
+@en At the fifth bell, the applause seized my ankles. The stairs tilted like a raked auditorium.
+@ja 五つ目の鐘で、拍手が私の足首をつかんだ。階段が客席のように傾いた。
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 앙코르 기다리지 말고 손 내밀어, 꼬맹이! #id:d4je011
+@en Stop waiting for an encore and give me your hand, kid!
+@ja アンコールなんか待ってないで手を出せ、ちび！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 손목을 낚아채는 순간, 박수 소리가 뚝 끊겼다. 여섯 번째 종이 울렸다. #id:d4je012
+@en The moment the talons caught my wrist, the applause cut off. The sixth bell rang.
+@ja 鉤爪が手首をつかんだ瞬間、拍手がぷつりと途切れた。六つ目の鐘が鳴った。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …박수에 붙잡히면 안 된다. 그건 그 녀석 무대지, 네 인생이 아니야. #id:d4je013
+@en …Don't let applause hold onto you. That's his stage, not your life.
+@ja ……拍手に捕まっちゃだめだ。あれはあいつの舞台で、お前の人生じゃない。
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(5)
+다섯 번째 종을, 객석의 단 하나뿐인 의자에서 들었다. 여섯 번째 종은 박수 소리에 묻혀 들리지 않았다. #id:d4je020
+@en I heard the fifth bell from the only chair in the house. The sixth was buried under applause and never reached me.
+@ja 五つ目の鐘を、客席にひとつだけの椅子で聞いた。六つ目の鐘は拍手にかき消されて聞こえなかった。
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+무대 위에서 그가 인사했다. 나는 웃는 분장을 한 채로, 일어서지 못했다. 막은 내려가지 않았다. #id:d4je021
+@en On stage, he took a bow. With a painted smile on my face, I couldn't stand up. The curtain never came down.
+@ja 舞台の上で彼がお辞儀をした。私は笑ったメイクをしたまま、立ち上がれなかった。幕は下りなかった。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 직원용 복도에 새 초상화가 걸렸다. 무대 앞 의자에 앉은 여자. 웃는 분장. 제목은 「영구 지정석」. #id:d4je022
+@en Morning. A new portrait hung in the staff corridor. A woman seated in a chair before a stage. A painted smile. The title: "Permanently Reserved."
+@ja 朝。従業員用の廊下に新しい肖像画が掛けられた。舞台の前の椅子に座る女。笑ったメイク。題名は「永久指定席」。
+〈앨리〉 7시에 웃어 본다며. 〈앨리〉 …야. #id:d4je023
+@en 〈Ally〉 you said you'd smile at 7. 〈Ally〉 …hey.
+@ja 〈アリー〉 七時に笑ってみせるって言ったじゃん。 〈アリー〉 ……ねえ。
+— BAD END · 영구 지정석 #id:d4je024
+@en — BAD END · Permanently Reserved
+@ja ——BAD END・永久指定席
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 비친 얼굴에, 입꼬리를 따라 붉은 분장 자국이 아주 조금 남아 있었다. 손등으로 문질렀다. 잘 지워지지 않았다. #id:d4jm001
+@en In my face reflected in the first train's window, a faint red trace of makeup still followed the corners of my mouth. I rubbed it with the back of my hand. It didn't come off easily.
+@ja 始発の窓に映る顔に、口角に沿って赤いメイクの跡がほんの少し残っていた。手の甲でこすった。なかなか落ちなかった。
+if {night4.stain} == 2:
+	주머니에 립스틱이 들어 있었다. 뚜껑에 크레용으로 적혀 있었다. ‘눈물 그리는 용. 아가씨 거.’ #id:d4jm002
+	@en There was a lipstick in my pocket. Written on the cap in crayon: "For drawing tears. Miss's."
+	@ja ポケットに口紅が入っていた。キャップにクレヨンで書かれていた。「涙を描く用。お嬢さんの」
+else:
+	주머니에 조커 카드가 한 장 더 들어 있었다. 뒷면에 크레용으로. ‘이름 후보 4번, 5번, 6번 탈락! 내일 또!’ #id:d4jm003
+	@en There was another joker card in my pocket. On the back, in crayon: "Name guesses #4, #5, #6: wrong! Again tomorrow!"
+	@ja ポケットにジョーカーのカードがもう一枚入っていた。裏にクレヨンで。「名前候補四番、五番、六番はずれ！また明日！」
+〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시. #id:d4jm004
+@en 〈Ally〉 still on for breakfast, right? 〈Me〉 yeah. 7.
+@ja 〈アリー〉 今日朝ごはん食べるんだよね？ 〈私〉 うん。七時。
+편의점 앞 벤치. 앨리가 샌드위치를 내밀다 말고 내 얼굴을 빤히 봤다. ‘너 입가에 뭐 묻었어. 립스틱? 웃는 모양으로?’ 나는 대답 대신, 아주 조금 입꼬리를 올려 보았다. 내가 정한 만큼만. #id:d4jm005
+@en The bench outside the store. Ally started to hand me a sandwich, then stared at my face. "You've got something by your mouth. Lipstick? In a smile shape?" Instead of answering, I lifted the corners of my mouth, just a little. Only as much as I decided.
+@ja コンビニ前のベンチ。アリーはサンドイッチを差し出しかけて、私の顔をじっと見た。「口のとこ、何かついてるよ。口紅？笑った形に？」私は返事の代わりに、ほんの少しだけ口角を上げてみた。自分で決めた分だけ。
+— 넷째 밤, 끝. #id:d4jm006
+@en — The fourth night, end.
+@ja ——四日目の夜、了。
+jump day5_jester/

@@ -758,11 +758,13 @@ else:
 〈앨리〉 오!!! 뭔데? 〈나〉 비밀. #id:d3m007
 @en 〈Ally〉 ooh!!! what is it? 〈Me〉 secret.
 @ja 〈アリー〉 おお！！！なに？ 〈私〉 ひみつ。
-— 셋째 밤, 끝. 다음 밤에 계속. #id:d3m008
-@en — The third night, end. To be continued.
-@ja ——三日目の夜、了。次の夜へ続く。
-# routes whose fourth night is written continue here (the others end for now)
+— 셋째 밤, 끝. #id:d3m008
+@en — The third night, end.
+@ja ——三日目の夜、了。
+# each route continues into its own fourth night
 if {route} == 1:
 	jump day4_rabbit/
+if {route} == 2:
+	jump day4_jester/
 if {route} == 3:
 	jump day4_phantom/

@@ -416,9 +416,11 @@ else:
 	내일 같은 시간에 누군가를 만나는 것. 그리고 그 약속을 지키는 것. #id:d3m005
 〈나〉 숙제 했어. 하고 싶은 거 하나 생겼어. #id:d3m006
 〈앨리〉 오!!! 뭔데? 〈나〉 비밀. #id:d3m007
-— 셋째 밤, 끝. 다음 밤에 계속. #id:d3m008
-# routes whose fourth night is written continue here (the others end for now)
+— 셋째 밤, 끝. #id:d3m008
+# each route continues into its own fourth night
 if {route} == 1:
 	jump day4_rabbit/
+if {route} == 2:
+	jump day4_jester/
 if {route} == 3:
 	jump day4_phantom/
