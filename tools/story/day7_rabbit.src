@@ -51,9 +51,9 @@ char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말�
 char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7r009
 @en I'm sorry. For letting go of your mother's hand. For taking your mornings from you.
 @ja すまなかった。お前の母親の手を離して。お前の朝を奪って。
-- 사장님은 어제 제 손을 놓지 않았잖아요. 그걸로 됐어요. #id:d7r010
-@en Yesterday you didn't let go of mine. That's enough.
-@ja 支配人は昨日、私の手を離さなかったじゃないですか。それで十分です。
+- 사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요. #id:d7r010
+@en All week you never let go of mine. You even gave me a feather. That's enough.
+@ja 支配人は今週ずっと、私の手を離さなかったじゃないですか。羽根までくれて。それで十分です。
 	set {reality_anchor} += 3
 	char_manager (surprised): ……. #id:d7r011
 	@en ……

@@ -1,0 +1,346 @@
+# Day 6 — Phantom route. Generated from tools/story/day6_phantom.src.
+# Madness unlocked. The owner tells him to write his muse into the final bar. His real name: Arthur Grey.
+# Climax {night6.climax}: 1 draw a rest (true flag), 2 sit in Row 1 Seat A, 3 throw the manager's feather.
+do GameState.start_night()
+set {night6.climax} = 0
+set {night6.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 네 시. 낮잠에서 깨니 거울 속 내 얼굴이 이상했다. 눈썹 한쪽이, 연필로 그린 선처럼 흐렸다. 문지르자 다시 또렷해졌다. #id:d6p001
+@en Four in the afternoon. I woke from a nap and my face in the mirror looked wrong. One eyebrow was faint, like a pencil line. When I rubbed it, it came back clear.
+@ja 午後四時。昼寝から覚めると、鏡の中の顔がおかしかった。片方の眉が、鉛筆で描いた線のように薄かった。こすると、またはっきりした。
+do Sound.sfx("phone_buzz")
+〈앨리〉 내일이 마지막 출근이지? 7일 계약이랬잖아. 〈앨리〉 끝나면 7시에 축하 파티. 샌드위치 세 개 산다. #id:d6p002
+@en 〈Ally〉 tomorrow's your last shift right? you said 7-day contract. 〈Ally〉 party at 7 when it's over. I'm buying THREE sandwiches.
+@ja 〈アリー〉 明日が最後の出勤だよね？七日契約って言ってたじゃん。 〈アリー〉 終わったら七時にお祝いパーティー。サンドイッチ三つ買う。
+- 〈나〉 응. 1분도 안 늦을게. #id:d6p003
+@en 〈Me〉 yep. not a minute late.
+@ja 〈私〉 うん。一分も遅れない。
+	set {reality_anchor} += 3
+- 〈나〉 …거울 속 내 얼굴이 좀 흐려 보여. 이상하지. #id:d6p004
+@en 〈Me〉 …my face looks kind of faded in the mirror. weird, right.
+@ja 〈私〉 ……鏡の顔がなんかぼやけて見える。変だよね。
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	〈앨리〉 잠을 자. 아님 내가 아이라이너 사 줌. 축하 선물로. #id:d6p005
+	@en 〈Ally〉 get some sleep. or I'll buy you eyeliner. as a party gift.
+	@ja 〈アリー〉 寝なよ。それかアイライナー買ってあげる。お祝いに。
+- 〈나〉 세 개면 하나는 오이 아니지? #id:d6p006
+@en 〈Me〉 if it's three, none of them are cucumber, right?
+@ja 〈私〉 三つってことは、きゅうりは入ってないよね？
+	set {reality_anchor} += 2
+	set {affection_arthur} += 1
+	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6p007
+	@en 〈Ally〉 one's cucumber. people have to grow.
+	@ja 〈アリー〉 ひとつはきゅうり。人は成長しなきゃ。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (serious) center [animation="fade in up" length="0.6"]
+char_manager (serious): 오늘 밤, 오너가 지하로 편지를 보냈다. 봉투가 검은색이더군. 좋은 소식일 리 없지. #id:d6p008
+@en Tonight the owner sent a letter down to the basement. Black envelope. Can't be good news.
+@ja 今夜、オーナーが地下へ手紙を送った。封筒が黒かった。いい知らせのはずがない。
+char_manager (worried): 이거 가져가. 내 깃털이다. 무슨 일이 있으면 던져. 어디서든, 내가 간다. #id:d6p009
+@en Take this. One of my feathers. If anything happens, throw it. Wherever you are, I'll come.
+@ja これを持っていけ。俺の羽根だ。何かあったら投げろ。どこにいても、俺が行く。
+검고 큰 깃털. 손바닥에 올려놓으니 아직 따뜻했다. #id:d6p010
+@en A large black feather. When I laid it on my palm, it was still warm.
+@ja 黒くて大きな羽根。手のひらに載せると、まだ温かかった。
+- 고마워요. 꼭 가지고 있을게요. #id:d6p011
+@en Thank you. I'll keep it with me.
+@ja ありがとうございます。必ず持っています。
+	set {reality_anchor} += 3
+	char_manager (grin): 그래. 19년 만에 처음으로, 누가 내 깃털을 받아 주네. #id:d6p012
+	@en Good. First time in nineteen years anyone's taken one of my feathers.
+	@ja ああ。十九年ぶりに、誰かが俺の羽根を受け取ってくれた。
+- 팬텀은 나쁜 사람 아니에요. 이건 필요 없을 거예요. #id:d6p013
+@en The Phantom isn't a bad person. I won't need this.
+@ja ファントムは悪い人じゃありません。これは要らないと思います。
+	set {affection_arthur} += 3
+	set {encroachment} += 1
+	char_manager (sigh): 나쁜 놈이라서 무서운 게 아니야. 너무 좋아해서 무서운 거지. …그래도 가져가. #id:d6p014
+	@en It's not that he's bad. It's that he loves too much. …Take it anyway.
+	@ja 悪いやつだから怖いんじゃない。好きすぎるから怖いんだ。……それでも持っていけ。
+- 이걸로 베개 만들면 잘 자겠다. #id:d6p015
+@en This would make a great pillow.
+@ja これで枕を作ったら、よく眠れそう。
+	set {reality_anchor} += 2
+	char_manager (lazy): 하나로 베개 만들 생각 말고, 무사히 돌아와서 더 달라고 해. #id:d6p016
+	@en Don't make a pillow out of one. Come back in one piece and ask me for more.
+	@ja 一枚で枕なんか作ろうとするな。無事に帰ってきて、もっとくれって言え。
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 여섯 번째 자정. 지하로 내려가는 계단이, 평소보다 한 층 더 깊었다. #id:d6p017
+@en Dong——. The sixth midnight. The stairs down to the basement went one floor deeper than usual.
+@ja ゴーン——。六度目の真夜中。地下へ下りる階段が、いつもより一階深かった。
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_opera_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("phantom", 2.0)
+do GameState.advance_time(20)
+객석의 모든 의자에 하얀 천이 덮여 있었다. 단 하나, 1열 A석만 빼고. 무대 위 악보대에는 새 악보가 한 장 펼쳐져 있었다. 제목 칸에 적힌 건 곡명이 아니라 내 이름이었다. #id:d6p018
+@en White cloths covered every seat in the house. All but one: Row 1, Seat A. On the music stand on stage lay a single new score. In the title box was not a piece's name, but mine.
+@ja 客席のすべての椅子に白い布が掛けられていた。ただひとつ、一列A席を除いて。舞台の譜面台には、新しい楽譜が一枚開かれていた。題名の欄に書かれていたのは曲名ではなく、私の名前だった。
+join char_arthur (grace) center [animation="fade in up" length="0.6"]
+char_arthur (grace): 어서 오십시오, 나의 뮤즈. 오늘 밤은 리허설이 아닙니다. 초연입니다. #id:d6p019
+@en Welcome, my muse. Tonight is not a rehearsal. It is the premiere.
+@ja ようこそ、私のミューズ。今夜はリハーサルではありません。初演です。
+그의 가면 가장자리 아래로, 얼굴의 선이 거의 남아 있지 않았다. 입꼬리 한 줄과 눈매 하나. 나머지는 하얀 종이처럼 비어 있었다. #id:d6p020
+@en Beneath the edge of his mask, hardly any lines of his face remained. One stroke at the corner of his mouth, the shape of one eye. The rest was blank, like white paper.
+@ja 仮面の縁の下には、顔の線がほとんど残っていなかった。口元の一本と、片目の形だけ。残りは白い紙のように空っぽだった。
+- 얼굴이… 어떻게 된 거예요? #id:d6p021
+@en Your face… what happened?
+@ja 顔が……どうしたんですか。
+	set {reality_anchor} += 3
+	char_arthur (melancholy): 어젯밤, 곡을 끝내지 못했으니까요. 선이 많이 지워졌습니다. 괜찮습니다. 오늘 밤이면 전부 끝납니다. #id:d6p022
+	@en Last night, I couldn't finish the piece. Many lines were erased. It's all right. Tonight, it all ends.
+	@ja 昨夜、曲を終えられなかったので。線がたくさん消えました。大丈夫です。今夜で、すべて終わります。
+- 그 악보, 왜 제 이름이 적혀 있어요? #id:d6p023
+@en That score—why is my name on it?
+@ja その楽譜、どうして私の名前が書いてあるんですか。
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	char_arthur (muse): 당신을 위한 곡이니까요. 아니, 당신이라는 곡이니까요. #id:d6p024
+	@en Because it's a piece for you. No—because it's a piece called you.
+	@ja あなたのための曲だからです。いえ、あなたという曲だからです。
+- 초연이면 표 값은 얼마예요? #id:d6p025
+@en If it's a premiere, how much are tickets?
+@ja 初演なら、チケット代はいくらですか。
+	set {affection_arthur} += 2
+	set {reality_anchor} += 2
+	char_arthur (surprised): 표 값…. #id:d6p026
+	@en Tickets….
+	@ja チケット代……。
+	char_arthur (tender): …당신은 이런 밤에도 당신이군요. 그래서 끝내야 합니다. 변하기 전에. #id:d6p027
+	@en …You're still yourself, even on a night like this. That's why I must finish. Before you change.
+	@ja ……あなたは、こんな夜でもあなたなのですね。だから終わらせなければ。変わってしまう前に。
+do GameState.advance_time(60)
+악보대 옆에 검은 봉투가 열린 채 놓여 있었다. #id:d6p028
+@en Beside the music stand lay an open black envelope.
+@ja 譜面台の横に、黒い封筒が開いたまま置かれていた。
+char_owner: [i]선생님. 마지막 마디에 뮤즈를 적으십시오. 완성된 곡은 떠나지 않습니다. 액자 속의 그 어머님처럼.[/i] #id:d6p029
+@en [i]Maestro. Write your muse into the final bar. A finished piece never leaves. Like her mother, in her frame.[/i]
+@ja [i]先生。最後の小節にミューズをお書きください。完成した曲は去りません。額の中のあの母君のように。[/i]
+char_owner: [i]그 어머님 때 붙잡지 못하신 것을, 이번에는 끝까지 붙잡으십시오.[/i] #id:d6p030
+@en [i]What you could not hold with her mother, hold to the very end this time.[/i]
+@ja [i]あの母君のときに引き留められなかったものを、今度は最後まで引き留めてください。[/i]
+char_arthur (obsessed): 그분 때는 끝을 두려워해서 잃었습니다. 그러니 이번엔 끝내겠습니다. 끝내면, 당신은 영원히 이 홀의 마지막 음이 됩니다. #id:d6p031
+@en With her, I feared the end and lost her. So this time I will finish. Once it's finished, you'll be this hall's final note forever.
+@ja あの方のときは終わりを恐れて失いました。ですから今度は終わらせます。終われば、あなたは永遠にこのホールの最後の音になる。
+do ScreenFX.glitch(0.5, 0.6)
+가면의 눈구멍 너머에서, 오선지의 줄이 끝없이 흘러내리고 있었다. #id:d6p032
+@en Beyond the eyeholes of the mask, the lines of a staff were streaming down without end.
+@ja 仮面の目の穴の向こうで、五線譜の線が果てしなく流れ落ちていた。
+do GameState.advance_time(40)
+객석 뒤편 벽에, 액자 하나가 새로 걸려 있었다. 아직 아무것도 그려지지 않은 빈 캔버스. 1열 A석에 앉은 사람의 윤곽만 연필로. #id:d6p033
+@en On the back wall of the house hung a new frame. A blank canvas, nothing painted yet. Only the outline of someone seated in Row 1, Seat A, sketched in pencil.
+@ja 客席の後ろの壁に、額がひとつ新しく掛けられていた。まだ何も描かれていない白いキャンバス。一列A席に座る人の輪郭だけが鉛筆で。
+- 저 액자, 누구 거예요? #id:d6p034
+@en Whose frame is that?
+@ja あの額は、誰のものですか。
+	set {reality_anchor} += 4
+	char_arthur (surprised): 액자…? 저는 악보를 쓰려 했을 뿐입니다. 그림은, 부탁한 적이— #id:d6p035
+	@en A frame…? I only meant to write a score. I never asked for a painting—
+	@ja 額……？私は楽譜を書こうとしただけです。絵など、頼んだことは——
+	그는 오너의 편지를 다시 읽었다. 장갑 낀 손이, 처음으로 떨리고 있었다. #id:d6p036
+	@en He read the owner's letter again. His gloved hand was trembling for the first time.
+	@ja 彼はオーナーの手紙を読み返した。手袋をはめた手が、初めて震えていた。
+- (못 본 척한다.) #id:d6p037
+@en (Pretend not to see it.)
+@ja （見なかったふりをする。）
+	set {encroachment} += 4
+	char_arthur (muse): 그렇지요. 그쪽은 보지 마십시오. 저만 보십시오. 지휘자를 보는 것이 독창자의 일입니다. #id:d6p038
+	@en Yes. Don't look over there. Look only at me. Watching the conductor is the soloist's job.
+	@ja そうです。そちらは見ないでください。私だけを見て。指揮者を見るのが独唱者の務めです。
+do GameState.advance_time(40)
+char_arthur (melancholy): …나의 뮤즈. 제 이름을 알려 드려도 되겠습니까. 가면을 쓰기 전의 이름. 팬텀이 되기 전의. #id:d6p039
+@en …My muse. May I tell you my name? The name from before the mask. From before I became the Phantom.
+@ja ……私のミューズ。私の名前をお教えしてもよろしいですか。仮面をつける前の名前。ファントムになる前の。
+char_arthur (tender): 아서입니다. 아서 그레이. 이 호텔 연회장의 전속 작곡가. 1열 A석에 앉을 사람을 기다리다, 끝내는 법을 잊어버린 남자. #id:d6p040
+@en Arthur. Arthur Grey. Resident composer of this hotel's banquet hall. A man who forgot how to end while waiting for someone to sit in Row 1, Seat A.
+@ja アーサーです。アーサー・グレイ。このホテルの宴会場の専属作曲家。一列A席に座る人を待つうちに、終わらせ方を忘れた男。
+- …아서. #id:d6p041
+@en …Arthur.
+@ja ……アーサー。
+	set {affection_arthur} += 6
+	set {true_flags.phantom} += 1
+	char_arthur (surprised): ……. #id:d6p042
+	@en ……
+	@ja ……
+	가면 아래, 지워졌던 눈썹 한 줄이 아주 희미하게 돌아와 있었다. 이름을 불린 자리에서, 선이 하나 다시 그려진 것처럼. #id:d6p043
+	@en Beneath the mask, one erased eyebrow had returned, very faintly. As if, where his name had been called, a single line had been drawn back in.
+	@ja 仮面の下で、消えていた眉の一本がごくかすかに戻っていた。名前を呼ばれたところに、線がひとつ描き直されたかのように。
+- 저한테는 팬텀이에요. 첫날부터. #id:d6p044
+@en You're the Phantom to me. Since the first night.
+@ja 私にとってはファントムです。初日から。
+	set {affection_arthur} += 3
+	set {reality_anchor} += 1
+	char_arthur (grace): …그렇군요. 가면까지 기억해 주시는군요. 그것도, 나쁘지 않습니다. #id:d6p045
+	@en …I see. You remember even the mask. That's not bad either.
+	@ja ……そうですか。仮面まで覚えていてくださるのですね。それも、悪くありません。
+do GameState.advance_time(80)
+do Sound.sfx("heartbeat")
+그가 펜을 들었다. 내 이름이 적힌 악보의, 마지막 마디 위로. 촛불이 일제히 흔들렸다. 새벽이 가까웠다. #id:d6p046
+@en He took up his pen. Over the final bar of the score with my name on it. Every candle flickered at once. Dawn was near.
+@ja 彼がペンを取った。私の名前が書かれた楽譜の、最後の小節の上へ。蝋燭が一斉に揺れた。夜明けが近かった。
+char_arthur (obsessed): 이 마지막 음을 쓰면, 곡이 완성됩니다. 당신은 1열 A석에 앉아 영원히 이 곡을 듣게 됩니다. 아무도 떠나지 않는 객석에서. #id:d6p047
+@en Once I write this last note, the piece is finished. You'll sit in Row 1, Seat A and listen to it forever. In a house no one ever leaves.
+@ja この最後の音を書けば、曲は完成します。あなたは一列A席に座り、永遠にこの曲を聴くことになる。誰も去らない客席で。
+char_arthur (obsessed): 이번엔, 손을 떼어 내지 않겠습니다. 끝까지. #id:d6p048
+@en This time I won't pull my hand away. To the very end.
+@ja 今度は、手を離しません。最後まで。
+do GameState.advance_time(100)
+주머니 속 깃털이 뜨거워졌다. 펜촉이 오선지에 닿기 직전이었다. 어떻게 할까. #id:d6p049
+@en The feather in my pocket grew hot. The nib was a breath from the staff paper. What should I do?
+@ja ポケットの中の羽根が熱くなった。ペン先が五線紙に触れる寸前だった。どうしよう。
+- 펜을 빼앗아 마지막 마디에 쉼표를 그린다. ‘오늘은 여기까지. 내일 이어서 써요.’ #id:d6p050
+@en Take the pen and draw a rest in the final bar. "That's enough for today. We'll write the rest tomorrow."
+@ja ペンを奪い、最後の小節に休符を書く。「今日はここまで。続きは明日書きましょう」
+	set {night6.climax} = 1
+	set {true_flags.phantom} += 1
+	set {reality_anchor} += 4
+	set {affection_arthur} += 4
+	jump climax_rest
+- 1열 A석에 앉는다. #id:d6p051
+@en Sit down in Row 1, Seat A.
+@ja 一列A席に座る。
+	set {night6.climax} = 2
+	set {encroachment} += 8
+	set {affection_arthur} += 6
+	jump climax_stay
+- 깃털을 던진다. #id:d6p052
+@en Throw the feather.
+@ja 羽根を投げる。
+	set {night6.climax} = 3
+	set {reality_anchor} += 5
+	set {affection_arthur} -= 3
+	jump climax_feather
+
+label climax_rest
+do GameState.advance_time(10)
+그의 손에서 펜을 뺏었다. 생각보다 쉽게 빠졌다. 펜을 쥔 손끝이, 이미 연필 선처럼 흐려져 있었으니까. #id:d6pc001
+@en I took the pen from his hand. It came away more easily than I'd expected. The fingertips holding it had already faded like pencil lines.
+@ja 彼の手からペンを奪った。思ったより簡単に抜けた。ペンを握る指先が、もう鉛筆の線のように薄れていたから。
+마지막 마디에, 첫날 그가 그렸던 것과 같은 기호를 그렸다. 쉼표. 끝이 아니라, 잠시 쉰다는 표시. #id:d6pc002
+@en In the final bar, I drew the same mark he'd drawn on the first night. A rest. Not an ending—a mark for a pause.
+@ja 最後の小節に、初日に彼が書いたのと同じ記号を書いた。休符。終わりではなく、少し休むという印。
+char_arthur (obsessed): 지우십시오. 그건— 그건 끝이 아닙니다. 끝이 아니면, 당신은 떠납니다. #id:d6pc003
+@en Erase it. That— that isn't an ending. If it isn't the end, you'll leave.
+@ja 消してください。それは——それは終わりではない。終わりでなければ、あなたは去ってしまう。
+‘떠나요. 그리고 내일 와요. 쉼표 다음 마디를 쓰러. 끝은, 같이 써요. 서두르지 말고.’ #id:d6pc004
+@en "I'll leave. And I'll come tomorrow, to write the bar after the rest. We'll write the ending together. No hurry."
+@ja 「行きます。そして明日来ます。休符の次の小節を書きに。終わりは一緒に書きましょう。急がずに」
+char_arthur (despair): ……. #id:d6pc005
+@en ……
+@ja ……
+그는 쉼표를 오래 내려다보았다. 그리고 장갑 낀 손으로, 그 기호를 지우지 않고 가만히 덮었다. 첫날 그 악보의 첫 마디를 덮듯이. #id:d6pc006
+@en He looked down at the rest for a long time. Then, with his gloved hand, he covered the mark gently instead of erasing it. The way he'd covered the first bar of that score on the first night.
+@ja 彼は休符を長いあいだ見下ろしていた。そして手袋をはめた手で、その記号を消さずにそっと覆った。初日のあの楽譜の最初の小節を覆ったように。
+do ScreenFX.bell(6)
+여섯 번째 종. 오르간은 울리지 않았다. 쉼표의 자리였으니까. #id:d6pc007
+@en The sixth bell. The organ stayed silent. It was the rest's turn.
+@ja 六つ目の鐘。オルガンは鳴らなかった。休符の場所だったから。
+char_arthur (tender): …내일 오십시오. 오지 않으시면, 이번엔 제가 이 홀을 나가 찾으러 가겠습니다. 계단을 올라서라도. #id:d6pc008
+@en …Come tomorrow. If you don't, this time I'll leave this hall and come looking for you. Even if I have to climb the stairs.
+@ja ……明日いらしてください。いらっしゃらなければ、今度は私がこのホールを出て探しに行きます。階段を上ってでも。
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label climax_stay
+do GameState.advance_time(10)
+1열 A석에 앉았다. 벨벳이 따뜻했다. 무대 위에서 그가, 처음으로 지휘봉을 들었다. 눈꺼풀이 무거워졌다. #id:d6pc010
+@en I sat down in Row 1, Seat A. The velvet was warm. On stage, for the first time, he raised a baton. My eyelids grew heavy.
+@ja 一列A席に座った。ベルベットが温かかった。舞台の上で、彼が初めて指揮棒を掲げた。まぶたが重くなった。
+char_arthur (obsessed): 그렇습니다. 그 자리입니다. 움직이지 마십시오. 그 각도, 그 숨. 영원히. #id:d6pc011
+@en Yes. That seat. Don't move. That angle, that breath. Forever.
+@ja そうです。その席です。動かないで。その角度、その息。永遠に。
+if {reality_anchor} >= 15:
+	jump rescue
+jump ending_dawn
+
+label climax_feather
+do GameState.advance_time(5)
+깃털을 허공에 던졌다. 검은 깃털이 촛불 사이에서 불꽃처럼 타올랐다. #id:d6pc020
+@en I threw the feather into the air. Among the candles, the black feather flared like a flame.
+@ja 羽根を宙に投げた。黒い羽根が、蝋燭のあいだで炎のように燃え上がった。
+char_arthur (obsessed): 안 됩니다, 아직 마지막 음이— #id:d6pc021
+@en No—the final note isn't—
+@ja いけません、まだ最後の音が——
+set {night6.rescued} = 1
+jump rescue
+
+label rescue
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+0번 연회장의 문이 안쪽으로 부서지며, 검은 날개가 쏟아져 들어왔다. #id:d6pe010
+@en The doors of Banquet Hall Zero burst inward, and black wings poured in.
+@ja 〇番宴会場の扉が内側へ砕け、黒い翼がなだれ込んできた。
+char_manager (harpy_wings): 아서! 펜 내려놔! 그 사람 때처럼 또 붙잡을 거냐! #id:d6pe011
+@en Arthur! Put the pen down! Are you going to hold on again, like you did with her?
+@ja アーサー！ペンを置け！あの人のときみたいに、また引き留める気か！
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+날개가 악보대를 쓸어 넘어뜨렸다. 이름이 적힌 악보가 촛불 위로 날아갔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. #id:d6pe012
+@en A wing swept the music stand over. The score with my name on it flew into the candles. The sixth bell. Talons snatched my wrist.
+@ja 翼が譜面台を薙ぎ倒した。名前の書かれた楽譜が蝋燭の上へ舞った。六つ目の鐘。鉤爪が私の手首をさらった。
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+set {night6.rescued} = 1
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): 그 녀석, 타다 남은 악보를 끌어안고 울고 있더라. 소리도 없이. …내일이 마지막 밤이다. 오고 싶지 않으면, 안 와도 돼. #id:d6pe013
+@en He was clutching the half-burned score and crying. Without a sound. …Tomorrow's the last night. If you don't want to come, you don't have to.
+@ja あいつ、燃え残った楽譜を抱きしめて泣いてたぞ。声も出さずに。……明日が最後の夜だ。来たくなけりゃ、来なくていい。
+jump morning
+
+label ending_dawn
+do Sound.bgm("bad_end", 1.5)
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+펜촉이 오선지에 닿았다. 마지막 음. 곡이 끝났다. 나는 1열 A석에서 박수를 치려 했지만, 손이 움직이지 않았다. #id:d6pe020
+@en The nib touched the staff. The final note. The piece ended. From Row 1, Seat A, I tried to applaud, but my hands wouldn't move.
+@ja ペン先が五線紙に触れた。最後の音。曲が終わった。私は一列A席で拍手をしようとしたが、手が動かなかった。
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+객석 뒤편의 빈 캔버스에 그림이 채워졌다. 1열 A석에 앉은 여자. 빨간 리본. 제목은 내 이름이었다. #id:d6pe021
+@en The blank canvas at the back of the house was filled in. A woman seated in Row 1, Seat A. A red ribbon. The title was my name.
+@ja 客席後方の白いキャンバスに、絵が描き込まれた。一列A席に座る女。赤いリボン。題名は私の名前だった。
+그림 앞에서, 얼굴이 전부 지워진 남자가 무릎을 꿇고 있었다. 완성했는데, 왜 아무것도 남지 않았느냐고. #id:d6pe022
+@en Before the painting, a man whose face had been entirely erased was on his knees. I finished it, he said. So why is nothing left?
+@ja その絵の前で、顔がすっかり消えた男が膝をついていた。完成させたのに、なぜ何も残らないのかと。
+— BAD END · 초연 #id:d6pe023
+@en — BAD END · Premiere
+@ja ——BAD END・初演
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+do Sound.bgm("morning", 2.0)
+첫차 창문에 비친 내 얼굴. 눈썹, 입꼬리, 콧날. 하나도 흐리지 않았다. #id:d6pm001
+@en My face in the first train's window. Eyebrows, the corners of my mouth, the bridge of my nose. Not one line had faded.
+@ja 始発の窓に映る私の顔。眉、口元、鼻筋。ひとつもぼやけていなかった。
+if {night6.climax} == 1:
+	손끝에 잉크가 묻어 있었다. 쉼표 모양으로. 내일 밤, 그 다음 마디를 쓰러 가야 했다. #id:d6pm002
+	@en There was ink on my fingertip. In the shape of a rest. Tomorrow night, I'd have to go write the next bar.
+	@ja 指先にインクがついていた。休符の形に。明日の夜、その次の小節を書きに行かなければならなかった。
+else:
+	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 장갑 낀 손가락 자국도. 두 사람이 동시에 나를 붙잡은 흔적. #id:d6pm003
+	@en Red talon marks remained on my wrist. And on top of them, the marks of gloved fingers. Two people had held on to me at the same time.
+	@ja 手首に鉤爪の跡が赤く残っていた。その上に、手袋をはめた指の跡も。ふたりが同時に私をつかんでいた痕。
+〈앨리〉 내일 7시. 마지막 날. 파티. 잊지 마라. 〈나〉 안 잊어. #id:d6pm004
+@en 〈Ally〉 tomorrow 7. last day. party. don't forget. 〈Me〉 I won't.
+@ja 〈アリー〉 明日七時。最終日。パーティー。忘れないでよ。 〈私〉 忘れない。
+— 여섯째 밤, 끝. #id:d6pm005
+@en — The sixth night, end.
+@ja ——六日目の夜、了。
+jump day7_phantom/

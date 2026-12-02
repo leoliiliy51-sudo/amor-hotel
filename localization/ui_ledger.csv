@@ -16,6 +16,9 @@ ui/ledger/chapter/day1,첫째 밤,The First Night,一日目の夜
 ui/ledger/chapter/day2,둘째 밤,The Second Night,二日目の夜
 ui/ledger/chapter/day3,셋째 밤,The Third Night,三日目の夜
 ui/ledger/chapter/day4_phantom,넷째 밤 · 팬텀,The Fourth Night · Phantom,四日目の夜・ファントム
+ui/ledger/chapter/day5_phantom,다섯째 밤 · 팬텀,The Fifth Night · Phantom,五日目の夜・ファントム
+ui/ledger/chapter/day6_phantom,여섯째 밤 · 팬텀,The Sixth Night · Phantom,六日目の夜・ファントム
+ui/ledger/chapter/day7_phantom,마지막 밤 · 팬텀,The Last Night · Phantom,最後の夜・ファントム
 ui/ledger/chapter/day4_rabbit,넷째 밤 · 시계토끼,The Fourth Night · White Rabbit,四日目の夜・時計ウサギ
 ui/ledger/chapter/day5_rabbit,다섯째 밤 · 시계토끼,The Fifth Night · White Rabbit,五日目の夜・時計ウサギ
 ui/ledger/chapter/day6_rabbit,여섯째 밤 · 시계토끼,The Sixth Night · White Rabbit,六日目の夜・時計ウサギ

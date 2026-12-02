@@ -1,0 +1,264 @@
+# Day 5 — Phantom route. Generated from tools/story/day5_phantom.src.
+# Public schedule (day 5): the Woman Who Watches the Door is the heroine's mother. Keepsake: a red ribbon pin.
+# Phantom's link: at 5:57 that morning he begged her for the final note, then pulled her hand off the key;
+# the two minutes he held her made her late on the stairs. Third stain: candle wax fingers on the final key.
+do GameState.start_night()
+set {night5.stain} = 0
+set {night5.rescued} = 0
+[background arg="" fade="0.8" wait="true"]
+[wait time="0.6"]
+do Sound.bgm("reality", 2.0)
+오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다. #id:d5p001
+안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5p002
+아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다. #id:d5p003
+- 오늘은 핀을 꽂고 나간다. #id:d5p004
+	set {reality_anchor} += 2
+	set {affection_arthur} += 1
+	거울 속의 나는 처음 보는 사람처럼 보였다. 이유는 모르겠다. 그냥, 오늘은 꽂고 싶었다. #id:d5p005
+- 주머니에 넣어 간다. #id:d5p006
+	set {reality_anchor} += 3
+	핀은 앞치마 주머니 안에서, 걸을 때마다 작게 딸깍거렸다. #id:d5p007
+- 상자를 닫고 다시 넣어 둔다. …그러다 결국 꺼낸다. #id:d5p008
+	set {reality_anchor} += 1
+	set {encroachment} += 1
+	서랍을 닫았다가 다시 열었다. 호텔이 나를 부르는 것 같은 기분이었다. 핀을 머리에 꽂았다. #id:d5p009
+do Sound.sfx("phone_buzz")
+〈앨리〉 내일 7시 맞지? 이번 주 아침 연속 출석이다 너. 상 줘야 됨. #id:d5p010
+〈나〉 상은 햄치즈로 줘. #id:d5p011
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do Sound.bgm("lobby_night")
+밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5p012
+join char_manager (surprised) center [animation="fade in" length="0.4"]
+사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 머리의 핀을 보고 있었다. 주머니에 넣어 왔다면 손에 쥔 그것을. #id:d5p013
+char_manager (serious): …그 리본, 어디서 났냐. #id:d5p014
+- 엄마 거예요. 얼굴도 기억 안 나지만. #id:d5p015
+	set {reality_anchor} += 2
+- 왜요? 사장님이 아는 물건이에요? #id:d5p016
+	set {reality_anchor} += 2
+- …그냥 싸구려 핀이에요. #id:d5p017
+	set {encroachment} += 1
+char_manager (sigh): …19년 전에도, 이 호텔에 앨리스가 하나 있었다. 빨간 리본 핀을 늘 앞치마에 꽂고 다녔지. #id:d5p018
+char_manager (lazy): 입만 열면 딸 얘기였다. 우리 애는 아침 7시에 일어나요, 그 전에 가야 해요. 매일 그 소리. #id:d5p019
+char_manager (serious): 마지막 날 아침, 비상계단에서. …내가 그 손을 놓쳤다. #id:d5p020
+그의 시선이 내 어깨 너머로 옮겨 갔다. 돌아보지 않아도 알았다. 문을 보는 여인. #id:d5p021
+돌아보았다. 초상화 속 여자의 앞치마 가슴께에, 빨간 리본 끝이 아주 작게 그려져 있었다. 그리고 그 얼굴은— #id:d5p022
+do Sound.sfx("heartbeat")
+do ScreenFX.shake(5.0, 0.4)
+매일 아침 거울에서 보던 얼굴이었다. #id:d5p023
+- …엄마? #id:d5p024
+	set {reality_anchor} += 2
+	set {encroachment} += 1
+	목소리가 내 것 같지 않았다. 그림은 대답하지 않았다. 문만 보고 있었다. 7시 전에 돌아가야 하는 사람처럼. #id:d5p025
+- 사장님. 왜 지금까지 말 안 했어요. #id:d5p026
+	set {reality_anchor} += 3
+	char_manager (worried): 첫날 네 얼굴 보고 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5p027
+- (아무 말 없이 초상화 앞에 선다.) #id:d5p028
+	set {encroachment} += 2
+	수칙 6. 로비의 초상화 앞에서 걸음을 멈추지 말 것. 나는 멈췄다. 오너가 왜 그 수칙을 하필 둘째 날 만들었는지, 이제 알 것 같았다. #id:d5p029
+char_manager (serious): 지하로 내려가지 말라고 하고 싶다만, 넌 갈 거지. #id:d5p030
+char_manager (worried): 하나만. 6시 종이 울릴 때, 절대로 계단에 있지 마라. #id:d5p031
+leave char_manager [animation="fade out down" length="0.5"]
+do ScreenFX.bell(3)
+댕——. 다섯 번째 자정. 로비가 뒤집히기도 전에, 발은 지하로 향하고 있었다. #id:d5p032
+do ScreenFX.midnight_begin()
+[background arg="res://assets/bg/bg_opera_hall.webp" fade="0.0"]
+do GameState.enter_wonderland()
+do ScreenFX.midnight_reveal()
+do Sound.bgm("phantom", 2.0)
+do GameState.advance_time(20)
+0번 연회장은 어두웠다. 촛불 하나 없이, 오르간 앞의 작은 등불만이 그의 등을 비추고 있었다. #id:d5p033
+join char_arthur (grace) center [animation="fade in up" length="0.6"]
+char_arthur (grace): 오셨군요, 나의— #id:d5p034
+char_arthur (surprised): ……. #id:d5p035
+악보가 그의 손에서 미끄러져 객석으로 흩어졌다. 그는 줍지 않았다. 내 리본만 보고 있었다. #id:d5p036
+char_arthur (despair): …그 리본을, 이 홀에서 다시 보게 될 줄은 몰랐습니다. #id:d5p037
+- 엄마 거예요. 엄마를 아세요? #id:d5p038
+	set {reality_anchor} += 3
+	set {affection_arthur} += 2
+	char_arthur (melancholy): 알았습니다. 이 홀을 청소하던 앨리스였지요. 청소하면서, 늘 같은 자장가를 흥얼거렸습니다. #id:d5p039
+- (말없이 리본을 손으로 감싼다.) #id:d5p040
+	set {encroachment} += 2
+	set {affection_arthur} += 3
+	char_arthur (tender): 감추지 마십시오. 그 빨간색은, 이 홀이 기억하는 몇 안 되는 색입니다. #id:d5p041
+- 그 표정, 리본보다 저를 보고 놀란 거죠. #id:d5p042
+	set {reality_anchor} += 2
+	set {affection_arthur} += 2
+	char_arthur (surprised): …예리하시군요. 네. 첫날 밤부터, 당신의 옆얼굴을 그릴 때마다 손이 이미 아는 선이었습니다. #id:d5p043
+char_arthur (melancholy): 첫날, 당신이 불러 준 자장가. 기억하십니까. 저는 그 음을 19년 전에 들었습니다. #id:d5p044
+그 자장가를 어디서 배웠는지, 나는 몰랐다. 그냥 입에 붙어 있던 노래였다. 아주 어릴 때부터. #id:d5p045
+do GameState.advance_time(40)
+오르간 앞에 앉자, 건반 하나가 눈에 걸렸다. 마지막 음의 건반. 그 위에 하얀 촛농이 손가락 모양으로 굳어 있었다. 다섯 손가락이 건반을 누르려다 만 자국. #id:d5p046
+작업 지시서에는 오너의 글씨로 적혀 있었다. 마지막 건반의 얼룩. #id:d5p047
+char_arthur (cold_anger): 그건— 아니, 닦으십시오. 이번만은. 당신이 보셔야 합니다. #id:d5p048
+do Sound.bgm("", 1.5)
+do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
+걸레가 닿는 순간, 19년 전 새벽 다섯 시 오십칠 분. 빨간 리본 핀의 앨리스가 걸레를 들고 서 있었다. #id:d5p049
+char_arthur: [i]부탁입니다. 마지막 음만. 당신의 목소리로, 단 한 음만 들려주십시오.[/i] #id:d5p050
+그녀는 시계를 보았다. 그리고 웃으며 오르간 의자에 앉았다. 1분이면 돼요. 우리 애 자장가 끝 음이랑 똑같네요, 이거. #id:d5p051
+그녀의 손가락이 마지막 건반 위에 내려앉았다. 그 순간, 그는 그녀의 손목을 붙잡아 건반에서 떼어 냈다. 끝나는 소리를 들을 수가 없었다. 끝나면, 모든 게 끝날 것 같아서. #id:d5p052
+촛대가 넘어져 촛농이 건반 위로 쏟아졌다. 음은 울리지 않았다. 그녀는 놀란 얼굴로 그를 보다가, 시계를 보고, 뛰었다. 5시 59분. #id:d5p053
+do ScreenFX.bell(6)
+여섯 번째 종이 울렸을 때, 그녀는 아직 비상계단에 있었다. #id:d5p054
+do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
+do Sound.bgm("phantom", 1.5)
+char_arthur (despair): …제가 붙잡은 2분이었습니다. 제가 끝을 두려워해서, 그분의 아침을 빼앗았습니다. #id:d5p055
+char_arthur (despair): 그날 이후로 저는, 마지막 음을 쓸 자격을 잃었습니다. #id:d5p056
+얼룩을 어떻게 할까. #id:d5p057
+- 지운다. #id:d5p058
+	set {night5.stain} = 1
+	set {affection_arthur} += 10
+	set {encroachment} += 5
+	do GameState.advance_time(10)
+	촛농이 손톱 끝에 긁혀 떨어져 나갔다. 건반은 다른 건반들처럼 하얘졌다. 누가 누르려다 만 적 같은 건 없었던 것처럼. #id:d5p059
+	char_arthur (muse): …깨끗해졌군요. 이제 그 건반을 누를 손은, 당신의 손뿐입니다. #id:d5p060
+	char_arthur (tender): 그분이 못다 한 한 음을, 당신이 채워 주십시오. 그분의 딸이니까. #id:d5p061
+- 돌려준다. 이건 엄마가 누르려던 음이니까. #id:d5p062
+	set {night5.stain} = 2
+	set {true_flags.phantom} += 1
+	set {affection_arthur} += 4
+	set {reality_anchor} += 4
+	do GameState.advance_time(10)
+	걸레를 내려놓고, 촛농으로 굳은 다섯 손가락 자국 위에 내 손가락을 하나씩 겹쳤다. 누르지는 않았다. #id:d5p063
+	‘이건 엄마가 누를 음이에요. 언젠가, 엄마가. 저는 대신 안 칠게요.’ #id:d5p064
+	char_arthur (surprised): ……. #id:d5p065
+	char_arthur (tender): 대신 채우지 않는군요. 그분의 자리를. …19년 동안, 그 생각을 못 했습니다. 빈자리를 메우는 것만이 위로라고 믿었으니까. #id:d5p066
+do GameState.advance_time(30)
+char_arthur (melancholy): 그분의 자장가, 끝까지 아십니까. 저는 그 마지막 소절을 한 번도 듣지 못했습니다. #id:d5p067
+- 불러 드릴게요. 끝까지. #id:d5p068
+	set {affection_arthur} += 5
+	set {reality_anchor} += 2
+	do GameState.advance_time(20)
+	작게 불렀다. 엄마의 얼굴은 기억나지 않는데, 노래는 끝까지 기억났다. 마지막 음에서, 그가 눈을 감았다. #id:d5p069
+	char_arthur (tender): …끝났는데, 아무것도 끝나지 않았군요. 노래는 끝나도 당신은 여기 있습니다. #id:d5p070
+- 마지막 소절은 아직 아껴 둘래요. #id:d5p071
+	set {reality_anchor} += 3
+	char_arthur (grace): …현명하십니다. 아껴 둔 음은, 다음 날을 만드니까요. #id:d5p072
+- 엄마도 음치였어요? #id:d5p073
+	set {affection_arthur} += 4
+	do GameState.advance_time(10)
+	char_arthur (surprised): 음치…. 아니, 그분은— #id:d5p074
+	char_arthur (muse): …네. 반음씩 늘 낮았습니다. 그래서 그 자장가는, 세상에 하나뿐인 음정이었지요. 당신처럼. #id:d5p075
+if {affection_arthur} >= 30:
+	char_arthur (tender): 나의 뮤즈. …아니, 오늘은 이름으로 부르고 싶군요. 그분의 딸이 아니라, 당신으로. #id:d5p076
+	char_arthur (tender): {mc_name}. #id:d5p077
+if {encroachment} >= 30:
+	do Sound.bgm("", 1.0)
+	do ScreenFX.glitch(0.4, 0.6)
+	— 가면 너머에서, 또 그 목소리. 그의 입은 웃는 모양 그대로였다. #id:d5p078
+	char_arthur: [i]그분은 놓쳤다. 끝을 두려워해서. 그러니 이번엔— 끝내 버리면 된다.[/i] #id:d5p079
+	char_arthur: [i]완성된 것은 떠나지 않는다. 액자 속의 그분처럼.[/i] #id:d5p080
+	do Sound.bgm("phantom", 1.5)
+do GameState.advance_time(30)
+char_arthur (melancholy): 부탁이 하나 있습니다. 6시가 가까워지면, 제 곁에서 노래를 부르지 마십시오. 제가 또 붙잡을지도 모릅니다. #id:d5p081
+- 그럼 5시 반에 노래 끝내고 갈게요. #id:d5p082
+	set {reality_anchor} += 5
+	set {affection_arthur} += 2
+	char_arthur (grace): 5시 반. 정확한 박자로군요. 이번엔, 제가 시계를 보겠습니다. #id:d5p083
+- 붙잡아도 괜찮아요. 오늘은. #id:d5p084
+	set {affection_arthur} += 5
+	set {encroachment} += 4
+	char_arthur (muse): …그런 말씀은, 작곡가에게 하시면 안 됩니다. 영원히 붙잡는 곡을 쓰게 되니까요. #id:d5p085
+- 노래 대신 박수 쳐 드릴게요. 박수는 괜찮죠? #id:d5p086
+	set {affection_arthur} += 3
+	set {reality_anchor} += 2
+	char_arthur (surprised): 박수…. 박수는 끝에 치는 것인데. #id:d5p087
+	char_arthur (tender): …그렇군요. 끝이 와도, 박수가 남는군요. #id:d5p088
+leave char_arthur [animation="fade out down" length="0.6"]
+jump lobby_home
+
+label lobby_home
+[background arg="res://assets/bg/bg_secret_corridor.webp" fade="1.0" wait="true"]
+do Sound.bgm("stairs", 1.5)
+do GameState.advance_time(15)
+비상계단. 19년 전, 엄마가 2분 늦게 뛰어올랐던 계단. 등 뒤에서 오르간이 자장가를 따라 치고 있었다. 마지막 음 직전에서 멈추지 않고. #id:d5p089
+do GameState.advance_time(15)
+if {current_minute} >= 360:
+	if {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+elif {current_minute} >= 330:
+	jump dawn_warning
+jump ending_return
+
+label dawn_warning
+do ScreenFX.shake(6.0, 0.4)
+다섯 시 반이 넘었다. 오르간이 자장가의 마지막 소절에 다다르고 있었다. 엄마가 부르던 그 끝 음에. #id:d5ph030
+- 귀를 막고 달린다. 끝 음은 바깥에서 듣는다. #id:d5ph031
+	do GameState.advance_time(15)
+	if {current_minute} < 360:
+		jump ending_return
+	elif {reality_anchor} >= 8:
+		jump rescue
+	else:
+		jump ending_dawn
+- …마지막 음까지만 듣고 간다. #id:d5ph032
+	set {encroachment} += 3
+	jump ending_dawn
+
+label ending_return
+[background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
+do Sound.bgm("lobby_night")
+join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
+do Sound.sfx("wings")
+char_manager (harpy_wings): …왔냐. 계단에서 안 멈췄지. #id:d5pe001
+char_manager (worried): 그날 아침, 그 사람은 2분 늦게 계단에 나타났다. 나는 1분만 기다리면 되는 줄 알았지. …오늘은 네가 1분 일찍 왔다. #id:d5pe002
+do GameState.advance_time(360)
+do ScreenFX.bell(6)
+여섯 번째 종. 지하에서, 자장가의 마지막 음이 종소리에 겹쳐 아주 작게 울렸다. #id:d5pe003
+do Sound.sfx("dawn_flash")
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
+do GameState.leave_wonderland()
+jump morning
+
+label rescue
+set {night5.rescued} = 1
+do GameState.advance_time(360)
+do ScreenFX.bell(5)
+다섯 번째 종이 울렸을 때, 나는 아직 계단 위에 있었다. 자장가가 발목을 감고 있었다. 19년 전의 엄마처럼. #id:d5pe010
+do ScreenFX.glitch(0.9, 1.0)
+join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
+do Sound.sfx("wings")
+do ScreenFX.shake(20.0, 0.6)
+char_manager (harpy_wings): 이번엔 안 놓친다! #id:d5pe011
+leave char_manager [animation="fade out" length="0.3"]
+[background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
+do GameState.unlock_cg("cg_02")
+발톱이 내 손목을 감쌌다. 여섯 번째 종이 울리는 동안, 그 손은 한 번도 미끄러지지 않았다. #id:d5pe012
+do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
+do GameState.leave_wonderland()
+join char_manager (worried) center [animation="fade in" length="0.5"]
+char_manager (worried): …잡았다. 이번엔, 잡았어. #id:d5pe013
+jump morning
+
+label ending_dawn
+do GameState.advance_time(360)
+do Sound.bgm("bad_end", 1.5)
+do ScreenFX.bell(5)
+다섯 번째 종에서, 자장가의 마지막 음이 울렸다. 이번엔 아무도 건반에서 손을 떼어 내지 않았다. #id:d5pe020
+do Sound.sfx("glitch")
+do ScreenFX.glitch(1.0, 1.4)
+곡이 끝났다. 나는 그 끝 음 속에 서 있었다. 움직일 수 없었다. 완성된 것은, 움직이지 않으니까. #id:d5pe021
+do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.6" wait="true"]
+do GameState.leave_wonderland()
+아침. 로비의 초상화가 하나 늘었다. 문을 보는 여인 옆에, 노래하는 입 모양으로 멈춘 또 한 사람. 빨간 리본 핀. #id:d5pe022
+〈앨리〉 7시. 〈앨리〉 …야. 이번 주 개근상 줘야 된다니까. #id:d5pe023
+— BAD END · 자장가의 끝 #id:d5pe024
+[end_timeline]
+
+label morning
+leave --All-- [animation="fade out" length="0.6"]
+do Sound.bgm("morning", 2.0)
+로비를 나서다가, 이번에는 일부러 걸음을 멈췄다. 문을 보는 여인. 엄마. #id:d5pm001
+그림 앞에서, 그 자장가를 아주 작게 불렀다. 반음 낮게. 엄마처럼. #id:d5pm002
+if {night5.stain} == 2:
+	마지막 소절에서, 그림 속 여자의 입술이 아주 조금 움직인 것 같았다. 기분 탓일 것이다. #id:d5pm003
+else:
+	그림 속 여자는 여전히 문만 보고 있었다. 노래는 문에 닿지 않았다. #id:d5pm004
+6시 59분. 앨리가 내 머리의 핀을 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 오늘은 그 자장가를 끝까지 흥얼거렸다. #id:d5pm005
+— 다섯째 밤, 끝. #id:d5pm006
+jump day6_phantom/
