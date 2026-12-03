@@ -464,9 +464,9 @@ do GameState.leave_wonderland()
 〈앨리〉 아침 같이 먹기로 했잖아. 〈앨리〉 …야. #id:d4e023
 @en 〈Ally〉 we said we'd have breakfast together. 〈Ally〉 …hey.
 @ja 〈アリー〉 朝ごはん一緒に食べるって言ったじゃん。〈アリー〉 ……ねえ。
-— BAD END · 내일을 잃다 #id:d4e024
-@en — BAD END · Tomorrow, Lost
-@ja ——BAD END・明日を失う
+— BAD END · 1열 A석 #id:d4e024
+@en — BAD END · Row 1, Seat A
+@ja ——BAD END・一列A席
 do GameState.record_ending("day4_phantom:ending_dawn")
 [end_timeline]
 

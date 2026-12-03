@@ -496,7 +496,7 @@ leave --All-- [animation="fade out" length="0.4"]
 do GameState.leave_wonderland()
 아침. 직원용 복도의 빈 액자가, 더는 비어 있지 않았다. #id:d3e022
 〈앨리〉 7시야. 아침 먹기로 했잖아. 〈앨리〉 …왜 안 와. #id:d3e023
-— BAD END · 내일을 잃다 #id:d3e024
+— BAD END · 셋째 밤의 앨리스 #id:d3e024
 do GameState.record_ending("day3:ending_dawn")
 [end_timeline]
 

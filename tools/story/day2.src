@@ -657,9 +657,9 @@ do GameState.leave_wonderland()
 〈앨리〉 이상하면 그만두랬잖아. 〈앨리〉 …말 좀 해 줘. #id:d2e023
 @en 〈Ally〉 I told you to quit if it got weird. 〈Ally〉 …say something.
 @ja 〈アリー〉 変だったら辞めなって言ったじゃん。〈アリー〉 ……なんか言ってよ。
-— BAD END · 내일을 잃다 #id:d2e024
-@en — BAD END · Tomorrow, Lost
-@ja ——BAD END・明日を失う
+— BAD END · 빈 액자 #id:d2e024
+@en — BAD END · The Empty Frame
+@ja ——BAD END・空っぽの額縁
 do GameState.record_ending("day2:ending_dawn")
 [end_timeline]
 

@@ -947,9 +947,9 @@ do GameState.leave_wonderland()
 〈앨리〉 야 왜 연락이 안 돼? 첫차 놓쳤냐? 〈앨리〉 …야. #id:d1e023
 @en 〈Ally〉 hey why aren't you answering? miss the first train? 〈Ally〉 …hey.
 @ja 〈アリー〉 ねえ、なんで連絡つかないの？始発逃した？ 〈アリー〉 ……ねえ。
-— BAD END · 내일을 잃다 #id:d1e024
-@en — BAD END · Tomorrow, Lost
-@ja ——BAD END・明日を失う
+— BAD END · 첫날의 액자 #id:d1e024
+@en — BAD END · The First Night's Frame
+@ja ——BAD END・初日の額縁
 do GameState.record_ending("day1:ending_dawn")
 [end_timeline]
 

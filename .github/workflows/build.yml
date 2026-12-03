@@ -57,7 +57,7 @@ jobs:
           set -e
           # choice index 0..2 = route card 1..3 on night 3 (rabbit, jester, phantom); ko runs all three
           # "C", "C:R" or "C:R:E": choice index, a forced night-3 route R, and a forced night-7 ending E (1 TRUE .. 4 BAD)
-          CHOICES="0 1 0:3 1:1 0:2 0:4 2:1:1 2:3:1 2:2:1 2:2:3 2:4:1 2:4:3"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 0:3 1:3 2:3 0:1 1:1 2:1 0:2 1:2 2:2 0:4 1:4 2:4 2:1:1 2:1:2 2:1:3 2:1:4 2:3:1 2:3:2 2:3:3 2:3:4 2:2:1 2:2:2 2:2:3 2:2:4 2:4:1 2:4:2 2:4:3 2:4:4"
+          CHOICES="0 1 0:3 1:1 0:2 0:4 0:1:1 0:3:1 0:2:1 0:2:3 0:4:1 0:4:3"; [ "${{ matrix.locale }}" = "ko" ] && CHOICES="0 1 2 0:3 1:3 2:3 0:1 1:1 2:1 0:2 1:2 2:2 0:4 1:4 2:4 0:1:1 0:1:2 0:1:3 0:1:4 0:3:1 0:3:2 0:3:3 0:3:4 0:2:1 0:2:2 0:2:3 0:2:4 0:4:1 0:4:2 0:4:3 0:4:4"
           for CR in $CHOICES; do
             IFS=: read -r C RR EE <<< "$CR"
             R=""; [ -n "$RR" ] && R="--route=$RR"; [ -n "$EE" ] && R="$R --ending=$EE"

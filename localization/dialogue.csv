@@ -234,7 +234,7 @@ Text/d1e020/text,"여섯 번째 종소리를, 로비가 아닌 곳에서 들었�
 Text/d1e021/text,"발끝부터 감각이 사라졌다. 물감 냄새가 났다. 숨을 쉬려는데, 숨 쉬는 법이 생각나지 않았다.","Feeling drained away from my toes up. It smelled of paint. I tried to breathe, but couldn't remember how.",つま先から感覚が消えていった。絵の具の匂いがした。息をしようとしたのに、息の仕方が思い出せなかった。
 Text/d1e022/text,"아침. 직원용 복도 끝에, 어제는 없던 액자가 하나 늘어 있었다. 앞치마, 무표정. 명패에는 Alice.",Morning. At the end of the staff corridor hung a frame that hadn't been there yesterday. An apron. A blank expression. The plate read Alice.,朝。従業員用の廊下の奥に、昨日はなかった額縁がひとつ増えていた。エプロン、無表情。名札にはAlice。
 Text/d1e023/text,〈앨리〉 야 왜 연락이 안 돼? 첫차 놓쳤냐? 〈앨리〉 …야.,〈Ally〉 hey why aren't you answering? miss the first train? 〈Ally〉 …hey.,〈アリー〉 ねえ、なんで連絡つかないの？始発逃した？ 〈アリー〉 ……ねえ。
-Text/d1e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
+Text/d1e024/text,— BAD END · 첫날의 액자,— BAD END · The First Night's Frame,——BAD END・初日の額縁
 Text/d1m001/text,첫차는 텅 비어 있었다. 손잡이를 잡은 손에서 아직 걸레 냄새가 났다.,The first train was empty. The hand gripping the strap still smelled of the mop.,始発はがらがらだった。吊り革を握る手から、まだ雑巾の匂いがした。
 Text/d1m002/text,편의점 문을 열자 앨리가 계산대에 엎드린 채 손만 흔들었다.,"When I opened the store door, Ally waved from where she was slumped over the counter.",コンビニのドアを開けると、アリーがレジに突っ伏したまま手だけ振った。
 Text/d1m003/text,살아 돌아왔네. 어땠어?,You made it back alive. How was it?,生きて帰ってきたね。どうだった？
@@ -390,7 +390,7 @@ Text/d2e020/text,"여섯 번째 종을, 로비가 아닌 곳에서 들었다.",I
 Text/d2e021/text,손목시계가 멈췄다. 1분 늦은 채로. 그리고 나도.,My wristwatch stopped. One minute behind. And so did I.,腕時計が止まった。一分遅れたまま。そして、私も。
 Text/d2e022/text,"아침. 직원용 복도 끝의 빈 액자가, 더는 비어 있지 않았다.",Morning. The empty frame at the end of the staff corridor was empty no longer.,朝。従業員用の廊下の奥の空の額縁は、もう空っぽではなかった。
 Text/d2e023/text,〈앨리〉 이상하면 그만두랬잖아. 〈앨리〉 …말 좀 해 줘.,〈Ally〉 I told you to quit if it got weird. 〈Ally〉 …say something.,〈アリー〉 変だったら辞めなって言ったじゃん。〈アリー〉 ……なんか言ってよ。
-Text/d2e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
+Text/d2e024/text,— BAD END · 빈 액자,— BAD END · The Empty Frame,——BAD END・空っぽの額縁
 Text/d2m001/text,"로비를 나서다가, 문을 보는 여인 앞을 지났다. 수칙 6. 걸음을 멈추지 말 것.","On my way out of the lobby, I passed the Woman Who Watches the Door. Rule 6. Don't stop walking.",ロビーを出るとき、扉を見る女の前を通った。規則六。足を止めないこと。
 Text/d2m002/text,"멈추지 않았다. 그런데 문을 나서는 내 등에, 그 시선이 닿는 것 같았다.","I didn't stop. But as I went out the door, I could almost feel her gaze on my back.",止まらなかった。けれど扉を出ていく私の背中に、その視線が届いている気がした。
 Text/d2m003/text,첫차에서 앨리에게 문자를 보냈다.,"On the first train, I texted Ally.",始発でアリーにメッセージを送った。
@@ -610,7 +610,7 @@ Text/d3e020/text,"여섯 번째 종을, 그 사람의 방에서 들었다.",I he
 Text/d3e021/text,"이상하게 무섭지 않았다. 내일이 오지 않는다는 건, 내일을 걱정하지 않아도 된다는 뜻이니까.","Strangely, I wasn't afraid. If tomorrow never comes, you never have to worry about tomorrow.",不思議と怖くなかった。明日が来ないということは、明日を心配しなくていいということだから。
 Text/d3e022/text,"아침. 직원용 복도의 빈 액자가, 더는 비어 있지 않았다.",Morning. The empty frame in the staff corridor was empty no longer.,朝。従業員用の廊下の空の額縁は、もう空っぽではなかった。
 Text/d3e023/text,〈앨리〉 7시야. 아침 먹기로 했잖아. 〈앨리〉 …왜 안 와.,〈Ally〉 it's 7. we said we'd have breakfast. 〈Ally〉 …why aren't you here.,〈アリー〉 7時だよ。朝ごはん食べるって言ったじゃん。〈アリー〉 ……なんで来ないの。
-Text/d3e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
+Text/d3e024/text,— BAD END · 셋째 밤의 앨리스,— BAD END · The Third Night's Alice,——BAD END・三日目のアリス
 Text/d3m001/text,첫차에서 앨리의 숙제를 생각했다. 하고 싶은 것.,"On the first train, I thought about Ally's homework. Something I want.",始発の中で、アリーの宿題のことを考えた。したいこと。
 Text/d3m002/text,"관객석에 앉아 끝까지 보는 것. 누군가의 공연을, 누군가의 인생을. 그런 생각이 들었다.",To sit in a seat and watch to the end. Someone's show. Someone's life. That was the thought that came.,客席に座って、最後まで見ること。誰かの公演を、誰かの人生を。そんなことを思った。
 Text/d3m009/text,"누군가와 같이 아침을 기다리는 것. 열 살의 그날 밤처럼. 이번엔, 해가 뜰 때까지.","Waiting for morning with someone. Like that night when I was ten. Only this time, until the sun comes up.",誰かと一緒に朝を待つこと。十歳のあの夜みたいに。今度は、日が昇るまで。
@@ -935,7 +935,7 @@ Text/d4e020/text,"여섯 번째 종을, 1열 A석에서 들었다.","I heard the
 Text/d4e021/text,"무대 위에서 그가 마지막 마디를 썼다. 펜이 멈추지 않았다. 나는 박수를 치려 했는데, 손이 움직이지 않았다.","On stage, he wrote the final bar. His pen didn't stop. I tried to applaud, but my hands wouldn't move.",舞台の上で、彼が最後の小節を書いた。ペンは止まらなかった。私は拍手をしようとしたのに、手が動かなかった。
 Text/d4e022/text,아침. 직원용 복도 끝에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」.,"Morning. A new painting hung at the end of the staff corridor. A woman seated in Row 1, Seat A. Its title: ""Finished.""",朝。従業員用廊下の突き当たりに、新しい絵が掛けられた。一列A席に座る女。題名は「完成」。
 Text/d4e023/text,〈앨리〉 아침 같이 먹기로 했잖아. 〈앨리〉 …야.,〈Ally〉 we said we'd have breakfast together. 〈Ally〉 …hey.,〈アリー〉 朝ごはん一緒に食べるって言ったじゃん。〈アリー〉 ……ねえ。
-Text/d4e024/text,— BAD END · 내일을 잃다,"— BAD END · Tomorrow, Lost",——BAD END・明日を失う
+Text/d4e024/text,— BAD END · 1열 A석,"— BAD END · Row 1, Seat A",——BAD END・一列A席
 Text/d4m001/text,"첫차 창문에 비친 내 얼굴을, 오래 들여다봤다. 눈썹, 입꼬리, 콧날. 하나도 지워지지 않았다.","I studied my face in the first train's window for a long time. Eyebrows, the corners of my mouth, the bridge of my nose. Not one line had been erased.",始発の窓に映る自分の顔を、長いこと見つめた。眉、口角、鼻筋。ひとつも消えていなかった。
 Text/d4m002/text,로비 꽃병의 장미가 한 송이 모자랐다. 사장님이 보고도 모른 척해 줬다.,The lobby vase was one rose short. The boss saw and pretended not to.,ロビーの花瓶の薔薇が一輪足りなかった。社長は気づいていながら、見て見ぬふりをしてくれた。
 Text/d4m003/text,손끝에 검은 꽃잎 가루가 조금 남아 있었다. 씻어도 잘 지워지지 않았다.,A little black petal dust remained on my fingertips. It didn't wash off easily.,指先に黒い花びらの粉が少し残っていた。洗ってもなかなか落ちなかった。
@@ -1912,7 +1912,7 @@ Text/d7jb004/text,"로비. 문을 보는 여인의 옆에, 초상화가 하나 �
 Text/d7jb005/text,"다음 주, 새 앨리스가 출근했다. 카니발 홀의 광대는 색종이를 눈보라처럼 뿌리며 그녀를 맞았다.","The next week, a new Alice started work. The clown of the Carnival Hall greeted her with confetti like a blizzard.",翌週、新しいアリスが出勤した。カーニバルホールの道化は、紙吹雪を吹雪のように撒いて彼女を迎えた。
 Text/d7jb006/text,"짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. 이름이 뭐야? 맞혀 볼까?","Ta-da! Tonight's first audience member, entering~! Welcome, cleaning lady. What's your name? Want me to guess?",じゃじゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、お掃除のお嬢さん。名前は何？当ててみようか？
 Text/d7jb007/text,"그의 그려진 눈물은, 다시 한 줄로 돌아가 있었다.",His painted tear was back to a single line.,彼の描かれた涙は、また一筋に戻っていた。
-Text/d7jb008/text,— BAD END · 초상화,— BAD END · The Portrait,——BAD END・肖像画
+Text/d7jb008/text,— BAD END · 웃지 않는 초상화,— BAD END · The Portrait That Doesn't Laugh,——BAD END・笑わない肖像画
 Text/d7w001/text,"오후 다섯 시. 일곱 번째 날. 커튼을 전부 열었다. 창마다 내 얼굴만 비쳤다. 그 뒤에는 아무도 없었다. 일주일 만에 처음으로, 그게 조금 쓸쓸했다.","Five in the afternoon. The seventh day. I opened every curtain. Each window showed only my face. No one stood behind it. For the first time in a week, that felt a little lonely.",午後五時。七日目。カーテンを全部開けた。窓ごとに私の顔だけが映った。その後ろには誰もいなかった。一週間ぶりに初めて、それが少しさびしかった。
 Text/d7w002/text,〈은행〉 상환이 확인되었습니다. 감사합니다.,〈Bank〉 Your repayment has been confirmed. Thank you.,〈銀行〉 ご返済を確認いたしました。ありがとうございます。
 Text/d7w003/text,〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속.,〈Ally〉 good luck on the last day. 7. three sandwiches. one's cucumber. 〈Ally〉 when it's over you're telling me EVERYTHING that happened there. promise.,〈アリー〉 最終日がんばれ。七時。サンドイッチ三つ。ひとつはきゅうり。 〈アリー〉 終わったら、そこであったこと全部話してもらうからね。約束。

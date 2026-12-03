@@ -433,8 +433,8 @@ char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, �
 그의 그려진 눈물은, 다시 한 줄로 돌아가 있었다. #id:d7jb007
 @en His painted tear was back to a single line.
 @ja 彼の描かれた涙は、また一筋に戻っていた。
-— BAD END · 초상화 #id:d7jb008
-@en — BAD END · The Portrait
-@ja ——BAD END・肖像画
+— BAD END · 웃지 않는 초상화 #id:d7jb008
+@en — BAD END · The Portrait That Doesn't Laugh
+@ja ——BAD END・笑わない肖像画
 do GameState.record_ending("day7_jester:end_bad")
 [end_timeline]

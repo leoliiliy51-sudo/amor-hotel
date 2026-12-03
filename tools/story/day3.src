@@ -914,9 +914,9 @@ do GameState.leave_wonderland()
 〈앨리〉 7시야. 아침 먹기로 했잖아. 〈앨리〉 …왜 안 와. #id:d3e023
 @en 〈Ally〉 it's 7. we said we'd have breakfast. 〈Ally〉 …why aren't you here.
 @ja 〈アリー〉 7時だよ。朝ごはん食べるって言ったじゃん。〈アリー〉 ……なんで来ないの。
-— BAD END · 내일을 잃다 #id:d3e024
-@en — BAD END · Tomorrow, Lost
-@ja ——BAD END・明日を失う
+— BAD END · 셋째 밤의 앨리스 #id:d3e024
+@en — BAD END · The Third Night's Alice
+@ja ——BAD END・三日目のアリス
 do GameState.record_ending("day3:ending_dawn")
 [end_timeline]
 

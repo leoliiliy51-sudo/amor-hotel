@@ -254,7 +254,7 @@ leave --All-- [animation="fade out" length="0.4"]
 do GameState.leave_wonderland()
 아침. 직원용 복도 끝에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
 〈앨리〉 아침 같이 먹기로 했잖아. 〈앨리〉 …야. #id:d4e023
-— BAD END · 내일을 잃다 #id:d4e024
+— BAD END · 1열 A석 #id:d4e024
 do GameState.record_ending("day4_phantom:ending_dawn")
 [end_timeline]
 
