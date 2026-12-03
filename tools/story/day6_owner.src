@@ -36,6 +36,7 @@ do Sound.sfx("phone_buzz")
 	@ja 〈アリー〉 ひとつはきゅうり。人は成長しなきゃ。
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (serious) center [animation="fade in up" length="0.6"]
 char_manager (serious): 오늘 밤, 호텔의 창문이 전부 프런트 뒤쪽을 향해 돌아앉았다. 그 사람이 뭔가 하려는 거다. 좋은 일일 리 없지. #id:d6w008
 @en Tonight every window in the hotel turned to face the room behind the front desk. He's planning something. Can't be good.
@@ -267,6 +268,7 @@ jump rescue
 
 label rescue
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

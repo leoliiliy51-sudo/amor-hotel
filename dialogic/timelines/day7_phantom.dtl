@@ -25,6 +25,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 너 말이면 믿음. 유령이 노래 가르쳐 줬다고 해도 믿음. #id:d7p006
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7p007
 char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7p008
@@ -122,6 +123,7 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("phantom", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (surprised) center [animation="fade in" length="0.5"]
 char_arthur (surprised): 같이, 끝낸다…. 끝내면 저는 끝납니다. 그렇게 믿고 살았습니다. #id:d7pt001
 ‘끝나도 안 끝나요. 엄마가 그랬잖아요. 노래는 끝나야 또 부를 수 있다고. 내일, 앙코르 하러 올게요.’ #id:d7pt002
@@ -157,6 +159,7 @@ do GameState.record_ending("day7_phantom:end_true")
 label end_normal
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("phantom", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (melancholy) center [animation="fade in" length="0.5"]
 char_arthur (melancholy): …그렇지요. 7시. 그분도 그러셨습니다. #id:d7pn001
 char_arthur (grace): 그럼 이번엔 붙잡지 않겠습니다. 지금 가십시오. 넉넉하게. 곡은, 제가 혼자 끝내 보겠습니다. 당신이 계단을 다 오른 다음에. #id:d7pn002
@@ -181,6 +184,7 @@ do GameState.record_ending("day7_phantom:end_normal")
 label end_merry
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("phantom", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (surprised) center [animation="fade in" length="0.5"]
 char_arthur (surprised): …남으시겠다고. 1열 A석에. #id:d7pm001
 char_arthur (obsessed): 그렇다면 곡은 끝내지 않겠습니다. 영원히 리허설입니다. 끝나지 않는 곡에는, 끝나지 않는 청중이 있어야 하니까요. #id:d7pm002
@@ -198,6 +202,7 @@ do GameState.record_ending("day7_phantom:end_merry")
 label end_bad
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("bad_end", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (melancholy) center [animation="fade in" length="0.5"]
 char_arthur (melancholy): 나의 뮤즈…? #id:d7pb001
 말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7pb002

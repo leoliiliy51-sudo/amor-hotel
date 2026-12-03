@@ -37,6 +37,7 @@ do Sound.sfx("phone_buzz")
 	@ja 〈アリー〉 あんたが言うなら信じる。幽霊に歌を教わったって言われても信じる。
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7p007
 @en Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
@@ -228,6 +229,7 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("phantom", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (surprised) center [animation="fade in" length="0.5"]
 char_arthur (surprised): 같이, 끝낸다…. 끝내면 저는 끝납니다. 그렇게 믿고 살았습니다. #id:d7pt001
 @en Finish it together…. If I finish it, I end. That's what I've believed all my life.
@@ -303,6 +305,7 @@ do GameState.record_ending("day7_phantom:end_true")
 label end_normal
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("phantom", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (melancholy) center [animation="fade in" length="0.5"]
 char_arthur (melancholy): …그렇지요. 7시. 그분도 그러셨습니다. #id:d7pn001
 @en …Of course. Seven. She was the same.
@@ -347,6 +350,7 @@ do GameState.record_ending("day7_phantom:end_normal")
 label end_merry
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("phantom", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (surprised) center [animation="fade in" length="0.5"]
 char_arthur (surprised): …남으시겠다고. 1열 A석에. #id:d7pm001
 @en …You'll stay? In Row 1, Seat A?
@@ -382,6 +386,7 @@ do GameState.record_ending("day7_phantom:end_merry")
 label end_bad
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="0.6" wait="true"]
 do Sound.bgm("bad_end", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (melancholy) center [animation="fade in" length="0.5"]
 char_arthur (melancholy): 나의 뮤즈…? #id:d7pb001
 @en My muse…?

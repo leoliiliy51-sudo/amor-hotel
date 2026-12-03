@@ -41,6 +41,7 @@ do Sound.sfx("phone_buzz")
 	@ja 〈アリー〉 あんたが言うなら信じる。ウサギに紅茶もらったって言われても信じる。
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7r007
 @en Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
@@ -234,6 +235,7 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.bgm("rabbit", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (surprised) center [animation="fade in" length="0.5"]
 char_rabbit (surprised): 정각에…. 그날 이후로 한 번도 못 했어요. 정각에 치면, 누군가 계단에 남을 것 같아서. #id:d7rt001
 @en On the hour… I haven't done it once since that day. I always felt that if I rang on time, someone would be left on the stairs.
@@ -306,6 +308,7 @@ do GameState.record_ending("day7_rabbit:end_true")
 label end_normal
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.bgm("rabbit", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (worried) center [animation="fade in" length="0.5"]
 char_rabbit (worried): …그렇죠. 7시. 그분도 그랬어요. #id:d7rn001
 @en …Of course. Seven. She was the same.
@@ -350,6 +353,7 @@ do GameState.record_ending("day7_rabbit:end_normal")
 label end_merry
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.bgm("rabbit", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (surprised) center [animation="fade in" length="0.5"]
 char_rabbit (surprised): …남는다고요. 제 곁에. #id:d7rm001
 @en …You'll stay? Beside me?
@@ -387,6 +391,7 @@ label end_bad
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.amb("")
 do Sound.bgm("bad_end", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (worried) center [animation="fade in" length="0.5"]
 char_rabbit (worried): 허니…? #id:d7rb001
 @en Honey…?

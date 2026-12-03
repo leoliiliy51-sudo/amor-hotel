@@ -26,6 +26,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 ㅋㅋ 그건 맞음. 근데 진짜 좋은 곡이던데. #id:d4p010
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (serious) center [animation="fade in up" length="0.6"]
 char_manager (serious): 어제 0번 연회장 열쇠 골랐지. 얼굴에 쓰여 있다. #id:d4p011
 char_manager (sigh): 그 녀석 나쁜 놈은 아니야. 근데 하나만 기억해. 그 녀석은 좋아하는 걸 '완성'하려고 들어. #id:d4p012
@@ -198,6 +199,7 @@ do ScreenFX.shake(6.0, 0.4)
 label ending_return
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): 왔냐. 목이 쉬었네. 노래했구나. #id:d4e001
@@ -215,6 +217,7 @@ do GameState.advance_time(360)
 do ScreenFX.bell(6)
 첫 번째 종. 계단 아래에서 오르간이 따라 올라왔다. #id:d4e010
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

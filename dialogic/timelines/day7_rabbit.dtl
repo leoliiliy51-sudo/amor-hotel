@@ -29,6 +29,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 너 말이면 믿음. 토끼가 홍차 줬다고 해도 믿음. #id:d7r006
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7r007
 char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7r008
@@ -128,6 +129,7 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.bgm("rabbit", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (surprised) center [animation="fade in" length="0.5"]
 char_rabbit (surprised): 정각에…. 그날 이후로 한 번도 못 했어요. 정각에 치면, 누군가 계단에 남을 것 같아서. #id:d7rt001
 ‘아무도 안 남아요. 저는 토끼 씨 옆에 있고, 1분을 믿고 뛰어가는 사람도 없어요. 우리 같이 갈 거니까.’ #id:d7rt002
@@ -162,6 +164,7 @@ do GameState.record_ending("day7_rabbit:end_true")
 label end_normal
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.bgm("rabbit", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (worried) center [animation="fade in" length="0.5"]
 char_rabbit (worried): …그렇죠. 7시. 그분도 그랬어요. #id:d7rn001
 char_rabbit (sweet): 그럼 이번엔 정각에 칠게요. 허니는 1분을 믿고 뛰지 않아도 돼요. 지금 내려가요. 넉넉하게. #id:d7rn002
@@ -186,6 +189,7 @@ do GameState.record_ending("day7_rabbit:end_normal")
 label end_merry
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.bgm("rabbit", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (surprised) center [animation="fade in" length="0.5"]
 char_rabbit (surprised): …남는다고요. 제 곁에. #id:d7rm001
 char_rabbit (yandere): 그럼 종은 안 쳐도 되겠네요. 영영. 허니가 여기 있는데, 아침이 무슨 소용이에요. #id:d7rm002
@@ -205,6 +209,7 @@ label end_bad
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.6" wait="true"]
 do Sound.amb("")
 do Sound.bgm("bad_end", 1.5)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (worried) center [animation="fade in" length="0.5"]
 char_rabbit (worried): 허니…? #id:d7rb001
 말을 하려는데, 목소리가 나오지 않았다. 손끝부터 물감 냄새가 났다. 남고 싶다는 마음이, 떠나고 싶다는 마음보다 아주 조금 무거웠다. #id:d7rb002

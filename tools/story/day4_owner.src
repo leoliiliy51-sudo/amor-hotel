@@ -47,6 +47,7 @@ do Sound.sfx("phone_buzz")
 	@ja 写真が届いた。コンビニの前の私。後ろのガラス戸にだけ、ごくかすかに、白い手袋をはめた手がひとつ映っていた。私の肩のすぐ上で止まった手が。
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (surprised) center [animation="fade in up" length="0.6"]
 char_manager (surprised): …너, 어제 검은 열쇠 골랐냐. #id:d4w011
 @en …You picked the black key yesterday, didn't you.
@@ -364,6 +365,7 @@ do ScreenFX.shake(6.0, 0.4)
 label ending_return
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): 왔냐. 창문은 안 봤지. #id:d4we001
@@ -389,6 +391,7 @@ do ScreenFX.bell(5)
 @en At the fifth bell, the landing window rippled like water. A white glove came out through the glass and stopped just short of my wrist.
 @ja 五つ目の鐘で、踊り場の窓が水のように揺らいだ。白い手袋がガラスの外へ出てきて、私の手首のすぐ手前で止まった。
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

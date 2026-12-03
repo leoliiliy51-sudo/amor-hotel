@@ -33,6 +33,7 @@ do Sound.sfx("phone_buzz")
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 호텔 아무르. 간판의 R 자 하나에만 불이 들어오지 않았다. 로비는 바깥보다 반 박자 느리게 조용했다. #id:d1o014
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 어이쿠, 시간 칼같네. 네가 새 알바생이구나. #id:d1o015
 char_manager (grin): 계약서. 이름 적고, 여기 사인. #id:d1o016
@@ -171,6 +172,7 @@ do Sound.sfx("elevator")
 do Sound.bgm("rabbit")
 do Sound.amb("ticking")
 엘리베이터는 버튼을 누르기도 전에 최상층에서 열렸다. 홍차 향과 수백 개의 초침 소리가 밀려 나왔다. #id:d1r001
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (surprised) center [animation="fade in up" length="0.5"]
 char_rabbit (surprised): 어머, 와 주셨네요. 저보다 1분이나 일찍. #id:d1r002
 char_rabbit (sweet): 앉으세요, 스위티. 홍차가 딱 좋을 때예요. 청소는 그다음에 해도 늦지 않아요. #id:d1r003
@@ -237,6 +239,7 @@ set {night1.visits} += 1
 do GameState.advance_time(20)
 do Sound.bgm("jester")
 연회장 문을 밀자 색종이가 눈보라처럼 쏟아졌다. 텅 빈 무대에서 손풍금이 혼자 왈츠를 켜고 있었다. #id:d1j001
+leave --All-- [animation="fade out" length="0.3"]
 join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. #id:d1j002
 char_jester (grin): 수칙서 봤지? 여백에 낙서. 그거 내 작품이야. 웃겼지? #id:d1j003
@@ -299,6 +302,7 @@ do GameState.advance_time(20)
 do Sound.bgm("phantom")
 지하 1층, 0번 연회장. 존재하지 않는다고 배운 층의, 존재하지 않는 방. #id:d1a001
 오르간이 같은 소절을 되풀이하고 있었다. 마지막 한 음 직전에서 매번 처음으로 돌아갔다. #id:d1a002
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (melancholy) center [animation="fade in up" length="0.6"]
 char_arthur (melancholy): …또, 마지막 음 앞에서 멈추는군요. #id:d1a003
 char_arthur (surprised): 아— 손님이 계신 줄 몰랐습니다. 무례를 용서하시길, 아가씨. #id:d1a004
@@ -353,6 +357,7 @@ do Sound.bgm("clocktower")
 do Sound.amb("ticking")
 수칙 5. 시계탑에는 올라가지 말 것. 그 문장이 떠오른 건 마지막 계단을 밟은 뒤였다. #id:d1t001
 거대한 톱니바퀴가 머리 위에서 맞물려 돌았다. 문자판의 숫자는 열셋이었다. #id:d1t002
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (cold) center [animation="fade in" length="0.6"]
 char_rabbit (cold): …여긴 오면 안 된다고 적혀 있었을 텐데요, 스위티. #id:d1t003
 char_rabbit (worried): 다치면 어쩌려고요. 이 톱니 하나가 한 시간을 통째로 씹어 먹는다고요. #id:d1t004
@@ -396,6 +401,7 @@ elif {current_minute} < 270:
 	로비의 괘종시계는 아직 한참 남은 시간을 가리키고 있었다. #id:d1e002
 else:
 	카트 바퀴 소리가 로비에 길게 울렸다. 괘종시계 아래 소파에 누군가 다리를 꼬고 앉아 있었다. #id:d1e003
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.amb("")
 do Sound.sfx("wings")
@@ -436,6 +442,7 @@ do ScreenFX.glitch(0.9, 1.0)
 do Sound.amb("")
 do Sound.sfx("wings")
 그때, 검은 깃털이 폭풍처럼 쏟아졌다. #id:d1e012
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
 char_manager (harpy_wings): 꼬맹이! 규칙 하나를 못 지키냐! #id:d1e013

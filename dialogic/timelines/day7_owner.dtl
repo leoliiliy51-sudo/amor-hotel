@@ -25,6 +25,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 너 말이면 믿음. 사진에 안 찍히는 키 큰 아저씨가 있다고 해도 믿음. 이미 봤으니까. #id:d7w006
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7w007
 char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7w008
@@ -134,6 +135,7 @@ do Sound.bgm("morning", 2.0)
 나는 그의 손을 잡고 회전문을 지났다. 첫 햇빛이 그의 발끝에 닿았다. 그는 사라지지 않았다. #id:d7wt008
 대신 그의 발밑에서, 무언가가 길게 뻗어 나왔다. 검고, 길고, 내 그림자보다 두 배는 긴. #id:d7wt009
 char_owner: …이것이, 그림자입니까. 머물러 달라는 마음은, 이렇게 되는군요. #id:d7wt010
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …오너가 아침에 서 있다. 그림자까지 달고. 내 평생 처음 보는 광경이다. #id:d7wt011
 char_manager (grin): 가세요. 둘 다. 지각하지 말고. …오너님한테 존댓말 하는 것도, 오늘이 마지막이네. #id:d7wt012

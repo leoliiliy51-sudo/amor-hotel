@@ -26,6 +26,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 …갑자기 무섭다. 7시에 봐. 웃어 봐 꼭. #id:d4j009
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (serious) center [animation="fade in up" length="0.6"]
 char_manager (serious): 어제 카니발 홀 열쇠 골랐지. 옷에 색종이가 붙어 있다. #id:d4j010
 char_manager (sigh): 그 광대, 나쁜 놈은 아니야. 근데 하나만 기억해. 그 녀석은 웃음으로 붙잡는다. 웃는 동안엔 시계를 안 보게 되거든. #id:d4j011
@@ -190,6 +191,7 @@ do ScreenFX.shake(6.0, 0.4)
 label ending_return
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): 왔냐. 입꼬리가 올라가 있네. …웃었냐? #id:d4je001
@@ -207,6 +209,7 @@ do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종에서, 박수 소리가 내 발목을 붙잡았다. 계단이 객석처럼 기울어졌다. #id:d4je010
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

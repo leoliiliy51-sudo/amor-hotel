@@ -61,6 +61,7 @@ do Sound.bgm("lobby_night")
 호텔 아무르. 간판의 R 자 하나에만 불이 들어오지 않았다. 로비는 바깥보다 반 박자 느리게 조용했다. #id:d1o014
 @en Hotel Amour. Only the R on the sign was dark. The lobby was quiet half a beat slower than the street outside.
 @ja ホテル・アムール。看板のRの字だけ灯りが消えていた。ロビーは外より半拍遅れて静かだった。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 어이쿠, 시간 칼같네. 네가 새 알바생이구나. #id:d1o015
 @en Well now, right on the minute. So you're the new part-timer.
@@ -333,6 +334,7 @@ do Sound.amb("ticking")
 엘리베이터는 버튼을 누르기도 전에 최상층에서 열렸다. 홍차 향과 수백 개의 초침 소리가 밀려 나왔다. #id:d1r001
 @en The elevator opened on the top floor before I'd even pressed the button. The scent of tea and the ticking of hundreds of second hands poured out.
 @ja エレベーターはボタンを押す前に最上階で開いた。紅茶の香りと、何百もの秒針の音があふれ出してくる。
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (surprised) center [animation="fade in up" length="0.5"]
 char_rabbit (surprised): 어머, 와 주셨네요. 저보다 1분이나 일찍. #id:d1r002
 @en Oh, you came. A whole minute earlier than me.
@@ -471,6 +473,7 @@ do Sound.bgm("jester")
 연회장 문을 밀자 색종이가 눈보라처럼 쏟아졌다. 텅 빈 무대에서 손풍금이 혼자 왈츠를 켜고 있었다. #id:d1j001
 @en When I pushed the hall doors, confetti poured down like a blizzard. On the empty stage, a barrel organ played a waltz by itself.
 @ja 宴会場の扉を押すと、紙吹雪が吹雪のように降ってきた。空っぽの舞台で、手回しオルガンがひとりでワルツを奏でている。
+leave --All-- [animation="fade out" length="0.3"]
 join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, 청소부 아가씨. #id:d1j002
 @en Ta-da! Tonight's first audience member has arrived~! Welcome, Miss Cleaner.
@@ -603,6 +606,7 @@ do Sound.bgm("phantom")
 오르간이 같은 소절을 되풀이하고 있었다. 마지막 한 음 직전에서 매번 처음으로 돌아갔다. #id:d1a002
 @en An organ repeated the same phrase over and over, returning to the start every time just before the final note.
 @ja オルガンが同じ小節を繰り返していた。最後の一音の直前で、毎回はじめに戻ってしまう。
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (melancholy) center [animation="fade in up" length="0.6"]
 char_arthur (melancholy): …또, 마지막 음 앞에서 멈추는군요. #id:d1a003
 @en …Again it stops before the final note.
@@ -717,6 +721,7 @@ do Sound.amb("ticking")
 거대한 톱니바퀴가 머리 위에서 맞물려 돌았다. 문자판의 숫자는 열셋이었다. #id:d1t002
 @en Huge gears meshed and turned overhead. The clock face had thirteen numerals.
 @ja 巨大な歯車が頭上で噛み合って回っていた。文字盤の数字は十三あった。
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (cold) center [animation="fade in" length="0.6"]
 char_rabbit (cold): …여긴 오면 안 된다고 적혀 있었을 텐데요, 스위티. #id:d1t003
 @en …I believe the rulebook says you shouldn't come here, Sweetie.
@@ -794,6 +799,7 @@ else:
 	카트 바퀴 소리가 로비에 길게 울렸다. 괘종시계 아래 소파에 누군가 다리를 꼬고 앉아 있었다. #id:d1e003
 	@en The cart's wheels rattled through the lobby. Someone sat on the sofa beneath the grandfather clock, legs crossed.
 	@ja カートの車輪の音がロビーに長く響いた。柱時計の下のソファに、誰かが脚を組んで座っていた。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.amb("")
 do Sound.sfx("wings")
@@ -866,6 +872,7 @@ do Sound.sfx("wings")
 그때, 검은 깃털이 폭풍처럼 쏟아졌다. #id:d1e012
 @en Then black feathers came down like a storm.
 @ja そのとき、黒い羽根が嵐のように降り注いだ。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
 char_manager (harpy_wings): 꼬맹이! 규칙 하나를 못 지키냐! #id:d1e013

@@ -47,6 +47,7 @@ do Sound.sfx("phone_buzz")
 	@ja 〈アリー〉 ……急に泣かせにこないで。遅れたら殺す。
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (serious) center [animation="fade in up" length="0.6"]
 char_manager (serious): 어제 스위트룸 열쇠 골랐지. 손목에 홍차 냄새가 난다. #id:d4r011
 @en You took the suite key yesterday. Your wrist smells of tea.
@@ -395,6 +396,7 @@ do ScreenFX.shake(6.0, 0.4)
 label ending_return
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): 왔냐. 손목 이리 줘 봐. …또 1분 늦었네. #id:d4re001
@@ -420,6 +422,7 @@ do ScreenFX.bell(5)
 @en At the fifth bell, the sound stopped. The sixth never came. One minute became two.
 @ja 五つ目の鐘で、音が止まった。六つ目が来なかった。一分が、二分になった。
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

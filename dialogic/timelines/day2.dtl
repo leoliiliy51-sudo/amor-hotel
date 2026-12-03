@@ -33,6 +33,7 @@ do Sound.bgm("lobby_night")
 밤 11시 40분. 프런트 맞은편 벽에, 어제는 미처 못 본 초상화가 걸려 있었다. #id:d2o012
 청소부 앞치마를 두른 여자가 정문 쪽을 보고 있었다. 액자 아래 작은 명패. 문을 보는 여인. #id:d2o013
 수칙 4는 복도의 초상화 이야기였다. 로비는 괜찮겠지. 이상하게 발이 떨어지지 않았다. #id:d2o014
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (serious) center [animation="fade in up" length="0.6"]
 char_manager (serious): 그 그림 앞에 오래 서 있지 마. #id:d2o015
 char_manager (lazy): …오래된 그림이야. 이 호텔에선 오래된 건 다 예민하거든. #id:d2o016
@@ -158,6 +159,7 @@ do Sound.sfx("elevator")
 do Sound.bgm("rabbit")
 do Sound.amb("ticking")
 스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 그가 권했던 자리 앞에. #id:d2r001
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 스위티 자리예요. 의자는 계속 데워 뒀어요. 식으면 안 되니까요. #id:d2r002
 char_rabbit (teasing): 오늘은 마카롱도 구웠어요. 한 입만, 네? #id:d2r003
@@ -205,6 +207,7 @@ set {night2.visits} += 1
 do GameState.advance_time(20)
 do Sound.bgm("jester")
 카니발 홀 무대 위에 의자가 딱 하나 놓여 있었다. 객석 쪽이 아니라 무대 쪽을 향해서. #id:d2j001
+leave --All-- [animation="fade out" length="0.3"]
 join char_jester (grin) center [animation="fade in down" length="0.5"]
 char_jester (grin): 아가씨 전용 관객석! 오늘은 앞자리야. 도망 못 가게. #id:d2j002
 char_jester (surprised): 어, 근데 그 명찰. ALICE? 에이, 거짓말. 아가씨 얼굴은 앨리스 얼굴이 아닌데. #id:d2j003
@@ -251,6 +254,7 @@ set {night2.visits} += 1
 do GameState.advance_time(20)
 do Sound.bgm("phantom")
 0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 서 있던 자리였다. #id:d2a001
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
 char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까? #id:d2a002
 - 여기 서면 돼요? #id:d2a003
@@ -303,6 +307,7 @@ if {current_minute} >= 330:
 	로비 바닥을 짚는 순간, 큰 바늘이 마지막 칸에 닿기 직전이었다. #id:d2e001
 else:
 	괘종시계 아래 소파에서, 날개가 반쯤 접힌 채 사장님이 하품을 했다. #id:d2e002
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.amb("")
 do Sound.sfx("wings")
@@ -323,6 +328,7 @@ do GameState.advance_time(360)
 do ScreenFX.bell(6)
 첫 번째 종이 울렸다. 계단은 끝없이 길어지고 있었다. #id:d2e010
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
 do Sound.amb("")

@@ -52,6 +52,7 @@ do Sound.bgm("lobby_night")
 문을 보는 여인 앞을 멈추지 않고 지났다. 수칙 6. 시선만 아주 잠깐 머물렀다. #id:d3o012
 @en I passed the Woman Who Watches the Door without stopping. Rule 6. Only my eyes lingered, for a moment.
 @ja 扉を見る女の前を、立ち止まらずに通り過ぎた。規則六。視線だけが、ほんの少し留まった。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 셋째 날이네. 보통 이쯤에서 그만두더라, 다들. #id:d3o013
 @en Day three. This is usually when people quit.
@@ -162,6 +163,7 @@ label route_rabbit
 do Sound.bgm("rabbit")
 do Sound.amb("ticking")
 do GameState.advance_time(20)
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (surprised) center [animation="fade in up" length="0.5"]
 char_rabbit (surprised): 저를… 골라 주셨어요? #id:d3r001
 @en You… chose me?
@@ -317,6 +319,7 @@ label route_jester
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="1.0" wait="true"]
 do Sound.bgm("jester")
 do GameState.advance_time(20)
+leave --All-- [animation="fade out" length="0.3"]
 join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 왔다, 왔다! 내 열쇠 골랐지? 오늘 밤 카니발 홀은 아가씨 전용이야! #id:d3j001
 @en You came, you came! You picked my key, right? Tonight the Carnival Hall is all yours!
@@ -463,6 +466,7 @@ label route_phantom
 [background arg="res://assets/bg/bg_opera_hall.webp" fade="1.0" wait="true"]
 do Sound.bgm("phantom")
 do GameState.advance_time(20)
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
 char_arthur (grace): 오선지의 열쇠를 고르셨군요. 오늘 밤 이 홀은 당신 한 분을 위한 무대입니다, 아가씨. #id:d3a001
 @en You chose the staff-paper key. Tonight this hall is a stage for you alone, my lady.
@@ -769,6 +773,7 @@ do GameState.advance_time(30)
 로비로 이어지는 비상계단. 세 번째 층계참에 손전등 불빛이 서 있었다. #id:d3s001
 @en The emergency stairs leading to the lobby. A flashlight beam stood waiting on the third landing.
 @ja ロビーへ続く非常階段。三つ目の踊り場に、懐中電灯の光が立っていた。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in" length="0.6"]
 char_manager (lazy): 순찰 중이야. 늦지 않게 로비로 가, 꼬맹이. 여긴 내가 비춰 줄게. #id:d3s002
 @en Doing my rounds. Get to the lobby before it's late, kid. I'll light the way.
@@ -823,6 +828,7 @@ do ScreenFX.shake(6.0, 0.4)
 label ending_return
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): 셋째 날도 무사 귀환. 장하다, 우리 알바생. #id:d3e001
@@ -851,6 +857,7 @@ do ScreenFX.bell(6)
 @en The first bell. The landings stretched on without end.
 @ja 一つ目の鐘。踊り場が果てしなく伸びた。
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

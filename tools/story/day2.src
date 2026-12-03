@@ -61,6 +61,7 @@ do Sound.bgm("lobby_night")
 수칙 4는 복도의 초상화 이야기였다. 로비는 괜찮겠지. 이상하게 발이 떨어지지 않았다. #id:d2o014
 @en Rule 4 was about portraits in the corridors. The lobby should be fine. Strangely, my feet wouldn't move.
 @ja 規則四は廊下の肖像画の話だった。ロビーなら大丈夫だろう。なぜか足が動かなかった。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (serious) center [animation="fade in up" length="0.6"]
 char_manager (serious): 그 그림 앞에 오래 서 있지 마. #id:d2o015
 @en Don't stand in front of that painting too long.
@@ -282,6 +283,7 @@ do Sound.amb("ticking")
 스위트룸 테이블에 찻잔이 두 개 놓여 있었다. 하나는 어제 그가 권했던 자리 앞에. #id:d2r001
 @en Two teacups sat on the suite's table. One in front of the seat he'd offered me yesterday.
 @ja スイートのテーブルにティーカップがふたつ置かれていた。ひとつは昨日彼が勧めた席の前に。
+leave --All-- [animation="fade out" length="0.3"]
 join char_rabbit (sweet) center [animation="fade in up" length="0.5"]
 char_rabbit (sweet): 스위티 자리예요. 의자는 계속 데워 뒀어요. 식으면 안 되니까요. #id:d2r002
 @en That's your seat, Sweetie. I kept the chair warm the whole time. It mustn't go cold.
@@ -375,6 +377,7 @@ do Sound.bgm("jester")
 카니발 홀 무대 위에 의자가 딱 하나 놓여 있었다. 객석 쪽이 아니라 무대 쪽을 향해서. #id:d2j001
 @en A single chair sat on the Carnival Hall stage. Facing not the audience, but the stage.
 @ja カーニバルホールの舞台に、椅子がひとつだけ置かれていた。客席ではなく、舞台のほうを向いて。
+leave --All-- [animation="fade out" length="0.3"]
 join char_jester (grin) center [animation="fade in down" length="0.5"]
 char_jester (grin): 아가씨 전용 관객석! 오늘은 앞자리야. 도망 못 가게. #id:d2j002
 @en Your very own seat! Front row tonight. So you can't run off.
@@ -469,6 +472,7 @@ do Sound.bgm("phantom")
 0번 연회장 무대 한가운데, 분필로 그린 X 표시가 있었다. 어제 내가 서 있던 자리였다. #id:d2a001
 @en In the center of the Banquet Hall Zero stage was an X drawn in chalk. Right where I'd stood yesterday.
 @ja 第零宴会場の舞台の真ん中に、チョークで描いたバツ印があった。昨日私が立っていた場所だった。
+leave --All-- [animation="fade out" length="0.3"]
 join char_arthur (grace) center [animation="fade in up" length="0.6"]
 char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니다. 저 표시 위에 서 주시겠습니까? #id:d2a002
 @en Welcome, my lady. Tonight is a rehearsal. Would you stand on that mark?
@@ -565,6 +569,7 @@ else:
 	괘종시계 아래 소파에서, 날개가 반쯤 접힌 채 사장님이 하품을 했다. #id:d2e002
 	@en On the sofa beneath the grandfather clock, the boss yawned, wings half folded.
 	@ja 柱時計の下のソファで、翼を半分たたんだ支配人があくびをした。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.amb("")
 do Sound.sfx("wings")
@@ -595,6 +600,7 @@ do ScreenFX.bell(6)
 @en The first bell rang. The stairs kept stretching on and on.
 @ja 一つ目の鐘が鳴った。階段は果てしなく伸び続けていた。
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do ScreenFX.shake(20.0, 0.6)
 do Sound.amb("")

@@ -22,6 +22,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6p007
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (serious) center [animation="fade in up" length="0.6"]
 char_manager (serious): 오늘 밤, 오너가 지하로 편지를 보냈다. 봉투가 검은색이더군. 좋은 소식일 리 없지. #id:d6p008
 char_manager (worried): 이거 가져가. 내 깃털이다. 무슨 일이 있으면 던져. 어디서든, 내가 간다. #id:d6p009
@@ -145,6 +146,7 @@ jump rescue
 
 label rescue
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

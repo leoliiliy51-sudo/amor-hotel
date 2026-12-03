@@ -53,6 +53,7 @@ do Sound.bgm("lobby_night")
 밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5r012
 @en 11:40 p.m. As I was about to pass the Woman Who Watches the Door, I heard something drop behind me.
 @ja 夜十一時四十分。扉を見る女の前を通り過ぎようとしたとき、背後で何かが落ちる音がした。
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (surprised) center [animation="fade in" length="0.4"]
 사장님이 들고 있던 열쇠 꾸러미를 떨어뜨린 채, 내 빨간 리본을 보고 있었다. #id:d5r013
 @en The manager had dropped his ring of keys and was staring at my red ribbon.
@@ -399,6 +400,7 @@ do ScreenFX.shake(6.0, 0.4)
 label ending_return
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): …왔냐. 계단에서 안 멈췄지. #id:d5re001
@@ -424,6 +426,7 @@ do ScreenFX.bell(5)
 @en When the fifth bell rang, I was still on the stairs. Like my mother, nineteen years ago.
 @ja 五つ目の鐘が鳴ったとき、私はまだ階段の上にいた。十九年前の母のように。
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)

@@ -27,6 +27,7 @@ do Sound.sfx("phone_buzz")
 	사진이 왔다. 편의점 앞의 나. 내 뒤의 유리문에만, 아주 희미하게, 흰 장갑 낀 손 하나가 비쳐 있었다. 내 어깨 바로 위에서 멈춘. #id:d4w010
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (surprised) center [animation="fade in up" length="0.6"]
 char_manager (surprised): …너, 어제 검은 열쇠 골랐냐. #id:d4w011
 char_manager (serious): 그건 열쇠가 아니라 초대장이다. 오너는 손님이 아니야. 이 호텔 그 자체지. 내가 여기서 일해 온 동안, 그 방에 들어간 앨리스는 하나도 없었다. #id:d4w012
@@ -190,6 +191,7 @@ do ScreenFX.shake(6.0, 0.4)
 label ending_return
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="1.0" wait="true"]
 do Sound.bgm("lobby_night")
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
 char_manager (harpy_wings): 왔냐. 창문은 안 봤지. #id:d4we001
@@ -207,6 +209,7 @@ do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종에서, 계단참의 창문이 물처럼 일렁였다. 흰 장갑이 유리 밖으로 나와, 내 손목 바로 앞에서 멈췄다. #id:d4we010
 do ScreenFX.glitch(0.9, 1.0)
+leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in down" length="0.4"]
 do Sound.sfx("wings")
 do ScreenFX.shake(20.0, 0.6)
