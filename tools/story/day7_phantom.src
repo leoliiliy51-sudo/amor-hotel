@@ -257,8 +257,6 @@ do ScreenFX.bell(6)
 가면이 그의 얼굴에서 저절로 떨어졌다. 지워졌던 선들이, 끝난 음표처럼 하나씩 제자리로 돌아와 있었다. 눈썹. 입꼬리. 코의 그림자. 웃고 있었다. #id:d7pt009
 @en The mask fell from his face on its own. The erased lines had come back, one by one, like finished notes. Eyebrows. The corners of his mouth. The shadow of his nose. He was smiling.
 @ja 仮面が彼の顔からひとりでに落ちた。消えていた線が、終わった音符のように一本ずつ戻っていた。眉。口元。鼻の影。笑っていた。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_arthur [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
@@ -327,8 +325,6 @@ leave char_arthur [animation="fade out" length="0.5"]
 @en As I climbed the stairs, that phrase flowed up behind me. Just before the last note. And then—for the first time—the last note sounded. I didn't look back.
 @ja 階段を上るあいだ、背後であの小節が流れた。最後の音の手前。そして——初めて、最後の音が鳴った。振り返らなかった。
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

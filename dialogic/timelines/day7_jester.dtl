@@ -135,8 +135,6 @@ char_jester (surprised): ……. #id:d7jt008
 그의 뺨 위로, 그려진 것이 아닌 눈물이 한 줄기 흘러내렸다. 백 년 만에. 그는 울면서 웃었다. 둘 다 있어야 얼굴이라고 했던가. #id:d7jt009
 do ScreenFX.bell(6)
 막이 내렸다. 여섯 번째 종과 함께. 객석에는 아무도 없었고, 무대 위에도 아무도 없었다. 우리는 둘 다, 막 앞에 서 있었다. #id:d7jt010
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_jester [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
@@ -170,8 +168,6 @@ leave char_jester [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
 계단을 오르는 동안, 등 뒤에서 손풍금이 피날레를 연주했다. 박수 소리는 없었다. 그래도 그는 인사했을 것이다. 끝까지. #id:d7jn006
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

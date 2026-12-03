@@ -127,8 +127,6 @@ char_owner: ……. #id:d7wt003
 char_owner: 계약을 해지합니다. 호텔 아무르의 오너는 오늘부로 퇴근합니다. 그리고 이 호텔의 모든 앨리스께— 좋은 아침입니다. #id:d7wt005
 do ScreenFX.bell(6)
 여섯 번째 종. 직원용 복도의 초상화들이 하나씩 비어 갔다. 앞치마를 두른 여자들이, 액자 밖으로 걸어 나와 아침 쪽으로 사라졌다. #id:d7wt006
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -162,8 +160,6 @@ char_owner: 안녕히 가십시오, {mc_name} 님. 이번엔 정면에서 배웅
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
 계단을 내려가는 동안, 창문마다 그의 모습이 비쳤다. 한 층 내려갈 때마다 하나씩, 창에서 그가 사라졌다. 마지막 창에서, 그는 정면으로 고개를 숙였다. #id:d7wn006
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

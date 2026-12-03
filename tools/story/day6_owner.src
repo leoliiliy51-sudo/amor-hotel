@@ -238,8 +238,6 @@ do ScreenFX.bell(6)
 char_owner: …내일, 오겠습니다. 이번엔 창 너머가 아니라, 문으로. #id:d6wc007
 @en …I'll come tomorrow. Not through a window this time. Through the door.
 @ja ……明日、参ります。今度は窓越しではなく、扉から。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -284,7 +282,6 @@ do GameState.unlock_cg("cg_02")
 찢긴 커튼 사이로 아침이 쏟아져 들어왔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 빛 속에서 그가 사라지는 것이 보였다. 이번엔 나를 보면서. #id:d6we012
 @en Morning poured in through the torn curtains. The sixth bell. Talons snatched my wrist. In the light, I saw him vanish. Looking at me, this time.
 @ja 裂けたカーテンのあいだから朝がなだれ込んできた。六つ目の鐘。鉤爪が私の手首をさらった。光の中で彼が消えていくのが見えた。今度は、私を見ながら。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1

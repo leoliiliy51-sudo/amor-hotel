@@ -245,8 +245,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 직원용 복도의 초상화들이 하나씩 비어 갔다. 앞치마를 두른 여자들이, 액자 밖으로 걸어 나와 아침 쪽으로 사라졌다. #id:d7wt006
 @en The sixth bell. One by one, the portraits in the staff corridor emptied. Women in aprons walked out of their frames and disappeared toward the morning.
 @ja 六つ目の鐘。従業員用廊下の肖像画が、ひとつずつ空になっていった。エプロン姿の女たちが額の外へ歩み出て、朝のほうへ消えていった。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -318,8 +316,6 @@ char_owner: 안녕히 가십시오, {mc_name} 님. 이번엔 정면에서 배웅
 @en As I went down the stairs, he appeared in every window. With each floor I descended, he vanished from one more. In the last window, he bowed, facing me.
 @ja 階段を下りていくあいだ、窓ごとに彼の姿が映った。一階下りるたびにひとつずつ、窓から彼が消えていった。最後の窓で、彼は正面から頭を下げた。
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

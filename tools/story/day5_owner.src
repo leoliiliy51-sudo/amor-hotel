@@ -401,8 +401,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 프런트의 작은 등불만, 종소리 속에서 끝까지 꺼지지 않았다. #id:d5we003
 @en The sixth bell. Only the small lamp at the front desk stayed lit to the very end of the ringing.
 @ja 六つ目の鐘。フロントの小さな灯りだけが、鐘の音の中で最後まで消えなかった。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -427,7 +425,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 감쌌다. 계단참의 창문 속에서, 흰 장갑이 사장님의 날개를 아주 잠깐 밀어 주는 것이 보였다. #id:d5we012
 @en Talons closed around my wrist. In the landing window, I saw a white glove give the manager's wing a brief push.
 @ja 鉤爪が私の手首を包んだ。踊り場の窓の中で、白い手袋が支配人の翼をほんの一瞬、押してやるのが見えた。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

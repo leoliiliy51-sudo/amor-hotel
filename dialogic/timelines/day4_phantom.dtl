@@ -205,8 +205,6 @@ char_manager (serious): 그 녀석이 널 그리기 시작했으면, 하나만 �
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 오르간 소리가 종소리 속으로 녹아 사라졌다. #id:d4e003
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -225,7 +223,6 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 마지막 음이 등 뒤에서 끊겼다. #id:d4e012
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

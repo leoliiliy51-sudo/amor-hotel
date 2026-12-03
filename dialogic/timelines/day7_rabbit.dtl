@@ -137,8 +137,6 @@ char_rabbit (sweet): 계약 해지예요. 종지기 엘리엇, 백 년 만에 �
 우리는 다시 이어진 종 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
 do ScreenFX.bell(6)
 댕——. 정각. 19년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_rabbit [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
@@ -174,8 +172,6 @@ leave char_rabbit [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
 계단을 내려가는 동안, 등 뒤에서 종이 울렸다. 정확히 6시. 한 번도 흔들리지 않는 소리였다. #id:d7rn006
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

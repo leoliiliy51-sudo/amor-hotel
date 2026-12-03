@@ -377,8 +377,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 로비의 모든 창문에서, 키 큰 그림자가 동시에 사라졌다. #id:d4we003
 @en The sixth bell. From every window in the lobby, the tall shape vanished at once.
 @ja 六つ目の鐘。ロビーのすべての窓から、背の高い影が一斉に消えた。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -403,7 +401,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 낚아채는 순간, 흰 장갑은 유리 속으로 천천히 물러났다. 잡지 않았다. 잡을 수 있었는데도. #id:d4we012
 @en The moment the talons caught my wrist, the white glove withdrew slowly into the glass. It didn't grab me. Even though it could have.
 @ja 鉤爪が私の手首をつかんだ瞬間、白い手袋はゆっくりとガラスの中へ退いた。つかまなかった。つかめたはずなのに。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

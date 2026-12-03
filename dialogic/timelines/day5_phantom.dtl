@@ -206,8 +206,6 @@ char_manager (worried): 그날 아침, 그 사람은 2분 늦게 계단에 나�
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 지하에서, 자장가의 마지막 음이 종소리에 겹쳐 아주 작게 울렸다. #id:d5pe003
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -226,7 +224,6 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 감쌌다. 여섯 번째 종이 울리는 동안, 그 손은 한 번도 미끄러지지 않았다. #id:d5pe012
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

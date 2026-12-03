@@ -580,11 +580,9 @@ char_manager (sigh): …그 양반 말은 수칙서보다 반만 믿어. 아니,
 @ja ……あの人の言うことは規則書の半分だけ信じな。いや、四分の一だ。
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
 여섯 번째 종. 원더랜드가 썰물처럼 빠져나갔다. #id:d2e006
 @en The sixth bell. Wonderland drained away like an ebbing tide.
 @ja 六つ目の鐘。ワンダーランドが引き潮のように去っていった。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -610,7 +608,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 낚아챘다. 아프도록 꽉. 놓치지 않겠다는 듯이. #id:d2e012
 @en Talons snatched my wrist. Tight enough to hurt. As if he refused to let go.
 @ja 鉤爪が私の手首をつかんだ。痛いほど強く。離すまいとするように。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

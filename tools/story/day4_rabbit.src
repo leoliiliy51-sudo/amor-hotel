@@ -408,8 +408,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 정확히 1분 늦게, 그러나 분명히 울렸다. #id:d4re003
 @en The sixth bell. Exactly a minute late, but it rang all the same.
 @ja 六つ目の鐘。きっかり一分遅れて、それでも確かに鳴った。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -434,7 +432,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 머리 위에서 여섯 번째 종이 뒤늦게 울렸다. #id:d4re012
 @en The moment the talons caught my wrist, the sixth bell finally rang overhead, late.
 @ja 鉤爪が手首をつかんだ瞬間、頭上で六つ目の鐘が遅れて鳴った。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

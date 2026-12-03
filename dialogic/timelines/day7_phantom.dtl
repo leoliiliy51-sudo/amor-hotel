@@ -133,8 +133,6 @@ char_arthur (grace): 계약 해지입니다. 전속 작곡가 아서 그레이, 
 do ScreenFX.bell(6)
 곡이 끝났다. 동시에, 여섯 번째 종이 울렸다. 홀 전체가 숨을 내쉬었다. #id:d7pt008
 가면이 그의 얼굴에서 저절로 떨어졌다. 지워졌던 선들이, 끝난 음표처럼 하나씩 제자리로 돌아와 있었다. 눈썹. 입꼬리. 코의 그림자. 웃고 있었다. #id:d7pt009
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_arthur [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
@@ -169,8 +167,6 @@ leave char_arthur [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
 계단을 오르는 동안, 등 뒤에서 그 소절이 흘렀다. 마지막 음 직전. 그리고— 처음으로, 마지막 음이 울렸다. 돌아보지 않았다. #id:d7pn006
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

@@ -246,8 +246,6 @@ do ScreenFX.bell(6)
 char_jester (gentle): …{mc_name}. 내일 봐. 안 오면, 이번엔 공연이고 뭐고 내가 찾으러 갈 거야. 무대를 비우고서라도. #id:d6jc008
 @en …{mc_name}. See you tomorrow. If you don't come, this time I'll come looking for you, show or no show. Even if I have to leave the stage empty.
 @ja ……{mc_name}。また明日。来なかったら、今度は公演なんか放って僕が探しに行くから。舞台を空けてでも。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -292,7 +290,6 @@ do GameState.unlock_cg("cg_02")
 날개가 의자에 감긴 리본을 끊었다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 접힌 종이는 끝내 읽히지 않았다. #id:d6je012
 @en A wing sheared through the ribbons on the chair. The sixth bell. Talons snatched my wrist. The folded paper was never read.
 @ja 翼が椅子のリボンを断ち切った。六つ目の鐘。鉤爪が私の手首をさらった。折りたたまれた紙は、とうとう読まれなかった。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1

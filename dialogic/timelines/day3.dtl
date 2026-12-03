@@ -439,8 +439,6 @@ char_manager (sigh): 그 녀석들한테도 과거는 있어. 그걸 본 다음�
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 원더랜드가 빠져나갔다. #id:d3e004
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -459,7 +457,6 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아챘다. 이번엔 사장님의 손이 떨리고 있었다. #id:d3e012
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

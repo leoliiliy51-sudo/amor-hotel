@@ -124,8 +124,6 @@ char_jester (blank): ……. #id:d6jc005
 do ScreenFX.bell(6)
 여섯 번째 종. 의자에 감긴 리본이 저절로 풀렸다. #id:d6jc007
 char_jester (gentle): …{mc_name}. 내일 봐. 안 오면, 이번엔 공연이고 뭐고 내가 찾으러 갈 거야. 무대를 비우고서라도. #id:d6jc008
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -156,7 +154,6 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 날개가 의자에 감긴 리본을 끊었다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 접힌 종이는 끝내 읽히지 않았다. #id:d6je012
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1

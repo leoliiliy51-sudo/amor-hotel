@@ -245,8 +245,6 @@ do Sound.amb("ticking")
 char_rabbit (worried): …내일 와요. 같은 시간에. 오지 않으면, 이번엔 제가 찾으러 갈 거예요. 탑을 비우고서라도. #id:d6rc007
 @en …Come tomorrow. Same time. If you don't, this time I'll come looking for you. Even if I have to leave the tower empty.
 @ja ……明日来てください。同じ時間に。来なかったら、今度は僕が探しに行きます。塔を空けてでも。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -291,7 +289,6 @@ do GameState.unlock_cg("cg_02")
 사장님은 잘린 줄 대신 종 자체를 날개로 후려쳤다. 찢어지는 듯한 종소리. 여섯 번째. 발톱이 내 손목을 낚아챘다. #id:d6re012
 @en Instead of the cut rope, the manager struck the bell itself with his wing. A tearing toll. The sixth. Talons snatched my wrist.
 @ja 支配人は切れた綱の代わりに、鐘そのものを翼で打ちつけた。引き裂くような鐘の音。六つ目。鉤爪が私の手首をさらった。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1

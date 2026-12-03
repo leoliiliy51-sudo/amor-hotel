@@ -839,11 +839,9 @@ if {current_minute} >= 330:
 	@ja ……ぎりぎりだったぞ、チビ。次は肝を冷やさせないでくれ。
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
 여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다. #id:d1e008
 @en As the sixth bell rang, Wonderland drained away like an ebbing tide.
 @ja 六つ目の鐘が鳴ると、ワンダーランドが引き潮のように去っていった。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (lazy) center [animation="fade in" length="0.5"]
@@ -879,7 +877,6 @@ do GameState.unlock_cg("cg_02")
 거대한 날개가 몸을 통째로 감쌌다. 바람 소리, 깃털 냄새, 그리고 아주 따뜻한 무언가. #id:d1e014
 @en Enormous wings wrapped around me completely. The sound of wind, the smell of feathers, and something very warm.
 @ja 巨大な翼が身体をまるごと包んだ。風の音、羽根の匂い、そしてとても温かい何か。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

@@ -375,8 +375,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 등 뒤의 박수 소리가 종소리 속으로 잦아들었다. #id:d4je003
 @en The sixth bell. The applause behind me faded into the ringing.
 @ja 六つ目の鐘。背後の拍手が鐘の音の中へ消えていった。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -401,7 +399,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 박수 소리가 뚝 끊겼다. 여섯 번째 종이 울렸다. #id:d4je012
 @en The moment the talons caught my wrist, the applause cut off. The sixth bell rang.
 @ja 鉤爪が手首をつかんだ瞬間、拍手がぷつりと途切れた。六つ目の鐘が鳴った。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

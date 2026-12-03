@@ -419,9 +419,7 @@ if {current_minute} >= 330:
 	char_manager (sigh): …아슬아슬했다, 꼬맹이. 다음엔 내 심장 좀 떨어지게 하지 마. #id:d1e007
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
 여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다. #id:d1e008
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (lazy) center [animation="fade in" length="0.5"]
@@ -445,7 +443,6 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 거대한 날개가 몸을 통째로 감쌌다. 바람 소리, 깃털 냄새, 그리고 아주 따뜻한 무언가. #id:d1e014
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

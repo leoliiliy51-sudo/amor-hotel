@@ -261,8 +261,6 @@ do ScreenFX.bell(6)
 막이 내렸다. 여섯 번째 종과 함께. 객석에는 아무도 없었고, 무대 위에도 아무도 없었다. 우리는 둘 다, 막 앞에 서 있었다. #id:d7jt010
 @en The curtain fell. Along with the sixth bell. There was no one in the seats, and no one on stage. We were both standing in front of the curtain.
 @ja 幕が下りた。六つ目の鐘とともに。客席には誰もいなくて、舞台の上にも誰もいなかった。私たちはふたりとも、幕の前に立っていた。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_jester [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
@@ -328,8 +326,6 @@ leave char_jester [animation="fade out" length="0.5"]
 @en As I climbed the stairs, the barrel organ played the finale behind me. There was no applause. Still, he must have taken his bow. All the way to the end.
 @ja 階段を上るあいだ、背後で手回しオルガンがフィナーレを奏でた。拍手はなかった。それでも彼はお辞儀をしたはずだ。最後まで。
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

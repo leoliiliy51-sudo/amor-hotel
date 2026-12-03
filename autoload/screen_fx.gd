@@ -172,6 +172,9 @@ func _portrait(character: String) -> Node:
 ## Midnight bell: `count` strikes of gold light and a low shake.
 func bell(count := 3) -> void:
 	Sound.sfx("bell")
+	# the dawn bells (5 and 6 strikes) are sound only: no flash, no shake
+	if count >= 5:
+		return
 	for i in count:
 		flash(Color(1.0, 0.86, 0.55), 0.32, 0.55)
 		shake(7.0, 0.35)

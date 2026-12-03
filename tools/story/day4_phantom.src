@@ -397,8 +397,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 오르간 소리가 종소리 속으로 녹아 사라졌다. #id:d4e003
 @en The sixth bell. The organ's sound melted away into the ringing.
 @ja 六つ目の鐘。オルガンの音が、鐘の音の中に溶けて消えた。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -423,7 +421,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 마지막 음이 등 뒤에서 끊겼다. #id:d4e012
 @en The moment the talons caught my wrist, the last note broke off behind me.
 @ja 鉤爪が手首をつかんだ瞬間、最後の音が背後で途切れた。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

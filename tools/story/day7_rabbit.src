@@ -257,8 +257,6 @@ do ScreenFX.bell(6)
 댕——. 정각. 19년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
 @en Dong——. On the hour. For the first time in nineteen years, the bell rang right on time, and the sound spread into every corner of the hotel.
 @ja ゴーン——。定刻。十九年ぶりに時間どおりに鳴った鐘の音が、ホテルの隅々まで広がった。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.4)
 leave char_rabbit [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
@@ -330,8 +328,6 @@ leave char_rabbit [animation="fade out" length="0.5"]
 @en As I went down the stairs, the bell rang behind me. Exactly six. A sound that never once wavered.
 @ja 階段を下りていくあいだ、背後で鐘が鳴った。ぴったり六時。一度も揺らがない音だった。
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

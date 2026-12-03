@@ -124,8 +124,6 @@ char_arthur (despair): ……. #id:d6pc005
 do ScreenFX.bell(6)
 여섯 번째 종. 오르간은 울리지 않았다. 쉼표의 자리였으니까. #id:d6pc007
 char_arthur (tender): …내일 오십시오. 오지 않으시면, 이번엔 제가 이 홀을 나가 찾으러 가겠습니다. 계단을 올라서라도. #id:d6pc008
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -156,7 +154,6 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 날개가 악보대를 쓸어 넘어뜨렸다. 이름이 적힌 악보가 촛불 위로 날아갔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. #id:d6pe012
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1

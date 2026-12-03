@@ -312,9 +312,7 @@ char_manager (serious): 오늘 밤, 오너 전화 받았지? #id:d2e004
 char_manager (sigh): …그 양반 말은 수칙서보다 반만 믿어. 아니, 반의반. #id:d2e005
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
-do Sound.sfx("dawn_flash")
 여섯 번째 종. 원더랜드가 썰물처럼 빠져나갔다. #id:d2e006
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -334,7 +332,6 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 낚아챘다. 아프도록 꽉. 놓치지 않겠다는 듯이. #id:d2e012
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

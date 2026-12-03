@@ -399,8 +399,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 아래층의 박수 소리가, 종소리 속에서 조용히 멎었다. #id:d5je003
 @en The sixth bell. The applause from downstairs went quiet inside the ringing.
 @ja 六つ目の鐘。下の階の拍手が、鐘の音の中で静かにやんだ。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -425,7 +423,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 감쌌다. 그 너머 계단 아래에서, 분장이 반쯤 지워진 얼굴이 숨을 헐떡이며 뛰어 올라오고 있었다. 6시 전에. 이번엔. #id:d5je012
 @en Talons closed around my wrist. Beyond them, down the stairs, a face with half its makeup rubbed off was running up, gasping for breath. Before six. This time.
 @ja 鉤爪が私の手首を包んだ。その向こう、階段の下から、メイクが半分落ちた顔が息を切らして駆け上がってきていた。六時前に。今度は。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

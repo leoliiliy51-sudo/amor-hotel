@@ -396,8 +396,6 @@ do ScreenFX.bell(6)
 여섯 번째 종. 지하에서, 자장가의 마지막 음이 종소리에 겹쳐 아주 작게 울렸다. #id:d5pe003
 @en The sixth bell. From underground, the last note of the lullaby sounded very softly, laid over the bell.
 @ja 六つ目の鐘。地下から、子守唄の最後の音が鐘の音に重なって、ごく小さく響いた。
-do Sound.sfx("dawn_flash")
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -422,7 +420,6 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 감쌌다. 여섯 번째 종이 울리는 동안, 그 손은 한 번도 미끄러지지 않았다. #id:d5pe012
 @en Talons closed around my wrist. All through the sixth bell, that grip never once slipped.
 @ja 鉤爪が私の手首を包んだ。六つ目の鐘が鳴るあいだ、その手は一度も滑らなかった。
-do ScreenFX.flash(Color({fx.dawn}), 0.8, 1.2)
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
