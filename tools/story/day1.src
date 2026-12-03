@@ -4,6 +4,10 @@
 # Hub: pick a wing (each visit costs time). Heading back to the lobby is offered once
 # all three have been met (later nights assume she knows them all), or past 04:30.
 do GameState.reset_night()
+set {true_flags.rabbit} = 0
+set {true_flags.jester} = 0
+set {true_flags.phantom} = 0
+set {true_flags.owner} = 0
 set {night1.rabbit} = 0
 set {night1.jester} = 0
 set {night1.phantom} = 0
@@ -15,6 +19,11 @@ do Sound.bgm("reality", 2.0)
 막차 버스 창에 비친 얼굴은 오늘도 별 표정이 없었다. #id:d1o001
 @en The face reflected in the last bus window had no particular expression tonight, either.
 @ja 終バスの窓に映った顔は、今日も大した表情をしていなかった。
+if GameState.has_seen_ending():
+	창에 비친 내 얼굴 뒤, 맨 뒷좌석 유리에 흰 장갑 같은 것이 잠깐 비쳤다가 사라졌다. 막차에는 나 혼자였다. #id:d1o112
+	@en Behind my face in the window, something like a white glove flickered in the glass of the back row, then vanished. I was the only one on the last bus.
+	@ja 窓に映った私の顔の後ろ、最後列のガラスに白い手袋のようなものが一瞬映って、消えた。終バスには私ひとりだった。
+	set {affection_owner} += 3
 do Sound.sfx("phone_buzz")
 휴대폰이 두 번 울렸다. 은행, 그리고 집주인. #id:d1o002
 @en My phone buzzed twice. The bank, then the landlord.
@@ -56,6 +65,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 ㅋㅋㅋ 점장님한테 말해 둠. 꼭 살아서 와라. #id:d1o013
 	@en 〈Ally〉 lmao I'll tell the manager. come back alive.
 	@ja 〈アリー〉 www 店長に言っとく。生きて帰ってきなよ。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 호텔 아무르. 간판의 R 자 하나에만 불이 들어오지 않았다. 로비는 바깥보다 반 박자 느리게 조용했다. #id:d1o014
@@ -65,7 +75,7 @@ leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
 char_manager (lazy): 어이쿠, 시간 칼같네. 네가 새 알바생이구나. #id:d1o015
 @en Well now, right on the minute. So you're the new part-timer.
-@ja おっと、時間ぴったりだねえ。あんたが新しいバイトちゃんか。
+@ja おっと、時間ぴったりだねえ。お前が新しいバイトちゃんか。
 char_manager (grin): 계약서. 이름 적고, 여기 사인. #id:d1o016
 @en Contract. Name here, sign there.
 @ja 契約書。名前書いて、ここにサイン。
@@ -391,7 +401,7 @@ char_rabbit (sweet): 앉으세요, 스위티. 홍차가 딱 좋을 때예요. �
 	char_rabbit (teasing): 후후. 그럼 6시 전에 꼭 들러야겠네요. 수당은 제가 각설탕으로 드릴게요. #id:d1r015
 	@en Hehe. Then you'll have to drop by before six. I'll pay you in sugar cubes.
 	@ja ふふ。では六時前に必ず寄っていただかないと。手当は角砂糖でお支払いしますね。
-do GameState.advance_time(20)
+do GameState.advance_time(60)
 벽난로 위에 엽서가 수십 장 꽂혀 있었다. 필체는 제각각인데, 끝 문장은 전부 같았다. 또 올게요. #id:d1r016
 @en Dozens of postcards were tucked above the fireplace. Different handwriting, but every one ended the same way. I'll come again.
 @ja 暖炉の上に何十枚もの絵葉書が挿してあった。筆跡はばらばらなのに、結びの一文はどれも同じだった。また来ますね。
@@ -480,7 +490,7 @@ char_jester (laugh): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, �
 @ja じゃじゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、お掃除のお嬢さん。
 char_jester (grin): 수칙서 봤지? 여백에 낙서. 그거 내 작품이야. 웃겼지? #id:d1j003
 @en You saw the rulebook, right? The doodles in the margins. My handiwork. Funny, huh?
-@ja 規則書、見た？余白の落書き。あれ、ボクの作品。笑えたでしょ？
+@ja 規則書、見た？余白の落書き。あれ、僕の作品。笑えたでしょ？
 웃기진 않았다. 내 얼굴을 확인한 그가 고개를 갸웃했다. #id:d1j004
 @en It wasn't funny. He checked my face and tilted his head.
 @ja 笑えはしなかった。私の顔を確かめた彼が、首をかしげた。
@@ -519,7 +529,7 @@ char_jester (grin): 좋아, 오늘 목표 생겼다. 아가씨 웃기기. 성공
 	char_jester (laugh): 동전 두 개! 그거면 나 밤새도 해! 아하하! #id:d1j013
 	@en Two coins! For that I'll go all night! Ahaha!
 	@ja 小銭ふたつ！それなら一晩中やっちゃう！あはは！
-do GameState.advance_time(20)
+do GameState.advance_time(60)
 걸레질하는 동안 그는 저글링을 하고, 외발자전거를 타고, 칼 삼키는 흉내까지 냈다. 나는 걸레질을 했다. #id:d1j014
 @en While I mopped, he juggled, rode a unicycle, even pretended to swallow a sword. I kept mopping.
 @ja 私が雑巾がけをする間、彼はジャグリングをし、一輪車に乗り、剣を呑む真似までした。私は雑巾がけをした。
@@ -649,7 +659,7 @@ char_arthur (grace): 이곳의 작곡가입니다. 다들 팬텀이라 부르더
 	char_arthur (grace): 과연. 그건 생각해 본 적이 없습니다. 박수를 쳐 줄 사람이 없었으니까요. #id:d1a013
 	@en I see. I'd never considered it. There was never anyone to applaud.
 	@ja なるほど。考えたこともありませんでした。拍手をしてくれる人がいなかったもので。
-do GameState.advance_time(20)
+do GameState.advance_time(60)
 객석의 먼지를 털고 흩어진 악보를 주워 모았다. 마지막 장은 비어 있었다. #id:d1a014
 @en I dusted the seats and gathered the scattered sheet music. The last page was blank.
 @ja 客席の埃を払い、散らばった楽譜を拾い集めた。最後のページは白紙だった。
@@ -712,7 +722,7 @@ label tower
 set {night1.tower} = 1
 set {night1.visits} += 1
 [background arg="res://assets/bg/bg_clocktower.webp" fade="1.2" wait="true"]
-do GameState.advance_time(15)
+do GameState.advance_time(40)
 do Sound.bgm("clocktower")
 do Sound.amb("ticking")
 수칙 5. 시계탑에는 올라가지 말 것. 그 문장이 떠오른 건 마지막 계단을 밟은 뒤였다. #id:d1t001
@@ -848,6 +858,7 @@ do ScreenFX.bell(6)
 여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다. #id:d1e008
 @en As the sixth bell rang, Wonderland drained away like an ebbing tide.
 @ja 六つ目の鐘が鳴ると、ワンダーランドが引き潮のように去っていった。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (lazy) center [animation="fade in" length="0.5"]
@@ -884,6 +895,7 @@ do GameState.unlock_cg("cg_02")
 거대한 날개가 몸을 통째로 감쌌다. 바람 소리, 깃털 냄새, 그리고 아주 따뜻한 무언가. #id:d1e014
 @en Enormous wings wrapped around me completely. The sound of wind, the smell of feathers, and something very warm.
 @ja 巨大な翼が身体をまるごと包んだ。風の音、羽根の匂い、そしてとても温かい何か。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -896,7 +908,7 @@ join char_manager (worried) center [animation="fade in" length="0.5"]
 	set {reality_anchor} += 1
 	char_manager (sigh): 헛것이었으면 좋았겠지. 너도, 나도. #id:d1e110
 	@en Would've been nice if you were. For both of us.
-	@ja 幻覚だったらよかったんだがな。あんたにとっても、俺にとっても。
+	@ja 幻覚だったらよかったんだがな。お前にとっても、俺にとっても。
 - (떨리는 손으로 그의 코트 자락을 붙잡는다.) #id:d1e111
 @en (Grab the hem of his coat with shaking hands.)
 @ja （震える手で彼のコートの裾をつかむ。）

@@ -7,6 +7,7 @@
 do GameState.start_night()
 set {night4.stain} = 0
 set {night4.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -45,6 +46,7 @@ do Sound.sfx("phone_buzz")
 	사진이 왔다. 편의점 앞의 나. 내 뒤의 유리문에만, 아주 희미하게, 흰 장갑 낀 손 하나가 비쳐 있었다. 내 어깨 바로 위에서 멈춘. #id:d4w010
 	@en The picture came. Me, outside the store. Only in the glass door behind me, very faintly, the reflection of a white-gloved hand. Stopped just above my shoulder.
 	@ja 写真が届いた。コンビニの前の私。後ろのガラス戸にだけ、ごくかすかに、白い手袋をはめた手がひとつ映っていた。私の肩のすぐ上で止まった手が。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -224,7 +226,7 @@ if {affection_owner} >= 30:
 	이번엔 확실히 들었다. 다정하게, 그리고 서랍을 닫듯이. #id:d4w057
 	@en This time I heard it clearly. Tenderly, and like a drawer sliding shut.
 	@ja 今度ははっきり聞こえた。優しく、そして引き出しを閉めるように。
-if {encroachment} >= 30:
+if {encroachment} >= 25:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
 	— 그 순간, 서랍장 전체에서 목소리가 울렸다. 그는 움직이지 않았다. #id:d4w058
@@ -284,9 +286,9 @@ do GameState.advance_time(35)
 char_owner: 하나만 여쭈어도 되겠습니까. 12년 동안 묻고 싶었던 것입니다. #id:d4w072
 @en May I ask you one thing? Something I've wanted to ask for twelve years.
 @ja ひとつお尋ねしてもよろしいですか。十二年、お聞きしたかったことです。
-char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 아침의 당신은, 어떤 얼굴입니까. #id:d4w073
-@en After six, I can't see you. What does the morning you look like?
-@ja 六時を過ぎれば、私はあなたを見ることができません。朝のあなたは、どんなお顔をなさっているのですか。
+char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 오늘 오후처럼 낮의 유리에 비쳐 들어가 보아도, 빛이 너무 밝아서. 아침의 당신은, 어떤 얼굴입니까. #id:d4w073
+@en After six, I can't see you. Even when I slip into daylit glass, as I did this afternoon, the light is far too bright. What does the morning you look like?
+@ja 六時を過ぎれば、私はあなたを見ることができません。今日の午後のように昼のガラスに映り込んでみても、光が眩しすぎて。朝のあなたは、どんなお顔をなさっているのですか。
 - 졸린 얼굴이요. 그리고 7시에 친구 만나면, 조금 웃어요. #id:d4w074
 @en A sleepy face. And when I meet my friend at seven, I smile a little.
 @ja 眠そうな顔です。それで七時に友達に会うと、ちょっと笑います。
@@ -305,9 +307,13 @@ char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 아침의 
 	char_owner: …그렇다면, 아침은 필요 없겠군요. 밤만으로 충분하지 않겠습니까. #id:d4w078
 	@en …Then you don't need the morning, do you. Wouldn't night be enough?
 	@ja ……でしたら、朝は要りませんね。夜だけで十分ではありませんか。
-	그 말이 이상하게 달았다. 끝나지 않는 밤처럼. #id:d4w079
-	@en The words were strangely sweet. Like a night that never ends.
-	@ja その言葉は妙に甘かった。終わらない夜のように。
+	끝나지 않는 밤처럼, 그 말은 오래 녹지 않고 혀끝에 남았다. #id:d4w079
+	@en Like a night that never ends, the words lingered on my tongue and wouldn't melt.
+	@ja 終わらない夜のように、その言葉はいつまでも溶けずに舌先に残った。
+	그 말에 기대앉아 있는 사이, 서재의 등불이 몇 번이나 심지를 태웠다. 시계를 본 건 한참 뒤였다. #id:d4w100
+	@en While I sat leaning on those words, the study lamp burned down its wick again and again. It was a long while before I looked at the clock.
+	@ja その言葉に寄りかかって座っているうちに、書斎の灯りが何度も芯を燃やした。時計を見たのは、ずいぶん経ってからだった。
+	do GameState.advance_time(115)
 - 궁금하면 사진 보내 드릴까요? #id:d4w080
 @en Want me to send you a photo, if you're curious?
 @ja 気になるなら、写真送りましょうか。
@@ -379,6 +385,7 @@ do ScreenFX.bell(6)
 여섯 번째 종. 로비의 모든 창문에서, 키 큰 그림자가 동시에 사라졌다. #id:d4we003
 @en The sixth bell. From every window in the lobby, the tall shape vanished at once.
 @ja 六つ目の鐘。ロビーのすべての窓から、背の高い影が一斉に消えた。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -404,6 +411,7 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 낚아채는 순간, 흰 장갑은 유리 속으로 천천히 물러났다. 잡지 않았다. 잡을 수 있었는데도. #id:d4we012
 @en The moment the talons caught my wrist, the white glove withdrew slowly into the glass. It didn't grab me. Even though it could have.
 @ja 鉤爪が私の手首をつかんだ瞬間、白い手袋はゆっくりとガラスの中へ退いた。つかまなかった。つかめたはずなのに。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -415,6 +423,7 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종을, 창문 앞에서 들었다. 유리 속의 그가 손을 내밀었다. 나는 그 손을 잡았다. 열 살 때처럼. #id:d4we020
 @en I heard the fifth bell standing at the window. In the glass, he held out his hand. I took it. Like when I was ten.

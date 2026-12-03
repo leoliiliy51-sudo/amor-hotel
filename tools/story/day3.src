@@ -7,6 +7,7 @@ do GameState.start_night()
 set {night3.stain} = 0
 set {night3.rescued} = 0
 set {route} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -47,6 +48,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 ㅋㅋㅋ 소원이 소박하네. 접수. #id:d3o011
 	@en 〈Ally〉 lmao modest dream. noted.
 	@ja 〈アリー〉 wwささやかな夢だね。受け付けた。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 문을 보는 여인 앞을 멈추지 않고 지났다. 수칙 6. 시선만 아주 잠깐 머물렀다. #id:d3o012
@@ -311,6 +313,10 @@ char_rabbit (teasing): 있잖아요. 오늘 6시 종, 제가 조금만 늦게 �
 	char_rabbit (blush): 딱 1분. 약속이에요. 그 1분은 스위티만 위해 쓸게요. #id:d3r036
 	@en Exactly one. It's a promise. I'll spend that minute on you alone.
 	@ja 一分だけ。約束です。その一分は、スウィーティのためだけに使います。
+	그 1분을 어디에 쓸지 고르는 동안, 그는 내 손목을 놓지 않았다. 벽난로의 장작이 몇 번이나 무너져 내렸다. #id:d3r037
+	@en While he decided what to spend that one minute on, he never let go of my wrist. The logs in the fireplace collapsed again and again.
+	@ja その一分を何に使うか選んでいるあいだ、彼は私の手首を離さなかった。暖炉の薪が何度も崩れ落ちた。
+	do GameState.advance_time(70)
 leave char_rabbit [animation="fade out down" length="0.5"]
 do Sound.amb("")
 jump stairs_home
@@ -323,7 +329,7 @@ leave --All-- [animation="fade out" length="0.3"]
 join char_jester (laugh) center [animation="fade in down" length="0.5"]
 char_jester (laugh): 왔다, 왔다! 내 열쇠 골랐지? 오늘 밤 카니발 홀은 아가씨 전용이야! #id:d3j001
 @en You came, you came! You picked my key, right? Tonight the Carnival Hall is all yours!
-@ja 来た来た！ボクの鍵選んだでしょ？今夜のカーニバルホールはお嬢さん専用だよ！
+@ja 来た来た！僕の鍵選んだでしょ？今夜のカーニバルホールはお嬢さん専用だよ！
 char_jester (gentle): 첫날 기억나? 막 다 내려갔는데, 아가씨 혼자 서 있었잖아. 웃지도 않고, 박수도 안 치고. #id:d3j101
 @en Remember the first night? The curtain was all the way down and you were standing there alone. Not laughing, not clapping.
 @ja 初日のこと覚えてる？幕が全部下りたのに、お嬢さんひとりで立ってたでしょ。笑いもしないで、拍手もしないで。
@@ -388,7 +394,7 @@ do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
 do Sound.bgm("jester", 1.5)
 char_jester (grin): …봤어? 웃기지? 그게 내 마지막 눈물이야. 그다음부턴 안 나오더라. #id:d3j015
 @en …You saw? Funny, right? That was my last tear. They stopped coming after that.
-@ja ……見た？笑えるでしょ？あれがボクの最後の涙。それからは出なくなっちゃった。
+@ja ……見た？笑えるでしょ？あれが僕の最後の涙。それからは出なくなっちゃった。
 얼룩을 어떻게 할까. #id:d3j016
 @en What to do with the stain?
 @ja 染みをどうしよう。
@@ -407,7 +413,7 @@ char_jester (grin): …봤어? 웃기지? 그게 내 마지막 눈물이야. 그
 	@ja 消した？えらい！これであの夜はなかったことになった。
 	char_jester (grin): 남은 건 아가씨랑 나뿐. 객석도 하나, 무대도 하나. 딱 좋다. #id:d3j020
 	@en All that's left is you and me. One seat, one stage. Perfect.
-	@ja 残ったのはお嬢さんとボクだけ。客席もひとつ、舞台もひとつ。ちょうどいい。
+	@ja 残ったのはお嬢さんと僕だけ。客席もひとつ、舞台もひとつ。ちょうどいい。
 - 돌려준다. 이건 당신이 울었던 기억이니까. #id:d3j021
 @en Give it back. This is the memory of you crying.
 @ja 返す。これはあなたが泣いた記憶だから。
@@ -429,9 +435,9 @@ if {affection_jester} >= 30:
 	char_jester (gentle): 있잖아, 아가씨. #id:d3j025
 	@en Hey, miss.
 	@ja ねえ、お嬢さん。
-	‘청소부’가 빠져 있었다. 수많은 직원 중 하나가 아니라, 그냥 나를 부르는 말이었다. #id:d3j026
-	@en The "cleaner" was gone. Not one employee among many. Just a word for me.
-	@ja 「お掃除の」が抜けていた。大勢の従業員のひとりじゃなく、ただ私を呼ぶ言葉だった。
+	농담도, 공연 대사도 아니었다. 무대 위의 광대가 아니라, 그 사람이 나를 부르는 목소리였다. #id:d3j026
+	@en Not a joke, not a line from the show. Not the clown on stage, but him, calling me.
+	@ja 冗談でも、舞台の台詞でもなかった。舞台の上の道化じゃなく、あの人が私を呼ぶ声だった。
 do GameState.advance_time(85)
 char_jester (grin): 다음 막은 아가씨를 위한 거야. 다른 방엔 가지 마. 오늘 밤 아가씨 자리는 여기뿐이니까. #id:d3j027
 @en The next act is for you. Don't go to any other room. Tonight, your seat is here and nowhere else.
@@ -459,6 +465,7 @@ char_jester (grin): 다음 막은 아가씨를 위한 거야. 다른 방엔 가�
 	char_jester (laugh): 그럼 5시 59분까지 앙코르! 아하하! #id:d3j033
 	@en Then encores till 5:59! Ahaha!
 	@ja じゃあ五時五十九分までアンコール！あはは！
+	do GameState.advance_time(70)
 leave char_jester [animation="fade out up" length="0.5"]
 jump stairs_home
 
@@ -590,6 +597,7 @@ char_arthur (tender): 부탁이 있습니다. 6시까지 그 자리에서 움직
 	char_arthur (grace): 5시 반. 정확한 박자로군요. 지키겠습니다. #id:d3a029
 	@en Five-thirty. A precise tempo. I'll keep to it.
 	@ja 五時半。正確な拍子ですね。守りましょう。
+	do GameState.advance_time(70)
 - 그림은 다음에요. 오늘은 청소하러 왔어요. #id:d3a030
 @en The drawing can wait. Tonight I came to clean.
 @ja 絵はまた今度。今日は掃除をしに来たので。
@@ -692,9 +700,9 @@ do Sound.bgm("clocktower", 1.5)
 char_owner: …보셨습니까. 저는 밤에만 존재합니다. 아침이 오면 사라지지요. 그래서 그날 이후로, 밤의 당신만 보아 왔습니다. #id:d3w023
 @en …So you've seen. I exist only at night. When morning comes, I vanish. And so, ever since that night, I have watched only the nighttime you.
 @ja ……ご覧になりましたか。私は夜にしか存在しません。朝が来れば消えるのです。ですからあの夜以来、夜のあなただけを見てまいりました。
-char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 열 살의 당신 하나였습니다. #id:d3w024
-@en In a hundred years, the only one who saw me and didn't run was you, at ten.
-@ja 百年のあいだ、私を見て逃げなかったのは、十歳のあなたひとりでした。
+char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 둘뿐이었습니다. 그중 한 사람이, 열 살의 당신이었지요. #id:d3w024
+@en In a hundred years, only two people saw me and didn't run. One of them was you, at ten.
+@ja 百年のあいだ、私を見て逃げなかった人は、二人だけでした。そのうちの一人が、十歳のあなたでした。
 얼룩을 어떻게 할까. #id:d3w025
 @en What to do with the stain?
 @ja 染みをどうしよう。
@@ -711,9 +719,9 @@ char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 열 살�
 	char_owner: …이제 유리 한 장 사이도 없군요. 당신과 저 사이에. #id:d3w028
 	@en …Now not even a pane of glass stands between us.
 	@ja ……これでガラス一枚の隔たりもなくなりましたね。あなたと私のあいだに。
-- 돌려준다. 이건 아저씨가 그날 밤부터 쭉 지켜봐 온 자국이니까. #id:d3w029
-@en Give it back. This is the mark of him watching over me ever since that night.
-@ja 返す。これはおじさんがあの夜からずっと見守ってきた跡だから。
+- 돌려준다. 이건 그날 밤부터 쭉 지켜봐 온 사람의 자국이니까. #id:d3w029
+@en Give it back. This is the mark of someone who's watched over me ever since that night.
+@ja 返す。これはあの夜からずっと見守ってきた人の跡だから。
 	set {night3.stain} = 2
 	set {true_flags.owner} += 1
 	set {affection_owner} += 4
@@ -728,13 +736,14 @@ char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 열 살�
 	char_owner: 지우지 않으시는군요. 보는 쪽의 흔적을. …보이는 쪽은 보통, 그것부터 지우고 싶어 하는데. #id:d3w032
 	@en You don't erase it. The mark of the one who watches. …The one being watched usually wants that gone first.
 	@ja 消さないのですね。見ていた側の痕跡を。……見られていた側は普通、まずそれを消したがるものですが。
-if {affection_owner} >= 30:
+if {affection_owner} >= 12:
 	char_owner: …나의 앨리스. #id:d3w033
 	@en …My Alice.
 	@ja ……私のアリス。
 	명찰의 이름이었다. 그런데 그 앞에 붙은 한 마디가, 명찰보다 무거웠다. #id:d3w034
 	@en It was the name on my nametag. But the one word in front of it weighed more than the nametag.
 	@ja 名札の名前だった。けれどその前についたひと言が、名札より重かった。
+do GameState.advance_time(140)
 char_owner: 부탁이 있습니다. 6시까지, 이 창 앞에서 등을 보이지 말아 주십시오. 오늘은 유리 너머가 아니라, 이쪽에서 보고 싶습니다. #id:d3w035
 @en I have a request. Until six, please don't turn your back to this window. Tonight I'd like to watch you from this side, not through the glass.
 @ja お願いがございます。六時まで、この窓の前で背を向けないでください。今夜はガラス越しではなく、こちら側から見ていたいのです。
@@ -746,6 +755,7 @@ char_owner: 부탁이 있습니다. 6시까지, 이 창 앞에서 등을 보이�
 	char_owner: 5시 반. 당신다운 시각입니다. …12년 동안, 당신은 늘 5시 반에 불을 껐지요. #id:d3w037
 	@en Five-thirty. A very you hour. …For twelve years, you always turned off your light at five-thirty.
 	@ja 五時半。あなたらしい時刻です。……十二年、あなたはいつも五時半に灯りを消していらした。
+	do GameState.advance_time(60)
 - …보는 건 괜찮아요. 오늘은 저도 볼게요. #id:d3w038
 @en …Watching is fine. Tonight I'll watch too.
 @ja ……見るのはかまいません。今夜は私も見ます。
@@ -831,9 +841,9 @@ do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
-char_manager (harpy_wings): 셋째 날도 무사 귀환. 장하다, 우리 알바생. #id:d3e001
-@en Safe and sound on day three, too. Well done, my part-timer.
-@ja 三日目も無事帰還。えらいぞ、うちのバイトちゃん。
+char_manager (harpy_wings): 계단보다 날개가 빠르거든. 셋째 날도 무사 귀환, 우리 알바생. #id:d3e001
+@en Wings beat stairs. Safe and sound on day three, too, my part-timer.
+@ja 階段より翼のほうが速いんでな。三日目も無事帰還だ、うちのバイトちゃん。
 char_manager (serious): …얼굴 보니 뭘 봤구나. 얼룩이지? #id:d3e002
 @en …I can tell from your face you saw something. A stain, right?
 @ja ……顔を見りゃわかる。何か見たな。染みだろ？
@@ -845,6 +855,7 @@ do ScreenFX.bell(6)
 여섯 번째 종. 원더랜드가 빠져나갔다. #id:d3e004
 @en The sixth bell. Wonderland drained away.
 @ja 六つ目の鐘。ワンダーランドが去っていった。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -870,6 +881,7 @@ do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아챘다. 이번엔 사장님의 손이 떨리고 있었다. #id:d3e012
 @en Talons snatched my wrist. This time, the boss's hand was shaking.
 @ja 鉤爪が手首をつかんだ。今度は、支配人の手が震えていた。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -882,6 +894,7 @@ label ending_dawn
 do GameState.advance_time(360)
 do Sound.amb("")
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종을, 그 사람의 방에서 들었다. #id:d3e020
 @en I heard the sixth bell in his room.
@@ -910,6 +923,7 @@ do GameState.record_ending("day3:ending_dawn")
 label morning
 leave --All-- [animation="fade out" length="0.6"]
 do Sound.amb("")
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차에서 앨리의 숙제를 생각했다. 하고 싶은 것. #id:d3m001

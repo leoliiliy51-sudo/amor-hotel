@@ -11,6 +11,7 @@ elif {debug_ending} == 3:
 	jump end_merry
 elif {debug_ending} == 4:
 	jump end_bad
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -23,11 +24,12 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7w005
 	set {reality_anchor} += 2
 	〈앨리〉 너 말이면 믿음. 사진에 안 찍히는 키 큰 아저씨가 있다고 해도 믿음. 이미 봤으니까. #id:d7w006
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
-char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7w007
+char_manager (lazy): 마지막 날이다. 오늘 치 시급은 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7w007
 char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7w008
 char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7w009
 - 사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요. #id:d7w010
@@ -37,7 +39,7 @@ char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을
 - 엄마한테 직접 사과해요. 저 말고. #id:d7w013
 	set {reality_anchor} += 2
 	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7w014
-- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7w015
+- (말없이 그의 코트 어깨에 붙은 검은 깃털 하나를 떼어 준다.) #id:d7w015
 	set {affection_owner} += 1
 	set {reality_anchor} += 1
 	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7w016
@@ -67,6 +69,7 @@ if {night6.climax} == 1:
 	회전문이 돌았다. 밖에서 안으로. 키 큰 신사가 문을 지나 로비로 들어왔다. 창도 거울도 아닌, 문으로. 한쪽 손에만 장갑을 끼고서. #id:d7w027
 	char_owner: …문으로 왔습니다. 생각보다 어렵더군요. 백 년 동안 한 번도 해 본 적이 없어서. #id:d7w028
 	char_owner: 장갑을 돌려받으러 왔습니다. 핑계입니다만. #id:d7w029
+	주머니에서 장갑을 꺼내 내밀었다. 그는 받아 들고도 끼지 않았다. 손바닥의 잉크 글씨만, 한참 내려다보았다. #id:d7w054
 else:
 	서재의 커튼은 모두 걷혀 있었다. 찢긴 채로. 그는 가장 오래된 창 앞에 등을 돌리고 서 있었다. 얼굴의 창들은, 전부 닫혀 있었다. #id:d7w030
 	char_owner: …오셨군요. 어제 그런 짓을 했는데도. #id:d7w031
@@ -121,13 +124,15 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
 do Sound.bgm("clocktower", 1.5)
-char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 머무르고 싶다는 마음이 그림이 되듯이, 그것이 저라는 것의 규칙입니다. #id:d7wt001
+char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 그것이 저라는 것의 규칙입니다. 머무르고 싶다는 마음이 그림이 되는 것처럼. #id:d7wt001
 ‘머무르고 싶다는 마음이 그림이 된다고 했잖아요. 그럼 머물러 달라는 마음은요? 저는 당신이 아침에도 있었으면 좋겠어요. 그 마음이 뭐가 되는지, 보러 가요.’ #id:d7wt002
 char_owner: ……. #id:d7wt003
 그가 서재의 창을 하나씩 열었다. 마지막 남은 검은 천까지 걷어 냈다. 호텔 전체의 창문이, 동시에 아침 쪽으로 돌아섰다. #id:d7wt004
 char_owner: 계약을 해지합니다. 호텔 아무르의 오너는 오늘부로 퇴근합니다. 그리고 이 호텔의 모든 앨리스께— 좋은 아침입니다. #id:d7wt005
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 직원용 복도의 초상화들이 하나씩 비어 갔다. 앞치마를 두른 여자들이, 액자 밖으로 걸어 나와 아침 쪽으로 사라졌다. #id:d7wt006
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -140,6 +145,7 @@ join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …오너가 아침에 서 있다. 그림자까지 달고. 내 평생 처음 보는 광경이다. #id:d7wt011
 char_manager (grin): 가세요. 둘 다. 지각하지 말고. …오너님한테 존댓말 하는 것도, 오늘이 마지막이네. #id:d7wt012
 leave char_manager [animation="fade out" length="0.5"]
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 휴대폰을 떨어뜨릴 뻔했다. #id:d7wt013
 char_ally: …그 키 큰 사람! 사진에 안 찍히던! …어? 지금은 찍히네? 그림자도 있고? #id:d7wt014
@@ -161,7 +167,9 @@ char_owner: 저는 밤이니까요. 이 호텔에 남겠습니다. …내일 뵙
 char_owner: 안녕히 가십시오, {mc_name} 님. 이번엔 정면에서 배웅하겠습니다. #id:d7wn005
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
 계단을 내려가는 동안, 창문마다 그의 모습이 비쳤다. 한 층 내려갈 때마다 하나씩, 창에서 그가 사라졌다. 마지막 창에서, 그는 정면으로 고개를 숙였다. #id:d7wn006
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

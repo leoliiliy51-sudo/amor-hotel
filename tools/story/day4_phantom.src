@@ -6,6 +6,7 @@
 do GameState.start_night()
 set {night4.stain} = 0
 set {night4.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -44,6 +45,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 ㅋㅋ 그건 맞음. 근데 진짜 좋은 곡이던데. #id:d4p010
 	@en 〈Ally〉 lol true. but it was honestly a good song.
 	@ja 〈アリー〉 wwそれはそう。でもほんとにいい曲だったよ。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -136,9 +138,9 @@ char_arthur (muse): 마지막 마디의 독창자가 필요합니다. 숨 쉬는
 	@en Then tonight I'll become a very rich man.
 	@ja では今夜、私は大金持ちになりますね。
 do GameState.advance_time(45)
-그가 건반을 눌렀다. 끝나지 않는 그 소절. 이번엔 오르간 혼자가 아니었다. 내 서툰 목소리가 그 위에 얹혔다. #id:d4p033
-@en He pressed the keys. That endless phrase. This time the organ wasn't alone. My clumsy voice rode on top of it.
-@ja 彼が鍵盤を押した。あの終わらない小節。今度はオルガンだけではなかった。私のぎこちない声が、その上に乗った。
+그가 건반을 눌렀다. 끝나지 않는 그 소절. 이번엔 오르간 혼자가 아니었다. 어느새 내 서툰 목소리가 그 위에 얹혀 있었다. #id:d4p033
+@en He pressed the keys. That endless phrase. This time the organ wasn't alone. Before I knew it, my clumsy voice was riding on top of it.
+@ja 彼が鍵盤を押した。あの終わらない小節。今度はオルガンだけではなかった。いつの間にか、私のぎこちない声がその上に乗っていた。
 마지막 음 직전. 그가 손을 멈췄다. 나도 따라 멈췄다. 홀 전체가 숨을 참았다. #id:d4p034
 @en Just before the last note, he stopped his hands. I stopped too. The whole hall held its breath.
 @ja 最後の音の直前。彼が手を止めた。私もつられて止まった。ホール全体が息を詰めた。
@@ -229,7 +231,7 @@ if {affection_arthur} >= 30:
 	분명히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
 	@en I heard it clearly. Tenderly, and like a key turning in a lock.
 	@ja はっきり聞こえた。優しく、そして鍵をかけるように。
-if {encroachment} >= 30:
+if {encroachment} >= 25:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
 	— 그 순간, 가면 너머의 목소리가 들렸다. 그의 입은 움직이지 않았다. #id:d4p059
@@ -327,6 +329,10 @@ char_arthur (melancholy): 6시 종이 울리면, 당신은 바깥으로 돌아�
 	그 말이 이상하게 달았다. 설탕을 너무 많이 넣은 홍차처럼. #id:d4p085
 	@en The words were strangely sweet. Like tea with too much sugar.
 	@ja その言葉は妙に甘かった。砂糖を入れすぎた紅茶のように。
+	그 단맛에 기대앉아 있는 사이, 촛불이 한 뼘씩 짧아졌다. 시계를 본 건 한참 뒤였다. #id:d4p091
+	@en While I sat leaning on that sweetness, the candles burned down a hand's width at a time. It was a long while before I looked at the clock.
+	@ja その甘さに寄りかかって座っているうちに、蝋燭はひと幅ずつ短くなっていった。時計を見たのは、ずいぶん経ってからだった。
+	do GameState.advance_time(100)
 - 형광등이요. 편의점 형광등. 엄청 밝아요. #id:d4p086
 @en Fluorescent lights. Convenience-store fluorescent lights. Very bright.
 @ja 蛍光灯です。コンビニの蛍光灯。すごく明るいんです。
@@ -399,6 +405,7 @@ do ScreenFX.bell(6)
 여섯 번째 종. 오르간 소리가 종소리 속으로 녹아 사라졌다. #id:d4e003
 @en The sixth bell. The organ's sound melted away into the ringing.
 @ja 六つ目の鐘。オルガンの音が、鐘の音の中に溶けて消えた。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -424,6 +431,7 @@ do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 마지막 음이 등 뒤에서 끊겼다. #id:d4e012
 @en The moment the talons caught my wrist, the last note broke off behind me.
 @ja 鉤爪が手首をつかんだ瞬間、最後の音が背後で途切れた。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -436,6 +444,7 @@ label ending_dawn
 do GameState.advance_time(360)
 do Sound.amb("")
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종을, 1열 A석에서 들었다. #id:d4e020
 @en I heard the sixth bell from Row 1, Seat A.
@@ -449,9 +458,9 @@ do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
-아침. 0번 연회장 로비에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
-@en Morning. A new painting hung in the lobby of Banquet Hall Zero. A woman seated in Row 1, Seat A. Its title: "Finished."
-@ja 朝。第零宴会場のロビーに、新しい絵が掛けられた。一列A席に座る女。題名は「完成」。
+아침. 직원용 복도 끝에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
+@en Morning. A new painting hung at the end of the staff corridor. A woman seated in Row 1, Seat A. Its title: "Finished."
+@ja 朝。従業員用廊下の突き当たりに、新しい絵が掛けられた。一列A席に座る女。題名は「完成」。
 〈앨리〉 아침 같이 먹기로 했잖아. 〈앨리〉 …야. #id:d4e023
 @en 〈Ally〉 we said we'd have breakfast together. 〈Ally〉 …hey.
 @ja 〈アリー〉 朝ごはん一緒に食べるって言ったじゃん。〈アリー〉 ……ねえ。
@@ -464,6 +473,7 @@ do GameState.record_ending("day4_phantom:ending_dawn")
 label morning
 leave --All-- [animation="fade out" length="0.6"]
 do Sound.amb("")
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차 창문에 비친 내 얼굴을, 오래 들여다봤다. 눈썹, 입꼬리, 콧날. 하나도 지워지지 않았다. #id:d4m001

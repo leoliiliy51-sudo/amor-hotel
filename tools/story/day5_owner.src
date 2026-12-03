@@ -5,15 +5,16 @@
 do GameState.start_night()
 set {night5.stain} = 0
 set {night5.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
 오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다. #id:d5w001
 @en Two in the afternoon. I took the tin box out from the very back of the drawer. This box is all I have of my mother.
 @ja 午後二時。引き出しのいちばん奥からブリキの箱を取り出した。母について私が持っているのは、この箱ひとつだけだ。
-안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5w002
-@en Inside, a single hairpin with a red ribbon. I was told she pinned it in my hair when I was three, before she left for her night shift. She didn't come back that day.
-@ja 中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に留めてくれたのだと聞いた。その日、母は帰ってこなかった。
+안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 자기 것과 똑같은 걸 하나 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5w002
+@en Inside, a single hairpin with a red ribbon. I was told that when I was three, before she left for her night shift, she pinned one just like her own in my hair. She didn't come back that day.
+@ja 中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に、自分のとおそろいのものを留めてくれたのだと聞いた。その日、母は帰ってこなかった。
 아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다. #id:d5w003
 @en My father said she ran away. I grew up neither believing nor disbelieving him.
 @ja 父は、母は逃げたのだと言った。私はその言葉を信じるでもなく、信じないでもなく育った。
@@ -47,6 +48,7 @@ do Sound.sfx("phone_buzz")
 〈나〉 상은 햄치즈로 줘. #id:d5w011
 @en 〈Me〉 make the prize ham and cheese.
 @ja 〈私〉 賞はハムチーズでお願い。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5w012
@@ -104,9 +106,9 @@ do ScreenFX.shake(5.0, 0.4)
 @en Boss. Why didn't you tell me until now?
 @ja 支配人。どうして今まで黙ってたんですか。
 	set {reality_anchor} += 3
-	char_manager (worried): 첫날 네 얼굴 보고 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5w027
-	@en I knew the first night I saw your face. That's exactly why I couldn't say it. …Cowardly of me.
-	@ja 初日にお前の顔を見てわかった。だから余計に言えなかった。……卑怯だったな。
+	char_manager (worried): 처음부터 닮았다고 생각했다. 계단에서 네 얼굴을 비췄을 때 확실히 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5w027
+	@en I thought you looked like her from the start. When the flashlight hit your face on the stairs, I knew for sure. That's exactly why I couldn't say it. …Cowardly of me.
+	@ja 最初から似てるとは思ってた。階段でお前の顔を照らしたとき、確信した。だから余計に言えなかった。……卑怯だったな。
 - (아무 말 없이 초상화 앞에 선다.) #id:d5w028
 @en (Stand before the portrait without a word.)
 @ja （何も言わずに肖像画の前に立つ。）
@@ -338,9 +340,13 @@ char_owner: 부탁이 있습니다. 6시가 가까워지면, 창문 앞에 서�
 	char_owner: …그런 말씀은, 밤에게 하시면 안 됩니다. 영원히 아침을 가두게 되니까요. #id:d5w087
 	@en …You mustn't say such things to the night. It will lock the morning away forever.
 	@ja ……そのようなことを、夜に言ってはいけません。永遠に朝を閉じ込めてしまいますから。
-- 그럼 프런트 불은 켜 두세요. 엄마처럼. #id:d5w088
-@en Then leave the front desk lamp on. Like my mother did.
-@ja じゃあフロントの灯りはつけておいてください。母みたいに。
+	그 말을 듣고도 나는 창가에 남았다. 그가 커튼을 쥐었다 놓기를 몇 번이나 되풀이하는 사이, 밤이 깊어졌다. #id:d5w100
+	@en Even after that, I stayed by the window. While he gripped the curtain and let it go again and again, the night grew late.
+	@ja その言葉を聞いても、私は窓辺に残った。彼がカーテンを握っては離すのを何度も繰り返すうちに、夜が更けていった。
+	do GameState.advance_time(175)
+- 그럼 프런트 불은 켜 두세요. 계단 끝에서 보이게. #id:d5w088
+@en Then leave the front desk lamp on. So I can see it from the bottom of the stairs.
+@ja じゃあフロントの灯りはつけておいてください。階段の下から見えるように。
 	set {affection_owner} += 4
 	set {reality_anchor} += 2
 	char_owner: …19년 만에, 그 불을 켜겠습니다. 당신이 계단을 다 내려갈 때까지. #id:d5w089
@@ -403,6 +409,7 @@ do ScreenFX.bell(6)
 여섯 번째 종. 프런트의 작은 등불만, 종소리 속에서 끝까지 꺼지지 않았다. #id:d5we003
 @en The sixth bell. Only the small lamp at the front desk stayed lit to the very end of the ringing.
 @ja 六つ目の鐘。フロントの小さな灯りだけが、鐘の音の中で最後まで消えなかった。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -428,6 +435,7 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 감쌌다. 계단참의 창문 속에서, 흰 장갑이 사장님의 날개를 아주 잠깐 밀어 주는 것이 보였다. #id:d5we012
 @en Talons closed around my wrist. In the landing window, I saw a white glove give the manager's wing a brief push.
 @ja 鉤爪が私の手首を包んだ。踊り場の窓の中で、白い手袋が支配人の翼をほんの一瞬、押してやるのが見えた。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -439,6 +447,7 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종에서, 그를 보았다. 돌아선 그의 얼굴이 처음으로 등불 아래로 내려왔다. 거기에는— #id:d5we020
 @en At the fifth bell, I saw him. His face, turned toward me, came down into the lamplight for the first time. And there—
@@ -481,6 +490,7 @@ else:
 	프런트의 등불은 꺼져 있었다. 아침에는 켜질 일이 없는 불이었다. #id:d5wm004
 	@en The front desk lamp was off. A lamp that never had reason to be lit in the morning.
 	@ja フロントの灯りは消えていた。朝には灯る理由のない灯りだった。
+[background arg="" fade="1.2" wait="true"]
 6시 59분. 벤치에 앉기 전에 핀을 머리에 단단히 꽂았다. 앨리가 그걸 보더니 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 나는 대답 대신, 앨리한테도 말했다. ‘좋은 아침.’ #id:d5wm005
 @en 6:59. Before sitting down on the bench, I pinned it firmly in my hair. Ally saw it and gave it a little tap. "Cute. It suits you." Instead of answering, I said it to Ally too. "Good morning."
 @ja 六時五十九分。ベンチに座る前に、ピンを髪にしっかり留めた。アリーがそれを見て、指でちょんとつついた。「かわいい。似合ってる」私は返事の代わりに、アリーにも言った。「おはよう」

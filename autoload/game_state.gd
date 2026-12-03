@@ -247,4 +247,7 @@ func has_seen_ending() -> bool:
 	var cfg := ConfigFile.new()
 	if cfg.load(GALLERY_CFG) != OK:
 		return false
-	return not PackedStringArray(cfg.get_value("endings", "seen", PackedStringArray())).is_empty()
+	for id in PackedStringArray(cfg.get_value("endings", "seen", PackedStringArray())):
+		if id.begins_with("day7_"):
+			return true  # only a finished route (a night-7 ending) unlocks the owner's key
+	return false

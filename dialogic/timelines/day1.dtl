@@ -4,6 +4,10 @@
 # Hub: pick a wing (each visit costs time). Heading back to the lobby is offered once
 # all three have been met (later nights assume she knows them all), or past 04:30.
 do GameState.reset_night()
+set {true_flags.rabbit} = 0
+set {true_flags.jester} = 0
+set {true_flags.phantom} = 0
+set {true_flags.owner} = 0
 set {night1.rabbit} = 0
 set {night1.jester} = 0
 set {night1.phantom} = 0
@@ -13,6 +17,9 @@ set {night1.rescued} = 0
 [wait time="0.8"]
 do Sound.bgm("reality", 2.0)
 막차 버스 창에 비친 얼굴은 오늘도 별 표정이 없었다. #id:d1o001
+if GameState.has_seen_ending():
+	창에 비친 내 얼굴 뒤, 맨 뒷좌석 유리에 흰 장갑 같은 것이 잠깐 비쳤다가 사라졌다. 막차에는 나 혼자였다. #id:d1o112
+	set {affection_owner} += 3
 do Sound.sfx("phone_buzz")
 휴대폰이 두 번 울렸다. 은행, 그리고 집주인. #id:d1o002
 〈은행〉 이번 달 상환 예정 금액은 412,000원입니다. #id:d1o003
@@ -30,6 +37,7 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 사기면 너네 편의점으로 복귀할게. 유통기한 관리는 자신 있음. #id:d1o012
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋㅋ 점장님한테 말해 둠. 꼭 살아서 와라. #id:d1o013
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 호텔 아무르. 간판의 R 자 하나에만 불이 들어오지 않았다. 로비는 바깥보다 반 박자 느리게 조용했다. #id:d1o014
@@ -201,7 +209,7 @@ char_rabbit (sweet): 앉으세요, 스위티. 홍차가 딱 좋을 때예요. �
 	do GameState.advance_time(5)
 	char_rabbit (surprised): 퇴근 후에요? #id:d1r014
 	char_rabbit (teasing): 후후. 그럼 6시 전에 꼭 들러야겠네요. 수당은 제가 각설탕으로 드릴게요. #id:d1r015
-do GameState.advance_time(20)
+do GameState.advance_time(60)
 벽난로 위에 엽서가 수십 장 꽂혀 있었다. 필체는 제각각인데, 끝 문장은 전부 같았다. 또 올게요. #id:d1r016
 char_rabbit (cold): 그건 치우지 마세요. #id:d1r017
 char_rabbit (sweet): 손님들이 두고 간 약속이에요. 다들 또 온다고 했거든요. 오시면 보여 드려야죠. #id:d1r018
@@ -261,7 +269,7 @@ char_jester (grin): 좋아, 오늘 목표 생겼다. 아가씨 웃기기. 성공
 	set {affection_jester} += 4
 	do GameState.advance_time(10)
 	char_jester (laugh): 동전 두 개! 그거면 나 밤새도 해! 아하하! #id:d1j013
-do GameState.advance_time(20)
+do GameState.advance_time(60)
 걸레질하는 동안 그는 저글링을 하고, 외발자전거를 타고, 칼 삼키는 흉내까지 냈다. 나는 걸레질을 했다. #id:d1j014
 char_jester (annoyed): 진짜 너무한다. 이 정도면 한 번은 웃어 줘야 하는 거 아냐? #id:d1j015
 char_jester (blank): …옛날엔 다들 웃었는데. 웃고, 박수 치고, 집에 갔지. 끝까지 남은 사람은 없었어. #id:d1j016
@@ -323,7 +331,7 @@ char_arthur (grace): 이곳의 작곡가입니다. 다들 팬텀이라 부르더
 	do GameState.advance_time(10)
 	char_arthur (surprised): 박수로…? #id:d1a012
 	char_arthur (grace): 과연. 그건 생각해 본 적이 없습니다. 박수를 쳐 줄 사람이 없었으니까요. #id:d1a013
-do GameState.advance_time(20)
+do GameState.advance_time(60)
 객석의 먼지를 털고 흩어진 악보를 주워 모았다. 마지막 장은 비어 있었다. #id:d1a014
 char_arthur (melancholy): 끝내지 않는 겁니다. 곡은 끝나는 순간 끝나니까요. #id:d1a015
 오르간이 또 마지막 음 앞에서 멈췄다. 홀 전체가 숨을 참은 채, 오지 않는 음을 기다렸다. #id:d1a101
@@ -352,7 +360,7 @@ label tower
 set {night1.tower} = 1
 set {night1.visits} += 1
 [background arg="res://assets/bg/bg_clocktower.webp" fade="1.2" wait="true"]
-do GameState.advance_time(15)
+do GameState.advance_time(40)
 do Sound.bgm("clocktower")
 do Sound.amb("ticking")
 수칙 5. 시계탑에는 올라가지 말 것. 그 문장이 떠오른 건 마지막 계단을 밟은 뒤였다. #id:d1t001
@@ -426,6 +434,7 @@ if {current_minute} >= 330:
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종이 울리자, 원더랜드가 썰물처럼 빠져나갔다. #id:d1e008
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (lazy) center [animation="fade in" length="0.5"]
@@ -450,6 +459,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 거대한 날개가 몸을 통째로 감쌌다. 바람 소리, 깃털 냄새, 그리고 아주 따뜻한 무언가. #id:d1e014
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]

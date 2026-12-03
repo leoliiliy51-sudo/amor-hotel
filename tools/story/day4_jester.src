@@ -7,6 +7,7 @@
 do GameState.start_night()
 set {night4.stain} = 0
 set {night4.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -42,6 +43,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 …갑자기 무섭다. 7시에 봐. 웃어 봐 꼭. #id:d4j009
 	@en 〈Ally〉 …suddenly scary. see you at 7. you better smile.
 	@ja 〈アリー〉 ……急に怖い。七時にね。絶対笑ってよ。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -79,9 +81,9 @@ char_manager (lazy): 그리고 수칙 2. 그 녀석한테는 특히 지켜라. �
 	@ja ……それがあいつには一番危ないんだ。笑わせられない客は、絶対に手放さないからな。
 leave char_manager [animation="fade out down" length="0.5"]
 do ScreenFX.bell(3)
-댕——. 네 번째 자정. 엘리베이터가 1층에서 멈추기도 전에, 문틈으로 손풍금 소리가 새어 들어왔다. #id:d4j019
-@en Dong——. The fourth midnight. Before the elevator had even stopped at the first floor, barrel-organ music was leaking in through the door.
-@ja ゴーン——。四度目の真夜中。エレベーターが一階に止まるより先に、扉の隙間から手回しオルガンの音が漏れてきた。
+댕——. 네 번째 자정. 카니발 홀 문 앞에 서기도 전에, 문틈으로 손풍금 소리가 새어 나왔다. #id:d4j019
+@en Dong——. The fourth midnight. Before I'd even reached the Carnival Hall doors, barrel-organ music was leaking through the gap.
+@ja ゴーン——。四度目の真夜中。カーニバルホールの扉の前に立つより先に、扉の隙間から手回しオルガンの音が漏れてきた。
 do ScreenFX.midnight_begin()
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
 do GameState.enter_wonderland()
@@ -221,7 +223,7 @@ if {affection_jester} >= 30:
 	아가씨도, 청소부도 아니었다. 다정한 말인데, 어쩐지 객석에 못 박히는 기분이 들었다. #id:d4j056
 	@en Not "miss," not "cleaner." It was a tender word, yet somehow it felt like being nailed to a seat.
 	@ja お嬢さんでも、掃除屋でもなかった。優しい言葉なのに、なぜか客席に釘付けにされるような気がした。
-if {encroachment} >= 30:
+if {encroachment} >= 25:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
 	— 그 순간, 손풍금 소리 사이로 목소리가 들렸다. 그의 입은 웃는 모양 그대로 움직이지 않았다. #id:d4j057
@@ -259,9 +261,9 @@ char_jester (grin): 부탁이 하나 있어. 아가씨 얼굴에 분장 좀 해 
 	set {reality_anchor} += 4
 	set {affection_jester} += 2
 	do GameState.advance_time(5)
-	char_jester (annoyed): …알아. 아가씨는 늘 그렇게 말하지. #id:d4j066
-	@en …I know. You always say that.
-	@ja ……知ってる。お嬢さんはいつもそう言う。
+	char_jester (annoyed): …알아. 아가씨는 그런 사람이지. #id:d4j066
+	@en …I know. That's just who you are.
+	@ja ……知ってる。お嬢さんはそういう人だよね。
 	char_jester (gentle): 그래서 좋은 거지만. 그 얼굴이 웃으면, 그건 진짜라는 거니까. #id:d4j067
 	@en Which is why I like it. If that face ever laughs, it'll be real.
 	@ja だから好きなんだけどね。その顔が笑ったら、それは本物ってことだから。
@@ -305,6 +307,10 @@ char_jester (blank): 6시 종이 울리면 아가씨는 바깥으로 가잖아. 
 	그 말이 이상하게 달았다. 솜사탕처럼, 입에 넣으면 사라지는 단맛. #id:d4j078
 	@en The words were strangely sweet. Like cotton candy—a sweetness that vanishes the moment it's in your mouth.
 	@ja その言葉は妙に甘かった。綿菓子みたいに、口に入れたら消えてしまう甘さ。
+	그 단맛에 기대앉아 있는 사이, 앙코르가 몇 번이나 이어졌다. 시계를 본 건 한참 뒤였다. #id:d4j100
+	@en While I sat leaning on that sweetness, encore followed encore. It was a long while before I looked at the clock.
+	@ja その甘さに寄りかかって座っているうちに、アンコールが何度も続いた。時計を見たのは、ずいぶん経ってからだった。
+	do GameState.advance_time(115)
 - 은행이요. 상환 독촉 문자가 제일 웃겨요. #id:d4j079
 @en The bank. Their repayment reminders are the funniest thing I know.
 @ja 銀行です。返済の督促メールがいちばん笑えます。
@@ -377,6 +383,7 @@ do ScreenFX.bell(6)
 여섯 번째 종. 등 뒤의 박수 소리가 종소리 속으로 잦아들었다. #id:d4je003
 @en The sixth bell. The applause behind me faded into the ringing.
 @ja 六つ目の鐘。背後の拍手が鐘の音の中へ消えていった。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -402,6 +409,7 @@ do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 박수 소리가 뚝 끊겼다. 여섯 번째 종이 울렸다. #id:d4je012
 @en The moment the talons caught my wrist, the applause cut off. The sixth bell rang.
 @ja 鉤爪が手首をつかんだ瞬間、拍手がぷつりと途切れた。六つ目の鐘が鳴った。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -413,6 +421,7 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종을, 객석의 단 하나뿐인 의자에서 들었다. 여섯 번째 종은 박수 소리에 묻혀 들리지 않았다. #id:d4je020
 @en I heard the fifth bell from the only chair in the house. The sixth was buried under applause and never reached me.

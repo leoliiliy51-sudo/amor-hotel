@@ -4,6 +4,7 @@
 do GameState.start_night()
 set {night6.climax} = 0
 set {night6.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -20,6 +21,7 @@ do Sound.sfx("phone_buzz")
 	set {reality_anchor} += 2
 	set {affection_owner} += 1
 	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6w007
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -70,7 +72,7 @@ do ScreenFX.glitch(0.5, 0.6)
 그가 등불 아래로 한 걸음 내려섰다. 얼굴이 보였다. 아니, 얼굴이 있어야 할 자리에, 작은 창문 수십 개가. 창마다 내가 비쳐 있었다. 열 살, 열일곱, 지금. 모두 그를 보고 있지 않았다. #id:d6w031
 char_owner: …보셨군요. 저는 이렇습니다. 얼굴이 없습니다. 당신을 비추는 창만 있지요. 당신이 사라지면, 저는 비출 것이 없는 빈 창입니다. #id:d6w032
 do GameState.advance_time(40)
-- 그 창 속의 저는, 아무도 당신을 안 보고 있어요. #id:d6w033
+- 그 창 속의 저는, 하나같이 당신을 안 보고 있어요. #id:d6w033
 	set {reality_anchor} += 4
 	char_owner: ……. #id:d6w034
 	char_owner: 그렇습니다. 12년 동안, 당신은 한 번도 이쪽을 보지 않으셨습니다. 그게 당연하지요. 저는 몰래 보았으니까. #id:d6w035
@@ -120,9 +122,11 @@ char_owner: …아침이 오면, 저는 사라집니다. 당신이 보는 앞에
 ‘열 살 때도 사라졌잖아요. 그래도 저는 내일도 오라고 했어요. 이번엔 사라지는 거, 끝까지 볼게요. 그리고 내일도 오라고 할게요.’ #id:d6wc003
 char_owner: ……. #id:d6wc004
 그는 커튼을 놓았다. 우리는 그네 대신 창가에 나란히 서서, 하늘 끝을 보았다. 아무 말 없이. 열 살의 그 밤처럼. #id:d6wc005
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 첫 햇빛이 창으로 들어왔다. 그의 발끝부터, 빛 속으로 투명해졌다. 장갑 낀 손만은, 마지막까지 내 손 안에 있었다. #id:d6wc006
 char_owner: …내일, 오겠습니다. 이번엔 창 너머가 아니라, 문으로. #id:d6wc007
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -131,7 +135,7 @@ label climax_stay
 do GameState.advance_time(10)
 큰 서랍 앞에 섰다. 안은 정말로 따뜻했다. 열 살의 장갑 냄새가 났다. 눈꺼풀이 무거워졌다. #id:d6wc010
 char_owner: 그렇습니다. 그곳입니다. 아무것도 잃지 않는 곳. #id:d6wc011
-if {reality_anchor} >= 15:
+if {reality_anchor} >= {encroachment}:
 	jump rescue
 jump ending_dawn
 
@@ -154,6 +158,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 찢긴 커튼 사이로 아침이 쏟아져 들어왔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 빛 속에서 그가 사라지는 것이 보였다. 이번엔 나를 보면서. #id:d6we012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1

@@ -10,6 +10,7 @@ set {night2.phantom} = 0
 set {night2.call} = 0
 set {night2.visits} = 0
 set {night2.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -28,6 +29,7 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 이상한 건 손님들이지 나는 아니야. #id:d2o010
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋ 그 말이 제일 수상함. #id:d2o011
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 밤 11시 40분. 프런트 맞은편 벽에, 어제는 미처 못 본 초상화가 걸려 있었다. #id:d2o012
@@ -133,6 +135,10 @@ char_owner: [i]호텔은, 오래 머무는 분을 사랑합니다.[/i] #id:d2c00
 	char_owner: [i]앨리스 님이 원하시는 만큼.[/i] #id:d2c011
 do Sound.sfx("phone_hangup")
 뚜. 전화가 끊겼다. 다이얼 옆 발신 표시 칸에는 객실 번호 대신 0이 하나 떠 있었다. #id:d2c012
+if GameState.has_seen_ending():
+	char_owner: [i]…오늘 밤은, 비가 그쳤군요.[/i] #id:d2c013
+	창밖은 처음부터 맑았다. 그런데 이상하게, 어딘가에서 그네가 삐걱이는 소리가 들린 것 같았다. #id:d2c014
+	set {affection_owner} += 3
 jump hub
 
 label dawn_warning
@@ -179,7 +185,7 @@ char_rabbit (teasing): 오늘은 마카롱도 구웠어요. 한 입만, 네? #id
 	do GameState.advance_time(5)
 	char_rabbit (cold): 포장… 들고 나가시겠다는 거네요. 이 방 밖으로. #id:d2r010
 	char_rabbit (sweet): 후후, 농담이에요. 리본도 달아 드릴게요. #id:d2r011
-do GameState.advance_time(20)
+do GameState.advance_time(70)
 엽서들을 하나씩 닦았다. 그는 내 손이 닿은 엽서를 한 장 한 장 원래 자리에 다시 꽂았다. #id:d2r012
 char_rabbit (worried): 다들 또 온다고 했어요. 그래서 저는 ‘또’라는 말이 제일 무서워요. #id:d2r013
 do Sound.sfx("watch_tick")
@@ -226,10 +232,10 @@ char_jester (laugh): 진짜 이름 맞히기 게임 하자! 하나, 세라. 둘,
 	set {encroachment} += 2
 	do GameState.advance_time(10)
 	char_jester (laugh): 진짜? 약속했다? 백 년이 걸려도 맞힌다! #id:d2j011
-do GameState.advance_time(20)
+do GameState.advance_time(70)
 char_jester (grin): 근데 아가씨, 이름은 아무한테나 알려 주면 안 되는 거 알지? 이름 아는 놈은 그 사람을 꽉 붙잡을 수 있거든~ #id:d2j012
 char_jester (laugh): 농담! 아하하. #id:d2j013
-진실은 농담처럼, 거짓은 진담처럼. 수칙서 여백의 글씨를 떠올리며 무대 바닥을 닦았다. #id:d2j014
+진담을 농담처럼 하는 사람이다. 수칙서 여백의 ‘농담~’을 떠올리며 무대 바닥을 닦았다. #id:d2j014
 그의 한쪽 뺨에 그려진 눈물 모양 분장이, 조명 아래서 번들거렸다. #id:d2j015
 char_jester (blank): 아, 이거? 그린 거야. 진짜 눈물은 옛날에 팔았어. 관객이랑 바꿨지. #id:d2j016
 char_jester (grin): …이것도 농담. 그러니까 아가씨 웃는 얼굴은 나만 볼 거야. 다른 놈들 앞에선 웃지 마. 응? #id:d2j017
@@ -273,7 +279,7 @@ char_arthur (grace): 어서 오십시오, 아가씨. 오늘은 리허설입니�
 	do GameState.advance_time(5)
 	char_arthur (surprised): 출연료…. #id:d2a009
 	char_arthur (grace): 지불할 수 있는 건 박수뿐입니다. 이 홀에 남은 재산이 그것뿐이라서요. #id:d2a010
-do GameState.advance_time(20)
+do GameState.advance_time(70)
 악보를 정리하다가 그의 가면 가장자리를 보았다. 가면 아래 뺨이 매끄러운 피부가 아니라, 연필 선처럼 보였다. 그리다 만 선. #id:d2a011
 char_arthur (melancholy): 곡을 끝내면, 저도 끝납니다. 그래서 끝내지 않습니다. #id:d2a012
 char_arthur (tender): 이 순간을 액자에 넣을 수 있다면, 영원히 리허설할 텐데요. 아가씨와. #id:d2a013
@@ -318,6 +324,7 @@ char_manager (sigh): …그 양반 말은 수칙서보다 반만 믿어. 아니,
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 원더랜드가 썰물처럼 빠져나갔다. #id:d2e006
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -338,6 +345,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 낚아챘다. 아프도록 꽉. 놓치지 않겠다는 듯이. #id:d2e012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -367,6 +375,7 @@ label morning
 leave --All-- [animation="fade out" length="0.6"]
 로비를 나서다가, 문을 보는 여인 앞을 지났다. 수칙 6. 걸음을 멈추지 말 것. #id:d2m001
 멈추지 않았다. 그런데 문을 나서는 내 등에, 그 시선이 닿는 것 같았다. #id:d2m002
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차에서 앨리에게 문자를 보냈다. #id:d2m003

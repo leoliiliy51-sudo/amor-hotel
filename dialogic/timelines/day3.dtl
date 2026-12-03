@@ -7,6 +7,7 @@ do GameState.start_night()
 set {night3.stain} = 0
 set {night3.rescued} = 0
 set {route} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -25,6 +26,7 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 오이 말고 햄치즈 먹는 거. #id:d3o010
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋㅋ 소원이 소박하네. 접수. #id:d3o011
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 문을 보는 여인 앞을 멈추지 않고 지났다. 수칙 6. 시선만 아주 잠깐 머물렀다. #id:d3o012
@@ -165,6 +167,8 @@ char_rabbit (teasing): 있잖아요. 오늘 6시 종, 제가 조금만 늦게 �
 	set {affection_rabbit} += 4
 	set {encroachment} += 2
 	char_rabbit (blush): 딱 1분. 약속이에요. 그 1분은 스위티만 위해 쓸게요. #id:d3r036
+	그 1분을 어디에 쓸지 고르는 동안, 그는 내 손목을 놓지 않았다. 벽난로의 장작이 몇 번이나 무너져 내렸다. #id:d3r037
+	do GameState.advance_time(70)
 leave char_rabbit [animation="fade out down" length="0.5"]
 do Sound.amb("")
 jump stairs_home
@@ -227,7 +231,7 @@ char_jester (grin): …봤어? 웃기지? 그게 내 마지막 눈물이야. 그
 	char_jester (gentle): 아가씨는 진짜 이상해. …고마워. 이건 농담 아니야. #id:d3j024
 if {affection_jester} >= 30:
 	char_jester (gentle): 있잖아, 아가씨. #id:d3j025
-	‘청소부’가 빠져 있었다. 수많은 직원 중 하나가 아니라, 그냥 나를 부르는 말이었다. #id:d3j026
+	농담도, 공연 대사도 아니었다. 무대 위의 광대가 아니라, 그 사람이 나를 부르는 목소리였다. #id:d3j026
 do GameState.advance_time(85)
 char_jester (grin): 다음 막은 아가씨를 위한 거야. 다른 방엔 가지 마. 오늘 밤 아가씨 자리는 여기뿐이니까. #id:d3j027
 - 오늘은 여기만 담당이에요. 걱정 마요. #id:d3j028
@@ -241,6 +245,7 @@ char_jester (grin): 다음 막은 아가씨를 위한 거야. 다른 방엔 가�
 	set {affection_jester} += 4
 	set {encroachment} += 2
 	char_jester (laugh): 그럼 5시 59분까지 앙코르! 아하하! #id:d3j033
+	do GameState.advance_time(70)
 leave char_jester [animation="fade out up" length="0.5"]
 jump stairs_home
 
@@ -308,6 +313,7 @@ char_arthur (tender): 부탁이 있습니다. 6시까지 그 자리에서 움직
 	set {affection_arthur} += 3
 	set {reality_anchor} += 2
 	char_arthur (grace): 5시 반. 정확한 박자로군요. 지키겠습니다. #id:d3a029
+	do GameState.advance_time(70)
 - 그림은 다음에요. 오늘은 청소하러 왔어요. #id:d3a030
 	set {reality_anchor} += 4
 	char_arthur (despair): …그렇군요. 미완성은 제 전문이니, 기다리지요. #id:d3a031
@@ -356,7 +362,7 @@ do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
 do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
 do Sound.bgm("clocktower", 1.5)
 char_owner: …보셨습니까. 저는 밤에만 존재합니다. 아침이 오면 사라지지요. 그래서 그날 이후로, 밤의 당신만 보아 왔습니다. #id:d3w023
-char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 열 살의 당신 하나였습니다. #id:d3w024
+char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 둘뿐이었습니다. 그중 한 사람이, 열 살의 당신이었지요. #id:d3w024
 얼룩을 어떻게 할까. #id:d3w025
 - 지운다. #id:d3w026
 	set {night3.stain} = 1
@@ -365,7 +371,7 @@ char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 열 살�
 	do GameState.advance_time(10)
 	손바닥 자국이 걸레에 지워졌다. 창 너머 놀이터가 선명해졌다. 막을 것 하나 없이, 아주 가까이. #id:d3w027
 	char_owner: …이제 유리 한 장 사이도 없군요. 당신과 저 사이에. #id:d3w028
-- 돌려준다. 이건 아저씨가 그날 밤부터 쭉 지켜봐 온 자국이니까. #id:d3w029
+- 돌려준다. 이건 그날 밤부터 쭉 지켜봐 온 사람의 자국이니까. #id:d3w029
 	set {night3.stain} = 2
 	set {true_flags.owner} += 1
 	set {affection_owner} += 4
@@ -374,14 +380,16 @@ char_owner: 백 년 동안 저를 보고 도망치지 않은 사람은, 열 살�
 	걸레를 거두고, 그 큰 손바닥 자국 옆에 내 손바닥을 대 보았다. 절반 크기였다. 열 살 때는 더 작았겠지. #id:d3w030
 	char_owner: ……. #id:d3w031
 	char_owner: 지우지 않으시는군요. 보는 쪽의 흔적을. …보이는 쪽은 보통, 그것부터 지우고 싶어 하는데. #id:d3w032
-if {affection_owner} >= 30:
+if {affection_owner} >= 12:
 	char_owner: …나의 앨리스. #id:d3w033
 	명찰의 이름이었다. 그런데 그 앞에 붙은 한 마디가, 명찰보다 무거웠다. #id:d3w034
+do GameState.advance_time(140)
 char_owner: 부탁이 있습니다. 6시까지, 이 창 앞에서 등을 보이지 말아 주십시오. 오늘은 유리 너머가 아니라, 이쪽에서 보고 싶습니다. #id:d3w035
 - 5시 반까지만요. 그다음엔 가야 해요. #id:d3w036
 	set {reality_anchor} += 4
 	set {affection_owner} += 2
 	char_owner: 5시 반. 당신다운 시각입니다. …12년 동안, 당신은 늘 5시 반에 불을 껐지요. #id:d3w037
+	do GameState.advance_time(60)
 - …보는 건 괜찮아요. 오늘은 저도 볼게요. #id:d3w038
 	set {affection_owner} += 5
 	set {encroachment} += 3
@@ -439,12 +447,13 @@ do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (harpy_wings) center [animation="fade in up" length="0.7"]
 do Sound.sfx("wings")
-char_manager (harpy_wings): 셋째 날도 무사 귀환. 장하다, 우리 알바생. #id:d3e001
+char_manager (harpy_wings): 계단보다 날개가 빠르거든. 셋째 날도 무사 귀환, 우리 알바생. #id:d3e001
 char_manager (serious): …얼굴 보니 뭘 봤구나. 얼룩이지? #id:d3e002
 char_manager (sigh): 그 녀석들한테도 과거는 있어. 그걸 본 다음부터가 진짜 위험한 거다. 마음이 가니까. #id:d3e003
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 원더랜드가 빠져나갔다. #id:d3e004
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -464,6 +473,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아챘다. 이번엔 사장님의 손이 떨리고 있었다. #id:d3e012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -474,6 +484,7 @@ label ending_dawn
 do GameState.advance_time(360)
 do Sound.amb("")
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종을, 그 사람의 방에서 들었다. #id:d3e020
 do Sound.sfx("glitch")
@@ -492,6 +503,7 @@ do GameState.record_ending("day3:ending_dawn")
 label morning
 leave --All-- [animation="fade out" length="0.6"]
 do Sound.amb("")
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차에서 앨리의 숙제를 생각했다. 하고 싶은 것. #id:d3m001

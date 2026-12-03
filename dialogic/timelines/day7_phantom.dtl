@@ -11,10 +11,11 @@ elif {debug_ending} == 3:
 	jump end_merry
 elif {debug_ending} == 4:
 	jump end_bad
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
-오후 다섯 시. 일곱 번째 날. 거울 속 내 얼굴은 선 하나 흐리지 않았다. 일주일 만에 처음으로, 끝까지 흥얼거리지 못한 소절이 머리에서 조용했다. #id:d7p001
+오후 다섯 시. 일곱 번째 날. 거울 속 내 얼굴은 선 하나 흐리지 않았다. 일주일 만에 처음으로, 끝까지 흥얼거리지 못한 소절이 머릿속에서 조용했다. #id:d7p001
 do Sound.sfx("phone_buzz")
 〈은행〉 상환이 확인되었습니다. 감사합니다. #id:d7p002
 〈앨리〉 마지막 날 화이팅. 7시. 샌드위치 세 개. 하나는 오이. 〈앨리〉 끝나면 너 거기서 있었던 일 다 말해 줘야 됨. 약속. #id:d7p003
@@ -23,11 +24,12 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 …믿을 수 있을지 모르겠지만. #id:d7p005
 	set {reality_anchor} += 2
 	〈앨리〉 너 말이면 믿음. 유령이 노래 가르쳐 줬다고 해도 믿음. #id:d7p006
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
-char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7p007
+char_manager (lazy): 마지막 날이다. 오늘 치 시급은 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7p007
 char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7p008
 char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을 빼앗아서. #id:d7p009
 - 사장님은 이번 주 내내 제 손을 놓지 않았잖아요. 깃털까지 주고. 그걸로 됐어요. #id:d7p010
@@ -37,7 +39,7 @@ char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을
 - 엄마한테 직접 사과해요. 저 말고. #id:d7p013
 	set {reality_anchor} += 2
 	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7p014
-- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7p015
+- (말없이 그의 코트 어깨에 붙은 검은 깃털 하나를 떼어 준다.) #id:d7p015
 	set {affection_arthur} += 1
 	set {reality_anchor} += 1
 	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7p016
@@ -99,9 +101,10 @@ char_arthur (tender): 우리 애가 크면, 끝을 무서워하지 않는 사람
 	set {encroachment} += 3
 	char_arthur (despair): 제가 손을 떼어 냈으니까요. 그분은 끝까지 쳐 주려고 했습니다. 끝을 두려워한 건, 제 쪽이었습니다. #id:d7p047
 do GameState.advance_time(60)
+그 뒤로 우리는 말없이 그 소절을 몇 번이고 되풀이했다. 마지막 음 직전까지. 촛불이 한 뼘씩 짧아졌다. #id:d7p054
+do GameState.advance_time(210)
 char_arthur (melancholy): 나의 뮤즈. 이제 거의 6시입니다. 이번엔 제가 여쭙겠습니다. 평생, 아무에게도 묻지 못한 것을. #id:d7p048
 char_arthur (melancholy): 곡이 끝나면, 당신은 어디에 계시겠습니까. #id:d7p049
-do GameState.advance_time(210)
 do Sound.sfx("heartbeat")
 5시 50분. 마지막 선택. #id:d7p050
 - 아서. 같이 끝내요. 그리고 같이 나가요. 앙코르는 내일 하고. | [if {true_flags.phantom} >= 3 and {affection_arthur} >= 40] [else="hide"] #id:d7p051
@@ -132,10 +135,12 @@ char_arthur (tender): …앙코르. 끝난 곡에만 오는 것. #id:d7pt003
 char_arthur (grace): 계약 해지입니다. 전속 작곡가 아서 그레이, 오늘 공연을 끝으로 이 홀을 떠납니다. #id:d7pt005
 우리는 오르간 의자에 나란히 앉았다. 쉼표 다음 마디를 그가 쓰고, 마지막 음은 비워 두었다. 내 목소리를 위해. #id:d7pt006
 그 소절이 흘렀다. 첫날부터 끝나지 않던 그 소절. 마지막 음 직전. 그는 이번엔 손을 멈추지 않았다. 나는 엄마의 자장가 끝 음으로, 그 자리를 채웠다. 반음 낮게. #id:d7pt007
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 곡이 끝났다. 동시에, 여섯 번째 종이 울렸다. 홀 전체가 숨을 내쉬었다. #id:d7pt008
 가면이 그의 얼굴에서 저절로 떨어졌다. 지워졌던 선들이, 끝난 음표처럼 하나씩 제자리로 돌아와 있었다. 눈썹. 입꼬리. 코의 그림자. 웃고 있었다. #id:d7pt009
 leave char_arthur [animation="fade out" length="0.5"]
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -145,11 +150,13 @@ join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …끝났다. 그 녀석 곡이. 내 평생 처음 듣는다, 끝까지. #id:d7pt012
 char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7pt013
 leave char_manager [animation="fade out" length="0.5"]
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 6시 59분. 편의점 형광등 아래. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7pt014
 낡은 연미복. 가면은 없었다. 처음 보는 형광등 빛에 눈을 가늘게 뜬, 아주 평범하게 잘생긴 얼굴. #id:d7pt015
 char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #id:d7pt016
 ‘약속한 거, 전부 말해 줄게. 길어. 노래로 해도 돼?’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7pt017
+join char_arthur (surprised) center [animation="fade in" length="0.5"]
 char_arthur (surprised): 형광등은… 정말 밝군요. 촛불보다. #id:d7pt018
 char_arthur (tender): 오늘 밤에도 앙코르를 청해도 되겠습니까, {mc_name}. 이 빛 아래서. #id:d7pt019
 — TRUE END · 앙코르는 내일 #id:d7pt020
@@ -168,8 +175,10 @@ char_arthur (tender): 저는 작곡가이니까요. 이 홀에 남겠습니다. 
 char_arthur (grace): 안녕히, 나의 뮤즈. 계단을 오를 때는 뒤를 돌아보지 마십시오. #id:d7pn005
 leave char_arthur [animation="fade out" length="0.5"]
 [background arg="res://assets/bg/bg_secret_corridor.webp" fade="0.8" wait="true"]
-계단을 오르는 동안, 등 뒤에서 그 소절이 흘렀다. 마지막 음 직전. 그리고— 처음으로, 마지막 음이 울렸다. 돌아보지 않았다. #id:d7pn006
+계단을 오르는 동안, 등 뒤에서 그 소절이 흘렀다. 마지막 음 직전. 그리고— 마지막 계단을 밟는 순간, 처음으로 마지막 음이 울렸다. 돌아보지 않았다. #id:d7pn006
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -215,6 +224,7 @@ leave --All-- [animation="fade out" length="0.4"]
 do GameState.leave_wonderland()
 로비. 문을 보는 여인의 옆에, 초상화가 하나 더 걸렸다. 빨간 리본 핀을 꽂은 젊은 앨리스. 노래하는 입 모양으로 멈춰 있다. #id:d7pb004
 다음 주, 새 앨리스가 출근했다. 지하 0번 연회장의 작곡가는 그녀에게 정중하게 인사했다. #id:d7pb005
+join char_arthur (grace) center [animation="fade in" length="0.5"]
 char_arthur (grace): 이곳의 작곡가입니다. 다들 팬텀이라 부르더군요. 가면 탓이겠지요. #id:d7pb006
 그 소절은 다시, 마지막 음 직전에서 멈추기 시작했다. #id:d7pb007
 — BAD END · 완성 #id:d7pb008

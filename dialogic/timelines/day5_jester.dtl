@@ -5,11 +5,12 @@
 do GameState.start_night()
 set {night5.stain} = 0
 set {night5.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
 오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다. #id:d5j001
-안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5j002
+안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 자기 것과 똑같은 걸 하나 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5j002
 아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다. #id:d5j003
 - 오늘은 핀을 꽂고 나간다. #id:d5j004
 	set {reality_anchor} += 2
@@ -25,6 +26,7 @@ do Sound.bgm("reality", 2.0)
 do Sound.sfx("phone_buzz")
 〈앨리〉 내일 7시 맞지? 이번 주 아침 연속 출석이다 너. 상 줘야 됨. #id:d5j010
 〈나〉 상은 햄치즈로 줘. #id:d5j011
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5j012
@@ -52,7 +54,7 @@ do ScreenFX.shake(5.0, 0.4)
 	목소리가 내 것 같지 않았다. 그림은 대답하지 않았다. 문만 보고 있었다. 7시 전에 돌아가야 하는 사람처럼. #id:d5j025
 - 사장님. 왜 지금까지 말 안 했어요. #id:d5j026
 	set {reality_anchor} += 3
-	char_manager (worried): 첫날 네 얼굴 보고 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5j027
+	char_manager (worried): 처음부터 닮았다고 생각했다. 계단에서 네 얼굴을 비췄을 때 확실히 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5j027
 - (아무 말 없이 초상화 앞에 선다.) #id:d5j028
 	set {encroachment} += 2
 	수칙 6. 로비의 초상화 앞에서 걸음을 멈추지 말 것. 나는 멈췄다. 오너가 왜 그 수칙을 하필 둘째 날 만들었는지, 이제 알 것 같았다. #id:d5j029
@@ -60,7 +62,7 @@ char_manager (serious): 그 녀석한테 가지 말라고 하고 싶다만, 넌 
 char_manager (worried): 하나만. 6시 종이 울릴 때, 절대로 계단에 있지 마라. #id:d5j031
 leave char_manager [animation="fade out down" length="0.5"]
 do ScreenFX.bell(3)
-댕——. 다섯 번째 자정. 엘리베이터 문이 열리자, 손풍금 소리 대신 고요가 쏟아졌다. #id:d5j032
+댕——. 다섯 번째 자정. 카니발 홀 문을 열자, 손풍금 소리 대신 고요가 쏟아졌다. #id:d5j032
 do ScreenFX.midnight_begin()
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
 do GameState.enter_wonderland()
@@ -96,6 +98,7 @@ do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
 걸레가 닿는 순간, 19년 전 새벽 다섯 시 오십팔 분. 카니발 홀은 만석이었다. 오너가 초대한 새벽 연회. 무대 위에서 그는 불붙은 곤봉 일곱 개를 던지고 있었다. #id:d5j049
 주머니 속 카드가 뜨거워졌다. 누군가 길을 잃었다는 신호. 비상계단 쪽이었다. #id:d5j050
 객석이 웃고 있었다. 수백 명이. 그는 곤봉을 계속 던졌다. 광대는 공연 중에 무대를 내려가지 않는다. 그게 그가 판 눈물값이었다. #id:d5j051
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종이 울리고, 박수가 쏟아지고, 인사를 하고 나서야 그는 계단으로 뛰었다. 6시 1분. 계단에는 날개를 접은 사장님이 무릎을 꿇고 있었다. 바닥에, 그을린 조커 카드 한 장. #id:d5j052
 do ScreenFX.flash(Color({fx.black}), 0.6, 0.8)
@@ -139,7 +142,7 @@ char_jester (gentle): 그 사람 얘기, 더 해 줄까? 그땐 아가씨가 너
 	char_jester (surprised): 반대야. 그 사람이 내 이름을 맞히겠다고 했어. 백 번 틀렸지. 나도 모르는 이름을 어떻게 맞혀. 아하하. #id:d5j073
 	char_jester (gentle): 그러니까 이건 대물림이네. 이름 맞히기. 이번엔 내가 질 차례인가. #id:d5j074
 if {affection_jester} >= 30:
-	char_jester (gentle): …내 관객. 아니, 오늘은 그렇게 안 부를래. 그 사람 딸이 아니라, 아가씨로. 이름은 아직 모르지만. #id:d5j075
+	char_jester (gentle): …내 관객. 아니, 오늘은 그렇게 안 부를래. 관객도, 그 사람 딸도 아니고, 그냥 아가씨로. 이름은 아직 모르지만. #id:d5j075
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -155,6 +158,8 @@ char_jester (blank): 이번엔 공연 안 해. 아가씨가 길 잃을 일 자�
 	set {encroachment} += 4
 	do GameState.advance_time(15)
 	그는 내 손목을 잡고 의자에 앉혔다. 그리고 손을 놓지 않았다. 박수를 칠 수 없게. #id:d5j082
+	맨 앞자리에서 공연을 보는 사이, 막간이 몇 번이나 지나갔다. 그는 끝내 손을 놓지 않았다. #id:d5j100
+	do GameState.advance_time(160)
 - 6시 전에 올라갈게요. 카드는 안 던질 거예요. #id:d5j083
 	set {reality_anchor} += 5
 	set {affection_jester} += 2
@@ -211,6 +216,7 @@ char_manager (worried): 그날 아침, 그 광대는 6시 1분에 왔다. 나는
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 아래층의 박수 소리가, 종소리 속에서 조용히 멎었다. #id:d5je003
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -230,6 +236,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 감쌌다. 그 너머 계단 아래에서, 분장이 반쯤 지워진 얼굴이 숨을 헐떡이며 뛰어 올라오고 있었다. 6시 전에. 이번엔. #id:d5je012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -239,6 +246,7 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종에서, 카드를 던졌다. 카드는 불꽃처럼 타올랐다. 나는 기다렸다. 아래층에서 박수 소리가 들렸다. #id:d5je020
 do Sound.sfx("glitch")
@@ -262,6 +270,8 @@ if {night5.stain} == 2:
 	그림 속 입가가, 아주 조금 웃는 모양으로 보였다. 기분 탓일 것이다. 그래도 나도 따라서, 아주 조금. #id:d5jm002
 else:
 	그림 속 여자는 여전히 문만 보고 있었다. 웃지도, 울지도 않고. #id:d5jm003
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="" fade="1.2" wait="true"]
 6시 59분. 벤치에 앉기 전에 핀을 머리에 단단히 꽂았다. 앨리가 그걸 보더니 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 그 말에, 코끝이 간질간질했다. #id:d5jm004
 — 다섯째 밤, 끝. #id:d5jm005
 jump day6_jester/

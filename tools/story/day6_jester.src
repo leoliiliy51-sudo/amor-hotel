@@ -4,6 +4,7 @@
 do GameState.start_night()
 set {night6.climax} = 0
 set {night6.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -34,6 +35,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6j007
 	@en 〈Ally〉 one's cucumber. people have to grow.
 	@ja 〈アリー〉 ひとつはきゅうり。人は成長しなきゃ。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -71,9 +73,9 @@ char_manager (worried): 이거 가져가. 내 깃털이다. 무슨 일이 있으
 	@ja 一枚で枕なんか作ろうとするな。無事に帰ってきて、もっとくれって言え。
 leave char_manager [animation="fade out down" length="0.5"]
 do ScreenFX.bell(3)
-댕——. 여섯 번째 자정. 카니발 홀의 문에, 크레용 대신 검은 잉크로 적혀 있었다. ‘마지막 공연. 퇴장 불가.’ #id:d6j017
-@en Dong——. The sixth midnight. On the door of the Carnival Hall, written not in crayon but in black ink: "Final performance. No exit."
-@ja ゴーン——。六度目の真夜中。カーニバルホールの扉に、クレヨンではなく黒いインクで書かれていた。「最終公演。退場不可」
+댕——. 여섯 번째 자정. 엘리베이터 문이 열리자, 카니발 홀의 문에 크레용 대신 검은 잉크로 적힌 글씨가 보였다. ‘마지막 공연. 퇴장 불가.’ #id:d6j017
+@en Dong——. The sixth midnight. When the elevator doors opened, I saw words on the door of the Carnival Hall, written not in crayon but in black ink: "Final performance. No exit."
+@ja ゴーン——。六度目の真夜中。エレベーターの扉が開くと、カーニバルホールの扉に、クレヨンではなく黒いインクで書かれた文字が見えた。「最終公演。退場不可」
 do ScreenFX.midnight_begin()
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
 do GameState.enter_wonderland()
@@ -228,9 +230,9 @@ do GameState.advance_time(10)
 그가 굳었다. 종이를 쥔 손이 공중에서 멈췄다. #id:d6jc002
 @en He froze. The hand holding the paper stopped in midair.
 @ja 彼が固まった。紙を握った手が宙で止まった。
-‘제 이름이에요. 수칙 2번은 어겼지만, 붙잡으라고 주는 거 아니에요. 내일도 부르라고 주는 거예요. 맞히기 게임은, 제가 져 줄게요.’ #id:d6jc003
+‘제 이름이에요. 수칙 2번은 어기는 거지만, 붙잡으라고 주는 거 아니에요. 내일도 부르라고 주는 거예요. 맞히기 게임은, 제가 져 줄게요.’ #id:d6jc003
 @en "That's my name. I'm breaking Rule 2, but I'm not giving it to you so you can hold on to me. I'm giving it so you can call it again tomorrow. The name game—I'll let you win."
-@ja 「私の名前です。規則二は破りましたけど、引き留めるためにあげるんじゃありません。明日も呼ぶためにあげるんです。名前当ては、私の負けでいいです」
+@ja 「私の名前です。規則二は破ることになりますけど、引き留めるためにあげるんじゃありません。明日も呼ぶためにあげるんです。名前当ては、私の負けでいいです」
 char_jester (mad_smile): 아니, 그럼 안 돼. 내가 맞혀야 돼. 내가 불러야 묶이는 건데, 아가씨가 먼저 말해 버리면— #id:d6jc004
 @en No, that's not how it works. I have to guess it. It only binds if I call it—if you say it first—
 @ja だめ、それじゃだめなんだ。僕が当てなきゃ。僕が呼ばないと縛れないのに、お嬢さんが先に言っちゃったら——
@@ -240,6 +242,7 @@ char_jester (blank): ……. #id:d6jc005
 그의 손에서 오너의 종이가 미끄러져 떨어졌다. 받은 이름은, 빼앗은 이름처럼 사람을 묶지 못했다. #id:d6jc006
 @en The owner's paper slipped from his hand and fell. A name that was given couldn't bind someone the way a stolen name could.
 @ja 彼の手からオーナーの紙が滑り落ちた。もらった名前は、奪った名前のようには人を縛れなかった。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 의자에 감긴 리본이 저절로 풀렸다. #id:d6jc007
 @en The sixth bell. The ribbons wound around the chair came untied on their own.
@@ -247,6 +250,7 @@ do ScreenFX.bell(6)
 char_jester (gentle): …{mc_name}. 내일 봐. 안 오면, 이번엔 공연이고 뭐고 내가 찾으러 갈 거야. 무대를 비우고서라도. #id:d6jc008
 @en …{mc_name}. See you tomorrow. If you don't come, this time I'll come looking for you, show or no show. Even if I have to leave the stage empty.
 @ja ……{mc_name}。また明日。来なかったら、今度は公演なんか放って僕が探しに行くから。舞台を空けてでも。
+leave --All-- [animation="fade out" length="0.6"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -259,7 +263,7 @@ do GameState.advance_time(10)
 char_jester (mad_smile): 그렇지. 그거야. 아무 데도 안 가도 돼, 아가씨. #id:d6jc011
 @en That's it. That's right. You don't have to go anywhere, miss.
 @ja そうそう。それでいい。どこにも行かなくていいよ、お嬢さん。
-if {reality_anchor} >= 15:
+if {reality_anchor} >= {encroachment}:
 	jump rescue
 jump ending_dawn
 
@@ -292,6 +296,7 @@ do GameState.unlock_cg("cg_02")
 날개가 의자에 감긴 리본을 끊었다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 접힌 종이는 끝내 읽히지 않았다. #id:d6je012
 @en A wing sheared through the ribbons on the chair. The sixth bell. Talons snatched my wrist. The folded paper was never read.
 @ja 翼が椅子のリボンを断ち切った。六つ目の鐘。鉤爪が私の手首をさらった。折りたたまれた紙は、とうとう読まれなかった。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1
@@ -336,9 +341,9 @@ if {night6.climax} == 1:
 	@en On the back of the joker card in my pocket, new crayon writing: "Answer: {mc_name}. Miss told me. I lost. But it feels like I won."
 	@ja ポケットのジョーカーの裏に、新しいクレヨンの字が書かれていた。「正解：{mc_name}。お嬢さんが教えてくれた。僕の負け。でも勝った気がする」
 else:
-	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 리본에 쓸린 자국도. 두 가지가 동시에 나를 붙잡은 흔적. #id:d6jm003
-	@en Red talon marks remained on my wrist. And on top of them, the chafe of ribbons. Two things had held on to me at the same time.
-	@ja 手首に鉤爪の跡が赤く残っていた。その上に、リボンで擦れた跡も。ふたつのものが同時に私をつかんでいた痕。
+	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 하얀 분장이 묻은 손가락 자국도. 두 사람이 동시에 나를 붙잡은 흔적. #id:d6jm003
+	@en Red talon marks remained on my wrist. And on top of them, finger marks smudged with white greasepaint. Two people had held on to me at the same time.
+	@ja 手首に鉤爪の跡が赤く残っていた。その上に、白いドーランのついた指の跡も。ふたりが同時に私をつかんでいた痕。
 〈앨리〉 내일 7시. 마지막 날. 파티. 잊지 마라. 〈나〉 안 잊어. #id:d6jm004
 @en 〈Ally〉 tomorrow 7. last day. party. don't forget. 〈Me〉 I won't.
 @ja 〈アリー〉 明日七時。最終日。パーティー。忘れないでよ。 〈私〉 忘れない。

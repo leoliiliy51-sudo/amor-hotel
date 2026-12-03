@@ -7,6 +7,7 @@
 do GameState.start_night()
 set {night4.stain} = 0
 set {night4.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -45,6 +46,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 …갑자기 왜 감동 주냐. 늦으면 죽는다. #id:d4r010
 	@en 〈Ally〉 …why are you being sweet all of a sudden. be late and you're dead.
 	@ja 〈アリー〉 ……急に泣かせにこないで。遅れたら殺す。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -241,7 +243,7 @@ if {affection_rabbit} >= 30:
 	또렷하게 들렸다. 다정하게, 그리고 태엽을 감듯이 천천히. #id:d4r060
 	@en I heard it clearly. Sweetly, and slowly, like winding a spring.
 	@ja はっきり聞こえた。優しく、そしてゼンマイを巻くようにゆっくりと。
-if {encroachment} >= 30:
+if {encroachment} >= 25:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
 	— 그 순간, 초침 소리 사이로 목소리가 들렸다. 그의 입은 웃는 모양 그대로 움직이지 않았다. #id:d4r061
@@ -337,6 +339,10 @@ char_rabbit (worried): 6시 종이 울리면, 스위티는 바깥으로 가요. 
 	그 말이 이상하게 달았다. 각설탕을 세 개나 넣은 홍차처럼. #id:d4r086
 	@en The words were strangely sweet. Like tea with three sugar cubes in it.
 	@ja その言葉は妙に甘かった。角砂糖を三つも入れた紅茶みたいに。
+	그 단맛에 기대앉아 있는 사이, 찻주전자를 두 번 더 데웠다. 시계를 본 건 한참 뒤였다. #id:d4r100
+	@en While I sat leaning on that sweetness, the teapot was warmed twice more. It was a long while before I looked at the clock.
+	@ja その甘さに寄りかかって座っているうちに、ティーポットを二度温め直した。時計を見たのは、ずいぶん経ってからだった。
+	do GameState.advance_time(100)
 - 편의점 샌드위치요. 오이 빼고, 햄치즈로. #id:d4r087
 @en Convenience-store sandwiches. Ham and cheese, hold the cucumber.
 @ja コンビニのサンドイッチ。きゅうり抜きの、ハムチーズ。
@@ -410,6 +416,7 @@ do ScreenFX.bell(6)
 여섯 번째 종. 정확히 1분 늦게, 그러나 분명히 울렸다. #id:d4re003
 @en The sixth bell. Exactly a minute late, but it rang all the same.
 @ja 六つ目の鐘。きっかり一分遅れて、それでも確かに鳴った。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -435,6 +442,7 @@ do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 머리 위에서 여섯 번째 종이 뒤늦게 울렸다. #id:d4re012
 @en The moment the talons caught my wrist, the sixth bell finally rang overhead, late.
 @ja 鉤爪が手首をつかんだ瞬間、頭上で六つ目の鐘が遅れて鳴った。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -447,6 +455,7 @@ label ending_dawn
 do GameState.advance_time(360)
 do Sound.amb("ticking")
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종을, 시계탑의 찻상 앞에서 들었다. 여섯 번째 종은 울리지 않았다. #id:d4re020
 @en I heard the fifth bell at the tea table in the clock tower. The sixth never rang.
@@ -476,6 +485,7 @@ do GameState.record_ending("day4_rabbit:ending_dawn")
 label morning
 leave --All-- [animation="fade out" length="0.6"]
 do Sound.amb("")
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차에서 손목시계를 휴대폰 시계에 맞췄다. 용두를 누르는데, 손끝에 각설탕 가루가 묻어 있었다. #id:d4rm001

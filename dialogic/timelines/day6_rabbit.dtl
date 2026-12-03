@@ -5,6 +5,7 @@
 do GameState.start_night()
 set {night6.climax} = 0
 set {night6.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -21,6 +22,7 @@ do Sound.sfx("phone_buzz")
 	set {reality_anchor} += 2
 	set {affection_rabbit} += 1
 	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6r007
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -40,7 +42,7 @@ char_manager (worried): 이거 가져가. 내 깃털이다. 무슨 일이 있으
 	char_manager (lazy): 하나로 베개 만들 생각 말고, 무사히 돌아와서 더 달라고 해. #id:d6r016
 leave char_manager [animation="fade out down" length="0.5"]
 do ScreenFX.bell(3)
-댕——. 여섯 번째 자정. 엘리베이터 숫자판의 바늘이, 시계탑을 지나 계속 올라갔다. #id:d6r017
+댕——. 여섯 번째 자정. 엘리베이터 숫자판의 바늘이, 시계탑에 멈춘 채 가늘게 떨고 있었다. #id:d6r017
 do ScreenFX.midnight_begin()
 [background arg="res://assets/bg/bg_clocktower.webp" fade="0.0"]
 do GameState.enter_wonderland()
@@ -122,10 +124,14 @@ char_rabbit (yandere): 놔요. 치면, 허니가 가요. 치면— #id:d6rc002
 ‘가요. 그리고 내일 와요. 같은 시간에. 이번엔 정말로 오는 사람이에요, 저는.’ #id:d6rc003
 char_rabbit (worried): ……. #id:d6rc004
 그가 내 손 위에 자기 손을 겹쳤다. 장갑 너머로 떨림이 전해졌다. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 댕——. 여섯 번. 1분 늦게. 멈춰 있던 톱니바퀴가 일제히 숨을 몰아쉬었다. #id:d6rc006
 do Sound.amb("ticking")
+로비가 아닌 곳에서 여섯 번째 종을 들었다. 그런데 발끝은 차가워지지 않았다. 함께 종 줄을 쥔 손이, 아직 따뜻했다. #id:d6rc008
 char_rabbit (worried): …내일 와요. 같은 시간에. 오지 않으면, 이번엔 제가 찾으러 갈 거예요. 탑을 비우고서라도. #id:d6rc007
+leave char_rabbit [animation="fade out" length="0.5"]
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -134,7 +140,7 @@ label climax_stay
 do GameState.advance_time(10)
 홍차를 한 모금 마셨다. 각설탕 세 개. 엄마가 마시던 단맛. 눈꺼풀이 무거워졌다. #id:d6rc010
 char_rabbit (yandere): 그래요. 그거예요. 아무 데도 안 가도 돼요, 허니. #id:d6rc011
-if {reality_anchor} >= 15:
+if {reality_anchor} >= {encroachment}:
 	jump rescue
 jump ending_dawn
 
@@ -157,6 +163,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 사장님은 잘린 줄 대신 종 자체를 날개로 후려쳤다. 찢어지는 듯한 종소리. 여섯 번째. 발톱이 내 손목을 낚아챘다. #id:d6re012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1
@@ -183,6 +190,7 @@ do GameState.record_ending("day6_rabbit:ending_dawn")
 label morning
 leave --All-- [animation="fade out" length="0.6"]
 do Sound.amb("")
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차 창밖으로 해가 떴다. 손목시계의 초침이 다시 움직이고 있었다. 째깍, 째깍. #id:d6rm001

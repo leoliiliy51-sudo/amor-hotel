@@ -7,6 +7,7 @@
 do GameState.start_night()
 set {night4.stain} = 0
 set {night4.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -25,6 +26,7 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 그 사진 지우지 말고 보내 줘. #id:d4w009
 	set {reality_anchor} += 4
 	사진이 왔다. 편의점 앞의 나. 내 뒤의 유리문에만, 아주 희미하게, 흰 장갑 낀 손 하나가 비쳐 있었다. 내 어깨 바로 위에서 멈춘. #id:d4w010
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -110,7 +112,7 @@ char_owner: 그 편지는 아무에게도 부치지 않으셨지요. 그래서 �
 if {affection_owner} >= 30:
 	char_owner: …나의 앨리스. #id:d4w056
 	이번엔 확실히 들었다. 다정하게, 그리고 서랍을 닫듯이. #id:d4w057
-if {encroachment} >= 30:
+if {encroachment} >= 25:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
 	— 그 순간, 서랍장 전체에서 목소리가 울렸다. 그는 움직이지 않았다. #id:d4w058
@@ -140,7 +142,7 @@ char_owner: 대신, 이 호텔에 머무르십시오. 바깥의 아침은 당신
 	char_owner: …0퍼센트입니다. 대신 원금 상환은, 영원히 불가능하지요. 당신은 정말, 무서워해야 할 때 계산을 하시는군요. #id:d4w071
 do GameState.advance_time(35)
 char_owner: 하나만 여쭈어도 되겠습니까. 12년 동안 묻고 싶었던 것입니다. #id:d4w072
-char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 아침의 당신은, 어떤 얼굴입니까. #id:d4w073
+char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 오늘 오후처럼 낮의 유리에 비쳐 들어가 보아도, 빛이 너무 밝아서. 아침의 당신은, 어떤 얼굴입니까. #id:d4w073
 - 졸린 얼굴이요. 그리고 7시에 친구 만나면, 조금 웃어요. #id:d4w074
 	set {reality_anchor} += 4
 	char_owner: 웃으십니까. 아침에. …밤의 당신은, 12년 동안 거의 웃지 않으셨습니다. #id:d4w075
@@ -149,7 +151,9 @@ char_owner: 6시가 지나면, 저는 당신을 볼 수 없습니다. 아침의 
 	set {affection_owner} += 4
 	set {encroachment} += 3
 	char_owner: …그렇다면, 아침은 필요 없겠군요. 밤만으로 충분하지 않겠습니까. #id:d4w078
-	그 말이 이상하게 달았다. 끝나지 않는 밤처럼. #id:d4w079
+	끝나지 않는 밤처럼, 그 말은 오래 녹지 않고 혀끝에 남았다. #id:d4w079
+	그 말에 기대앉아 있는 사이, 서재의 등불이 몇 번이나 심지를 태웠다. 시계를 본 건 한참 뒤였다. #id:d4w100
+	do GameState.advance_time(115)
 - 궁금하면 사진 보내 드릴까요? #id:d4w080
 	set {affection_owner} += 3
 	set {reality_anchor} += 2
@@ -199,6 +203,7 @@ char_manager (serious): 그 사람이 서랍을 보여 줬으면, 하나만 지�
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 로비의 모든 창문에서, 키 큰 그림자가 동시에 사라졌다. #id:d4we003
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -218,6 +223,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 낚아채는 순간, 흰 장갑은 유리 속으로 천천히 물러났다. 잡지 않았다. 잡을 수 있었는데도. #id:d4we012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -227,6 +233,7 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종을, 창문 앞에서 들었다. 유리 속의 그가 손을 내밀었다. 나는 그 손을 잡았다. 열 살 때처럼. #id:d4we020
 do Sound.sfx("glitch")

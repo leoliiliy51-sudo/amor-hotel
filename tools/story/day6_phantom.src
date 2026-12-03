@@ -4,6 +4,7 @@
 do GameState.start_night()
 set {night6.climax} = 0
 set {night6.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -34,6 +35,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6p007
 	@en 〈Ally〉 one's cucumber. people have to grow.
 	@ja 〈アリー〉 ひとつはきゅうり。人は成長しなきゃ。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -238,6 +240,7 @@ char_arthur (despair): ……. #id:d6pc005
 그는 쉼표를 오래 내려다보았다. 그리고 장갑 낀 손으로, 그 기호를 지우지 않고 가만히 덮었다. 첫날 그 악보에 쉼표를 그려 넣던 손으로. #id:d6pc006
 @en He looked down at the rest for a long time. Then, with his gloved hand, he covered the mark gently instead of erasing it. With the same hand that had drawn a rest into that score on the first night.
 @ja 彼は休符を長いあいだ見下ろしていた。そして手袋をはめた手で、その記号を消さずにそっと覆った。初日にあの楽譜へ休符を書き入れた、その手で。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 오르간은 울리지 않았다. 쉼표의 자리였으니까. #id:d6pc007
 @en The sixth bell. The organ stayed silent. It was the rest's turn.
@@ -245,6 +248,7 @@ do ScreenFX.bell(6)
 char_arthur (tender): …내일 오십시오. 오지 않으시면, 이번엔 제가 이 홀을 나가 찾으러 가겠습니다. 계단을 올라서라도. #id:d6pc008
 @en …Come tomorrow. If you don't, this time I'll leave this hall and come looking for you. Even if I have to climb the stairs.
 @ja ……明日いらしてください。いらっしゃらなければ、今度は私がこのホールを出て探しに行きます。階段を上ってでも。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -257,7 +261,7 @@ do GameState.advance_time(10)
 char_arthur (obsessed): 그렇습니다. 그 자리입니다. 움직이지 마십시오. 그 각도, 그 숨. 영원히. #id:d6pc011
 @en Yes. That seat. Don't move. That angle, that breath. Forever.
 @ja そうです。その席です。動かないで。その角度、その息。永遠に。
-if {reality_anchor} >= 15:
+if {reality_anchor} >= {encroachment}:
 	jump rescue
 jump ending_dawn
 
@@ -287,9 +291,10 @@ char_manager (harpy_wings): 아서! 펜 내려놔! 그 사람 때처럼 또 붙�
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
-날개가 악보대를 쓸어 넘어뜨렸다. 이름이 적힌 악보가 촛불 위로 날아갔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. #id:d6pe012
-@en A wing swept the music stand over. The score with my name on it flew into the candles. The sixth bell. Talons snatched my wrist.
-@ja 翼が譜面台を薙ぎ倒した。名前の書かれた楽譜が蝋燭の上へ舞った。六つ目の鐘。鉤爪が私の手首をさらった。
+날개가 악보대를 쓸어 넘어뜨렸다. 이름이 적힌 악보가 촛불 위로 날아갔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 장갑 낀 손가락이 같은 손목을 마지막까지 놓지 않았다. #id:d6pe012
+@en A wing swept the music stand over. The score with my name on it flew into the candles. The sixth bell. Talons snatched my wrist. Gloved fingers held that same wrist until the very last moment.
+@ja 翼が譜面台を薙ぎ倒した。名前の書かれた楽譜が蝋燭の上へ舞った。六つ目の鐘。鉤爪が私の手首をさらった。手袋をはめた指が、同じ手首を最後まで離さなかった。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1
@@ -308,7 +313,7 @@ do ScreenFX.glitch(1.0, 1.4)
 @ja ペン先が五線紙に触れた。最後の音。曲が終わった。私は一列A席で拍手をしようとしたが、手が動かなかった。
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
-[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+[background arg="res://assets/bg/bg_opera_hall.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
 객석 뒤편의 빈 캔버스에 그림이 채워졌다. 1열 A석에 앉은 여자. 빨간 리본. 제목은 내 이름이었다. #id:d6pe021
 @en The blank canvas at the back of the house was filled in. A woman seated in Row 1, Seat A. A red ribbon. The title was my name.

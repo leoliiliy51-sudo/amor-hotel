@@ -5,15 +5,16 @@
 do GameState.start_night()
 set {night5.stain} = 0
 set {night5.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
 오후 두 시. 서랍 맨 안쪽에서 양철 상자를 꺼냈다. 엄마에 대해 내가 가진 건 이 상자 하나뿐이다. #id:d5j001
 @en Two in the afternoon. I took the tin box out from the very back of the drawer. This box is all I have of my mother.
 @ja 午後二時。引き出しのいちばん奥からブリキの箱を取り出した。母について私が持っているのは、この箱ひとつだけだ。
-안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5j002
-@en Inside, a single hairpin with a red ribbon. I was told she pinned it in my hair when I was three, before she left for her night shift. She didn't come back that day.
-@ja 中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に留めてくれたのだと聞いた。その日、母は帰ってこなかった。
+안에는 빨간 리본이 달린 머리핀 하나. 세 살 때, 엄마가 야간 일을 나가기 전에 자기 것과 똑같은 걸 하나 꽂아 주었다고 했다. 그날 엄마는 돌아오지 않았다. #id:d5j002
+@en Inside, a single hairpin with a red ribbon. I was told that when I was three, before she left for her night shift, she pinned one just like her own in my hair. She didn't come back that day.
+@ja 中には赤いリボンのついたヘアピンがひとつ。三歳のとき、母が夜勤に出る前に、自分のとおそろいのものを留めてくれたのだと聞いた。その日、母は帰ってこなかった。
 아버지는 엄마가 도망갔다고 했다. 나는 그 말을 믿지도, 안 믿지도 않은 채 컸다. #id:d5j003
 @en My father said she ran away. I grew up neither believing nor disbelieving him.
 @ja 父は、母は逃げたのだと言った。私はその言葉を信じるでもなく、信じないでもなく育った。
@@ -47,6 +48,7 @@ do Sound.sfx("phone_buzz")
 〈나〉 상은 햄치즈로 줘. #id:d5j011
 @en 〈Me〉 make the prize ham and cheese.
 @ja 〈私〉 賞はハムチーズでお願い。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 밤 11시 40분. 문을 보는 여인 앞을 지나려는데, 등 뒤에서 무언가 떨어지는 소리가 났다. #id:d5j012
@@ -104,9 +106,9 @@ do ScreenFX.shake(5.0, 0.4)
 @en Boss. Why didn't you tell me until now?
 @ja 支配人。どうして今まで黙ってたんですか。
 	set {reality_anchor} += 3
-	char_manager (worried): 첫날 네 얼굴 보고 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5j027
-	@en I knew the first night I saw your face. That's exactly why I couldn't say it. …Cowardly of me.
-	@ja 初日にお前の顔を見てわかった。だから余計に言えなかった。……卑怯だったな。
+	char_manager (worried): 처음부터 닮았다고 생각했다. 계단에서 네 얼굴을 비췄을 때 확실히 알았다. 그래서 더 말 못 했다. …비겁했지. #id:d5j027
+	@en I thought you looked like her from the start. When the flashlight hit your face on the stairs, I knew for sure. That's exactly why I couldn't say it. …Cowardly of me.
+	@ja 最初から似てるとは思ってた。階段でお前の顔を照らしたとき、確信した。だから余計に言えなかった。……卑怯だったな。
 - (아무 말 없이 초상화 앞에 선다.) #id:d5j028
 @en (Stand before the portrait without a word.)
 @ja （何も言わずに肖像画の前に立つ。）
@@ -122,9 +124,9 @@ char_manager (worried): 하나만. 6시 종이 울릴 때, 절대로 계단에 �
 @ja ひとつだけ。六時の鐘が鳴るとき、絶対に階段にいるな。
 leave char_manager [animation="fade out down" length="0.5"]
 do ScreenFX.bell(3)
-댕——. 다섯 번째 자정. 엘리베이터 문이 열리자, 손풍금 소리 대신 고요가 쏟아졌다. #id:d5j032
-@en Dong——. The fifth midnight. When the elevator doors opened, silence poured in instead of barrel-organ music.
-@ja ゴーン——。五度目の真夜中。エレベーターの扉が開くと、手回しオルガンの音の代わりに静けさがなだれ込んできた。
+댕——. 다섯 번째 자정. 카니발 홀 문을 열자, 손풍금 소리 대신 고요가 쏟아졌다. #id:d5j032
+@en Dong——. The fifth midnight. When I opened the Carnival Hall doors, silence poured out instead of barrel-organ music.
+@ja ゴーン——。五度目の真夜中。カーニバルホールの扉を開けると、手回しオルガンの音の代わりに静けさがあふれ出てきた。
 do ScreenFX.midnight_begin()
 [background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.0"]
 do GameState.enter_wonderland()
@@ -198,6 +200,7 @@ do ScreenFX.flash(Color({fx.dawn}), 0.7, 1.0)
 객석이 웃고 있었다. 수백 명이. 그는 곤봉을 계속 던졌다. 광대는 공연 중에 무대를 내려가지 않는다. 그게 그가 판 눈물값이었다. #id:d5j051
 @en The audience was laughing. Hundreds of them. He kept throwing the clubs. A clown doesn't leave the stage mid-show. That was what his tears had bought.
 @ja 客席が笑っていた。何百人も。彼はクラブを投げ続けた。道化は公演中に舞台を降りない。それが、彼が売った涙の値段だった。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종이 울리고, 박수가 쏟아지고, 인사를 하고 나서야 그는 계단으로 뛰었다. 6시 1분. 계단에는 날개를 접은 사장님이 무릎을 꿇고 있었다. 바닥에, 그을린 조커 카드 한 장. #id:d5j052
 @en Only after the sixth bell, after the applause poured down, after his bow, did he run for the stairs. 6:01. On the stairs, the manager knelt with his wings folded. On the floor, one scorched joker card.
@@ -287,9 +290,9 @@ char_jester (gentle): 그 사람 얘기, 더 해 줄까? 그땐 아가씨가 너
 	@en So it runs in the family. The name game. Maybe it's my turn to lose.
 	@ja じゃあこれは親子二代だね。名前当て。今度は僕が負ける番かな。
 if {affection_jester} >= 30:
-	char_jester (gentle): …내 관객. 아니, 오늘은 그렇게 안 부를래. 그 사람 딸이 아니라, 아가씨로. 이름은 아직 모르지만. #id:d5j075
-	@en …My audience. No—not tonight. Not as her daughter. As you, miss. Even if I don't know your name yet.
-	@ja ……僕のお客さん。いや、今日はそう呼ばない。あの人の娘じゃなくて、お嬢さんとして。名前はまだ知らないけど。
+	char_jester (gentle): …내 관객. 아니, 오늘은 그렇게 안 부를래. 관객도, 그 사람 딸도 아니고, 그냥 아가씨로. 이름은 아직 모르지만. #id:d5j075
+	@en …My audience. No—not tonight. Not my audience, not her daughter. Just you, miss. Even if I don't know your name yet.
+	@ja ……僕のお客さん。いや、今日はそう呼ばない。お客さんでも、あの人の娘でもなくて、ただのお嬢さんとして。名前はまだ知らないけど。
 if {encroachment} >= 30:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
@@ -319,6 +322,10 @@ char_jester (blank): 이번엔 공연 안 해. 아가씨가 길 잃을 일 자�
 	그는 내 손목을 잡고 의자에 앉혔다. 그리고 손을 놓지 않았다. 박수를 칠 수 없게. #id:d5j082
 	@en He took my wrist and sat me in the chair. Then he didn't let go of my hand. So I couldn't applaud.
 	@ja 彼は私の手首をつかんで椅子に座らせた。そして手を離さなかった。拍手ができないように。
+	맨 앞자리에서 공연을 보는 사이, 막간이 몇 번이나 지나갔다. 그는 끝내 손을 놓지 않았다. #id:d5j100
+	@en While I watched from the front row, intermission after intermission went by. He never let go of my hand.
+	@ja いちばん前の席で公演を見ているうちに、幕間が何度も過ぎていった。彼は最後まで手を離さなかった。
+	do GameState.advance_time(160)
 - 6시 전에 올라갈게요. 카드는 안 던질 거예요. #id:d5j083
 @en I'll head up before six. I won't need to throw the card.
 @ja 六時前に上ります。カードは投げずに済むように。
@@ -401,6 +408,7 @@ do ScreenFX.bell(6)
 여섯 번째 종. 아래층의 박수 소리가, 종소리 속에서 조용히 멎었다. #id:d5je003
 @en The sixth bell. The applause from downstairs went quiet inside the ringing.
 @ja 六つ目の鐘。下の階の拍手が、鐘の音の中で静かにやんだ。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -426,6 +434,7 @@ do GameState.unlock_cg("cg_02")
 발톱이 내 손목을 감쌌다. 그 너머 계단 아래에서, 분장이 반쯤 지워진 얼굴이 숨을 헐떡이며 뛰어 올라오고 있었다. 6시 전에. 이번엔. #id:d5je012
 @en Talons closed around my wrist. Beyond them, down the stairs, a face with half its makeup rubbed off was running up, gasping for breath. Before six. This time.
 @ja 鉤爪が私の手首を包んだ。その向こう、階段の下から、メイクが半分落ちた顔が息を切らして駆け上がってきていた。六時前に。今度は。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -437,6 +446,7 @@ jump morning
 label ending_dawn
 do GameState.advance_time(360)
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(5)
 다섯 번째 종에서, 카드를 던졌다. 카드는 불꽃처럼 타올랐다. 나는 기다렸다. 아래층에서 박수 소리가 들렸다. #id:d5je020
 @en At the fifth bell, I threw the card. It flared up like a flame. I waited. From downstairs came the sound of applause.
@@ -476,6 +486,8 @@ else:
 	그림 속 여자는 여전히 문만 보고 있었다. 웃지도, 울지도 않고. #id:d5jm003
 	@en The woman in the painting was still only watching the door. Neither laughing nor crying.
 	@ja 絵の中の女は、相変わらず扉だけを見ていた。笑いも泣きもせずに。
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="" fade="1.2" wait="true"]
 6시 59분. 벤치에 앉기 전에 핀을 머리에 단단히 꽂았다. 앨리가 그걸 보더니 톡 건드렸다. ‘이쁘다. 너한테 잘 어울려.’ 그 말에, 코끝이 간질간질했다. #id:d5jm004
 @en 6:59. Before sitting down on the bench, I pinned it firmly in my hair. Ally saw it and gave it a little tap. "Cute. It suits you." At that, the tip of my nose tickled.
 @ja 六時五十九分。ベンチに座る前に、ピンを髪にしっかり留めた。アリーがそれを見て、指でちょんとつついた。「かわいい。似合ってる」その言葉に、鼻の先がむずむずした。

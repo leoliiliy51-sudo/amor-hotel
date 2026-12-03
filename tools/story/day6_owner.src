@@ -4,6 +4,7 @@
 do GameState.start_night()
 set {night6.climax} = 0
 set {night6.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -34,6 +35,7 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6w007
 	@en 〈Ally〉 one's cucumber. people have to grow.
 	@ja 〈アリー〉 ひとつはきゅうり。人は成長しなきゃ。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -134,9 +136,9 @@ char_owner: …보셨군요. 저는 이렇습니다. 얼굴이 없습니다. 당
 @en …So you've seen. This is what I am. I have no face. Only windows that reflect you. If you disappear, I'm an empty window with nothing to show.
 @ja ……ご覧になりましたね。私はこうなのです。顔がない。あなたを映す窓があるだけです。あなたが消えれば、私は何も映さない空っぽの窓になる。
 do GameState.advance_time(40)
-- 그 창 속의 저는, 아무도 당신을 안 보고 있어요. #id:d6w033
-@en None of the me in those windows is looking at you.
-@ja その窓の中の私は、誰もあなたを見てないです。
+- 그 창 속의 저는, 하나같이 당신을 안 보고 있어요. #id:d6w033
+@en Not one of the me's in those windows is looking at you.
+@ja その窓の中の私は、ひとりもあなたを見ていません。
 	set {reality_anchor} += 4
 	char_owner: ……. #id:d6w034
 	@en ……
@@ -232,6 +234,7 @@ char_owner: ……. #id:d6wc004
 그는 커튼을 놓았다. 우리는 그네 대신 창가에 나란히 서서, 하늘 끝을 보았다. 아무 말 없이. 열 살의 그 밤처럼. #id:d6wc005
 @en He let go of the curtain. Instead of on swings, we stood side by side at the window and watched the edge of the sky. Without a word. Like that night when I was ten.
 @ja 彼はカーテンを離した。私たちはブランコの代わりに窓辺に並んで立ち、空の端を見ていた。何も言わずに。十歳のあの夜のように。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 첫 햇빛이 창으로 들어왔다. 그의 발끝부터, 빛 속으로 투명해졌다. 장갑 낀 손만은, 마지막까지 내 손 안에 있었다. #id:d6wc006
 @en The sixth bell. The first sunlight came in through the window. From his toes up, he turned transparent in the light. Only his gloved hand stayed in mine until the very last.
@@ -239,6 +242,7 @@ do ScreenFX.bell(6)
 char_owner: …내일, 오겠습니다. 이번엔 창 너머가 아니라, 문으로. #id:d6wc007
 @en …I'll come tomorrow. Not through a window this time. Through the door.
 @ja ……明日、参ります。今度は窓越しではなく、扉から。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -251,7 +255,7 @@ do GameState.advance_time(10)
 char_owner: 그렇습니다. 그곳입니다. 아무것도 잃지 않는 곳. #id:d6wc011
 @en Yes. That's the place. Where nothing is ever lost.
 @ja そうです。そこです。何も失われない場所。
-if {reality_anchor} >= 15:
+if {reality_anchor} >= {encroachment}:
 	jump rescue
 jump ending_dawn
 
@@ -284,6 +288,7 @@ do GameState.unlock_cg("cg_02")
 찢긴 커튼 사이로 아침이 쏟아져 들어왔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 빛 속에서 그가 사라지는 것이 보였다. 이번엔 나를 보면서. #id:d6we012
 @en Morning poured in through the torn curtains. The sixth bell. Talons snatched my wrist. In the light, I saw him vanish. Looking at me, this time.
 @ja 裂けたカーテンのあいだから朝がなだれ込んできた。六つ目の鐘。鉤爪が私の手首をさらった。光の中で彼が消えていくのが見えた。今度は、私を見ながら。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1

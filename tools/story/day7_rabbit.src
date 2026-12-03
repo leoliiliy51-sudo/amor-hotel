@@ -15,6 +15,7 @@ elif {debug_ending} == 3:
 	jump end_merry
 elif {debug_ending} == 4:
 	jump end_bad
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -39,13 +40,14 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 너 말이면 믿음. 토끼가 홍차 줬다고 해도 믿음. #id:d7r006
 	@en 〈Ally〉 if you say it I believe it. even if a rabbit gave you tea.
 	@ja 〈アリー〉 あんたが言うなら信じる。ウサギに紅茶もらったって言われても信じる。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
-char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7r007
-@en Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
-@ja 最終日だ。一週間分の時給、先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
+char_manager (lazy): 마지막 날이다. 오늘 치 시급은 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7r007
+@en Last day. Here's tonight's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
+@ja 最終日だ。今日の分の時給は先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
 char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7r008
 @en …And one more thing. There's something I've wanted to say for nineteen years.
 @ja ……それと、ひとつ。十九年、言いたかったことがある。
@@ -69,9 +71,9 @@ char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을
 	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7r014
 	@en …I do, every morning. In front of that painting. She's never once answered.
 	@ja ……毎朝やってる。あの絵の前で。返事は一度もなかったがな。
-- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7r015
-@en (Silently smooth down a feather at the tip of his wing.)
-@ja （黙って、彼の翼の先の羽根を一枚整えてやる。）
+- (말없이 그의 코트 어깨에 붙은 검은 깃털 하나를 떼어 준다.) #id:d7r015
+@en (Silently pick a black feather off the shoulder of his coat.)
+@ja （黙って、彼のコートの肩についた黒い羽根を一枚取ってやる。）
 	set {affection_rabbit} += 1
 	set {reality_anchor} += 1
 	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7r016
@@ -121,7 +123,7 @@ do Sound.bgm("clocktower", 2.0)
 do Sound.amb("ticking")
 do GameState.advance_time(20)
 if {night6.climax} == 1:
-	톱니바퀴가 돌고 있었다. 종 줄에는 내 앞치마 끈이 그대로 감겨 있었다. 둥근 창가에 찻잔 두 개. 그가 창이 아니라 엘리베이터 문을 보고 있었다. #id:d7r027
+	톱니바퀴가 돌고 있었다. 종 줄에는 내 앞치마 끈이 그대로 감겨 있었다. 둥근 창가에 찻잔 두 개. 그는 창이 아니라 엘리베이터 문을 보고 있었다. #id:d7r027
 	@en The gears were turning. My apron strings were still wound around the bell rope. Two cups at the round window. He wasn't watching the window. He was watching the elevator door.
 	@ja 歯車が回っていた。鐘の綱には私のエプロンの紐が巻かれたままだった。丸窓のそばにカップがふたつ。彼は窓ではなく、エレベーターの扉を見ていた。
 	join char_rabbit (surprised) center [animation="fade in up" length="0.5"]
@@ -199,9 +201,9 @@ char_rabbit (blush): 우리 애가 크면, 내일이 무서운 사람이 아니�
 	@ja 七時に起きる子がいたからです。あの方にとって明日は、最初から外にあったんです。
 do GameState.advance_time(60)
 do Sound.bgm("rabbit", 1.5)
-char_rabbit (worried): 허니. 이제 거의 6시예요. 이번엔 제가 물어볼게요. 백 년 동안, 아무한테도 못 물어본 걸. #id:d7r048
-@en Honey. It's almost six. This time I'll ask. Something I couldn't ask anyone in a hundred years.
-@ja ハニー。もうすぐ六時です。今度は僕が聞きます。百年、誰にも聞けなかったことを。
+char_rabbit (worried): 허니. 이번엔 제가 물어볼게요. 백 년 동안, 아무한테도 못 물어본 걸. #id:d7r048
+@en Honey. This time I'll ask. Something I couldn't ask anyone in a hundred years.
+@ja ハニー。今度は僕が聞きます。百年、誰にも聞けなかったことを。
 char_rabbit (worried): 6시가 지나면, 허니는 어디에 있을 거예요? #id:d7r049
 @en When six o'clock passes, where will you be?
 @ja 六時が過ぎたら、ハニーはどこにいますか。
@@ -240,9 +242,9 @@ join char_rabbit (surprised) center [animation="fade in" length="0.5"]
 char_rabbit (surprised): 정각에…. 그날 이후로 한 번도 못 했어요. 정각에 치면, 누군가 계단에 남을 것 같아서. #id:d7rt001
 @en On the hour… I haven't done it once since that day. I always felt that if I rang on time, someone would be left on the stairs.
 @ja 定刻に……。あの日から一度もできなかったんです。定刻に鳴らしたら、誰かが階段に取り残される気がして。
-‘아무도 안 남아요. 저는 토끼 씨 옆에 있고, 1분을 믿고 뛰어가는 사람도 없어요. 우리 같이 갈 거니까.’ #id:d7rt002
-@en "No one will be left. I'm beside you, and no one is counting on a late minute to run for it. Because we're going together."
-@ja 「誰も残りません。私はウサギさんの隣にいて、一分を信じて走る人もいない。一緒に行くんだから」
+‘아무도 안 남아요. 저는 엘리엇 옆에 있고, 1분을 믿고 뛰어가는 사람도 없어요. 우리 같이 갈 거니까.’ #id:d7rt002
+@en "No one will be left. I'm right beside you, Elliot, and no one is counting on a late minute to run for it. Because we're going together."
+@ja 「誰も残りません。私はエリオットの隣にいて、一分を信じて走る人もいない。一緒に行くんだから」
 char_rabbit (blush): …같이. 1분 늦지도, 일찍도 아니고. 정확히, 같이. #id:d7rt003
 @en …Together. Not a minute late, not early. Exactly, together.
 @ja ……一緒に。一分遅れでも、早くもなく。ぴったり、一緒に。
@@ -255,11 +257,13 @@ char_rabbit (sweet): 계약 해지예요. 종지기 엘리엇, 백 년 만에 �
 우리는 다시 이어진 종 줄을 함께 쥐었다. 그의 회중시계 초침이 12를 향해 갔다. 5시 59분 58초. 59초. #id:d7rt006
 @en Together we gripped the mended bell rope. The second hand on his pocket watch crept toward twelve. 5:59 and 58 seconds. 59.
 @ja 私たちは、また繋がった鐘の綱を一緒に握った。彼の懐中時計の秒針が十二に向かっていった。五時五十九分五十八秒。五十九秒。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 댕——. 정각. 19년 만에 처음으로 시간에 맞춰 울린 종소리가, 호텔 구석구석까지 퍼졌다. #id:d7rt007
 @en Dong——. On the hour. For the first time in nineteen years, the bell rang right on time, and the sound spread into every corner of the hotel.
 @ja ゴーン——。定刻。十九年ぶりに時間どおりに鳴った鐘の音が、ホテルの隅々まで広がった。
 leave char_rabbit [animation="fade out" length="0.5"]
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -280,6 +284,7 @@ char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7rt012
 @en Go. Both of you. Don't be late.
 @ja 行け。ふたりとも。遅刻するなよ。
 leave char_manager [animation="fade out" length="0.5"]
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7rt013
 @en 6:59. The bench outside the store. Ally was standing with three sandwiches, and when she saw who was beside me, her mouth fell open.
@@ -293,6 +298,7 @@ char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #i
 ‘약속한 거, 전부 말해 줄게. 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7rt016
 @en "I'll tell you everything, like I promised. It's a long story." I handed him one of the sandwiches. It was the cucumber.
 @ja 「約束どおり、全部話すね。長いよ」私はサンドイッチをひとつ彼に渡した。きゅうりだった。
+join char_rabbit (sweet) center [animation="fade in" length="0.5"]
 char_rabbit (sweet): …홍차랑 잘 어울리겠네요. #id:d7rt017
 @en …This would go well with tea.
 @ja ……紅茶に合いそうですね。
@@ -330,7 +336,9 @@ leave char_rabbit [animation="fade out" length="0.5"]
 계단을 내려가는 동안, 등 뒤에서 종이 울렸다. 정확히 6시. 한 번도 흔들리지 않는 소리였다. #id:d7rn006
 @en As I went down the stairs, the bell rang behind me. Exactly six. A sound that never once wavered.
 @ja 階段を下りていくあいだ、背後で鐘が鳴った。ぴったり六時。一度も揺らがない音だった。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -414,6 +422,7 @@ do GameState.leave_wonderland()
 다음 주, 새 앨리스가 출근했다. 시계탑의 종지기는 그녀에게 홍차를 따르며 말했다. #id:d7rb005
 @en The next week, a new Alice started work. The bell-ringer of the clock tower poured her tea and said:
 @ja 翌週、新しいアリスが出勤した。時計塔の鐘つきは、彼女に紅茶を注ぎながら言った。
+join char_rabbit (sweet) center [animation="fade in" length="0.5"]
 char_rabbit (sweet): 어서 와요, 스위티. 각설탕은 몇 개 넣어 드릴까요? #id:d7rb006
 @en Welcome, Sweetie. How many sugar cubes would you like?
 @ja いらっしゃい、スウィーティ。角砂糖はいくつお入れしましょうか。

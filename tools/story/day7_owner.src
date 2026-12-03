@@ -11,6 +11,7 @@ elif {debug_ending} == 3:
 	jump end_merry
 elif {debug_ending} == 4:
 	jump end_bad
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -35,13 +36,14 @@ do Sound.sfx("phone_buzz")
 	〈앨리〉 너 말이면 믿음. 사진에 안 찍히는 키 큰 아저씨가 있다고 해도 믿음. 이미 봤으니까. #id:d7w006
 	@en 〈Ally〉 if you say it I believe it. even if there's a tall guy who doesn't show up in photos. I already saw him.
 	@ja 〈アリー〉 あんたが言うなら信じる。写真に写らない背の高いおじさんがいるって言われても信じる。もう見たし。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (lazy) center [animation="fade in up" length="0.6"]
-char_manager (lazy): 마지막 날이다. 일주일 치 시급, 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7w007
-@en Last day. Here's the week's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
-@ja 最終日だ。一週間分の時給、先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
+char_manager (lazy): 마지막 날이다. 오늘 치 시급은 미리 준다. 6시 종이 울리면 계약은 끝이고, 넌 다시는 이 문으로 못 들어온다. 그게 규칙이야. #id:d7w007
+@en Last day. Here's tonight's pay, in advance. When the six o'clock bell rings the contract's over, and you can never come through this door again. That's the rule.
+@ja 最終日だ。今日の分の時給は先に渡しとく。六時の鐘が鳴ったら契約は終わりで、お前は二度とこの扉をくぐれない。それが規則だ。
 char_manager (serious): …그리고 하나. 19년 동안 하고 싶었던 말이 있다. #id:d7w008
 @en …And one more thing. There's something I've wanted to say for nineteen years.
 @ja ……それと、ひとつ。十九年、言いたかったことがある。
@@ -65,9 +67,9 @@ char_manager (worried): 미안하다. 네 엄마 손을 놓쳐서. 네 아침을
 	char_manager (sigh): …매일 아침 하고 있다. 저 그림 앞에서. 대답은 한 번도 없었지만. #id:d7w014
 	@en …I do, every morning. In front of that painting. She's never once answered.
 	@ja ……毎朝やってる。あの絵の前で。返事は一度もなかったがな。
-- (말없이 그의 날개 끝 깃털 하나를 정리해 준다.) #id:d7w015
-@en (Silently smooth down a feather at the tip of his wing.)
-@ja （黙って、彼の翼の先の羽根を一枚整えてやる。）
+- (말없이 그의 코트 어깨에 붙은 검은 깃털 하나를 떼어 준다.) #id:d7w015
+@en (Silently pick a black feather off the shoulder of his coat.)
+@ja （黙って、彼のコートの肩についた黒い羽根を一枚取ってやる。）
 	set {affection_owner} += 1
 	set {reality_anchor} += 1
 	char_manager (lazy): …청소부가 끝까지 청소부네. #id:d7w016
@@ -125,6 +127,9 @@ if {night6.climax} == 1:
 	char_owner: 장갑을 돌려받으러 왔습니다. 핑계입니다만. #id:d7w029
 	@en I've come to get my glove back. That's an excuse, of course.
 	@ja 手袋を返していただきに参りました。口実ですが。
+	주머니에서 장갑을 꺼내 내밀었다. 그는 받아 들고도 끼지 않았다. 손바닥의 잉크 글씨만, 한참 내려다보았다. #id:d7w054
+	@en I took the glove from my pocket and held it out. He took it, but didn't put it on. He just looked down at the inked line on its palm for a long time.
+	@ja ポケットから手袋を取り出して差し出した。彼は受け取っても、はめなかった。手のひらのインクの文字を、長いこと見下ろしていた。
 else:
 	서재의 커튼은 모두 걷혀 있었다. 찢긴 채로. 그는 가장 오래된 창 앞에 등을 돌리고 서 있었다. 얼굴의 창들은, 전부 닫혀 있었다. #id:d7w030
 	@en Every curtain in the study had been pulled back. Torn, as they were. He stood with his back to me before the oldest window. The windows of his face were all closed.
@@ -227,9 +232,9 @@ do Sound.sfx("heartbeat")
 label end_true
 [background arg="res://assets/bg/bg_lobby_wonderland.webp" fade="0.6" wait="true"]
 do Sound.bgm("clocktower", 1.5)
-char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 머무르고 싶다는 마음이 그림이 되듯이, 그것이 저라는 것의 규칙입니다. #id:d7wt001
-@en Into the morning, together…. When morning comes, I vanish. Just as the wish to stay becomes a painting, that is the rule of what I am.
-@ja 一緒に、朝へ……。朝が来れば、私は消えます。留まりたいという心が絵になるように、それが私というものの規則です。
+char_owner: 같이, 아침으로…. 아침이 오면 저는 사라집니다. 그것이 저라는 것의 규칙입니다. 머무르고 싶다는 마음이 그림이 되는 것처럼. #id:d7wt001
+@en Into the morning, together…. When morning comes, I vanish. That is the rule of what I am. Just as the wish to stay becomes a painting.
+@ja 一緒に、朝へ……。朝が来れば、私は消えます。それが私というものの規則です。留まりたいという心が絵になるのと同じように。
 ‘머무르고 싶다는 마음이 그림이 된다고 했잖아요. 그럼 머물러 달라는 마음은요? 저는 당신이 아침에도 있었으면 좋겠어요. 그 마음이 뭐가 되는지, 보러 가요.’ #id:d7wt002
 @en "You said the wish to stay becomes a painting. Then what about the wish for someone to stay? I want you to be there in the morning too. Let's go see what that wish becomes."
 @ja 「留まりたいという心が絵になるって言いましたよね。じゃあ、留まってほしいという心は？私は、あなたに朝にもいてほしい。その心が何になるのか、見に行きましょう」
@@ -242,10 +247,12 @@ char_owner: ……. #id:d7wt003
 char_owner: 계약을 해지합니다. 호텔 아무르의 오너는 오늘부로 퇴근합니다. 그리고 이 호텔의 모든 앨리스께— 좋은 아침입니다. #id:d7wt005
 @en I terminate the contract. As of today, the owner of Hotel Amour clocks out. And to every Alice in this hotel— good morning.
 @ja 契約を解除いたします。ホテル・アムールのオーナーは本日をもって退勤いたします。そしてこのホテルのすべてのアリスへ——おはようございます。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 직원용 복도의 초상화들이 하나씩 비어 갔다. 앞치마를 두른 여자들이, 액자 밖으로 걸어 나와 아침 쪽으로 사라졌다. #id:d7wt006
 @en The sixth bell. One by one, the portraits in the staff corridor emptied. Women in aprons walked out of their frames and disappeared toward the morning.
 @ja 六つ目の鐘。従業員用廊下の肖像画が、ひとつずつ空になっていった。エプロン姿の女たちが額の外へ歩み出て、朝のほうへ消えていった。
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.4" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
@@ -270,6 +277,7 @@ char_manager (grin): 가세요. 둘 다. 지각하지 말고. …오너님한테
 @en Go on. Both of you. Don't be late. …Guess today's the last time I talk polite to the owner, too.
 @ja 行ってください。ふたりとも。遅刻しないように。……オーナーに敬語使うのも、今日で最後か。
 leave char_manager [animation="fade out" length="0.5"]
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 휴대폰을 떨어뜨릴 뻔했다. #id:d7wt013
 @en 6:59. The bench outside the store. Ally was standing with three sandwiches, and when she saw who was beside me, she nearly dropped her phone.
@@ -317,7 +325,9 @@ char_owner: 안녕히 가십시오, {mc_name} 님. 이번엔 정면에서 배웅
 계단을 내려가는 동안, 창문마다 그의 모습이 비쳤다. 한 층 내려갈 때마다 하나씩, 창에서 그가 사라졌다. 마지막 창에서, 그는 정면으로 고개를 숙였다. #id:d7wn006
 @en As I went down the stairs, he appeared in every window. With each floor I descended, he vanished from one more. In the last window, he bowed, facing me.
 @ja 階段を下りていくあいだ、窓ごとに彼の姿が映った。一階下りるたびにひとつずつ、窓から彼が消えていった。最後の窓で、彼は正面から頭を下げた。
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)

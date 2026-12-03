@@ -4,6 +4,7 @@
 do GameState.start_night()
 set {night6.climax} = 0
 set {night6.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -20,6 +21,7 @@ do Sound.sfx("phone_buzz")
 	set {reality_anchor} += 2
 	set {affection_arthur} += 1
 	〈앨리〉 하나는 오이임. 사람은 성장해야 돼. #id:d6p007
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -122,9 +124,11 @@ char_arthur (obsessed): 지우십시오. 그건— 그건 끝이 아닙니다. �
 ‘떠나요. 그리고 내일 와요. 쉼표 다음 마디를 쓰러. 끝은, 같이 써요. 서두르지 말고.’ #id:d6pc004
 char_arthur (despair): ……. #id:d6pc005
 그는 쉼표를 오래 내려다보았다. 그리고 장갑 낀 손으로, 그 기호를 지우지 않고 가만히 덮었다. 첫날 그 악보에 쉼표를 그려 넣던 손으로. #id:d6pc006
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 오르간은 울리지 않았다. 쉼표의 자리였으니까. #id:d6pc007
 char_arthur (tender): …내일 오십시오. 오지 않으시면, 이번엔 제가 이 홀을 나가 찾으러 가겠습니다. 계단을 올라서라도. #id:d6pc008
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -133,7 +137,7 @@ label climax_stay
 do GameState.advance_time(10)
 1열 A석에 앉았다. 벨벳이 따뜻했다. 무대 위에서 그가, 처음으로 지휘봉을 들었다. 눈꺼풀이 무거워졌다. #id:d6pc010
 char_arthur (obsessed): 그렇습니다. 그 자리입니다. 움직이지 마십시오. 그 각도, 그 숨. 영원히. #id:d6pc011
-if {reality_anchor} >= 15:
+if {reality_anchor} >= {encroachment}:
 	jump rescue
 jump ending_dawn
 
@@ -155,7 +159,8 @@ char_manager (harpy_wings): 아서! 펜 내려놔! 그 사람 때처럼 또 붙�
 leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
-날개가 악보대를 쓸어 넘어뜨렸다. 이름이 적힌 악보가 촛불 위로 날아갔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. #id:d6pe012
+날개가 악보대를 쓸어 넘어뜨렸다. 이름이 적힌 악보가 촛불 위로 날아갔다. 여섯 번째 종. 발톱이 내 손목을 낚아챘다. 장갑 낀 손가락이 같은 손목을 마지막까지 놓지 않았다. #id:d6pe012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 set {night6.rescued} = 1
@@ -170,7 +175,7 @@ do ScreenFX.glitch(1.0, 1.4)
 펜촉이 오선지에 닿았다. 마지막 음. 곡이 끝났다. 나는 1열 A석에서 박수를 치려 했지만, 손이 움직이지 않았다. #id:d6pe020
 do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
-[background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
+[background arg="res://assets/bg/bg_opera_hall.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
 객석 뒤편의 빈 캔버스에 그림이 채워졌다. 1열 A석에 앉은 여자. 빨간 리본. 제목은 내 이름이었다. #id:d6pe021
 그림 앞에서, 얼굴이 전부 지워진 남자가 무릎을 꿇고 있었다. 완성했는데, 왜 아무것도 남지 않았느냐고. #id:d6pe022

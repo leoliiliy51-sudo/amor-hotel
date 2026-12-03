@@ -6,6 +6,7 @@
 do GameState.start_night()
 set {night4.stain} = 0
 set {night4.rescued} = 0
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="0.8" wait="true"]
 [wait time="0.6"]
 do Sound.bgm("reality", 2.0)
@@ -24,6 +25,7 @@ do Sound.sfx("phone_buzz")
 - 〈나〉 내 노래 실력이 슬픈 거겠지. #id:d4p009
 	set {reality_anchor} += 2
 	〈앨리〉 ㅋㅋ 그건 맞음. 근데 진짜 좋은 곡이던데. #id:d4p010
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do Sound.bgm("lobby_night")
 leave --All-- [animation="fade out" length="0.3"]
@@ -72,7 +74,7 @@ char_arthur (muse): 마지막 마디의 독창자가 필요합니다. 숨 쉬는
 	do GameState.advance_time(10)
 	char_arthur (muse): 그럼 저는 오늘 밤 큰 부자가 되겠군요. #id:d4p032
 do GameState.advance_time(45)
-그가 건반을 눌렀다. 끝나지 않는 그 소절. 이번엔 오르간 혼자가 아니었다. 내 서툰 목소리가 그 위에 얹혔다. #id:d4p033
+그가 건반을 눌렀다. 끝나지 않는 그 소절. 이번엔 오르간 혼자가 아니었다. 어느새 내 서툰 목소리가 그 위에 얹혀 있었다. #id:d4p033
 마지막 음 직전. 그가 손을 멈췄다. 나도 따라 멈췄다. 홀 전체가 숨을 참았다. #id:d4p034
 char_arthur (melancholy): …보셨습니까. 저는 여기서 늘 멈춥니다. 손이 가지 않습니다. #id:d4p035
 char_arthur (tender): 그래도 오늘은, 멈춘 자리에 누군가 같이 있군요. 이상합니다. 멈추는 게 처음으로 무섭지 않습니다. #id:d4p036
@@ -113,7 +115,7 @@ char_arthur (despair): …보셨군요. 이 가면 아래에는, 그리다 만 �
 if {affection_arthur} >= 30:
 	char_arthur (tender): …나의 뮤즈. #id:d4p057
 	분명히 들었다. 다정하게, 그리고 열쇠를 잠그듯이. #id:d4p058
-if {encroachment} >= 30:
+if {encroachment} >= 25:
 	do Sound.bgm("", 1.0)
 	do ScreenFX.glitch(0.4, 0.6)
 	— 그 순간, 가면 너머의 목소리가 들렸다. 그의 입은 움직이지 않았다. #id:d4p059
@@ -157,6 +159,8 @@ char_arthur (melancholy): 6시 종이 울리면, 당신은 바깥으로 돌아�
 	set {encroachment} += 3
 	char_arthur (muse): …그렇다면, 언제든. 이 홀은 당신에게 문을 닫는 법을 모릅니다. #id:d4p084
 	그 말이 이상하게 달았다. 설탕을 너무 많이 넣은 홍차처럼. #id:d4p085
+	그 단맛에 기대앉아 있는 사이, 촛불이 한 뼘씩 짧아졌다. 시계를 본 건 한참 뒤였다. #id:d4p091
+	do GameState.advance_time(100)
 - 형광등이요. 편의점 형광등. 엄청 밝아요. #id:d4p086
 	set {affection_arthur} += 3
 	set {reality_anchor} += 2
@@ -207,6 +211,7 @@ char_manager (serious): 그 녀석이 널 그리기 시작했으면, 하나만 �
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종. 오르간 소리가 종소리 속으로 녹아 사라졌다. #id:d4e003
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.2" wait="true"]
 do GameState.leave_wonderland()
 jump morning
@@ -226,6 +231,7 @@ leave char_manager [animation="fade out" length="0.3"]
 [background arg="res://assets/cg/cg_02.webp" fade="0.6" wait="true"]
 do GameState.unlock_cg("cg_02")
 발톱이 손목을 낚아채는 순간, 마지막 음이 등 뒤에서 끊겼다. #id:d4e012
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_lobby_reality.webp" fade="1.0" wait="true"]
 do GameState.leave_wonderland()
 join char_manager (worried) center [animation="fade in" length="0.5"]
@@ -236,6 +242,7 @@ label ending_dawn
 do GameState.advance_time(360)
 do Sound.amb("")
 do Sound.bgm("bad_end", 1.5)
+do GameState.advance_time(360)
 do ScreenFX.bell(6)
 여섯 번째 종을, 1열 A석에서 들었다. #id:d4e020
 do Sound.sfx("glitch")
@@ -245,7 +252,7 @@ do ScreenFX.flash(Color({fx.black}), 0.95, 1.6)
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="res://assets/bg/bg_staff_corridor.webp" fade="1.6" wait="true"]
 do GameState.leave_wonderland()
-아침. 0번 연회장 로비에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
+아침. 직원용 복도 끝에 새 그림이 걸렸다. 1열 A석에 앉은 여자. 제목은 「완성」. #id:d4e022
 〈앨리〉 아침 같이 먹기로 했잖아. 〈앨리〉 …야. #id:d4e023
 — BAD END · 내일을 잃다 #id:d4e024
 do GameState.record_ending("day4_phantom:ending_dawn")
@@ -254,6 +261,7 @@ do GameState.record_ending("day4_phantom:ending_dawn")
 label morning
 leave --All-- [animation="fade out" length="0.6"]
 do Sound.amb("")
+leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차 창문에 비친 내 얼굴을, 오래 들여다봤다. 눈썹, 입꼬리, 콧날. 하나도 지워지지 않았다. #id:d4m001
