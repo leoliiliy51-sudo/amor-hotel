@@ -74,6 +74,7 @@ variables={
 "affection_owner": 0,
 "debug_ending": 0,
 "debug_route": 0,
+"watch_late": 0,
 "encroachment": 0,
 "fx": {
 "black": "08030d",

@@ -237,6 +237,9 @@ char_rabbit (yandere): 놔요. 치면, 허니가 가요. 치면— #id:d6rc002
 char_rabbit (worried): ……. #id:d6rc004
 @en ……
 @ja ……
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_03.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_03")
 그가 내 손 위에 자기 손을 겹쳤다. 장갑 너머로 떨림이 전해졌다. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
 @en He laid his hand over mine. I could feel it trembling through the glove. Then he counted the minute. Out loud, very slowly.
 @ja 彼が私の手の上に自分の手を重ねた。手袋越しに震えが伝わってきた。そして一分を数えた。声に出して、とてもゆっくりと。
@@ -249,6 +252,8 @@ do Sound.amb("ticking")
 로비가 아닌 곳에서 여섯 번째 종을 들었다. 그런데 발끝은 차가워지지 않았다. 함께 종 줄을 쥔 손이, 아직 따뜻했다. #id:d6rc008
 @en I heard the sixth bell somewhere other than the lobby. Yet my feet didn't go numb. The hand that had held the rope with mine was still warm.
 @ja ロビーではない場所で、六つ目の鐘を聞いた。それでも、足先は冷たくならなかった。一緒に鐘の綱を握った手が、まだ温かかった。
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.8" wait="true"]
+join char_rabbit (worried) center [animation="fade in" length="0.5"]
 char_rabbit (worried): …내일 와요. 같은 시간에. 오지 않으면, 이번엔 제가 찾으러 갈 거예요. 탑을 비우고서라도. #id:d6rc007
 @en …Come tomorrow. Same time. If you don't, this time I'll come looking for you. Even if I have to leave the tower empty.
 @ja ……明日来てください。同じ時間に。来なかったら、今度は僕が探しに行きます。塔を空けてでも。
@@ -342,6 +347,7 @@ do Sound.bgm("morning", 2.0)
 첫차 창밖으로 해가 떴다. 손목시계의 초침이 다시 움직이고 있었다. 째깍, 째깍. #id:d6rm001
 @en Outside the window of the first train, the sun came up. The second hand on my watch was moving again. Tick, tick.
 @ja 始発の窓の外に日が昇った。腕時計の秒針がまた動いていた。チクタク、チクタク。
+do GameState.unlock_keepsake("rabbit_6")
 if {night6.climax} == 1:
 	앞치마 끈이 없어서 앞치마가 자꾸 흘러내렸다. 끈은 시계탑의 종 줄에 감겨 있을 것이다. 내일 밤까지. #id:d6rm002
 	@en Without its strings, my apron kept slipping. They'd be wound around the bell rope in the tower. Until tomorrow night.

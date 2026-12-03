@@ -170,6 +170,7 @@ do GameState.advance_time(40)
 캔버스 뒷면 한가운데에, 물감 얼룩이 있었다. 앞면에서 배어 나온 것 같은 붉은 자국. 숫자 7의 모양이었다. #id:d5w042
 @en In the center of the canvas's back was a paint stain. A red mark, as if it had soaked through from the front. In the shape of the number 7.
 @ja キャンバスの裏の真ん中に、絵の具の染みがあった。表から滲み出てきたような赤い跡。数字の7の形だった。
+do GameState.unlock_keepsake("owner_4")
 작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 초상화 뒷면의 얼룩. #id:d5w043
 @en On the work order, in handwriting like my own: the stain on the back of the portrait.
 @ja 作業指示書には、私の字に似た筆跡で書かれていた。肖像画の裏の染み。

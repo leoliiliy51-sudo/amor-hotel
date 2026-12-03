@@ -111,6 +111,7 @@ char_owner: 오늘은 이 서랍들을 정리해 주십시오. 12년 치입니�
 가장 아래 서랍을 열었다. 10세. 한 짝뿐인 털장갑. 놀이터에서 잃어버렸던. 11세. 반쯤 쓴 크레용. 12세. 버스 카드. 15세. 끊어진 머리끈. #id:d4w026
 @en I opened the bottom drawer. Age 10. A single knitted mitten. The one I lost at the playground. Age 11. A half-used crayon. Age 12. A bus card. Age 15. A snapped hair tie.
 @ja いちばん下の引き出しを開けた。十歳。片方だけの毛糸の手袋。公園で失くしたもの。十一歳。半分使ったクレヨン。十二歳。バスのカード。十五歳。切れた髪ゴム。
+do GameState.unlock_keepsake("owner_2")
 - …이거 전부, 제 거예요. #id:d4w027
 @en …All of this is mine.
 @ja ……これ、全部私のです。
@@ -155,6 +156,7 @@ do GameState.advance_time(40)
 ‘…누가 나 좀 봐 줬으면 좋겠다.’ 그 뒤는 타서 없었다. #id:d4w038
 @en "…I wish someone would look at me." The rest had burned away.
 @ja 「……誰か、私を見てくれたらいいのに」その先は焼けてなかった。
+do GameState.unlock_keepsake("owner_3")
 작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 열일곱 서랍의 얼룩. #id:d4w039
 @en On the work order, in handwriting like my own: the stain in the seventeen drawer.
 @ja 作業指示書には、私の字に似た筆跡で書かれていた。十七歳の引き出しの染み。

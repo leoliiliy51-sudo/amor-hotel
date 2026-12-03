@@ -340,6 +340,7 @@ if {night6.climax} == 1:
 	주머니의 조커 카드 뒷면에, 크레용 글씨가 새로 적혀 있었다. ‘정답: {mc_name}. 아가씨가 알려 줌. 내가 짐. 근데 이긴 것 같음.’ #id:d6jm002
 	@en On the back of the joker card in my pocket, new crayon writing: "Answer: {mc_name}. Miss told me. I lost. But it feels like I won."
 	@ja ポケットのジョーカーの裏に、新しいクレヨンの字が書かれていた。「正解：{mc_name}。お嬢さんが教えてくれた。僕の負け。でも勝った気がする」
+	do GameState.unlock_keepsake("jester_5")
 else:
 	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 하얀 분장이 묻은 손가락 자국도. 두 사람이 동시에 나를 붙잡은 흔적. #id:d6jm003
 	@en Red talon marks remained on my wrist. And on top of them, finger marks smudged with white greasepaint. Two people had held on to me at the same time.

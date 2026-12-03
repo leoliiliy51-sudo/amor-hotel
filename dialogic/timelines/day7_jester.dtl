@@ -137,6 +137,9 @@ char_jester (grin): 계약 해지! 거리의 광대 루카, 백 년 만에 퇴�
 do Sound.sfx("heartbeat")
 웃음이 터졌다. 내 입에서. 참을 수가 없었다. 코에서 꿀꿀, 하는 소리가 났다. 그 소리에 또 웃음이 났다. #id:d7jt007
 char_jester (surprised): ……. #id:d7jt008
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_06.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_06")
 그의 뺨 위로, 그려진 것이 아닌 눈물이 한 줄기 흘러내렸다. 백 년 만에. 그는 울면서 웃었다. 둘 다 있어야 얼굴이라고 했던가. #id:d7jt009
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
@@ -163,6 +166,13 @@ if {night6.climax} == 1:
 	char_jester (laugh): 봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt021
 else:
 	char_jester (laugh): 봤지? 내가 웃겼어! 아가씨, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이. #id:d7jt019
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+그날 밤 10시. 휴대폰이 요란하게 울렸다. 한 번, 두 번, 열한 번. #id:d7jt022
+〈루카〉 짜잔! 첫 문자! 〈루카〉 이거 웃긴 얼굴은 어떻게 보내? ㅋ 이거야? ㅋㅋㅋㅋ #id:d7jt023
+〈루카〉 내일 7시 앙코르 공연. 관객석: 벤치. 입장료: 오이 샌드위치. 〈나〉 오이는 네가 먹어. 〈루카〉 …관객이 무대를 협박함. 최고다. #id:d7jt024
+휴대폰을 내려놓고 나서야 알았다. 나, 또 웃고 있었다. #id:d7jt025
+do GameState.unlock_keepsake("jester_6")
 — TRUE END · 진짜 웃음 #id:d7jt020
 do GameState.record_ending("day7_jester:end_true")
 [end_timeline]
@@ -206,6 +216,9 @@ do Sound.bgm("bad_end", 2.0)
 공연은 늘 1막이었다. 저글링 공은 늘 일곱 개. 객석은 늘 하나. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7jm004
 char_jester (grin): 짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, {mc_name}. #id:d7jm005
 매일이 첫 공연이었다. 그는 매일, 처음처럼 기뻐했다. 나는 매일, 웃지 않았다. 웃으면 끝날 것 같아서. #id:d7jm006
+막간마다 그는 분장을 지우고, 나에게만 맨얼굴을 보여 주었다. 웃지도 울지도 않는 얼굴로, 세상에서 제일 다정한 농담을 했다. #id:d7jm010
+char_jester (gentle): 이 얼굴은 아가씨 거야. 객석이 아무리 꽉 차도, 이건 안 보여 줘. #id:d7jm011
+막이 내리지 않는 객석은, 생각보다 따뜻했다. #id:d7jm012
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7jm007
 그 메시지들은, 막이 내리지 않는 홀에는 영원히 도착하지 않았다. #id:d7jm008
 — MERRY BAD END · 영원한 객석 #id:d7jm009

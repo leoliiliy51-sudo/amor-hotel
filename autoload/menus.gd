@@ -24,6 +24,7 @@ const MENUS := {
 	&"load": ["res://scenes/ui/menus/ledger.tscn", {"mode": "load"}],
 	&"backlog": ["res://scenes/ui/menus/cleaning_log.tscn", {}],
 	&"gallery": ["res://scenes/ui/menus/gallery.tscn", {}],
+	&"keepsakes": ["res://scenes/ui/menus/keepsakes.tscn", {}],
 }
 
 var _layer: CanvasLayer

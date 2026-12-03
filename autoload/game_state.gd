@@ -251,3 +251,29 @@ func has_seen_ending() -> bool:
 		if id.begins_with("day7_"):
 			return true  # only a finished route (a night-7 ending) unlocks the owner's key
 	return false
+
+
+## Keepsakes (extras menu): small story items, persisted across playthroughs like the gallery.
+func unlock_keepsake(id: String) -> void:
+	var cfg := ConfigFile.new()
+	cfg.load(GALLERY_CFG)
+	var have := PackedStringArray(cfg.get_value("keepsakes", "unlocked", PackedStringArray()))
+	if id in have:
+		return
+	have.append(id)
+	cfg.set_value("keepsakes", "unlocked", have)
+	cfg.save(GALLERY_CFG)
+
+
+func keepsakes() -> PackedStringArray:
+	var cfg := ConfigFile.new()
+	if cfg.load(GALLERY_CFG) != OK:
+		return PackedStringArray()
+	return PackedStringArray(cfg.get_value("keepsakes", "unlocked", PackedStringArray()))
+
+
+func endings_seen() -> PackedStringArray:
+	var cfg := ConfigFile.new()
+	if cfg.load(GALLERY_CFG) != OK:
+		return PackedStringArray()
+	return PackedStringArray(cfg.get_value("endings", "seen", PackedStringArray()))

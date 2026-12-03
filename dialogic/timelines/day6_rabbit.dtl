@@ -123,12 +123,17 @@ do GameState.advance_time(10)
 char_rabbit (yandere): 놔요. 치면, 허니가 가요. 치면— #id:d6rc002
 ‘가요. 그리고 내일 와요. 같은 시간에. 이번엔 정말로 오는 사람이에요, 저는.’ #id:d6rc003
 char_rabbit (worried): ……. #id:d6rc004
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_03.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_03")
 그가 내 손 위에 자기 손을 겹쳤다. 장갑 너머로 떨림이 전해졌다. 그리고 1분을 세었다. 소리 내어, 아주 천천히. #id:d6rc005
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 댕——. 여섯 번. 1분 늦게. 멈춰 있던 톱니바퀴가 일제히 숨을 몰아쉬었다. #id:d6rc006
 do Sound.amb("ticking")
 로비가 아닌 곳에서 여섯 번째 종을 들었다. 그런데 발끝은 차가워지지 않았다. 함께 종 줄을 쥔 손이, 아직 따뜻했다. #id:d6rc008
+[background arg="res://assets/bg/bg_clocktower.webp" fade="0.8" wait="true"]
+join char_rabbit (worried) center [animation="fade in" length="0.5"]
 char_rabbit (worried): …내일 와요. 같은 시간에. 오지 않으면, 이번엔 제가 찾으러 갈 거예요. 탑을 비우고서라도. #id:d6rc007
 leave char_rabbit [animation="fade out" length="0.5"]
 leave --All-- [animation="fade out" length="0.4"]
@@ -194,6 +199,7 @@ leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차 창밖으로 해가 떴다. 손목시계의 초침이 다시 움직이고 있었다. 째깍, 째깍. #id:d6rm001
+do GameState.unlock_keepsake("rabbit_6")
 if {night6.climax} == 1:
 	앞치마 끈이 없어서 앞치마가 자꾸 흘러내렸다. 끈은 시계탑의 종 줄에 감겨 있을 것이다. 내일 밤까지. #id:d6rm002
 else:

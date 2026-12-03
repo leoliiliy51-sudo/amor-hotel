@@ -276,6 +276,7 @@ do Sound.bgm("morning", 2.0)
 나는 손을 흔들었다. 리본 핀이 머리에서 작게 흔들렸다. #id:d7rt010
 @en I waved. The ribbon pin swayed a little in my hair.
 @ja 私は手を振った。リボンのピンが髪で小さく揺れた。
+set {watch_late} = 0
 join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …정각이었다. 그 녀석 종이. 19년 만이다. #id:d7rt011
 @en …It was on the hour. His bell. First time in nineteen years.
@@ -289,6 +290,9 @@ leave --All-- [animation="fade out" length="0.4"]
 6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7rt013
 @en 6:59. The bench outside the store. Ally was standing with three sandwiches, and when she saw who was beside me, her mouth fell open.
 @ja 六時五十九分。コンビニ前のベンチ。サンドイッチを三つ持って立っていたアリーが、私の隣の人を見て口をぽかんと開けた。
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_04.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_04")
 낡은 사환 제복. 토끼 귀는 없었다. 하얀 머리칼의 청년이, 처음 보는 아침 햇빛에 눈을 가늘게 뜨고 있었다. #id:d7rt014
 @en An old errand boy's uniform. No rabbit ears. A young man with white hair, squinting at a morning sun he had never seen.
 @ja 古びた使い走りの制服。ウサギの耳はなかった。白い髪の青年が、初めて見る朝の日差しに目を細めていた。
@@ -298,6 +302,7 @@ char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #i
 ‘약속한 거, 전부 말해 줄게. 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7rt016
 @en "I'll tell you everything, like I promised. It's a long story." I handed him one of the sandwiches. It was the cucumber.
 @ja 「約束どおり、全部話すね。長いよ」私はサンドイッチをひとつ彼に渡した。きゅうりだった。
+[background arg="" fade="0.8" wait="true"]
 join char_rabbit (sweet) center [animation="fade in" length="0.5"]
 char_rabbit (sweet): …홍차랑 잘 어울리겠네요. #id:d7rt017
 @en …This would go well with tea.
@@ -305,6 +310,24 @@ char_rabbit (sweet): …홍차랑 잘 어울리겠네요. #id:d7rt017
 char_rabbit (blush): 내일 봐요, 허니. 같은 시간에. …이번엔, 진짜 내일. #id:d7rt018
 @en See you tomorrow, Honey. Same time. …This time, a real tomorrow.
 @ja 明日会いましょう、ハニー。同じ時間に。……今度は、本当の明日。
+그가 회중시계 뚜껑을 열어 보였다. 안쪽에 시각이 일곱 개 새겨져 있었다. 마지막 칸은, 6시 59분. #id:d7rt020
+@en He opened the lid of his pocket watch to show me. Seven times were engraved inside. The last one read 6:59.
+@ja 彼が懐中時計の蓋を開けて見せた。内側に時刻が七つ刻まれていた。最後の欄は、六時五十九分。
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+그날 밤 9시 59분. 휴대폰이 울렸다. #id:d7rt021
+@en That night, at 9:59, my phone buzzed.
+@ja その夜、九時五十九分。スマホが震えた。
+〈엘리엇〉 허니. 앨리 씨가 휴대폰이라는 걸 사 줬어요. 〈엘리엇〉 글자가 너무 작아요. 종보다 어렵네요. #id:d7rt022
+@en 〈Elliot〉 Honey. Ally bought me a thing called a phone. 〈Elliot〉 The letters are so small. It's harder than a bell.
+@ja 〈エリオット〉 ハニー。アリーさんがスマホというものを買ってくれました。 〈エリオット〉 字が小さすぎます。鐘より難しいですね。
+〈엘리엇〉 내일 7시. 같은 시간에. 〈나〉 1분 일찍 갈게. 〈엘리엇〉 그럼 저는 2분 일찍. #id:d7rt023
+@en 〈Elliot〉 Tomorrow at 7. Same time. 〈Me〉 I'll be a minute early. 〈Elliot〉 Then I'll be two minutes early.
+@ja 〈エリオット〉 明日七時。同じ時間に。 〈私〉 一分早く行くね。 〈エリオット〉 じゃあ僕は二分早く。
+답장 대신, 알람을 6시 57분에 맞췄다. 이번엔 내가 기다려 줄 차례니까. #id:d7rt024
+@en Instead of replying, I set my alarm for 6:57. This time it's my turn to do the waiting.
+@ja 返事の代わりに、アラームを六時五十七分に合わせた。今度は私が待ってあげる番だから。
+do GameState.unlock_keepsake("rabbit_7")
 — TRUE END · 내일 봐요 #id:d7rt019
 @en — TRUE END · See You Tomorrow
 @ja ——TRUE END・明日会いましょう
@@ -383,6 +406,15 @@ char_rabbit (sweet): 허니. 오늘도 와 줬네요. 같은 시간에. #id:d7rm
 매일이 오늘이었다. 그는 매일, 처음처럼 기뻐했다. #id:d7rm006
 @en Every day was today. And every day, he was as happy as the first time.
 @ja 毎日が今日だった。彼は毎日、初めてのように喜んだ。
+그는 가끔 회중시계 뚜껑을 열어 보여 주었다. 안쪽에는 시각 대신 같은 단어만 빼곡했다. 오늘. 오늘. 오늘. #id:d7rm010
+@en Now and then he opened his watch lid to show me. Instead of times, it was crammed with one word. Today. Today. Today.
+@ja 彼はときどき懐中時計の蓋を開けて見せてくれた。内側には時刻の代わりに、同じ言葉だけがびっしり刻まれていた。今日。今日。今日。
+char_rabbit (blush): 허니가 있는 오늘이면, 내일 같은 건 하나도 안 아까워요. #id:d7rm011
+@en If it's a today with you in it, I don't miss tomorrow one bit.
+@ja ハニーがいる今日なら、明日なんてちっとも惜しくありません。
+이상하게, 아무것도 무섭지 않았다. 기다릴 일도, 기다리게 할 일도 없었으니까. #id:d7rm012
+@en Strangely, nothing frightened me. There was no one to wait for, and no one left waiting.
+@ja 不思議と、何も怖くなかった。待つことも、待たせることも、もうなかったから。
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7rm007
 @en 〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.
 @ja 〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。

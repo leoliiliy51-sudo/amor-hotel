@@ -231,6 +231,9 @@ char_owner: …아침이 오면, 저는 사라집니다. 당신이 보는 앞에
 char_owner: ……. #id:d6wc004
 @en ……
 @ja ……
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_09.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_09")
 그는 커튼을 놓았다. 우리는 그네 대신 창가에 나란히 서서, 하늘 끝을 보았다. 아무 말 없이. 열 살의 그 밤처럼. #id:d6wc005
 @en He let go of the curtain. Instead of on swings, we stood side by side at the window and watched the edge of the sky. Without a word. Like that night when I was ten.
 @ja 彼はカーテンを離した。私たちはブランコの代わりに窓辺に並んで立ち、空の端を見ていた。何も言わずに。十歳のあの夜のように。
@@ -332,6 +335,7 @@ if {night6.climax} == 1:
 	손에 흰 장갑 한 짝이 쥐여 있었다. 아직 차가웠다. 손바닥 쪽에, 잉크로 한 줄. ‘문으로 가겠습니다.’ #id:d6wm002
 	@en A single white glove was clutched in my hand. It was still cold. On the palm, one line in ink: "I'll come by the door."
 	@ja 手に白い手袋が片方握られていた。まだ冷たかった。手のひらの側に、インクで一行。「扉から参ります」
+	do GameState.unlock_keepsake("owner_5")
 else:
 	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 아주 희미하게, 큰 장갑의 손가락 자국도. 두 손이 동시에 나를 붙잡은 흔적. #id:d6wm003
 	@en Red talon marks remained on my wrist. And on top of them, very faintly, the fingers of a large glove. Two hands had held on to me at the same time.

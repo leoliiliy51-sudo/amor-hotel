@@ -105,6 +105,7 @@ char_rabbit (blush): 오늘 밤 내내 스위티가 이 방에 있다니. 시계
 char_rabbit (blush): 첫날, 저보다 1분 일찍 왔잖아요. 저를 기다리게 하지 않은 사람은 스위티가 처음이었어요. #id:d3r101
 char_rabbit (sweet): 그리고 엽서를 버리지 않았어요. 아직 안 지켜졌을 뿐이라고 했죠. 백 년 동안, 그렇게 말해 준 사람은 없었어요. #id:d3r102
 char_rabbit (blush): 회중시계 뚜껑 안쪽에, 그날 시각이 아직 있어요. …그래서예요. #id:d3r103
+do GameState.unlock_keepsake("rabbit_3")
 - 고른 건 저예요. 오늘 밤은 제대로 일할게요. #id:d3r004
 	set {affection_rabbit} += 4
 	set {reality_anchor} += 2
@@ -302,6 +303,7 @@ char_arthur (melancholy): …보셨습니까. 그 자리에는 끝내 아무도 
 	set {reality_anchor} += 4
 	do GameState.advance_time(10)
 	악보를 그대로 덮어 그의 손에 건넸다. 그는 오래 그 장을 내려다보았다. #id:d3a022
+	do GameState.unlock_keepsake("phantom_2")
 	char_arthur (tender): …지우지 않으셨군요. 실패도 악보에 남겨 두라는 뜻입니까. #id:d3a023
 	char_arthur (grace): 처음 듣는 해석입니다. 작곡가로서, 부끄럽군요. #id:d3a024
 if {affection_arthur} >= 30:
@@ -350,6 +352,7 @@ char_owner: 오늘 밤 이 방을 청소해 주십시오. 백 년 동안 아무�
 do GameState.advance_time(40)
 창문 하나하나에 먼지가 앉아 있었다. 닦을 때마다, 창 너머의 밤이 또렷해졌다. 그런데 이상했다. 비치는 곳마다 어딘가 익숙했다. 우리 동네 버스 정류장. 다니던 중학교 운동장. 편의점 뒷골목. #id:d3w014
 가장 오래된 창문 앞에서 손이 멈췄다. 창밖은 비 내리는 놀이터였다. 그리고 유리 안쪽에, 커다란 손바닥 자국이 하나 찍혀 있었다. 오래 대고 있었던 것처럼 또렷하게. #id:d3w015
+do GameState.unlock_keepsake("owner_1")
 작업 지시서에는, 이번만은 오너가 아니라 내 글씨를 닮은 필체로 적혀 있었다. 놀이터 창문의 얼룩. #id:d3w016
 char_owner: …그 창은, 닦지 않으셔도 됩니다. #id:d3w017
 do Sound.bgm("", 1.5)
@@ -519,6 +522,8 @@ else:
 〈앨리〉 오!!! 뭔데? 〈나〉 비밀. #id:d3m007
 — 셋째 밤, 끝. #id:d3m008
 # each route continues into its own fourth night
+if {route} != 1:
+	set {watch_late} = 0
 if {route} == 1:
 	jump day4_rabbit/
 if {route} == 2:

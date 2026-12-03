@@ -266,15 +266,21 @@ char_arthur (tender): 만져 봐도 되겠습니까. 눈으로만은, 자꾸 틀
 	set {affection_arthur} += 5
 	set {encroachment} += 3
 	do GameState.advance_time(10)
+	leave --All-- [animation="fade out" length="0.4"]
+	[background arg="res://assets/cg/cg_07.webp" fade="0.8" wait="true"]
+	do GameState.unlock_cg("cg_07")
 	차가운 손끝이 이마에서 콧날을 따라 내려왔다. 악보 위의 음표를 하나씩 짚듯이. #id:d4p068
 	@en Cold fingertips traced down from my forehead along the bridge of my nose. As if touching notes on a staff, one by one.
 	@ja 冷たい指先が、額から鼻筋に沿って下りてきた。楽譜の音符をひとつずつ辿るように。
 	char_arthur (muse): …외웠습니다. 이제 눈을 감아도 그릴 수 있습니다. 당신이 없어도. #id:d4p069
 	@en …I've learned it. Now I can draw it with my eyes closed. Even without you.
 	@ja ……覚えました。これで目を閉じても描けます。あなたがいなくても。
+	do GameState.unlock_keepsake("phantom_3")
 	마지막 한마디가, 위로인지 예고인지 알 수 없었다. #id:d4p070
 	@en I couldn't tell whether that last line was a comfort or a warning.
 	@ja 最後のひと言が、慰めなのか予告なのか、わからなかった。
+	[background arg="res://assets/bg/bg_opera_hall.webp" fade="0.8" wait="true"]
+	join char_arthur (tender) center [animation="fade in" length="0.5"]
 - 그림은 보면서 그리세요. 저는 여기 있으니까요. #id:d4p071
 @en Draw while you look. I'm right here.
 @ja 絵は見ながら描いてください。私はここにいますから。

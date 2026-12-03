@@ -200,6 +200,7 @@ char_rabbit (sweet): 그 손목시계, 제가 맡아 둘까요? 그럼 6시가 �
 	set {reality_anchor} += 4
 	char_rabbit (cold): …그래요. #id:d2r020
 	char_rabbit (sweet): 제 종은 늘 1분 늦어요. 스위티 시계로 세다 보면 헷갈릴 거예요. 조심해요. #id:d2r021
+	do GameState.unlock_keepsake("rabbit_2")
 - 맡기면 보관료 받으실 거죠? 각설탕으로요. #id:d2r022
 	set {affection_rabbit} += 3
 	char_rabbit (teasing): 들켰네요. 하루에 각설탕 세 개. 백 년이면… 계산은 스위티가 해 줘요. #id:d2r023
@@ -384,8 +385,10 @@ do Sound.bgm("morning", 2.0)
 나는 휴대폰 화면을 오래 내려다보았다. 원래 보는 거라면, 왜 하필 문을 보고 있었을까. #id:d2m006
 if GameState.leading_route() == "char_jester":
 	주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’ #id:d2m010
+	do GameState.unlock_keepsake("jester_2")
 elif GameState.leading_route() == "char_arthur":
 	앞치마 주머니에 접힌 종이가 들어 있었다. 펼치니 목탄으로 그린 내 옆얼굴이었다. 아직 덜 그려진. #id:d2m012
+	do GameState.unlock_keepsake("phantom_1")
 else:
 	앞치마 주머니에 리본 묶인 작은 상자가 들어 있었다. 넣은 기억은 없었다. 안에는 쪽지 한 장. ‘내일 봐요. 무섭지 않은 말로.’ #id:d2m013
 — 둘째 밤, 끝. #id:d2m014

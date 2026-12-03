@@ -338,6 +338,7 @@ if {night6.climax} == 1:
 	손끝에 잉크가 묻어 있었다. 쉼표 모양으로. 내일 밤, 그 다음 마디를 쓰러 가야 했다. #id:d6pm002
 	@en There was ink on my fingertip. In the shape of a rest. Tomorrow night, I'd have to go write the next bar.
 	@ja 指先にインクがついていた。休符の形に。明日の夜、その次の小節を書きに行かなければならなかった。
+	do GameState.unlock_keepsake("phantom_5")
 else:
 	손목에 발톱 자국이 붉게 남아 있었다. 그 위에, 장갑 낀 손가락 자국도. 두 사람이 동시에 나를 붙잡은 흔적. #id:d6pm003
 	@en Red talon marks remained on my wrist. And on top of them, the marks of gloved fingers. Two people had held on to me at the same time.

@@ -141,6 +141,7 @@ char_rabbit (teasing): 이 탑에서 감은 태엽은 절대 멈추지 않거든
 	set {encroachment} += 3
 	do GameState.advance_time(10)
 	그가 내 손목을 받쳐 들고, 용두를 아주 천천히 돌렸다. 한 바퀴, 두 바퀴. 내 맥박이 그 박자에 맞춰지는 것 같았다. #id:d4r069
+	set {watch_late} = 1
 	char_rabbit (blush): 이제 스위티 시계는 제 시계랑 같은 태엽으로 가요. 떨어져 있어도, 같은 시간에. #id:d4r070
 	손목 안쪽에서 초침이 째깍거렸다. 오늘 오후보다, 조금 더 늦게. #id:d4r071
 - 이건 제가 감을게요. 제 시간은 제가 셀게요. #id:d4r072
@@ -275,6 +276,8 @@ leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 do Sound.bgm("morning", 2.0)
 첫차에서 손목시계를 휴대폰 시계에 맞췄다. 용두를 누르는데, 손끝에 각설탕 가루가 묻어 있었다. #id:d4rm001
+set {watch_late} = 0
+do GameState.unlock_keepsake("rabbit_4")
 if {night4.stain} == 2:
 	주머니에 엽서가 한 장 들어 있었다. 뒷면에 단정한 글씨로 적혀 있었다. ‘내일, 같은 시간에. 이번엔 제가 기다릴게요.’ #id:d4rm002
 else:

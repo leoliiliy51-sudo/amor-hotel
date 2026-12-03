@@ -78,7 +78,8 @@ func _process(delta: float) -> void:
 
 func _update_label() -> void:
 	if _time_label:
-		var m := int(round(display_minute))
+		var m := int(round(display_minute)) - _late()
+		m = posmod(m, 24 * 60)
 		_time_label.text = "%02d:%02d" % [m / 60, m % 60]
 
 
@@ -110,8 +111,9 @@ func _draw() -> void:
 	# 6 o'clock marker = the deadline
 	var dl := Vector2(0, 1)
 	draw_circle(c + dl * (RADIUS - 26), 4.0, Color(DANGER, 0.6 + 0.4 * beat))
-	var minute_a := fmod(display_minute, 60.0) / 60.0 * TAU
-	var hour_a := fmod(display_minute / 60.0, 12.0) / 12.0 * TAU
+	var shown := display_minute - _late()
+	var minute_a := fposmod(shown, 60.0) / 60.0 * TAU
+	var hour_a := fposmod(shown / 60.0, 12.0) / 12.0 * TAU
 	_hand(c, hour_a, RADIUS * 0.48, 5.0, IVORY)
 	_hand(c, minute_a, RADIUS * 0.74, 3.0, ring.lerp(IVORY, 0.25))
 	draw_circle(c, 6.5, ring)
@@ -125,3 +127,12 @@ func _hand(c: Vector2, angle: float, length: float, width: float, col: Color) ->
 	var tip := c + dir * length
 	var side := dir.orthogonal() * width * 1.2
 	draw_colored_polygon(PackedVector2Array([tip + dir * width * 2.2, tip + side, tip - side]), col)
+
+
+## The White Rabbit set her watch on night 1: while {watch_late} is 1 the clock runs one minute behind
+## (00:00 shows 23:59). Only the face/label lie; the real deadline (current_minute) is unchanged.
+func _late() -> int:
+	if not has_node(^"/root/Dialogic"):
+		return 0
+	var v: Variant = Dialogic.VAR.get_variable("watch_late", 0)
+	return 1 if int(v) == 1 else 0

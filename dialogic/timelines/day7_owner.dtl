@@ -138,8 +138,12 @@ do GameState.leave_wonderland()
 do Sound.bgm("morning", 2.0)
 문을 보는 여인의 액자도 비어 있었다. 정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 프런트 쪽을 향해, 작게 고개를 숙였다. 좋은 아침이에요, 라고 말하는 것처럼. #id:d7wt007
 나는 그의 손을 잡고 회전문을 지났다. 첫 햇빛이 그의 발끝에 닿았다. 그는 사라지지 않았다. #id:d7wt008
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_10.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_10")
 대신 그의 발밑에서, 무언가가 길게 뻗어 나왔다. 검고, 길고, 내 그림자보다 두 배는 긴. #id:d7wt009
 char_owner: …이것이, 그림자입니까. 머물러 달라는 마음은, 이렇게 되는군요. #id:d7wt010
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="0.8" wait="true"]
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …오너가 아침에 서 있다. 그림자까지 달고. 내 평생 처음 보는 광경이다. #id:d7wt011
@@ -153,6 +157,12 @@ char_ally: …그 키 큰 사람! 사진에 안 찍히던! …어? 지금은 찍
 그는 아침 햇빛 속에서 나를 내려다보았다. 처음으로, 등불이 아니라 해가 그의 얼굴에 닿았다. 창이 아니었다. 눈을 가늘게 뜬, 아주 평범하게 다정한 얼굴이었다. #id:d7wt016
 char_owner: 아침의 당신은, 이런 얼굴이었군요. 12년 동안 궁금했습니다. #id:d7wt017
 char_owner: 좋은 아침입니다, {mc_name} 님. 앞에서 말씀드리는 건, 처음입니다. #id:d7wt018
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+그날 밤, 해가 지고 한참 뒤. 휴대폰에 처음 보는 이름이 떴다. 저장할 때 내가 붙인 이름. #id:d7wt020
+〈아저씨〉 좋은 저녁입니다, {mc_name} 님. 해가 진 뒤에도, 그림자가 사라지지 않았습니다. 〈아저씨〉 가로등 아래에 서 있으면 그림자가 둘이 된다는 것을, 오늘 처음 알았습니다. #id:d7wt021
+〈나〉 놀이터로 와요. 그네 두 개, 비어 있어요. 〈아저씨〉 …이번엔, 해 뜰 때까지 있겠습니다. #id:d7wt022
+do GameState.unlock_keepsake("owner_6")
 — TRUE END · 좋은 아침 #id:d7wt019
 do GameState.record_ending("day7_owner:end_true")
 [end_timeline]
@@ -191,6 +201,9 @@ do Sound.bgm("bad_end", 2.0)
 서재의 등불은 늘 같은 밝기였다. 그는 늘 나를 보았다. 나는 늘 그 시선 속에 있었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7wm004
 char_owner: 좋은 밤입니다, 나의 앨리스. 오늘도. #id:d7wm005
 아침 인사는 다시 들을 일이 없었다. 그는 매일 밤, 처음처럼 나를 보았다. #id:d7wm006
+창이 모두 닫힌 서재에서, 그는 더 이상 창으로 나를 보지 않았다. 바로 곁에서, 정면으로. #id:d7wm010
+char_owner: 좋은 밤입니다. …이 말을 이렇게 가까이서 할 수 있는 밤이, 영원히 계속되는군요. #id:d7wm011
+누군가 나를 이렇게까지 봐 준 적은 없었다. 그게 무서운 건지 다행인 건지, 이제는 구분하지 않기로 했다. #id:d7wm012
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7wm007
 그 메시지들은, 창이 모두 닫힌 서재에는 영원히 도착하지 않았다. #id:d7wm008
 — MERRY BAD END · 영원한 밤 #id:d7wm009

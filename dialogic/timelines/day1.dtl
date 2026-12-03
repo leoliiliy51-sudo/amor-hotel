@@ -8,6 +8,7 @@ set {true_flags.rabbit} = 0
 set {true_flags.jester} = 0
 set {true_flags.phantom} = 0
 set {true_flags.owner} = 0
+set {watch_late} = 0
 set {night1.rabbit} = 0
 set {night1.jester} = 0
 set {night1.phantom} = 0
@@ -219,6 +220,7 @@ char_rabbit (surprised): …버리지 않네요. #id:d1r102
 char_rabbit (worried): 다들 치우라고 했어요. 지난 약속은 쓰레기라고. #id:d1r103
 ‘약속이잖아요. 아직 안 지켜졌을 뿐이지.’ 나는 그렇게만 말하고 다음 엽서의 먼지를 털었다. #id:d1r104
 그는 한참 아무 말도 하지 않았다. 그러다 회중시계를 꺼내, 뚜껑 안쪽에 지금 시각을 조그맣게 새겼다. #id:d1r105
+do GameState.unlock_keepsake("rabbit_1")
 char_rabbit (blush): 오늘 시각, 적어 둘게요. …잊어버리지 않게요. #id:d1r106
 do Sound.sfx("watch_tick")
 char_rabbit (teasing): 그런데 스위티. 그 손목시계, 1분 빠르네요. 제 거랑 맞춰 드릴까요? #id:d1r020
@@ -227,6 +229,7 @@ char_rabbit (teasing): 그런데 스위티. 그 손목시계, 1분 빠르네요.
 	set {encroachment} += 2
 	do GameState.advance_time(5)
 	그가 용두를 돌렸다. 내 시계는 이제 그의 시계와 같이, 세상보다 1분 늦게 걸었다. #id:d1r022
+	set {watch_late} = 1
 	char_rabbit (blush): 이제 우리, 같은 시간에 살아요. #id:d1r023
 - 빠른 게 좋아요. 지각하면 안 되거든요. #id:d1r024
 	set {reality_anchor} += 3
@@ -507,6 +510,7 @@ char_ally: 살아 돌아왔네. 어땠어? #id:d1m003
 leave --All-- [animation="fade out" length="0.4"]
 if GameState.leading_route() == "char_jester":
 	앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’ #id:d1m010
+	do GameState.unlock_keepsake("jester_1")
 elif GameState.leading_route() == "char_arthur":
 	편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지. #id:d1m012
 else:

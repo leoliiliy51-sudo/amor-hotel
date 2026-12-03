@@ -67,7 +67,7 @@ func _ready() -> void:
 func _show_title(menu: String) -> void:
 	var title: Node = (load(TITLE_SCENE) as PackedScene).instantiate()
 	add_child(title)
-	if menu in ["settings", "gallery", "load", "save", "backlog"]:
+	if menu in ["settings", "gallery", "keepsakes", "load", "save", "backlog"]:
 		title.call(&"skip_intro")
 		await get_tree().process_frame
 		await get_tree().process_frame

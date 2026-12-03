@@ -368,6 +368,7 @@ char_rabbit (sweet): 그 손목시계, 제가 맡아 둘까요? 그럼 6시가 �
 	char_rabbit (sweet): 제 종은 늘 1분 늦어요. 스위티 시계로 세다 보면 헷갈릴 거예요. 조심해요. #id:d2r021
 	@en My bell is always a minute late. Counting by your watch, you'll get confused. Be careful.
 	@ja 私の鐘はいつも一分遅れるんです。スウィーティの時計で数えていると混乱しますよ。気をつけて。
+	do GameState.unlock_keepsake("rabbit_2")
 - 맡기면 보관료 받으실 거죠? 각설탕으로요. #id:d2r022
 @en You'd charge a storage fee, right? In sugar cubes.
 @ja 預けたら保管料取るんでしょう？角砂糖で。
@@ -690,10 +691,12 @@ if GameState.leading_route() == "char_jester":
 	주머니 속 조커 카드 뒷면에 글씨가 늘어 있었다. ‘이름 후보 1번 탈락! 2번도 탈락! 내일 또 맞혀 볼게~’ #id:d2m010
 	@en More writing had appeared on the back of the joker card in my pocket. "Name guess #1, wrong! #2, wrong! I'll try again tomorrow~"
 	@ja ポケットのジョーカーの裏に、文字が増えていた。「名前候補一番ハズレ！二番もハズレ！明日また当てるね〜」
+	do GameState.unlock_keepsake("jester_2")
 elif GameState.leading_route() == "char_arthur":
 	앞치마 주머니에 접힌 종이가 들어 있었다. 펼치니 목탄으로 그린 내 옆얼굴이었다. 아직 덜 그려진. #id:d2m012
 	@en There was a folded sheet in my apron pocket. Unfolded, it was my profile in charcoal. Not yet finished.
 	@ja エプロンのポケットに折りたたんだ紙が入っていた。広げると、木炭で描かれた私の横顔だった。まだ描きかけの。
+	do GameState.unlock_keepsake("phantom_1")
 else:
 	앞치마 주머니에 리본 묶인 작은 상자가 들어 있었다. 넣은 기억은 없었다. 안에는 쪽지 한 장. ‘내일 봐요. 무섭지 않은 말로.’ #id:d2m013
 	@en A small ribbon-tied box was in my apron pocket. I didn't remember putting it there. Inside, a single note. "See you tomorrow. In words that don't frighten."

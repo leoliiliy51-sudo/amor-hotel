@@ -1885,6 +1885,10 @@ Text/d7jt017/text,"…누구야? 왜 우리 아침을 저글링해? 그리고 �
 Text/d7jt018/text,"‘약속한 거, 전부 말해 줄게. 길어. 그리고 웃겨.’ 샌드위치 하나가 그의 머리에 떨어졌다. 오이였다. 앨리와 내가 동시에 웃음을 터뜨렸다.","""I'll tell you everything, like I promised. It's long. And funny."" One of the sandwiches landed on his head. It was the cucumber. Ally and I burst out laughing at the same time.",「約束どおり、全部話すね。長いよ。それに笑える」サンドイッチのひとつが彼の頭に落ちた。きゅうりだった。アリーと私は同時に吹き出した。
 Text/d7jt021/text,"봤지? 내가 웃겼어! {mc_name}, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이.","See? I made you laugh! {mc_name}, I'll make you laugh again tomorrow. And the day after that. No curtain.",見た？笑わせたよ！{mc_name}、明日もまた笑わせてあげる。明日も、その次の日も。幕なしで。
 Text/d7jt019/text,"봤지? 내가 웃겼어! 아가씨, 내일 또 웃겨 줄게. 내일도, 그다음 날도. 막 없이.","See? I made you laugh! Miss, I'll make you laugh again tomorrow. And the day after that. No curtain.",見た？笑わせたよ！お嬢さん、明日もまた笑わせてあげる。明日も、その次の日も。幕なしで。
+Text/d7jt022/text,"그날 밤 10시. 휴대폰이 요란하게 울렸다. 한 번, 두 번, 열한 번.","That night at ten, my phone went off like crazy. Once, twice, eleven times.",その夜、十時。スマホがけたたましく鳴った。一回、二回、十一回。
+Text/d7jt023/text,〈루카〉 짜잔! 첫 문자! 〈루카〉 이거 웃긴 얼굴은 어떻게 보내? ㅋ 이거야? ㅋㅋㅋㅋ,〈Luca〉 Ta-da! First text! 〈Luca〉 How do you send a funny face? Is it lol? lolololol,〈ルカ〉 じゃじゃーん！初メッセージ！ 〈ルカ〉 面白い顔ってどうやって送るの？ w これ？ wwww
+Text/d7jt024/text,〈루카〉 내일 7시 앙코르 공연. 관객석: 벤치. 입장료: 오이 샌드위치. 〈나〉 오이는 네가 먹어. 〈루카〉 …관객이 무대를 협박함. 최고다.,〈Luca〉 Encore tomorrow at 7. Seating: the bench. Admission: one cucumber sandwich. 〈Me〉 you eat the cucumber. 〈Luca〉 …the audience is threatening the stage. the best.,〈ルカ〉 明日七時アンコール公演。客席：ベンチ。入場料：きゅうりサンド。 〈私〉 きゅうりはあんたが食べて。 〈ルカ〉 ……客が舞台を脅してる。最高。
+Text/d7jt025/text,"휴대폰을 내려놓고 나서야 알았다. 나, 또 웃고 있었다.",Only after I put the phone down did I notice. I was laughing again.,スマホを置いてから気づいた。私、また笑っていた。
 Text/d7jt020/text,— TRUE END · 진짜 웃음,— TRUE END · A Real Laugh,——TRUE END・本当の笑顔
 Text/d7jn001/text,…그렇지. 7시. 그 사람도 그랬어.,…Right. Seven. She was the same.,……そうだよね。七時。あの人もそうだった。
 Text/d7jn002/text,"그럼 이번엔 안 붙잡을게. 지금 가. 넉넉하게. 피날레는, 아가씨가 계단 다 올라간 다음에 할게. 아무도 없는 객석에.",Then this time I won't hold you. Go now. With time to spare. I'll do the finale after you've reached the top of the stairs. To an empty house.,じゃあ今度は引き留めない。今行って。余裕をもって。フィナーレは、お嬢さんが階段を上りきってからやるよ。誰もいない客席に。
@@ -1902,6 +1906,9 @@ Text/d7jm003/text,의자에 리본이 다시 감겼다. 이번엔 내가 직접 
 Text/d7jm004/text,"공연은 늘 1막이었다. 저글링 공은 늘 일곱 개. 객석은 늘 하나. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다.","The show was always Act One. Always seven juggling balls. Always one seat. Nothing ended, and nothing began.",公演はいつも第一幕だった。ジャグリングのボールはいつも七つ。客席はいつもひとつ。何も終わらず、何も始まらなかった。
 Text/d7jm005/text,"짜잔! 오늘 밤 첫 번째 관객 입장~! 어서 와, {mc_name}.","Ta-da! Tonight's first audience member, entering~! Welcome, {mc_name}.",じゃじゃーん！今夜最初のお客さま、ご入場〜！いらっしゃい、{mc_name}。
 Text/d7jm006/text,"매일이 첫 공연이었다. 그는 매일, 처음처럼 기뻐했다. 나는 매일, 웃지 않았다. 웃으면 끝날 것 같아서.","Every night was opening night. And every night, he was as happy as the first time. And every night, I didn't laugh. Because I felt that if I laughed, it would end.",毎晩が初演だった。彼は毎晩、初めてのように喜んだ。私は毎晩、笑わなかった。笑ったら終わってしまう気がして。
+Text/d7jm010/text,"막간마다 그는 분장을 지우고, 나에게만 맨얼굴을 보여 주었다. 웃지도 울지도 않는 얼굴로, 세상에서 제일 다정한 농담을 했다.","Between acts he wiped off his makeup and showed his bare face to me alone. With a face neither laughing nor crying, he told the gentlest jokes in the world.",幕間ごとに彼はメイクを落とし、私にだけ素顔を見せた。笑いも泣きもしない顔で、世界でいちばん優しい冗談を言った。
+Text/d7jm011/text,"이 얼굴은 아가씨 거야. 객석이 아무리 꽉 차도, 이건 안 보여 줘.","This face is yours, miss. No matter how full the house gets, nobody else sees it.",この顔はお嬢さんのものだよ。客席がどんなに満員でも、これは見せない。
+Text/d7jm012/text,"막이 내리지 않는 객석은, 생각보다 따뜻했다.",A house where the curtain never falls was warmer than I'd thought.,幕の下りない客席は、思っていたより温かかった。
 Text/d7jm007/text,〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야.,〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.,〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
 Text/d7jm008/text,"그 메시지들은, 막이 내리지 않는 홀에는 영원히 도착하지 않았다.",Those messages never reached the hall where the curtain never falls. Not ever.,そのメッセージは、幕の下りないホールには永遠に届かなかった。
 Text/d7jm009/text,— MERRY BAD END · 영원한 객석,— MERRY BAD END · An Eternal Audience,——MERRY BAD END・永遠の客席
@@ -1985,6 +1992,9 @@ Text/d7wt015/text,"‘약속한 거, 전부 말해 줄게. 엄청 길어.’ 나
 Text/d7wt016/text,"그는 아침 햇빛 속에서 나를 내려다보았다. 처음으로, 등불이 아니라 해가 그의 얼굴에 닿았다. 창이 아니었다. 눈을 가늘게 뜬, 아주 평범하게 다정한 얼굴이었다.","He looked down at me in the morning sunlight. For the first time, it wasn't lamplight but the sun that touched his face. It wasn't windows. It was a squinting, quite ordinarily kind face.",彼は朝の日差しの中で私を見下ろした。初めて、灯りではなく太陽が彼の顔に触れた。窓ではなかった。目を細めた、ごく普通に優しい顔だった。
 Text/d7wt017/text,"아침의 당신은, 이런 얼굴이었군요. 12년 동안 궁금했습니다.",So this is the face of the morning you. I've wondered for twelve years.,朝のあなたは、こんなお顔だったのですね。十二年、ずっと気になっておりました。
 Text/d7wt018/text,"좋은 아침입니다, {mc_name} 님. 앞에서 말씀드리는 건, 처음입니다.","Good morning, Miss {mc_name}. This is the first time I've said it to your face.",おはようございます、{mc_name}様。正面から申し上げるのは、初めてです。
+Text/d7wt020/text,"그날 밤, 해가 지고 한참 뒤. 휴대폰에 처음 보는 이름이 떴다. 저장할 때 내가 붙인 이름.","That night, long after sunset, a name I'd never seen before lit up my phone. The name I'd saved him under.",その夜、日が沈んでずいぶん経ってから。スマホに見慣れない名前が表示された。登録するときに私がつけた名前。
+Text/d7wt021/text,"〈아저씨〉 좋은 저녁입니다, {mc_name} 님. 해가 진 뒤에도, 그림자가 사라지지 않았습니다. 〈아저씨〉 가로등 아래에 서 있으면 그림자가 둘이 된다는 것을, 오늘 처음 알았습니다.","〈Mister〉 Good evening, Miss {mc_name}. Even after sunset, my shadow didn't disappear. 〈Mister〉 Today I learned that standing under a streetlight gives you two shadows.",〈おじさん〉 こんばんは、{mc_name}様。日が沈んでも、影が消えませんでした。 〈おじさん〉 街灯の下に立つと影がふたつになることを、今日初めて知りました。
+Text/d7wt022/text,"〈나〉 놀이터로 와요. 그네 두 개, 비어 있어요. 〈아저씨〉 …이번엔, 해 뜰 때까지 있겠습니다.","〈Me〉 come to the playground. both swings are free. 〈Mister〉 …This time, I'll stay until the sun comes up.",〈私〉 公園に来て。ブランコ、ふたつとも空いてます。 〈おじさん〉 ……今度は、日が昇るまでおります。
 Text/d7wt019/text,— TRUE END · 좋은 아침,— TRUE END · Good Morning,——TRUE END・おはよう
 Text/d7wn001/text,…그렇지요. 7시. 그녀도 그랬습니다.,…Of course. Seven. She was the same.,……そうですね。七時。彼女もそうでした。
 Text/d7wn002/text,"그럼 이번엔 붙잡지 않겠습니다. 지금 가십시오. 넉넉하게. 그리고 하나만 약속드리지요. 오늘부터, 저는 당신을 보지 않겠습니다. 창으로도, 물로도, 어둠으로도.","Then this time I won't hold you. Go now. With time to spare. And let me promise you one thing. From today, I won't watch you. Not through windows, not through water, not through the dark.",では今度は引き留めません。今お行きなさい。余裕をもって。そしてひとつだけ、お約束いたしましょう。今日から、私はあなたを見ません。窓からも、水からも、暗闇からも。
@@ -2002,6 +2012,9 @@ Text/d7wm003/text,"그가 서재의 창을 하나씩 닫았다. 마지막 창, �
 Text/d7wm004/text,"서재의 등불은 늘 같은 밝기였다. 그는 늘 나를 보았다. 나는 늘 그 시선 속에 있었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다.","The study's lamp was always the same brightness. He was always watching me. I was always inside his gaze. Nothing ended, and nothing began.",書斎の灯りはいつも同じ明るさだった。彼はいつも私を見ていた。私はいつもその視線の中にいた。何も終わらず、何も始まらなかった。
 Text/d7wm005/text,"좋은 밤입니다, 나의 앨리스. 오늘도.","Good evening, my Alice. Again tonight.",こんばんは、私のアリス。今夜も。
 Text/d7wm006/text,"아침 인사는 다시 들을 일이 없었다. 그는 매일 밤, 처음처럼 나를 보았다.","I would never hear a morning greeting again. Every night, he looked at me as if for the first time.",朝の挨拶を聞くことは、もう二度となかった。彼は毎晩、初めてのように私を見た。
+Text/d7wm010/text,"창이 모두 닫힌 서재에서, 그는 더 이상 창으로 나를 보지 않았다. 바로 곁에서, 정면으로.","In the study with every window closed, he no longer watched me through windows. Right beside me, face to face.",窓がすべて閉じた書斎で、彼はもう窓越しに私を見なかった。すぐそばで、正面から。
+Text/d7wm011/text,"좋은 밤입니다. …이 말을 이렇게 가까이서 할 수 있는 밤이, 영원히 계속되는군요.","Good evening. …A night when I can say this so close to you, continuing forever.",こんばんは。……この言葉をこんなに近くで言える夜が、永遠に続くのですね。
+Text/d7wm012/text,"누군가 나를 이렇게까지 봐 준 적은 없었다. 그게 무서운 건지 다행인 건지, 이제는 구분하지 않기로 했다.","No one had ever looked at me this much. Whether that was frightening or a mercy, I decided not to tell the difference anymore.",誰かにこれほど見つめられたことはなかった。それが怖いのか救いなのか、もう区別しないことにした。
 Text/d7wm007/text,〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야.,〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.,〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
 Text/d7wm008/text,"그 메시지들은, 창이 모두 닫힌 서재에는 영원히 도착하지 않았다.",Those messages never reached the study where every window was closed. Not ever.,そのメッセージは、窓がすべて閉じた書斎には永遠に届かなかった。
 Text/d7wm009/text,— MERRY BAD END · 영원한 밤,— MERRY BAD END · An Eternal Night,——MERRY BAD END・永遠の夜
@@ -2085,6 +2098,9 @@ Text/d7pt016/text,…누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이
 Text/d7pt017/text,"‘약속한 거, 전부 말해 줄게. 길어. 노래로 해도 돼?’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다.","""I'll tell you everything, like I promised. It's long. Can I sing it?"" I handed him one of the sandwiches. It was the cucumber.",「約束どおり、全部話すね。長いよ。歌でもいい？」私はサンドイッチをひとつ彼に渡した。きゅうりだった。
 Text/d7pt018/text,형광등은… 정말 밝군요. 촛불보다.,Fluorescent lights are… really bright. Brighter than candles.,蛍光灯は……本当に明るいですね。蝋燭より。
 Text/d7pt019/text,"오늘 밤에도 앙코르를 청해도 되겠습니까, {mc_name}. 이 빛 아래서.","May I ask for an encore tonight as well, {mc_name}? Under this light.",今夜もアンコールをお願いしてもよろしいですか、{mc_name}。この光の下で。
+Text/d7pt021/text,그날 밤 11시. 휴대폰이 한 번 울렸다. 아주 긴 문자였다.,"That night at eleven, my phone buzzed once. A very long message.",その夜、十一時。スマホが一度だけ震えた。とても長いメッセージだった。
+Text/d7pt022/text,〈아서〉 {mc_name}. 형광등 아래에서 곡을 하나 썼습니다. 처음부터 끝까지. 마지막 마디까지 쉬지 않고.,〈Arthur〉 {mc_name}. I wrote a piece under the fluorescent lights. From beginning to end. Straight through to the last bar.,〈アーサー〉 {mc_name}。蛍光灯の下で曲を一曲書きました。最初から最後まで。最後の小節まで休まずに。
+Text/d7pt023/text,"〈아서〉 제목은 아직입니다. 내일 7시에 들려 드린 뒤, 함께 붙이고 싶습니다. 〈나〉 마지막 음은 반음 낮게? 〈아서〉 물론입니다. 그 음이어야 끝이 납니다.",〈Arthur〉 It has no title yet. I'd like to play it for you at 7 tomorrow and name it together. 〈Me〉 last note a half step flat? 〈Arthur〉 Of course. Only that note can end it.,〈アーサー〉 題名はまだです。明日七時にお聴かせしてから、一緒につけたいのです。 〈私〉 最後の音は半音低く？ 〈アーサー〉 もちろんです。その音でなければ終わりません。
 Text/d7pt020/text,— TRUE END · 앙코르는 내일,— TRUE END · The Encore Is Tomorrow,——TRUE END・アンコールは明日
 Text/d7pn001/text,…그렇지요. 7시. 그분도 그러셨습니다.,…Of course. Seven. She was the same.,……そうですよね。七時。あの方もそうでした。
 Text/d7pn002/text,"그럼 이번엔 붙잡지 않겠습니다. 지금 가십시오. 넉넉하게. 곡은, 제가 혼자 끝내 보겠습니다. 당신이 계단을 다 오른 다음에.",Then this time I won't hold you. Go now. With time to spare. The piece—I'll try to finish it alone. After you've reached the top of the stairs.,では今度は引き留めません。今お行きなさい。余裕をもって。曲は、私ひとりで終わらせてみます。あなたが階段を上りきったあとで。
@@ -2102,6 +2118,9 @@ Text/d7pm003/text,"1열 A석에 앉았다. 그가 오르간 앞에 앉았다. �
 Text/d7pm004/text,"촛불은 늘 같은 높이였다. 장미는 늘 피어 있었다. 그 소절은 늘 마지막 음 앞에서 돌아갔다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다.","The candles were always the same height. The rose was always in bloom. The phrase always turned back before the last note. Nothing ended, and nothing began.",蝋燭はいつも同じ高さだった。薔薇はいつも咲いていた。あの小節はいつも最後の音の前で戻った。何も終わらず、何も始まらなかった。
 Text/d7pm005/text,나의 뮤즈. 오늘도 와 주셨군요. 같은 자리에.,My muse. You've come again today. To the same seat.,私のミューズ。今日も来てくださったのですね。同じ席に。
 Text/d7pm006/text,"매일이 리허설이었다. 그는 매일, 처음처럼 기뻐했다.","Every day was a rehearsal. And every day, he was as happy as the first time.",毎日がリハーサルだった。彼は毎日、初めてのように喜んだ。
+Text/d7pm010/text,"그는 나에게만 가면을 벗었다. 촛불이 닿지 않는 자리에서, 지워지지 않은 얼굴로.","He took off his mask for me alone. Where the candlelight didn't reach, with a face that was never erased.",彼は私にだけ仮面を外した。蝋燭の届かない場所で、消えない顔で。
+Text/d7pm011/text,"오늘도 첫 소절은, 당신의 이름으로 시작합니다. 내일도, 그다음 날도. 끝나지 않으니까요.","Tonight's first phrase begins with your name again. Tomorrow, and the day after. Because it never ends.",今日も最初の小節は、あなたの名前から始まります。明日も、その次の日も。終わらないのですから。
+Text/d7pm012/text,"끝나지 않는 곡 속에서, 나는 처음으로 끝을 걱정하지 않았다.","Inside a piece that never ends, for the first time I didn't worry about endings.",終わらない曲の中で、私は初めて終わりを心配しなかった。
 Text/d7pm007/text,〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야.,〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.,〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
 Text/d7pm008/text,"그 메시지들은, 끝나지 않는 소절 속에는 영원히 도착하지 않았다.",Those messages never reached the inside of that unending phrase. Not ever.,そのメッセージは、終わらない小節の中には永遠に届かなかった。
 Text/d7pm009/text,— MERRY BAD END · 영원한 리허설,— MERRY BAD END · An Eternal Rehearsal,——MERRY BAD END・永遠のリハーサル
@@ -2184,6 +2203,11 @@ Text/d7rt015/text,…누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이
 Text/d7rt016/text,"‘약속한 거, 전부 말해 줄게. 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다.","""I'll tell you everything, like I promised. It's a long story."" I handed him one of the sandwiches. It was the cucumber.",「約束どおり、全部話すね。長いよ」私はサンドイッチをひとつ彼に渡した。きゅうりだった。
 Text/d7rt017/text,…홍차랑 잘 어울리겠네요.,…This would go well with tea.,……紅茶に合いそうですね。
 Text/d7rt018/text,"내일 봐요, 허니. 같은 시간에. …이번엔, 진짜 내일.","See you tomorrow, Honey. Same time. …This time, a real tomorrow.",明日会いましょう、ハニー。同じ時間に。……今度は、本当の明日。
+Text/d7rt020/text,"그가 회중시계 뚜껑을 열어 보였다. 안쪽에 시각이 일곱 개 새겨져 있었다. 마지막 칸은, 6시 59분.",He opened the lid of his pocket watch to show me. Seven times were engraved inside. The last one read 6:59.,彼が懐中時計の蓋を開けて見せた。内側に時刻が七つ刻まれていた。最後の欄は、六時五十九分。
+Text/d7rt021/text,그날 밤 9시 59분. 휴대폰이 울렸다.,"That night, at 9:59, my phone buzzed.",その夜、九時五十九分。スマホが震えた。
+Text/d7rt022/text,〈엘리엇〉 허니. 앨리 씨가 휴대폰이라는 걸 사 줬어요. 〈엘리엇〉 글자가 너무 작아요. 종보다 어렵네요.,〈Elliot〉 Honey. Ally bought me a thing called a phone. 〈Elliot〉 The letters are so small. It's harder than a bell.,〈エリオット〉 ハニー。アリーさんがスマホというものを買ってくれました。 〈エリオット〉 字が小さすぎます。鐘より難しいですね。
+Text/d7rt023/text,〈엘리엇〉 내일 7시. 같은 시간에. 〈나〉 1분 일찍 갈게. 〈엘리엇〉 그럼 저는 2분 일찍.,〈Elliot〉 Tomorrow at 7. Same time. 〈Me〉 I'll be a minute early. 〈Elliot〉 Then I'll be two minutes early.,〈エリオット〉 明日七時。同じ時間に。 〈私〉 一分早く行くね。 〈エリオット〉 じゃあ僕は二分早く。
+Text/d7rt024/text,"답장 대신, 알람을 6시 57분에 맞췄다. 이번엔 내가 기다려 줄 차례니까.","Instead of replying, I set my alarm for 6:57. This time it's my turn to do the waiting.",返事の代わりに、アラームを六時五十七分に合わせた。今度は私が待ってあげる番だから。
 Text/d7rt019/text,— TRUE END · 내일 봐요,— TRUE END · See You Tomorrow,——TRUE END・明日会いましょう
 Text/d7rn001/text,…그렇죠. 7시. 그분도 그랬어요.,…Of course. Seven. She was the same.,……そうですよね。七時。あの方もそうでした。
 Text/d7rn002/text,그럼 이번엔 정각에 칠게요. 허니는 1분을 믿고 뛰지 않아도 돼요. 지금 내려가요. 넉넉하게.,Then this time I'll ring it on the hour. You don't have to run counting on a minute. Go down now. With time to spare.,じゃあ今度は、定刻に鳴らします。ハニーは一分を信じて走らなくていい。今、下りてください。余裕をもって。
@@ -2201,6 +2225,9 @@ Text/d7rm003/text,그가 내 손목시계를 풀어 자기 회중시계 옆에 �
 Text/d7rm004/text,"찻잔은 늘 따뜻했다. 각설탕은 늘 세 개. 창밖 하늘은 늘 밝아지기 직전이었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다.","The tea was always warm. Always three sugar cubes. The sky outside was always just about to lighten. Nothing ended, and nothing began.",紅茶はいつも温かかった。角砂糖はいつも三つ。窓の外の空は、いつも明るくなる直前だった。何も終わらず、何も始まらなかった。
 Text/d7rm005/text,허니. 오늘도 와 줬네요. 같은 시간에.,Honey. You came again today. Same time.,ハニー。今日も来てくれましたね。同じ時間に。
 Text/d7rm006/text,"매일이 오늘이었다. 그는 매일, 처음처럼 기뻐했다.","Every day was today. And every day, he was as happy as the first time.",毎日が今日だった。彼は毎日、初めてのように喜んだ。
+Text/d7rm010/text,그는 가끔 회중시계 뚜껑을 열어 보여 주었다. 안쪽에는 시각 대신 같은 단어만 빼곡했다. 오늘. 오늘. 오늘.,"Now and then he opened his watch lid to show me. Instead of times, it was crammed with one word. Today. Today. Today.",彼はときどき懐中時計の蓋を開けて見せてくれた。内側には時刻の代わりに、同じ言葉だけがびっしり刻まれていた。今日。今日。今日。
+Text/d7rm011/text,"허니가 있는 오늘이면, 내일 같은 건 하나도 안 아까워요.","If it's a today with you in it, I don't miss tomorrow one bit.",ハニーがいる今日なら、明日なんてちっとも惜しくありません。
+Text/d7rm012/text,"이상하게, 아무것도 무섭지 않았다. 기다릴 일도, 기다리게 할 일도 없었으니까.","Strangely, nothing frightened me. There was no one to wait for, and no one left waiting.",不思議と、何も怖くなかった。待つことも、待たせることも、もうなかったから。
 Text/d7rm007/text,〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야.,〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.,〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。
 Text/d7rm008/text,"그 메시지들은, 5시 59분의 탑에는 영원히 도착하지 않았다.",Those messages never reached the tower at 5:59. Not ever.,そのメッセージは、五時五十九分の塔には永遠に届かなかった。
 Text/d7rm009/text,— MERRY BAD END · 영원한 오늘,— MERRY BAD END · An Eternal Today,——MERRY BAD END・永遠の今日

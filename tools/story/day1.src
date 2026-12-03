@@ -8,6 +8,7 @@ set {true_flags.rabbit} = 0
 set {true_flags.jester} = 0
 set {true_flags.phantom} = 0
 set {true_flags.owner} = 0
+set {watch_late} = 0
 set {night1.rabbit} = 0
 set {night1.jester} = 0
 set {night1.phantom} = 0
@@ -429,6 +430,7 @@ char_rabbit (worried): 다들 치우라고 했어요. 지난 약속은 쓰레기
 그는 한참 아무 말도 하지 않았다. 그러다 회중시계를 꺼내, 뚜껑 안쪽에 지금 시각을 조그맣게 새겼다. #id:d1r105
 @en He said nothing for a long while. Then he took out his pocket watch and scratched the current time, very small, inside the lid.
 @ja 彼はしばらく何も言わなかった。それから懐中時計を取り出し、蓋の内側に今の時刻を小さく刻んだ。
+do GameState.unlock_keepsake("rabbit_1")
 char_rabbit (blush): 오늘 시각, 적어 둘게요. …잊어버리지 않게요. #id:d1r106
 @en I'm writing down tonight's time. …So I won't forget it.
 @ja 今夜の時刻、記しておきますね。……忘れないように。
@@ -445,6 +447,7 @@ char_rabbit (teasing): 그런데 스위티. 그 손목시계, 1분 빠르네요.
 	그가 용두를 돌렸다. 내 시계는 이제 그의 시계와 같이, 세상보다 1분 늦게 걸었다. #id:d1r022
 	@en He turned the crown. Now my watch kept time with his—one minute behind the world.
 	@ja 彼が竜頭を回した。私の時計は今、彼の時計と同じく、世界より一分遅れて進んでいる。
+	set {watch_late} = 1
 	char_rabbit (blush): 이제 우리, 같은 시간에 살아요. #id:d1r023
 	@en Now we live in the same time.
 	@ja これで私たち、同じ時間を生きていますね。
@@ -981,6 +984,7 @@ if GameState.leading_route() == "char_jester":
 	앞치마 주머니에서 붉은 다이아몬드 조커 카드가 나왔다. 뒷면에 크레용으로 적혀 있었다. ‘내일 꼭 와~’ #id:d1m010
 	@en The red-diamond joker card turned up in my apron pocket. On the back, in crayon: "come tomorrow for sure~"
 	@ja エプロンのポケットから赤いダイヤのジョーカーが出てきた。裏にクレヨンで書いてあった。「明日ぜったい来てね〜」
+	do GameState.unlock_keepsake("jester_1")
 elif GameState.leading_route() == "char_arthur":
 	편의점 형광등 아래서, 나도 모르게 그 선율을 흥얼거리고 있었다. 마지막 한 음 직전까지. #id:d1m012
 	@en Under the store's fluorescent lights, I caught myself humming that melody. Right up to just before the final note.

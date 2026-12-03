@@ -59,6 +59,7 @@ char_owner: 어서 오십시오, 앨리스 님. 오늘은 창을 가려 두었�
 그는 그걸 어떻게 알았을까. 묻지 않아도 알 것 같았다. #id:d4w024
 char_owner: 오늘은 이 서랍들을 정리해 주십시오. 12년 치입니다. 당신이 잃어버린 것들이지요. #id:d4w025
 가장 아래 서랍을 열었다. 10세. 한 짝뿐인 털장갑. 놀이터에서 잃어버렸던. 11세. 반쯤 쓴 크레용. 12세. 버스 카드. 15세. 끊어진 머리끈. #id:d4w026
+do GameState.unlock_keepsake("owner_2")
 - …이거 전부, 제 거예요. #id:d4w027
 	set {reality_anchor} += 3
 	set {affection_owner} += 2
@@ -79,6 +80,7 @@ char_owner: [i]수칙 1. 6시 종이 울리기 전에 반드시 로비로. — �
 do GameState.advance_time(40)
 위쪽 서랍 하나. 17세. 열어 보니 서랍 바닥이 새까맸다. 그을음. 그 위에 반쯤 탄 종이 한 장. 열일곱의 내 글씨였다. #id:d4w037
 ‘…누가 나 좀 봐 줬으면 좋겠다.’ 그 뒤는 타서 없었다. #id:d4w038
+do GameState.unlock_keepsake("owner_3")
 작업 지시서에는, 내 글씨를 닮은 필체로 적혀 있었다. 열일곱 서랍의 얼룩. #id:d4w039
 char_owner: …그 서랍은, 열지 않으셨으면 했습니다. #id:d4w040
 do Sound.bgm("", 1.5)

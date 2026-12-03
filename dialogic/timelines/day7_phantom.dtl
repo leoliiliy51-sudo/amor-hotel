@@ -138,6 +138,9 @@ char_arthur (grace): 계약 해지입니다. 전속 작곡가 아서 그레이, 
 do GameState.advance_time(360)
 do ScreenFX.bell(6)
 곡이 끝났다. 동시에, 여섯 번째 종이 울렸다. 홀 전체가 숨을 내쉬었다. #id:d7pt008
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_08.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_08")
 가면이 그의 얼굴에서 저절로 떨어졌다. 지워졌던 선들이, 끝난 음표처럼 하나씩 제자리로 돌아와 있었다. 눈썹. 입꼬리. 코의 그림자. 웃고 있었다. #id:d7pt009
 leave char_arthur [animation="fade out" length="0.5"]
 leave --All-- [animation="fade out" length="0.4"]
@@ -159,6 +162,12 @@ char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #i
 join char_arthur (surprised) center [animation="fade in" length="0.5"]
 char_arthur (surprised): 형광등은… 정말 밝군요. 촛불보다. #id:d7pt018
 char_arthur (tender): 오늘 밤에도 앙코르를 청해도 되겠습니까, {mc_name}. 이 빛 아래서. #id:d7pt019
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+그날 밤 11시. 휴대폰이 한 번 울렸다. 아주 긴 문자였다. #id:d7pt021
+〈아서〉 {mc_name}. 형광등 아래에서 곡을 하나 썼습니다. 처음부터 끝까지. 마지막 마디까지 쉬지 않고. #id:d7pt022
+〈아서〉 제목은 아직입니다. 내일 7시에 들려 드린 뒤, 함께 붙이고 싶습니다. 〈나〉 마지막 음은 반음 낮게? 〈아서〉 물론입니다. 그 음이어야 끝이 납니다. #id:d7pt023
+do GameState.unlock_keepsake("phantom_6")
 — TRUE END · 앙코르는 내일 #id:d7pt020
 do GameState.record_ending("day7_phantom:end_true")
 [end_timeline]
@@ -202,6 +211,9 @@ do Sound.bgm("bad_end", 2.0)
 촛불은 늘 같은 높이였다. 장미는 늘 피어 있었다. 그 소절은 늘 마지막 음 앞에서 돌아갔다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7pm004
 char_arthur (tender): 나의 뮤즈. 오늘도 와 주셨군요. 같은 자리에. #id:d7pm005
 매일이 리허설이었다. 그는 매일, 처음처럼 기뻐했다. #id:d7pm006
+그는 나에게만 가면을 벗었다. 촛불이 닿지 않는 자리에서, 지워지지 않은 얼굴로. #id:d7pm010
+char_arthur (tender): 오늘도 첫 소절은, 당신의 이름으로 시작합니다. 내일도, 그다음 날도. 끝나지 않으니까요. #id:d7pm011
+끝나지 않는 곡 속에서, 나는 처음으로 끝을 걱정하지 않았다. #id:d7pm012
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7pm007
 그 메시지들은, 끝나지 않는 소절 속에는 영원히 도착하지 않았다. #id:d7pm008
 — MERRY BAD END · 영원한 리허설 #id:d7pm009

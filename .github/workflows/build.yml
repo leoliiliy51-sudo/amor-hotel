@@ -71,6 +71,11 @@ jobs:
             if grep "\[fontcheck\] MISSING" run.log; then echo "::error::missing glyphs (tofu)"; exit 1; fi
             echo "::endgroup::"
           done
+          # extras menus open without script errors (they aren't reached by autoplay)
+          for M in gallery keepsakes; do
+            timeout 120 godot --headless --path . --quit-after 240 -- --menu=$M --locale=${{ matrix.locale }} 2>&1 | tee menu.log
+            if grep -E "SCRIPT ERROR|Parse Error|Invalid call|Invalid access" menu.log; then echo "::error::menu $M"; exit 1; fi
+          done
 
   web:
     needs: smoke-test

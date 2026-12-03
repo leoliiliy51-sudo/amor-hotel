@@ -264,6 +264,7 @@ leave --All-- [animation="fade out" length="0.6"]
 do Sound.bgm("morning", 2.0)
 로비를 나서다가, 이번에는 일부러 걸음을 멈췄다. 문을 보는 여인. 엄마. #id:d5pm001
 그림 앞에서, 그 자장가를 아주 작게 불렀다. 반음 낮게. 엄마처럼. #id:d5pm002
+do GameState.unlock_keepsake("phantom_4")
 if {night5.stain} == 2:
 	마지막 소절에서, 그림 속 여자의 입술이 아주 조금 움직인 것 같았다. 기분 탓일 것이다. #id:d5pm003
 else:

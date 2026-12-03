@@ -185,6 +185,7 @@ char_rabbit (sweet): 그리고 엽서를 버리지 않았어요. 아직 안 지�
 char_rabbit (blush): 회중시계 뚜껑 안쪽에, 그날 시각이 아직 있어요. …그래서예요. #id:d3r103
 @en The time from that night is still inside my watch lid. …That's why.
 @ja 懐中時計の蓋の内側に、あの夜の時刻がまだあるんです。……だからです。
+do GameState.unlock_keepsake("rabbit_3")
 - 고른 건 저예요. 오늘 밤은 제대로 일할게요. #id:d3r004
 @en I'm the one who chose. Tonight I'll do the job properly.
 @ja 選んだのは私です。今夜はちゃんと仕事をします。
@@ -572,6 +573,7 @@ char_arthur (melancholy): …보셨습니까. 그 자리에는 끝내 아무도 
 	악보를 그대로 덮어 그의 손에 건넸다. 그는 오래 그 장을 내려다보았다. #id:d3a022
 	@en I closed the score as it was and placed it in his hands. He looked down at that page for a long time.
 	@ja 楽譜をそのまま閉じて、彼の手に渡した。彼は長いことそのページを見下ろしていた。
+	do GameState.unlock_keepsake("phantom_2")
 	char_arthur (tender): …지우지 않으셨군요. 실패도 악보에 남겨 두라는 뜻입니까. #id:d3a023
 	@en …You didn't erase it. Are you telling me to leave even failure on the page?
 	@ja ……消さなかったのですね。失敗も楽譜に残しておけ、ということですか。
@@ -672,6 +674,7 @@ do GameState.advance_time(40)
 가장 오래된 창문 앞에서 손이 멈췄다. 창밖은 비 내리는 놀이터였다. 그리고 유리 안쪽에, 커다란 손바닥 자국이 하나 찍혀 있었다. 오래 대고 있었던 것처럼 또렷하게. #id:d3w015
 @en I stopped at the oldest window. Outside was a playground in the rain. And on the inside of the glass was a large palm print, sharp and clear, as if a hand had rested there a long time.
 @ja いちばん古い窓の前で、手が止まった。窓の外は雨の降る公園だった。そしてガラスの内側に、大きな手のひらの跡がひとつ。長いあいだ押し当てていたように、くっきりと。
+do GameState.unlock_keepsake("owner_1")
 작업 지시서에는, 이번만은 오너가 아니라 내 글씨를 닮은 필체로 적혀 있었다. 놀이터 창문의 얼룩. #id:d3w016
 @en On the work order, this one time, the hand wasn't the owner's—it looked like my own: the stain on the playground window.
 @ja 作業指示書には、このときだけオーナーではなく、私の字に似た筆跡で書かれていた。公園の窓の染み。
@@ -955,6 +958,8 @@ else:
 @en — The third night, end.
 @ja ——三日目の夜、了。
 # each route continues into its own fourth night
+if {route} != 1:
+	set {watch_late} = 0
 if {route} == 1:
 	jump day4_rabbit/
 if {route} == 2:

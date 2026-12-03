@@ -298,6 +298,7 @@ func _build_menu() -> void:
 		["ui/menu/load", "GUEST LEDGER", _open_menu.bind(&"load")],
 		["ui/menu/settings", "FRONT DESK", _open_menu.bind(&"settings")],
 		["ui/menu/gallery", "GALLERY", _open_menu.bind(&"gallery")],
+		["ui/menu/keepsakes", "KEEPSAKES", _open_menu.bind(&"keepsakes")],
 		["ui/menu/quit", "CLOCK OUT", _quit],
 	]
 	for e in entries:

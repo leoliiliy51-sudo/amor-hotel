@@ -491,6 +491,7 @@ do Sound.bgm("morning", 2.0)
 로비를 나서다가, 이번에는 일부러 걸음을 멈췄다. 수칙 6 같은 건 알 바 아니었다. #id:d5rm001
 @en On my way out of the lobby, this time I stopped on purpose. Rule 6 could go hang.
 @ja ロビーを出るとき、今度はわざと足を止めた。規則六なんて知ったことじゃなかった。
+do GameState.unlock_keepsake("rabbit_5")
 문을 보는 여인. 엄마. 7시 전에 돌아가야 했던 사람. #id:d5rm002
 @en The Woman Who Watches the Door. Mom. Someone who had to be home before seven.
 @ja 扉を見る女。お母さん。七時前に帰らなければならなかった人。

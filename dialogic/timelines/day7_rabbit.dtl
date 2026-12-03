@@ -150,6 +150,7 @@ do Sound.bgm("morning", 2.0)
 로비로 내려왔을 때, 문을 보는 여인의 액자는 비어 있었다. 벽지의 덩굴무늬만 남은 빈 액자. #id:d7rt008
 정문 너머, 새벽빛 속을 앞치마 차림의 여자가 걸어가고 있었다. 한 번 뒤돌아보았다. 웃고 있었다. 7시 전에 집에 가야 하는 사람처럼, 서두르면서. #id:d7rt009
 나는 손을 흔들었다. 리본 핀이 머리에서 작게 흔들렸다. #id:d7rt010
+set {watch_late} = 0
 join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …정각이었다. 그 녀석 종이. 19년 만이다. #id:d7rt011
 char_manager (grin): 가라. 둘 다. 지각하지 말고. #id:d7rt012
@@ -157,12 +158,24 @@ leave char_manager [animation="fade out" length="0.5"]
 leave --All-- [animation="fade out" length="0.4"]
 [background arg="" fade="1.2" wait="true"]
 6시 59분. 편의점 앞 벤치. 앨리가 샌드위치 세 개를 들고 서 있다가, 내 옆의 사람을 보고 입을 벌렸다. #id:d7rt013
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_04.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_04")
 낡은 사환 제복. 토끼 귀는 없었다. 하얀 머리칼의 청년이, 처음 보는 아침 햇빛에 눈을 가늘게 뜨고 있었다. #id:d7rt014
 char_ally: …누구야? 너 왜 1분 일찍 왔어? 그리고 왜 둘이야? #id:d7rt015
 ‘약속한 거, 전부 말해 줄게. 길어.’ 나는 샌드위치 하나를 그에게 건넸다. 오이였다. #id:d7rt016
+[background arg="" fade="0.8" wait="true"]
 join char_rabbit (sweet) center [animation="fade in" length="0.5"]
 char_rabbit (sweet): …홍차랑 잘 어울리겠네요. #id:d7rt017
 char_rabbit (blush): 내일 봐요, 허니. 같은 시간에. …이번엔, 진짜 내일. #id:d7rt018
+그가 회중시계 뚜껑을 열어 보였다. 안쪽에 시각이 일곱 개 새겨져 있었다. 마지막 칸은, 6시 59분. #id:d7rt020
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+그날 밤 9시 59분. 휴대폰이 울렸다. #id:d7rt021
+〈엘리엇〉 허니. 앨리 씨가 휴대폰이라는 걸 사 줬어요. 〈엘리엇〉 글자가 너무 작아요. 종보다 어렵네요. #id:d7rt022
+〈엘리엇〉 내일 7시. 같은 시간에. 〈나〉 1분 일찍 갈게. 〈엘리엇〉 그럼 저는 2분 일찍. #id:d7rt023
+답장 대신, 알람을 6시 57분에 맞췄다. 이번엔 내가 기다려 줄 차례니까. #id:d7rt024
+do GameState.unlock_keepsake("rabbit_7")
 — TRUE END · 내일 봐요 #id:d7rt019
 do GameState.record_ending("day7_rabbit:end_true")
 [end_timeline]
@@ -207,6 +220,9 @@ do Sound.bgm("bad_end", 2.0)
 찻잔은 늘 따뜻했다. 각설탕은 늘 세 개. 창밖 하늘은 늘 밝아지기 직전이었다. 아무것도 끝나지 않았고, 아무것도 시작되지 않았다. #id:d7rm004
 char_rabbit (sweet): 허니. 오늘도 와 줬네요. 같은 시간에. #id:d7rm005
 매일이 오늘이었다. 그는 매일, 처음처럼 기뻐했다. #id:d7rm006
+그는 가끔 회중시계 뚜껑을 열어 보여 주었다. 안쪽에는 시각 대신 같은 단어만 빼곡했다. 오늘. 오늘. 오늘. #id:d7rm010
+char_rabbit (blush): 허니가 있는 오늘이면, 내일 같은 건 하나도 안 아까워요. #id:d7rm011
+이상하게, 아무것도 무섭지 않았다. 기다릴 일도, 기다리게 할 일도 없었으니까. #id:d7rm012
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7rm007
 그 메시지들은, 5시 59분의 탑에는 영원히 도착하지 않았다. #id:d7rm008
 — MERRY BAD END · 영원한 오늘 #id:d7rm009

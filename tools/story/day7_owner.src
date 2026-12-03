@@ -262,12 +262,16 @@ do Sound.bgm("morning", 2.0)
 나는 그의 손을 잡고 회전문을 지났다. 첫 햇빛이 그의 발끝에 닿았다. 그는 사라지지 않았다. #id:d7wt008
 @en Holding his hand, I passed through the revolving door. The first sunlight touched the tips of his shoes. He didn't vanish.
 @ja 私は彼の手を取って回転扉を抜けた。最初の朝日が彼のつま先に触れた。彼は消えなかった。
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_10.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_10")
 대신 그의 발밑에서, 무언가가 길게 뻗어 나왔다. 검고, 길고, 내 그림자보다 두 배는 긴. #id:d7wt009
 @en Instead, something stretched out long from beneath his feet. Black, long, twice as long as my own shadow.
 @ja 代わりに彼の足元から、何かが長く伸びていった。黒くて、長くて、私の影の倍はある。
 char_owner: …이것이, 그림자입니까. 머물러 달라는 마음은, 이렇게 되는군요. #id:d7wt010
 @en …Is this a shadow? So this is what the wish for someone to stay becomes.
 @ja ……これが、影というものですか。留まってほしいという心は、こうなるのですね。
+[background arg="res://assets/bg/bg_lobby_reality.webp" fade="0.8" wait="true"]
 leave --All-- [animation="fade out" length="0.3"]
 join char_manager (surprised) center [animation="fade in" length="0.5"]
 char_manager (surprised): …오너가 아침에 서 있다. 그림자까지 달고. 내 평생 처음 보는 광경이다. #id:d7wt011
@@ -297,6 +301,18 @@ char_owner: 아침의 당신은, 이런 얼굴이었군요. 12년 동안 궁금�
 char_owner: 좋은 아침입니다, {mc_name} 님. 앞에서 말씀드리는 건, 처음입니다. #id:d7wt018
 @en Good morning, Miss {mc_name}. This is the first time I've said it to your face.
 @ja おはようございます、{mc_name}様。正面から申し上げるのは、初めてです。
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+그날 밤, 해가 지고 한참 뒤. 휴대폰에 처음 보는 이름이 떴다. 저장할 때 내가 붙인 이름. #id:d7wt020
+@en That night, long after sunset, a name I'd never seen before lit up my phone. The name I'd saved him under.
+@ja その夜、日が沈んでずいぶん経ってから。スマホに見慣れない名前が表示された。登録するときに私がつけた名前。
+〈아저씨〉 좋은 저녁입니다, {mc_name} 님. 해가 진 뒤에도, 그림자가 사라지지 않았습니다. 〈아저씨〉 가로등 아래에 서 있으면 그림자가 둘이 된다는 것을, 오늘 처음 알았습니다. #id:d7wt021
+@en 〈Mister〉 Good evening, Miss {mc_name}. Even after sunset, my shadow didn't disappear. 〈Mister〉 Today I learned that standing under a streetlight gives you two shadows.
+@ja 〈おじさん〉 こんばんは、{mc_name}様。日が沈んでも、影が消えませんでした。 〈おじさん〉 街灯の下に立つと影がふたつになることを、今日初めて知りました。
+〈나〉 놀이터로 와요. 그네 두 개, 비어 있어요. 〈아저씨〉 …이번엔, 해 뜰 때까지 있겠습니다. #id:d7wt022
+@en 〈Me〉 come to the playground. both swings are free. 〈Mister〉 …This time, I'll stay until the sun comes up.
+@ja 〈私〉 公園に来て。ブランコ、ふたつとも空いてます。 〈おじさん〉 ……今度は、日が昇るまでおります。
+do GameState.unlock_keepsake("owner_6")
 — TRUE END · 좋은 아침 #id:d7wt019
 @en — TRUE END · Good Morning
 @ja ——TRUE END・おはよう
@@ -369,6 +385,15 @@ char_owner: 좋은 밤입니다, 나의 앨리스. 오늘도. #id:d7wm005
 아침 인사는 다시 들을 일이 없었다. 그는 매일 밤, 처음처럼 나를 보았다. #id:d7wm006
 @en I would never hear a morning greeting again. Every night, he looked at me as if for the first time.
 @ja 朝の挨拶を聞くことは、もう二度となかった。彼は毎晩、初めてのように私を見た。
+창이 모두 닫힌 서재에서, 그는 더 이상 창으로 나를 보지 않았다. 바로 곁에서, 정면으로. #id:d7wm010
+@en In the study with every window closed, he no longer watched me through windows. Right beside me, face to face.
+@ja 窓がすべて閉じた書斎で、彼はもう窓越しに私を見なかった。すぐそばで、正面から。
+char_owner: 좋은 밤입니다. …이 말을 이렇게 가까이서 할 수 있는 밤이, 영원히 계속되는군요. #id:d7wm011
+@en Good evening. …A night when I can say this so close to you, continuing forever.
+@ja こんばんは。……この言葉をこんなに近くで言える夜が、永遠に続くのですね。
+누군가 나를 이렇게까지 봐 준 적은 없었다. 그게 무서운 건지 다행인 건지, 이제는 구분하지 않기로 했다. #id:d7wm012
+@en No one had ever looked at me this much. Whether that was frightening or a mercy, I decided not to tell the difference anymore.
+@ja 誰かにこれほど見つめられたことはなかった。それが怖いのか救いなのか、もう区別しないことにした。
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7wm007
 @en 〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.
 @ja 〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。

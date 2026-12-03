@@ -262,6 +262,9 @@ do ScreenFX.bell(6)
 곡이 끝났다. 동시에, 여섯 번째 종이 울렸다. 홀 전체가 숨을 내쉬었다. #id:d7pt008
 @en The piece ended. At the same moment, the sixth bell rang. The whole hall let out its breath.
 @ja 曲が終わった。同時に、六つ目の鐘が鳴った。ホール全体が息を吐いた。
+leave --All-- [animation="fade out" length="0.4"]
+[background arg="res://assets/cg/cg_08.webp" fade="0.8" wait="true"]
+do GameState.unlock_cg("cg_08")
 가면이 그의 얼굴에서 저절로 떨어졌다. 지워졌던 선들이, 끝난 음표처럼 하나씩 제자리로 돌아와 있었다. 눈썹. 입꼬리. 코의 그림자. 웃고 있었다. #id:d7pt009
 @en The mask fell from his face on its own. The erased lines had come back, one by one, like finished notes. Eyebrows. The corners of his mouth. The shadow of his nose. He was smiling.
 @ja 仮面が彼の顔からひとりでに落ちた。消えていた線が、終わった音符のように一本ずつ戻っていた。眉。口元。鼻の影。笑っていた。
@@ -305,6 +308,18 @@ char_arthur (surprised): 형광등은… 정말 밝군요. 촛불보다. #id:d7p
 char_arthur (tender): 오늘 밤에도 앙코르를 청해도 되겠습니까, {mc_name}. 이 빛 아래서. #id:d7pt019
 @en May I ask for an encore tonight as well, {mc_name}? Under this light.
 @ja 今夜もアンコールをお願いしてもよろしいですか、{mc_name}。この光の下で。
+leave --All-- [animation="fade out" length="0.6"]
+[background arg="" fade="1.2" wait="true"]
+그날 밤 11시. 휴대폰이 한 번 울렸다. 아주 긴 문자였다. #id:d7pt021
+@en That night at eleven, my phone buzzed once. A very long message.
+@ja その夜、十一時。スマホが一度だけ震えた。とても長いメッセージだった。
+〈아서〉 {mc_name}. 형광등 아래에서 곡을 하나 썼습니다. 처음부터 끝까지. 마지막 마디까지 쉬지 않고. #id:d7pt022
+@en 〈Arthur〉 {mc_name}. I wrote a piece under the fluorescent lights. From beginning to end. Straight through to the last bar.
+@ja 〈アーサー〉 {mc_name}。蛍光灯の下で曲を一曲書きました。最初から最後まで。最後の小節まで休まずに。
+〈아서〉 제목은 아직입니다. 내일 7시에 들려 드린 뒤, 함께 붙이고 싶습니다. 〈나〉 마지막 음은 반음 낮게? 〈아서〉 물론입니다. 그 음이어야 끝이 납니다. #id:d7pt023
+@en 〈Arthur〉 It has no title yet. I'd like to play it for you at 7 tomorrow and name it together. 〈Me〉 last note a half step flat? 〈Arthur〉 Of course. Only that note can end it.
+@ja 〈アーサー〉 題名はまだです。明日七時にお聴かせしてから、一緒につけたいのです。 〈私〉 最後の音は半音低く？ 〈アーサー〉 もちろんです。その音でなければ終わりません。
+do GameState.unlock_keepsake("phantom_6")
 — TRUE END · 앙코르는 내일 #id:d7pt020
 @en — TRUE END · The Encore Is Tomorrow
 @ja ——TRUE END・アンコールは明日
@@ -382,6 +397,15 @@ char_arthur (tender): 나의 뮤즈. 오늘도 와 주셨군요. 같은 자리�
 매일이 리허설이었다. 그는 매일, 처음처럼 기뻐했다. #id:d7pm006
 @en Every day was a rehearsal. And every day, he was as happy as the first time.
 @ja 毎日がリハーサルだった。彼は毎日、初めてのように喜んだ。
+그는 나에게만 가면을 벗었다. 촛불이 닿지 않는 자리에서, 지워지지 않은 얼굴로. #id:d7pm010
+@en He took off his mask for me alone. Where the candlelight didn't reach, with a face that was never erased.
+@ja 彼は私にだけ仮面を外した。蝋燭の届かない場所で、消えない顔で。
+char_arthur (tender): 오늘도 첫 소절은, 당신의 이름으로 시작합니다. 내일도, 그다음 날도. 끝나지 않으니까요. #id:d7pm011
+@en Tonight's first phrase begins with your name again. Tomorrow, and the day after. Because it never ends.
+@ja 今日も最初の小節は、あなたの名前から始まります。明日も、その次の日も。終わらないのですから。
+끝나지 않는 곡 속에서, 나는 처음으로 끝을 걱정하지 않았다. #id:d7pm012
+@en Inside a piece that never ends, for the first time I didn't worry about endings.
+@ja 終わらない曲の中で、私は初めて終わりを心配しなかった。
 〈앨리〉 7시. 〈앨리〉 7시야. 〈앨리〉 …어디야. #id:d7pm007
 @en 〈Ally〉 seven. 〈Ally〉 it's seven. 〈Ally〉 …where are you.
 @ja 〈アリー〉 七時。 〈アリー〉 七時だよ。 〈アリー〉 ……どこにいるの。

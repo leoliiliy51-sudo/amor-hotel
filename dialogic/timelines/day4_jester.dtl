@@ -138,7 +138,12 @@ char_jester (grin): 부탁이 하나 있어. 아가씨 얼굴에 분장 좀 해 
 	set {reality_anchor} += 1
 	do GameState.advance_time(5)
 	char_jester (surprised): 화난 눈썹…. #id:d4j069
+	leave --All-- [animation="fade out" length="0.4"]
+	[background arg="res://assets/cg/cg_05.webp" fade="0.8" wait="true"]
+	do GameState.unlock_cg("cg_05")
 	그는 얌전히 눈을 감고 얼굴을 내밀었다. 다 그리고 나서 거울을 본 그는, 한참 동안 아무 말도 하지 않았다. 웃는 분장 위에 화난 눈썹. 엉망인 얼굴이었다. 처음 보는 표정이었다. #id:d4j070
+	[background arg="res://assets/bg/bg_carnival_hall.webp" fade="0.8" wait="true"]
+	join char_jester (blank) center [animation="fade in" length="0.5"]
 do GameState.advance_time(35)
 char_jester (blank): 아가씨, 하나만 물어봐도 돼? #id:d4j071
 char_jester (blank): 6시 종이 울리면 아가씨는 바깥으로 가잖아. 바깥에서는 누가 아가씨를 웃게 해? 나보다 웃긴 사람 있어? #id:d4j072
@@ -256,8 +261,10 @@ do Sound.bgm("morning", 2.0)
 첫차 창문에 비친 얼굴을 한참 봤다. 입꼬리가 아주 조금 올라가 있었다. 손등으로 눌러 보았다. 잘 내려가지 않았다. #id:d4jm001
 if {night4.stain} == 2:
 	주머니에 립스틱이 들어 있었다. 뚜껑에 크레용으로 적혀 있었다. ‘눈물 그리는 용. 아가씨 거.’ #id:d4jm002
+	do GameState.unlock_keepsake("jester_3")
 else:
 	주머니에 조커 카드가 한 장 더 들어 있었다. 뒷면에 크레용으로. ‘이름 후보 4번, 5번, 6번 탈락! 내일 또!’ #id:d4jm003
+	do GameState.unlock_keepsake("jester_4")
 〈앨리〉 오늘 아침 먹는 거 맞지? 〈나〉 맞아. 7시. #id:d4jm004
 편의점 앞 벤치. 앨리가 샌드위치를 내밀다 말고 내 얼굴을 빤히 봤다. ‘너 입꼬리 왜 그래. 웃는 것도 아니고, 안 웃는 것도 아니고.’ 나는 대답 대신, 아주 조금 입꼬리를 올려 보았다. 내가 정한 만큼만. #id:d4jm005
 — 넷째 밤, 끝. #id:d4jm006
